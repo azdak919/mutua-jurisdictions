@@ -1,0 +1,131 @@
+# New Jurisdiction Template
+
+This folder is the **canonical template** for creating a new COOP-OS jurisdiction module.
+Copy its contents to `03_JURISDICTIONS/<COUNTRY>/<REGION>/` and fill in every `[PLACEHOLDER]`.
+
+---
+
+## What a jurisdiction module is
+
+A jurisdiction module adapts the universal COOP-OS framework to a specific legal system.
+It does **not** modify the Core — it maps Core concepts onto local law equivalents
+and provides locally-compliant document templates for adopting cooperatives.
+
+Examples:
+- `CA/QC` — Quebec, Canada (civil law, Loi sur les coopératives, Charte de la langue française)
+- `CA/ON` — Ontario, Canada (common law, Co-operative Corporations Act)
+- `FR` — France (Loi n° 47-1775 sur les coopératives)
+- `QC/FN` — First Nations in Quebec (Indigenous governance, hybrid legal frameworks)
+
+---
+
+## Step-by-step creation guide
+
+### Step 1 — Define the jurisdiction path
+
+Choose a `COUNTRY/REGION` slug (e.g. `CA/QC`, `FR`, `US/CA`).
+Create the folder at `03_JURISDICTIONS/<COUNTRY>/<REGION>/`.
+
+### Step 2 — Fill `REF/BLUEPRINT.json`
+
+Copy `TEMPLATE/BLUEPRINT.json.template` to `REF/BLUEPRINT.json` in your new folder.
+Fill every field. This is the machine-readable entry point for bots and AI tools.
+
+Key decisions:
+- `primary_language` — the language of all governance docs in this jurisdiction.
+- `monitored_laws` — at minimum, the main cooperative law and any language law.
+- `cooperative_type` — the legal entity type used in this jurisdiction.
+
+### Step 3 — Create governance documents
+
+Minimum required files (use CA/QC as reference):
+
+| File | Description | Language |
+|---|---|---|
+| `CONCORDANCE.md` | Human-readable COOP-OS ↔ local law mapping | jurisdiction language |
+| `CONCORDANCE_BOT.md` | Machine-readable bot config + law registries | **English title**, jurisdiction language for values |
+| `CONFORMITE_[TOPIC].md` | Any compliance document (language, accessibility, etc.) | jurisdiction language |
+| `LANGUAGE_COMPLIANCE_BOT.md` | Machine-readable language law obligations (if applicable) | **English title** |
+| `REFERENCE_LEGALE.md` | Key legal articles for quick reference | jurisdiction language |
+| `LEXIQUE.md` | COOP-OS term ↔ local equivalent glossary | jurisdiction language |
+| `STATUTS_TYPE.md` | Incorporation document template | jurisdiction language |
+| `REGLEMENT_REGIE_INTERNE.md` | Internal governance rules template | jurisdiction language |
+| `RELEASE_BOT.md` | Release bot config | **English title** |
+
+### Step 4 — Cross-reference governance docs and _BOT.md files
+
+**This is mandatory.** Each governance doc must reference its `_BOT.md` counterpart,
+and each `_BOT.md` must reference its human-readable governance doc.
+
+Pattern (governance doc):
+> **Automated monitoring:** This document is coupled to [`CONCORDANCE_BOT.md`](./CONCORDANCE_BOT.md).
+> That file contains the machine-readable registries and bot configuration.
+
+Pattern (_BOT.md footer):
+> **Human-readable counterpart:** [`CONCORDANCE.md`](./CONCORDANCE.md) contains the
+> human-readable narrative; this file contains the machine-readable registries.
+
+### Step 5 — Create the RFC/ subdirectory
+
+```
+mkdir RFC/
+# Add RFC/README.md (copy from CA/QC/RFC/README.md and translate)
+```
+
+### Step 6 — Create the REF/ subdirectory
+
+```
+mkdir REF/
+# Copy TEMPLATE/BLUEPRINT.json.template → REF/BLUEPRINT.json (fill it in)
+# Create REF/README.md (in the jurisdiction's primary language)
+# Create REF/AI_PROMPT.md (in the jurisdiction's primary language)
+```
+
+### Step 7 — Configure bot files
+
+Fill in `CONCORDANCE_BOT.md` with:
+- `jurisdiction:` — your jurisdiction path (e.g. `CA/QC`)
+- `law:` — the main cooperative law name
+- `source_url:` — the official law source URL to monitor
+- `schema_version: 1.0`
+
+### Step 8 — Register in `08_ADOPTERS/README.md`
+
+Once your jurisdiction module is complete and validated, add it to the adopters registry.
+
+---
+
+## Naming conventions
+
+| Convention | Rule |
+|---|---|
+| Folder names | UPPERCASE (e.g. `CA/QC`, `FR`, `TEMPLATE`) |
+| Governance document names | UPPERCASE, jurisdiction language (e.g. `CONCORDANCE.md`, `STATUTS_TYPE.md`) |
+| Bot config file names | UPPERCASE + `_BOT.md` suffix, English title inside |
+| REF/ file names | UPPERCASE (e.g. `BLUEPRINT.json`, `AI_PROMPT.md`) |
+
+---
+
+## Language policy
+
+| File type | Language rule |
+|---|---|
+| `*_BOT.md` files | **English title and section headings** — for bot compatibility. Field values and registry content in the jurisdiction's primary language. |
+| Governance docs (`.md`) | Jurisdiction's primary language |
+| `REF/BLUEPRINT.json` | English keys, jurisdiction-language values |
+| `REF/AI_PROMPT.md` | Jurisdiction's primary language |
+| `REF/README.md` | Jurisdiction's primary language |
+| `RFC/README.md` | Jurisdiction's primary language |
+
+---
+
+## Files in this template folder
+
+| File | Description |
+|---|---|
+| `README.md` | This guide |
+| `BLUEPRINT.json.template` | Template for `REF/BLUEPRINT.json` |
+
+---
+
+*This template is part of the COOP-OS framework. Governed under [COSL-1.0](../../LICENSE.md).*

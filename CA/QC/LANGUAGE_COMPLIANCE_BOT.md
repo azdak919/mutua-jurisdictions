@@ -89,3 +89,5 @@ status_review:
 ---
 
 *Standardized bot-parseable file for the Cooperative OS. Jurisdiction: CA/QC. Maintained under [COSL-1.0](../../LICENSE.md).*
+
+> **Human-readable counterpart:** The governance document for language compliance is [`CONFORMITE_LINGUISTIQUE.md`](./CONFORMITE_LINGUISTIQUE.md). That file contains the interpretive narrative in French; this file contains the machine-readable obligation registry and bot configuration used by `language_compliance_bot.py`.
