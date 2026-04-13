@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CA/QC",
+  "name": "Québec, Canada",
+  "primary_language": "fr",
+  "country": "CA",
+  "province": "QC",
+  "legal_system": "civil_law",
+  "cooperative_type": "coopérative de solidarité",
+  "maintained_by": "Charles Tison",
+  "latest_release": "v1.0-beta_CA-QC",
+
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Loi sur les coopératives",
+      "citation": "RLRQ, c. C-67.2",
+      "source_url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.2",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    },
+    {
+      "id": "language_law",
+      "name": "Charte de la langue française",
+      "citation": "RLRQ, c. C-11",
+      "source_url": "https://www.legisquebec.gouv.qc.ca/fr/document/cs/C-11",
+      "bot_config": "LANGUAGE_COMPLIANCE_BOT.md",
+      "governance_doc": "CONFORMITE_LINGUISTIQUE.md",
+      "monitored": true
+    }
+  ],
+
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Correspondance COOP-OS ↔ Loi C-67.2",
+      "language": "fr",
+      "bot_counterpart": "CONCORDANCE_BOT.md"
+    },
+    {
+      "file": "CONFORMITE_LINGUISTIQUE.md",
+      "title": "Conformité linguistique — Charte de la langue française",
+      "language": "fr",
+      "bot_counterpart": "LANGUAGE_COMPLIANCE_BOT.md"
+    },
+    {
+      "file": "LEXIQUE.md",
+      "title": "Lexique COOP-OS ↔ OQLF",
+      "language": "fr",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REFERENCE_LEGALE.md",
+      "title": "Référence légale — Loi C-67.2",
+      "language": "fr",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "Modèle de règlement de régie interne",
+      "language": "fr",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Modèle de statuts constitutifs",
+      "language": "fr",
+      "bot_counterpart": null
+    }
+  ],
+
+  "adoption_templates": [
+    {
+      "file": "STATUTS_TYPE.md",
+      "description": "Statuts constitutifs à compléter et déposer au Registraire des entreprises du Québec",
+      "required_fields": ["nom_cooperative", "siege_social", "objet", "montant_part_sociale"]
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "description": "Règlement de régie interne intégrant les processus COOP-OS",
+      "required_fields": ["nom_cooperative", "categories_membres", "quotas_ca", "duree_mandats"]
+    }
+  ],
+
+  "language_policy": {
+    "primary_language": "fr",
+    "governance_docs_language": "fr",
+    "bot_config_language": "en",
+    "core_reference_language": "en",
+    "note": "Les documents de gouvernance sont en français (conformité CLF). Les fichiers _BOT.md ont un titre en anglais pour compatibilité bot. Les documents du noyau COOP-OS (00_CORE, 01_GOVERNANCE) sont en anglais."
+  },
+
+  "norm_hierarchy": [
+    { "level": 1, "norm": "Loi sur les coopératives (C-67.2)", "override_rule": "Prévaut toujours" },
+    { "level": 2, "norm": "Statuts constitutifs", "override_rule": "Prévaut sur RRI et COOP-OS" },
+    { "level": 3, "norm": "Règlement de régie interne", "override_rule": "Prévaut sur COOP-OS seul" },
+    { "level": 4, "norm": "COOP-OS (CORE, Governance, Operations)", "override_rule": "Peut être plus exigeant que la loi, jamais moins" }
+  ],
+
+  "rfc_directory": "03_JURISDICTIONS/CA/QC/RFC/",
+  "ref_directory": "03_JURISDICTIONS/CA/QC/REF/",
+  "bot_state_directory": "03_JURISDICTIONS/CA/QC/.bot_state/",
+  "release_directory": "06_RELEASES/"
+}

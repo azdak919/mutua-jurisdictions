@@ -12,7 +12,9 @@
 
 Ce document explique comment la Charte de la langue française s'applique à une coopérative opérant au Québec qui adopte le Cooperative OS, un cadre rédigé en anglais.
 
-Le français est la seule langue officielle et la langue commune du Québec. Toute organisation y exerçant des activités est tenue de respecter cette réalité. Ce document fournit le contexte interprétatif; les obligations détaillées sont dans [OBLIGATIONS_LINGUISTIQUES.md](./OBLIGATIONS_LINGUISTIQUES.md).
+Le français est la seule langue officielle et la langue commune du Québec. Toute organisation y exerçant des activités est tenue de respecter cette réalité. Ce document fournit le contexte interprétatif; les obligations détaillées (registre structuré et liste complète) se trouvent dans [`LANGUAGE_COMPLIANCE_BOT.md`](./LANGUAGE_COMPLIANCE_BOT.md).
+
+> **Surveillance automatisée :** Ce document est couplé à [`LANGUAGE_COMPLIANCE_BOT.md`](./LANGUAGE_COMPLIANCE_BOT.md), le fichier de configuration du bot de conformité linguistique. Ce bot surveille la Charte de la langue française et génère automatiquement un RFC dans `RFC/` lorsqu'un changement législatif est détecté. Consulter ce fichier pour le registre complet des obligations et les paramètres de surveillance.
 
 ---
 
@@ -57,7 +59,7 @@ Les documents suivants sont utilisés directement par les membres dans le cadre 
 
 La Charte impose des obligations progressives selon le nombre de personnes employées :
 
-- **Toute taille** — Obligations de base : langue du travail, communications aux membres, documents corporatifs en français. Voir [OBLIGATIONS_LINGUISTIQUES.md](./OBLIGATIONS_LINGUISTIQUES.md) pour le détail.
+- **Toute taille** — Obligations de base : langue du travail, communications aux membres, documents corporatifs en français. Voir le registre dans [`LANGUAGE_COMPLIANCE_BOT.md`](./LANGUAGE_COMPLIANCE_BOT.md) pour le détail.
 - **25 à 49 personnes** — Inscription obligatoire auprès de l'OQLF et engagement dans une démarche de francisation (depuis le 1ᵉʳ juin 2025). *(Réf. : art. 139)*
 - **50 personnes ou plus** — Programme de francisation complet : analyse linguistique, programme, comité de francisation (moitié de représentants des travailleurs). *(Réf. : art. 136, 139, 140)*
 
