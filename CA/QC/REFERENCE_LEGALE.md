@@ -2,7 +2,7 @@
 
 **Juridiction :** Canada > Québec
 **Source :** [Loi sur les coopératives (RLRQ, c. C-67.2)](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.2)
-**Dernière vérification manuelle :** 2026-04-12
+**Dernière vérification manuelle :** 2026-04-13
 **Version de la loi :** Modifiée le 24 février 2026 (mise à jour en cours sur Québec.ca)
 
 > **Note linguistique :** Ce document est rédigé en français car il constitue une référence directe à une loi québécoise. Les termes juridiques sont ceux de la loi d'origine.
