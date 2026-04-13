@@ -88,7 +88,7 @@
   "language_policy": {
     "primary_language": "[primary_language]",
     "governance_docs_language": "[primary_language]",
-    "bot_configs_language": "en",
+    "bot_config_language": "en",
     "core_reference_language": "en",
     "note": "[Explain the language policy for this jurisdiction, e.g. language law requirements]"
   },
