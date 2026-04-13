@@ -126,8 +126,8 @@ scan_target: articles referenced in column 'article' across all registries
 frequency: weekly
 on_change_detected:
   action: generate RFC
-  destination: 04_RFC/
-  template: RFC_TEMPLATE.md
+  destination: 03_JURISDICTIONS/CA/QC/RFC/
+  template: 04_RFC/RFC_TEMPLATE.md
   fields:
     affected_registries: [roles, processes, member_categories, economic_mechanisms]
     affected_entries: list of entries where article changed

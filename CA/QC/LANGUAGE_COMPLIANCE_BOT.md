@@ -75,8 +75,8 @@ scan_target: articles referenced in column 'article' above
 frequency: weekly
 on_change_detected:
   action: generate RFC
-  destination: 04_RFC/
-  template: RFC_TEMPLATE.md
+  destination: 03_JURISDICTIONS/CA/QC/RFC/
+  template: 04_RFC/RFC_TEMPLATE.md
   fields:
     affected_obligations: list of OBL-QC-LNG-XXX ids where article changed
     change_type: amendment | repeal | new_provision
