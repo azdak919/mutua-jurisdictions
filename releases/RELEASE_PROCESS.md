@@ -98,4 +98,66 @@ Each release is documented in a single Markdown file in `06_RELEASES/`, followin
 
 ---
 
+## 8. Automated Release Bot
+
+The `release-bot` (`.github/workflows/release-bot.yml`) automatically generates
+**minor releases** when governance documents in a jurisdiction folder change.
+This is a maintenance automation layer — it does not replace the RFC process.
+
+### 8.1 How it works
+
+1. The bot is triggered after the **concordance bot** or **language compliance bot**
+   runs, or when a maintainer pushes changes to `03_JURISDICTIONS/`.
+2. For each jurisdiction that has a `RELEASE_BOT.md` configuration file, the bot
+   computes a hash of the governance documents (excluding `*_BOT.md` metadata files
+   and `.bot_state/` runtime files).
+3. If the hash differs from the previous release hash, the bot:
+   - Determines the current version for that jurisdiction from `06_RELEASES/`.
+   - **Increments the minor number** (e.g., `v1.0-beta` → `v1.1-beta`).
+   - Generates a new release file in `06_RELEASES/` following the format in Section 6.
+   - Opens a GitHub issue flagged `human-review-required` for the responsible Maintainer.
+4. The generated release file is marked `Bot-Generated (Minor) — Pending Human Review`.
+
+### 8.2 Jurisdiction configuration
+
+Each jurisdiction that participates in automated releases must have a
+`RELEASE_BOT.md` file in its jurisdiction folder (e.g.,
+`03_JURISDICTIONS/CA/QC/RELEASE_BOT.md`).
+
+Required frontmatter fields:
+
+| Field | Description | Example |
+|---|---|---|
+| `jurisdiction` | Jurisdiction path identifier | `CA/QC` |
+| `scope` | Release file scope suffix | `CA-QC` |
+| `maintainer` | Name of the responsible Maintainer | `Charles Tison` |
+| `language` | Language for the release file (`en` or `fr`) | `fr` |
+| `qualifier` | Current maturity stage | `beta` |
+
+### 8.3 Versioning rules for automated releases
+
+| Trigger | Version increment | Authorisation |
+|---|---|---|
+| Bot-detected governance doc change | Minor only (`+0.1`) | Automatic |
+| Human-reviewed minor update | Minor (`+0.1`) | Maintainer confirms via GitHub issue |
+| Structural or major governance change | **Major** (`+1.0`) | **Lead Maintainer or Jurisdiction Maintainer explicit approval required** |
+
+### 8.4 Major version promotion
+
+A bot-generated release is always a **minor bump**. To promote to a major version:
+
+1. The Lead Maintainer or the Maintainer responsible for the jurisdiction reviews
+   the changes and the associated RFC(s).
+2. The Maintainer submits or approves an RFC through the standard deliberation
+   process ([DECISION_PROCESS.md](../01_GOVERNANCE/DECISION_PROCESS.md)).
+3. After RFC acceptance, the Maintainer creates a new release file **manually**,
+   following this document, with the incremented major version number.
+4. The GitHub issue opened by the bot is closed with an approval comment.
+
+> **No automated process can generate a major version.**
+> Major versions require human review, RFC approval, and are identified by
+> the Maintainer's name in the release file — not `release-bot (automated)`.
+
+---
+
 *This document defines the release process for the Cooperative OS. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [COSL-1.0](../LICENSE.md).*
