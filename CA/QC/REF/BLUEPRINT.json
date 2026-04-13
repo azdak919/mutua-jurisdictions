@@ -86,7 +86,7 @@
   "language_policy": {
     "primary_language": "fr",
     "governance_docs_language": "fr",
-    "bot_configs_language": "en",
+    "bot_config_language": "en",
     "core_reference_language": "en",
     "note": "Les documents de gouvernance sont en français (conformité CLF). Les fichiers _BOT.md ont un titre en anglais pour compatibilité bot. Les documents du noyau COOP-OS (00_CORE, 01_GOVERNANCE) sont en anglais."
   },
