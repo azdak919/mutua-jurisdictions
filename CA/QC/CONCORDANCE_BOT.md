@@ -141,3 +141,5 @@ alignment_review:
 ---
 
 *Standardized bot-parseable file for the Cooperative OS. Jurisdiction: CA/QC. Maintained under [COSL-1.0](../../LICENSE.md).*
+
+> **Human-readable counterpart:** The governance document for law monitoring is [`CONCORDANCE.md`](./CONCORDANCE.md). That file contains the human-readable concordance narrative; this file contains the machine-readable registries and bot configuration used by `concordance_bot.py`.

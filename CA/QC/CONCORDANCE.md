@@ -7,6 +7,8 @@
 
 > **Objectif :** Ce document établit la correspondance formelle entre les concepts du Cooperative OS et les structures juridiques imposées par la Loi sur les coopératives du Québec (RLRQ, c. C-67.2). Il sert de clé de traduction entre le cadre universel et l'implémentation légale québécoise.
 
+> **Surveillance automatisée :** Ce document est couplé à [`CONCORDANCE_BOT.md`](./CONCORDANCE_BOT.md), le fichier de configuration du bot de concordance. Ce bot (titre en anglais, format machine) surveille la Loi sur les coopératives et génère automatiquement un RFC dans `RFC/` lorsqu'un changement législatif est détecté. Les registres détaillés (rôles, processus, catégories de membres, mécanismes économiques) sont maintenus dans ce fichier bot.
+
 > **Note linguistique :** Les termes juridiques québécois sont présentés en français. Les termes COOP-OS sont en anglais, conformément au reste du système.
 
 ---

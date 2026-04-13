@@ -1,0 +1,107 @@
+{
+  "_comment": "Copy this file to 03_JURISDICTIONS/<COUNTRY>/<REGION>/REF/BLUEPRINT.json and fill every [PLACEHOLDER]. Remove this _comment field.",
+  "schema_version": "1.0",
+  "jurisdiction": "[COUNTRY/REGION]",
+  "name": "[Full jurisdiction name, e.g. Ontario, Canada]",
+  "primary_language": "[ISO 639-1 code: fr | en | es | ...]",
+  "country": "[ISO 3166-1 alpha-2, e.g. CA | FR | US]",
+  "province": "[Province/state/region code if applicable, else null]",
+  "legal_system": "[civil_law | common_law | mixed | customary_law | hybrid]",
+  "cooperative_type": "[Local legal entity name, e.g. coopérative de solidarité]",
+  "maintained_by": "[Maintainer name]",
+  "latest_release": "[e.g. v1.0-beta_CA-QC or null if not yet released]",
+
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "[Name of main cooperative law]",
+      "citation": "[Official citation, e.g. RLRQ, c. C-67.2]",
+      "source_url": "[Official URL to monitor]",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    },
+    {
+      "_comment": "Add a language law entry if applicable (e.g. Quebec, Catalonia, Wales)",
+      "id": "language_law",
+      "name": "[Name of language law, if applicable]",
+      "citation": "[Official citation]",
+      "source_url": "[Official URL to monitor]",
+      "bot_config": "LANGUAGE_COMPLIANCE_BOT.md",
+      "governance_doc": "[Local name of compliance doc, e.g. CONFORMITE_LINGUISTIQUE.md]",
+      "monitored": true
+    }
+  ],
+
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "[Local title of concordance doc]",
+      "language": "[primary_language]",
+      "bot_counterpart": "CONCORDANCE_BOT.md"
+    },
+    {
+      "file": "[LANGUAGE_COMPLIANCE_DOC].md",
+      "title": "[Local title of language compliance doc]",
+      "language": "[primary_language]",
+      "bot_counterpart": "LANGUAGE_COMPLIANCE_BOT.md"
+    },
+    {
+      "file": "LEXIQUE.md",
+      "title": "[Local title of glossary]",
+      "language": "[primary_language]",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REFERENCE_LEGALE.md",
+      "title": "[Local title of legal reference doc]",
+      "language": "[primary_language]",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "[Local title of incorporation template]",
+      "language": "[primary_language]",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "[Local title of internal rules template]",
+      "language": "[primary_language]",
+      "bot_counterpart": null
+    }
+  ],
+
+  "adoption_templates": [
+    {
+      "file": "STATUTS_TYPE.md",
+      "description": "[Description of what this template produces and where to file it]",
+      "required_fields": ["[field1]", "[field2]"]
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "description": "[Description of what this template produces]",
+      "required_fields": ["[field1]", "[field2]"]
+    }
+  ],
+
+  "language_policy": {
+    "primary_language": "[primary_language]",
+    "governance_docs_language": "[primary_language]",
+    "bot_configs_language": "en",
+    "core_reference_language": "en",
+    "note": "[Explain the language policy for this jurisdiction, e.g. language law requirements]"
+  },
+
+  "norm_hierarchy": [
+    { "level": 1, "norm": "[Main cooperative law]", "override_rule": "Always prevails" },
+    { "level": 2, "norm": "[Articles of incorporation / statuts]", "override_rule": "Prevails over internal rules and COOP-OS" },
+    { "level": 3, "norm": "[Internal rules / RRI]", "override_rule": "Prevails over COOP-OS alone" },
+    { "level": 4, "norm": "COOP-OS (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
+  ],
+
+  "rfc_directory": "03_JURISDICTIONS/[COUNTRY]/[REGION]/RFC/",
+  "ref_directory": "03_JURISDICTIONS/[COUNTRY]/[REGION]/REF/",
+  "bot_state_directory": "03_JURISDICTIONS/[COUNTRY]/[REGION]/.bot_state/",
+  "release_directory": "06_RELEASES/"
+}
