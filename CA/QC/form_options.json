@@ -67,6 +67,12 @@
     "Renforcer la résilience et l'éducation de la communauté",
     "Assurer une gouvernance démocratique et transparente"
   ],
+  "fiscal_year_end_suggestions": ["31 décembre", "31 mars", "30 juin"],
+  "share_value_suggestions": [5, 10, 25, 50, 100],
+  "language_options": [
+    {"value": "français", "label": "Français (conforme à la Charte de la langue française)"},
+    {"value": "bilingue", "label": "Bilingue (français + anglais, primauté du français)"}
+  ],
   "legal_notes": {
     "solidarity_type": "Pour une coopérative de solidarité, le nom doit généralement inclure « coopérative de solidarité » (art. 226.2). Au moins deux catégories de membres sont obligatoires."
   }

@@ -64,5 +64,11 @@
     "Support local and sustainable practices",
     "Build community resilience and education",
     "Foster democratic member participation"
+  ],
+  "fiscal_year_end_suggestions": ["31 December", "31 March", "30 June"],
+  "share_value_suggestions": [5, 10, 25, 50, 100],
+  "language_options": [
+    {"value": "english", "label": "English (primary)"},
+    {"value": "bilingual", "label": "Bilingual (English + other where required)"}
   ]
 }

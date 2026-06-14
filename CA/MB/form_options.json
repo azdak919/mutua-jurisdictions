@@ -1,0 +1,58 @@
+{
+  "_comment": "Manitoba-specific selectable options for the generator. Based on The Cooperatives Act (Manitoba). Flexible like Ontario.",
+  "jurisdiction": "CA/MB",
+  "inherits": "../TEMPLATE/form_options.json",
+  "member_categories": {
+    "options": [
+      {
+        "id": "user",
+        "label": "User members (persons or corporations that use the services)",
+        "description": "Primary beneficiaries."
+      },
+      {
+        "id": "worker",
+        "label": "Worker members (natural persons working in the co-operative)",
+        "description": "People who work in the co-op."
+      },
+      {
+        "id": "supporting",
+        "label": "Supporting members (persons or corporations with an interest in the object)",
+        "description": "Supporters or investors."
+      }
+    ],
+    "minimum_required": 0,
+    "note": "Categories according to the type of co-operative."
+  },
+  "object_templates": [
+    {
+      "id": "standard_coop_mb",
+      "label": "Carry on a co-operative enterprise",
+      "text": "To carry on a co-operative enterprise for the purpose of providing [SERVICES] to its members in the field of [ACTIVITY], in accordance with co-operative principles and the COOP-OS framework."
+    }
+  ],
+  "common_activities": [
+    "Agriculture and food",
+    "Housing",
+    "Childcare and education",
+    "Renewable energy",
+    "Social services"
+  ],
+  "board_size_suggestions": [3, 5, 7],
+  "term_length_suggestions": [1, 2, 3],
+  "territory_suggestions": [
+    "Province of Manitoba",
+    "Winnipeg and region",
+    "Rural Manitoba"
+  ],
+  "commitment_suggestions": [
+    "Improve access to services",
+    "Create jobs",
+    "Support local communities"
+  ],
+  "fiscal_year_end_suggestions": ["31 December", "31 March"],
+  "share_value_suggestions": [10, 25, 50],
+  "language_options": [
+    {"value": "english", "label": "English (primary)"},
+    {"value": "bilingual", "label": "Bilingual where required"}
+  ]
+}
