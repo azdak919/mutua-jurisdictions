@@ -13,7 +13,7 @@
 
 Ce document identifie les dispositions de la Loi sur les coopératives (C-67.2) qui nécessitent une attention particulière lors de l'implémentation du Cooperative OS au Québec. Il sert de pont entre le cadre universel (CORE) et les exigences juridiques locales.
 
-Ce document **ne remplace pas** un avis juridique. Chaque organisation adoptante est responsable de sa propre conformité (voir [LICENSE.md](../../LICENSE.md), Section 9).
+Ce document **ne remplace pas** un avis juridique. Chaque organisation adoptante est responsable de sa propre conformité (voir [LICENSE.md](../../../LICENSE.md), Section 9).
 
 ---
 
@@ -106,4 +106,4 @@ Les articles suivants nécessitent une attention particulière car ils imposent 
 
 ---
 
-*Ce document fait partie du module juridictionnel Québec du Cooperative OS (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../LICENSE.md).*
+*Ce document fait partie du module juridictionnel Québec du Cooperative OS (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../../LICENSE.md).*

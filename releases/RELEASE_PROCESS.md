@@ -68,7 +68,7 @@ A jurisdiction-specific release includes:
 Before publishing a release, the Lead Maintainer must verify that:
 
 - [ ] All documents in scope have been reviewed and accepted (no document in `Draft` status with unresolved gaps).
-- [ ] All internal cross-references (`[CONCORDANCE.md](...)`, etc.) resolve correctly.
+- [ ] All internal cross-references (e.g. to CONCORDANCE.md) resolve correctly.
 - [ ] A release file has been created in `06_RELEASES/` following the naming convention in Section 2.
 - [ ] The release file includes a full document inventory, known limitations, and adoption instructions.
 - [ ] `TREE.md` has been updated to reflect the new release file.
