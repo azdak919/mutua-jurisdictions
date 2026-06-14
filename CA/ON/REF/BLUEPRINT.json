@@ -89,7 +89,7 @@
   "norm_hierarchy": [
     { "level": 1, "norm": "Co-operative Corporations Act", "override_rule": "Always prevails" },
     { "level": 2, "norm": "Articles of incorporation", "override_rule": "Prevails over by-laws and COOP-OS" },
-    { "level": 3, "norm": "By-laws / Internal rules", "override_rule": "Prevails over COOP-OS alone" },
+    { "level": 3, "norm": "By-laws", "override_rule": "Prevails over COOP-OS alone" },
     { "level": 4, "norm": "COOP-OS (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
   ],
   "rfc_directory": "03_JURISDICTIONS/CA/ON/RFC/",
