@@ -157,6 +157,23 @@ When using an LLM (Grok, Claude, GPT, etc.) to help create a new jurisdiction:
 - `beautifulsoup4` + `readability-lxml` (already partially used in bootstrap) for cleaner law scraping in bots.
 - Lightweight local RAG (even just `rank-bm25` + the existing files) so the LLM only retrieves relevant sections instead of you manually selecting context.
 
+## New: Extremely simple survey for people with no prior experience
+
+Each jurisdiction now has a `REF/form_options.json` (see TEMPLATE for the base).
+
+This powers friendly dropdowns and suggested lists in the web generators for:
+- Mission / object (pre-written, legally safe templates + custom)
+- Common fields of activity / services
+- Board size and term length (recommended values)
+- Territory suggestions
+- Member commitments / vision ideas
+
+Instead of staring at blank textareas, users pick from jurisdiction-approved options. "Custom" always reveals a free text field.
+
+The generators for QC and ON have been updated with these guided selects.
+
+A dedicated bot `scripts/form_options_catalog_bot.py` helps generate and keep these option lists in sync with the STATUTS_TYPE.md + CONCORDANCE.md when you add or update a jurisdiction.
+
 ---
 
 *This template is part of the COOP-OS framework. Governed under [COSL-1.0](../../LICENSE.md).*

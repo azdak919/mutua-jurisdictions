@@ -1,0 +1,69 @@
+{
+  "_comment": "Ontario-specific selectable options for the generator. Based on the Co-operative Corporations Act (RSO 1990, c C.35). More flexible than Quebec on member categories and object language.",
+  "jurisdiction": "CA/ON",
+  "inherits": "../TEMPLATE/form_options.json",
+  "member_categories": {
+    "options": [
+      {
+        "id": "user",
+        "label": "User members (persons or corporations that use the services)",
+        "description": "Primary beneficiaries of the co-operative's activities. Most common category."
+      },
+      {
+        "id": "worker",
+        "label": "Worker members (natural persons working in the co-operative)",
+        "description": "People employed by or actively contributing labour to the co-op who are also members."
+      },
+      {
+        "id": "supporting",
+        "label": "Supporting members (persons or corporations with an interest in the object)",
+        "description": "Community supporters, investors or partners. Rights can be defined in the by-laws."
+      }
+    ],
+    "minimum_required": 0,
+    "note": "Ontario co-operatives must have the categories appropriate to their type. The co-operative adopts corresponding COOP-OS roles."
+  },
+  "object_templates": [
+    {
+      "id": "basic_coop",
+      "label": "Carry on a co-operative enterprise providing goods/services while advancing member interests",
+      "text": "To carry on a co-operative enterprise for the purpose of providing [SERVICES] to its members in the field of [ACTIVITY], while bringing together persons or corporations having an economic, social or cultural interest in achieving the present object, in accordance with co-operative principles and the COOP-OS framework."
+    },
+    {
+      "id": "worker_focus_on",
+      "label": "Provide employment and economic opportunities to worker members",
+      "text": "To provide employment, fair working conditions and economic opportunities to its worker members through a co-operative enterprise in [ACTIVITY], operating according to co-operative principles and the COOP-OS framework."
+    },
+    {
+      "id": "community_benefit_on",
+      "label": "Improve access to services and build community benefit",
+      "text": "To improve access to [SERVICE] and generate community benefit for members and the public through a co-operative enterprise focused on [ACTIVITY] and aligned with COOP-OS principles."
+    }
+  ],
+  "common_activities": [
+    "Agriculture, food systems and local distribution",
+    "Housing and property management",
+    "Childcare, education and family services",
+    "Renewable energy and environmental services",
+    "Healthcare, wellness and social services",
+    "Retail, consumer goods and fair trade",
+    "Technology, digital platforms and professional services",
+    "Transportation, mobility and logistics",
+    "Arts, culture, recreation and tourism",
+    "Financial services and insurance"
+  ],
+  "board_size_suggestions": [3, 5, 7, 9],
+  "term_length_suggestions": [1, 2, 3],
+  "territory_suggestions": [
+    "Province of Ontario",
+    "Greater Toronto Area / specific city region",
+    "Specific economic region or multiple municipalities"
+  ],
+  "commitment_suggestions": [
+    "Improve access to essential goods and services",
+    "Create meaningful employment and economic participation",
+    "Promote sustainable, local and equitable practices",
+    "Strengthen community education, resilience and democracy",
+    "Operate with transparency and member control"
+  ]
+}
