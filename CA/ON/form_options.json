@@ -65,5 +65,11 @@
     "Promote sustainable, local and equitable practices",
     "Strengthen community education, resilience and democracy",
     "Operate with transparency and member control"
+  ],
+  "fiscal_year_end_suggestions": ["31 December", "31 March", "30 June"],
+  "share_value_suggestions": [5, 10, 25, 50, 100],
+  "language_options": [
+    {"value": "english", "label": "English (primary under Ontario law)"},
+    {"value": "bilingual", "label": "Bilingual (English + French where required by the French Language Services Act)"}
   ]
 }
