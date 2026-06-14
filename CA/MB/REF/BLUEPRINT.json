@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CA/MB",
+  "name": "Manitoba, Canada",
+  "primary_language": "en",
+  "country": "CA",
+  "province": "MB",
+  "legal_system": "common_law",
+  "cooperative_type": "Cooperatives",
+  "maintained_by": "COOP-OS Automation",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "The Cooperatives Act",
+      "citation": "CCSM c C223",
+      "source_url": "https://www.gov.mb.ca/justice/pubs/cooperatives_act.html",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    },
+    {
+      "id": "language_law",
+      "name": "French Language Services",
+      "citation": "Manitoba French Language Services Policy",
+      "source_url": "https://www.gov.mb.ca/fls/",
+      "bot_config": "LANGUAGE_COMPLIANCE_BOT.md",
+      "governance_doc": "CONFORMITE_LINGUISTIQUE.md",
+      "monitored": true
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — COOP-OS to Manitoba Cooperatives Act",
+      "language": "en",
+      "bot_counterpart": "CONCORDANCE_BOT.md"
+    },
+    {
+      "file": "CONFORMITE_LINGUISTIQUE.md",
+      "title": "French Language Services Compliance — Manitoba",
+      "language": "en",
+      "bot_counterpart": "LANGUAGE_COMPLIANCE_BOT.md"
+    },
+    {
+      "file": "LEXIQUE.md",
+      "title": "Glossary — COOP-OS to Manitoba Co-op Terms",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REFERENCE_LEGALE.md",
+      "title": "Legal Reference — Manitoba Cooperatives Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles of Incorporation Template — Cooperative (Manitoba)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws Template — Cooperative (Manitoba)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "adoption_templates": [
+    {
+      "file": "STATUTS_TYPE.md",
+      "description": "Template for articles of incorporation for a Manitoba cooperative.",
+      "required_fields": ["name", "object", "members"]
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "description": "Template for by-laws.",
+      "required_fields": ["membership", "governance"]
+    }
+  ],
+  "language_policy": {
+    "primary_language": "en",
+    "governance_docs_language": "en",
+    "bot_config_language": "en",
+    "core_reference_language": "en",
+    "note": "Governance primarily in English; French services per Manitoba policy in designated areas."
+  },
+  "norm_hierarchy": [
+    { "level": 1, "norm": "The Cooperatives Act", "override_rule": "Always prevails" },
+    { "level": 2, "norm": "Articles of incorporation", "override_rule": "Prevails over by-laws and COOP-OS" },
+    { "level": 3, "norm": "By-laws", "override_rule": "Prevails over COOP-OS alone" },
+    { "level": 4, "norm": "COOP-OS (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
+  ],
+  "rfc_directory": "03_JURISDICTIONS/CA/MB/RFC/",
+  "ref_directory": "03_JURISDICTIONS/CA/MB/REF/",
+  "bot_state_directory": "03_JURISDICTIONS/CA/MB/.bot_state/",
+  "release_directory": "06_RELEASES/"
+}

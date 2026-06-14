@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CA/ON",
+  "name": "Ontario, Canada",
+  "primary_language": "en",
+  "country": "CA",
+  "province": "ON",
+  "legal_system": "common_law",
+  "cooperative_type": "Co-operative Corporations",
+  "maintained_by": "COOP-OS Automation",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Corporations Act",
+      "citation": "RSO 1990, c C.35",
+      "source_url": "https://www.ontario.ca/laws/statute/90c35",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    },
+    {
+      "id": "language_law",
+      "name": "French Language Services Act",
+      "citation": "RSO 1990, c F.32",
+      "source_url": "https://www.ontario.ca/laws/statute/90f32",
+      "bot_config": "LANGUAGE_COMPLIANCE_BOT.md",
+      "governance_doc": "CONFORMITE_LINGUISTIQUE.md",
+      "monitored": true
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — COOP-OS to Ontario Co-operative Corporations Act",
+      "language": "en",
+      "bot_counterpart": "CONCORDANCE_BOT.md"
+    },
+    {
+      "file": "CONFORMITE_LINGUISTIQUE.md",
+      "title": "French Language Services Compliance — Ontario",
+      "language": "en",
+      "bot_counterpart": "LANGUAGE_COMPLIANCE_BOT.md"
+    },
+    {
+      "file": "LEXIQUE.md",
+      "title": "Glossary — COOP-OS to Ontario Co-op Terms",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REFERENCE_LEGALE.md",
+      "title": "Legal Reference — Ontario Co-operative Corporations Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles of Incorporation Template — Co-operative (Ontario)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws / Internal Rules Template — Co-operative (Ontario)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "adoption_templates": [
+    {
+      "file": "STATUTS_TYPE.md",
+      "description": "Template for articles of incorporation for an Ontario co-operative.",
+      "required_fields": ["name", "object", "members"]
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "description": "Template for by-laws.",
+      "required_fields": ["membership", "governance"]
+    }
+  ],
+  "language_policy": {
+    "primary_language": "en",
+    "governance_docs_language": "en",
+    "bot_config_language": "en",
+    "core_reference_language": "en",
+    "note": "Governance primarily in English; French services per French Language Services Act in designated areas."
+  },
+  "norm_hierarchy": [
+    { "level": 1, "norm": "Co-operative Corporations Act", "override_rule": "Always prevails" },
+    { "level": 2, "norm": "Articles of incorporation", "override_rule": "Prevails over by-laws and COOP-OS" },
+    { "level": 3, "norm": "By-laws / Internal rules", "override_rule": "Prevails over COOP-OS alone" },
+    { "level": 4, "norm": "COOP-OS (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
+  ],
+  "rfc_directory": "03_JURISDICTIONS/CA/ON/RFC/",
+  "ref_directory": "03_JURISDICTIONS/CA/ON/REF/",
+  "bot_state_directory": "03_JURISDICTIONS/CA/ON/.bot_state/",
+  "release_directory": "06_RELEASES/"
+}
