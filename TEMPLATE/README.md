@@ -127,6 +127,35 @@ Once your jurisdiction module is complete and validated, add it to the adopters 
 |---|---|
 | `README.md` | This guide |
 | `BLUEPRINT.json.template` | Template for `REF/BLUEPRINT.json` |
+| `generator_config.example.json` | Future data-driven web generator config (see below) |
+
+## Token-efficient workflow for adding jurisdictions (highly recommended)
+
+When using an LLM (Grok, Claude, GPT, etc.) to help create a new jurisdiction:
+
+1. **Always run first**:
+   ```bash
+   python scripts/bootstrap_jurisdiction.py \
+     --jurisdiction CA/XX \
+     --name "..." \
+     --primary-language en \
+     --law-name "..." \
+     --law-url "https://..."
+   ```
+   This creates the skeleton + a tiny raw law snippet using only the TEMPLATE.
+
+2. Use the optimized prompt in `PROMPTS/add_new_jurisdiction.md`.  
+   It explicitly forbids pasting full QC or ON folders. The total context usually stays well under 10-12k tokens for the first good draft.
+
+3. Future improvement (big win): We are moving toward a single config-driven generator.  
+   Adding a jurisdiction will then mean creating only a small `generator_config.json` (see `generator_config.example.json`) instead of copying/duplicating 50+ KB of HTML + JS. This is the single biggest lever for long-term token + maintenance efficiency.
+
+## Recommended open-source additions for efficiency (2026)
+
+- `instructor` or `outlines` (structured/typed LLM output) → dramatically fewer retries and wasted tokens when drafting legal text.
+- `tiktoken` → measure and optimize every AI-assisted prompt you use.
+- `beautifulsoup4` + `readability-lxml` (already partially used in bootstrap) for cleaner law scraping in bots.
+- Lightweight local RAG (even just `rank-bm25` + the existing files) so the LLM only retrieves relevant sections instead of you manually selecting context.
 
 ---
 
