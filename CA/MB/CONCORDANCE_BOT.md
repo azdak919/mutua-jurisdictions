@@ -2,7 +2,7 @@
 
 **jurisdiction:** CA/MB
 **law:** The Cooperatives Act
-**source_url:** https://www.gov.mb.ca/justice/pubs/cooperatives_act.html
+**source_url:** https://web2.gov.mb.ca/laws/statutes/ccsm/c223.php
 **law_version:** 2024
 **schema_version:** 1.0
 **last_verified:** 2026-06-14
