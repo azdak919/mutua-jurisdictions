@@ -13,8 +13,8 @@
 The source law **Co-operative Corporations Act** (CA/ON) appears to have changed.
 
 - Source: https://www.ontario.ca/laws/statute/90c35
-- Previous hash: `c5c78abad31805c9dd8f6a883c05d58cd4d6fa3dbd8a4dffec688e046beeb611`
-- New hash: `22c909a4bd94cba3ac2d8cd39cfff81f0a3ea1926f4362bdbc68565e1987096d`
+- Previous hash: `22c909a4bd94cba3ac2d8cd39cfff81f0a3ea1926f4362bdbc68565e1987096d`
+- New hash: `7c38e08297b8d86fdd4356603c1e6aec795796c490cb06fcf88f82e39ff30942`
 - Detected: 2026-06-14
 
 Review the CONCORDANCE registry entries to confirm whether any mapped articles, roles, processes, member categories, or economic mechanisms are affected.
