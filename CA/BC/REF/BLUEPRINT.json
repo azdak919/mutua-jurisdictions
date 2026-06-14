@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CA/BC",
+  "name": "British Columbia, Canada",
+  "primary_language": "en",
+  "country": "CA",
+  "province": "BC",
+  "legal_system": "common_law",
+  "cooperative_type": "Cooperative Association",
+  "maintained_by": "COOP-OS Automation",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Cooperative Association Act",
+      "citation": "SBC 1999, c 28",
+      "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/99028_01",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    },
+    {
+      "id": "language_law",
+      "name": "French Language Services (designated areas)",
+      "citation": "Various policies and the French Language Services Act (limited application)",
+      "source_url": "https://www.bclaws.gov.bc.ca",
+      "bot_config": "LANGUAGE_COMPLIANCE_BOT.md",
+      "governance_doc": "CONFORMITE_LINGUISTIQUE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — COOP-OS to BC Cooperative Association Act",
+      "language": "en",
+      "bot_counterpart": "CONCORDANCE_BOT.md"
+    },
+    {
+      "file": "CONFORMITE_LINGUISTIQUE.md",
+      "title": "Language Compliance — British Columbia",
+      "language": "en",
+      "bot_counterpart": "LANGUAGE_COMPLIANCE_BOT.md"
+    },
+    {
+      "file": "LEXIQUE.md",
+      "title": "Glossary — COOP-OS to BC Co-op Terms",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REFERENCE_LEGALE.md",
+      "title": "Legal Reference — BC Cooperative Association Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles of Incorporation Template — Cooperative Association (British Columbia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws / Internal Rules Template — Cooperative Association (British Columbia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "adoption_templates": [
+    {
+      "file": "STATUTS_TYPE.md",
+      "description": "Template for articles of incorporation for a BC cooperative association.",
+      "required_fields": ["name", "object", "members"]
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "description": "Template for by-laws.",
+      "required_fields": ["membership", "governance"]
+    }
+  ],
+  "language_policy": {
+    "primary_language": "en",
+    "governance_docs_language": "en",
+    "bot_config_language": "en",
+    "core_reference_language": "en",
+    "note": "Governance primarily in English. French language services available in designated areas per BC government policy."
+  },
+  "norm_hierarchy": [
+    { "level": 1, "norm": "Cooperative Association Act (SBC 1999, c 28)", "override_rule": "Always prevails" },
+    { "level": 2, "norm": "Articles of incorporation / Memorandum and Rules", "override_rule": "Prevails over by-laws and COOP-OS" },
+    { "level": 3, "norm": "By-laws / Rules", "override_rule": "Prevails over COOP-OS alone" },
+    { "level": 4, "norm": "COOP-OS (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
+  ],
+  "rfc_directory": "03_JURISDICTIONS/CA/BC/RFC/",
+  "ref_directory": "03_JURISDICTIONS/CA/BC/REF/",
+  "bot_state_directory": "03_JURISDICTIONS/CA/BC/.bot_state/",
+  "release_directory": "06_RELEASES/"
+}
