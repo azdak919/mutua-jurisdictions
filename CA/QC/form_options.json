@@ -1,0 +1,73 @@
+{
+  "_comment": "Quebec-specific selectable options for the generator. Based on Loi sur les coopératives (C-67.2), especially rules for coopératives de solidarité (art. 226.1+). These lists make the survey extremely easy for first-time founders.",
+  "jurisdiction": "CA/QC",
+  "inherits": "../TEMPLATE/form_options.json",
+  "member_categories": {
+    "options": [
+      {
+        "id": "user",
+        "label": "Membres utilisateurs (personnes ou sociétés qui utilisent les services)",
+        "description": "Ils bénéficient directement des biens et services de la coopérative. Catégorie la plus courante."
+      },
+      {
+        "id": "worker",
+        "label": "Membres travailleurs (personnes physiques qui œuvrent au sein de la coopérative)",
+        "description": "Employé·e·s ou contributeurs actifs qui sont aussi propriétaires. Ils ont droit à la ristourne."
+      },
+      {
+        "id": "supporting",
+        "label": "Membres de soutien (personnes ou sociétés ayant un intérêt dans l'objet)",
+        "description": "Investisseurs, partenaires ou sympathisants. N'ont généralement pas droit à la ristourne et doivent rester minoritaires parmi les fondateurs pour les coopératives de solidarité."
+      }
+    ],
+    "minimum_required": 2,
+    "note": "Une coopérative de solidarité doit comporter au moins deux des trois catégories (art. 226.1). Les membres de soutien n'ont pas droit à la ristourne."
+  },
+  "object_templates": [
+    {
+      "id": "basic_solidarity",
+      "label": "Fournir des biens et services aux membres tout en poursuivant un objectif social ou communautaire (formulation recommandée pour coop de solidarité)",
+      "text": "Exploiter une entreprise en vue de fournir du travail à ses membres travailleurs ainsi que des biens et des services de [NATURE DES SERVICES] à ses membres utilisateurs, dans le domaine de [DOMAINE D'ACTIVITÉ], tout en regroupant des personnes ou sociétés ayant un intérêt économique, social ou culturel dans l'atteinte du présent objet."
+    },
+    {
+      "id": "worker_employment",
+      "label": "Créer des emplois dignes et des opportunités économiques pour les membres travailleurs",
+      "text": "Fournir du travail et des conditions de travail équitables à ses membres travailleurs tout en offrant des biens et services de [NATURE] dans le domaine de [DOMAINE], conformément aux principes coopératifs et au cadre COOP-OS."
+    },
+    {
+      "id": "community_access_qc",
+      "label": "Améliorer l'accès à des services essentiels pour la communauté (alimentation, logement, garde, etc.)",
+      "text": "Améliorer l'accès à [SERVICE ESSENTIEL] pour ses membres et la communauté dans une perspective de [justice sociale / développement durable / résilience locale], en exploitant une entreprise coopérative alignée sur le cadre COOP-OS."
+    }
+  ],
+  "common_activities": [
+    "Agriculture urbaine, transformation alimentaire et distribution locale",
+    "Logement abordable et gestion immobilière collective",
+    "Services de garde d'enfants et petite enfance",
+    "Énergie renouvelable et efficacité énergétique",
+    "Soins de santé, bien-être et services sociaux",
+    "Éducation, formation et culture",
+    "Commerce de détail et biens de consommation",
+    "Mobilité et transport collectif",
+    "Services financiers et assurances mutualistes",
+    "Technologies et services numériques coopératifs"
+  ],
+  "board_size_suggestions": [3, 5, 7],
+  "term_length_suggestions": [1, 2, 3],
+  "territory_suggestions": [
+    "Territoire de la ville / municipalité",
+    "Région administrative (ex: Montréal, Capitale-Nationale)",
+    "Toute la province de Québec",
+    "Région élargie (Québec + provinces voisines si pertinent)"
+  ],
+  "commitment_suggestions": [
+    "Démocratiser l'accès à des biens et services essentiels",
+    "Créer des emplois de qualité et des conditions de travail équitables",
+    "Promouvoir des pratiques locales, durables et responsables",
+    "Renforcer la résilience et l'éducation de la communauté",
+    "Assurer une gouvernance démocratique et transparente"
+  ],
+  "legal_notes": {
+    "solidarity_type": "Pour une coopérative de solidarité, le nom doit généralement inclure « coopérative de solidarité » (art. 226.2). Au moins deux catégories de membres sont obligatoires."
+  }
+}

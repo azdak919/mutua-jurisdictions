@@ -1,0 +1,68 @@
+{
+  "_comment": "This file defines selectable options for the web survey generator to make it extremely user-friendly for people with no prior experience. Options should be jurisdiction-specific and based on what is legally common/acceptable. A bot can help maintain these.",
+  "jurisdiction": "TEMPLATE",
+  "member_categories": {
+    "options": [
+      {
+        "id": "user",
+        "label": "User members (people or organizations that use the services)",
+        "description": "The most common category. They benefit directly from the co-op's activities."
+      },
+      {
+        "id": "worker",
+        "label": "Worker members (people who work in the co-op)",
+        "description": "Employees or active contributors who are also owners."
+      },
+      {
+        "id": "supporting",
+        "label": "Supporting members (people/organizations with an interest in the mission)",
+        "description": "Often used for investors, community supporters, or partners. May have restrictions (e.g. no patronage refunds)."
+      }
+    ],
+    "minimum_required": 2,
+    "note": "Most jurisdictions require at least two categories for certain types of co-operatives."
+  },
+  "object_templates": [
+    {
+      "id": "basic_services",
+      "label": "Provide goods and services to members while pursuing a social or community goal",
+      "text": "To carry on a co-operative enterprise for the purpose of providing [SERVICES] to its members in the field of [ACTIVITY], while bringing together persons or corporations having an economic, social or cultural interest in achieving the present object, in accordance with co-operative principles."
+    },
+    {
+      "id": "worker_focus",
+      "label": "Create dignified jobs and economic opportunities for worker-members",
+      "text": "To provide employment and economic opportunities to its worker members through a co-operative enterprise in the field of [ACTIVITY], while operating on co-operative principles and the COOP-OS framework."
+    },
+    {
+      "id": "community_access",
+      "label": "Improve access to essential services (food, housing, energy, childcare, etc.)",
+      "text": "To improve access to [ESSENTIAL SERVICE] for its members and the broader community through a co-operative enterprise, promoting [social/environmental/economic] objectives in accordance with COOP-OS principles."
+    }
+  ],
+  "common_activities": [
+    "Agriculture and local food systems",
+    "Housing and real estate",
+    "Childcare and family services",
+    "Renewable energy and sustainability",
+    "Healthcare and wellness",
+    "Arts, culture and education",
+    "Retail and consumer goods",
+    "Technology and digital services",
+    "Transportation and mobility",
+    "Financial services and insurance"
+  ],
+  "board_size_suggestions": [3, 5, 7, 9],
+  "term_length_suggestions": [1, 2, 3],
+  "territory_suggestions": [
+    "The entire province/territory",
+    "Major city and surrounding region",
+    "Specific administrative region"
+  ],
+  "commitment_suggestions": [
+    "Promote accessibility and inclusion",
+    "Create dignified and meaningful work",
+    "Support local and sustainable practices",
+    "Build community resilience and education",
+    "Foster democratic member participation"
+  ]
+}
