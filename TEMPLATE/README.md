@@ -58,12 +58,14 @@ Minimum required files (use CA/QC as reference):
 and each `_BOT.md` must reference its human-readable governance doc.
 
 Pattern (governance doc):
-> **Automated monitoring:** This document is coupled to [`CONCORDANCE_BOT.md`](./CONCORDANCE_BOT.md).
+> **Automated monitoring:** This document is coupled to `CONCORDANCE_BOT.md`.
 > That file contains the machine-readable registries and bot configuration.
+> (Example actual link in a real jurisdiction: [`CONCORDANCE_BOT.md`](../CA/QC/CONCORDANCE_BOT.md))
 
 Pattern (_BOT.md footer):
-> **Human-readable counterpart:** [`CONCORDANCE.md`](./CONCORDANCE.md) contains the
+> **Human-readable counterpart:** `CONCORDANCE.md` contains the
 > human-readable narrative; this file contains the machine-readable registries.
+> (Example: [`CONCORDANCE.md`](../CA/QC/CONCORDANCE.md))
 
 ### Step 5 — Create the RFC/ subdirectory
 

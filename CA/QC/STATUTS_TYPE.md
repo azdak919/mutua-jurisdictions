@@ -215,4 +215,4 @@ La coopérative adopte le Cooperative OS (COOP-OS) comme cadre opérationnel de 
 
 ---
 
-*Ce document fait partie du module juridictionnel Québec du Cooperative OS (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../LICENSE.md).*
+*Ce document fait partie du module juridictionnel Québec du Cooperative OS (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../../LICENSE.md).*
