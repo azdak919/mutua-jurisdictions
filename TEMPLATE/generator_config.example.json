@@ -1,0 +1,53 @@
+{
+  "_comment": "Example of a future data-driven generator config. When the web generator is refactored to be config-driven, adding a new jurisdiction will only require a file like this (a few KB) instead of copying 50+ KB of HTML/JS.",
+  "jurisdiction": "CA/AB",
+  "primary_language": "en",
+  "law": {
+    "name": "Cooperatives Act (Alberta)",
+    "citation": "RSA 2000, c C-21",
+    "references_style": "s."
+  },
+  "form": {
+    "fields": [
+      {
+        "id": "coop-name",
+        "type": "text",
+        "label": "Name of the co-operative",
+        "required": true,
+        "placeholder": "Ex: Alberta Solar Co-op",
+        "help": "Must comply with the Cooperatives Act"
+      },
+      {
+        "id": "registered-office",
+        "type": "text",
+        "label": "City of registered office",
+        "required": true,
+        "placeholder": "Ex: Calgary, Edmonton",
+        "lookup": "osm"
+      },
+      {
+        "id": "object",
+        "type": "textarea",
+        "label": "Object / Mission",
+        "required": true,
+        "help": "Must align with COOP-OS single mission principle"
+      },
+      {
+        "id": "member-categories",
+        "type": "checkbox-group",
+        "label": "Member categories",
+        "options": ["user", "worker", "supporting"],
+        "required": true
+      }
+    ]
+  },
+  "output_template": {
+    "title": "Articles of Incorporation — {type} Co-operative {name}",
+    "structure": ["definitions", "name", "registered_office", "object", "territory", "vision?", "members", "board", "shares", "final_provisions"],
+    "include_annexes_on_accept": true
+  },
+  "core_integration": {
+    "accept_checkbox_label": "I accept the COOP-OS Fundamental Principles and Constitutional Charter. They will be embedded in the annexes.",
+    "link_to_core": "web/coop-os-viewer.html"
+  }
+}
