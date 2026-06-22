@@ -5,7 +5,7 @@
 **source_url:** https://www.ontario.ca/laws/statute/90c35
 **law_version:** 2024
 **schema_version:** 1.0
-**last_verified:** 2026-06-15
+**last_verified:** 2026-06-22
 **bot_type:** CONCORDANCE
 **notes:** Primary law for co-operatives in Ontario. Monitor for amendments affecting incorporation, member rights, governance. Primary language English, with French services requirements under French Language Services Act (source: https://www.ontario.ca/laws/statute/90f32).
 
