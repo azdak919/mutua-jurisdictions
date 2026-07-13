@@ -3,7 +3,7 @@
 **jurisdiction:** CA/QC
 **law:** Loi sur les coopératives (RLRQ, c. C-67.2)
 **source_url:** https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.2
-**last_verified:** 2026-05-04
+**last_verified:** 2026-07-13
 **law_version:** Modifiée le 2026-02-24
 **schema_version:** 1.0
 
