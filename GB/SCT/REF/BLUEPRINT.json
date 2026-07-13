@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "GB/SCT",
+  "name": "Scotland",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "GB",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "g20": true,
+  "maintained_by": "COOP-OS scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "UK societies framework as applied in Scotland — verify",
+      "citation": "[TODO official citation]",
+      "source_url": "https://www.legislation.gov.uk/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "May share 2014 Act with local practice differences."
+}
