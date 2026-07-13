@@ -1,6 +1,8 @@
 {
   "last_attempt": "2026-07-13",
   "last_verified": "2026-07-13",
-  "fetch_error": "fetch_failed",
-  "source_url": "https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/citz-policies/french-language-services"
+  "source_url": "https://www.bclaws.gov.bc.ca/",
+  "content_hash": "44c64fadc904415161349a37a3382be68835412d4c7e433d0b58d3524aeeee24",
+  "hash_algo_version": 2,
+  "law_version": "Current policies"
 }
