@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ZA",
+  "name": "South Africa (national)",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "ZA",
+  "legal_system": "mixed",
+  "cooperative_type": "co-operative",
+  "g20": true,
+  "maintained_by": "COOP-OS scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operatives Act 14 of 2005 (as amended)",
+      "citation": "[TODO official citation]",
+      "source_url": "https://www.gov.za/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "National co-operatives statute."
+}

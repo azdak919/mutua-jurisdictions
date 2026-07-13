@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "AR",
+  "name": "Argentina (national)",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "AR",
+  "legal_system": "civil_law",
+  "cooperative_type": "co-operative",
+  "g20": true,
+  "maintained_by": "COOP-OS scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley de Cooperativas (Ley 20.337 y modificatorias)",
+      "citation": "[TODO official citation]",
+      "source_url": "https://www.argentina.gob.ar/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "National co-operative statute; verify current consolidation."
+}

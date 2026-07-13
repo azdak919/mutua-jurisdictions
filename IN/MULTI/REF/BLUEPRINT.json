@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "IN/MULTI",
+  "name": "India (multi-state)",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "IN",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "g20": true,
+  "maintained_by": "COOP-OS scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Multi-State Cooperative Societies Act, 2002",
+      "citation": "[TODO official citation]",
+      "source_url": "https://www.india.gov.in/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "Federal for multi-state societies; most co-ops are under State Co-operative Societies Acts."
+}

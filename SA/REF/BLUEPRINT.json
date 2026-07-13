@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "SA",
+  "name": "Saudi Arabia (national)",
+  "status": "scaffold",
+  "primary_language": "ar",
+  "country": "SA",
+  "legal_system": "islamic_civil_mix",
+  "cooperative_type": "co-operative",
+  "g20": true,
+  "maintained_by": "COOP-OS scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Cooperative Societies Law / related regulations (verify official title)",
+      "citation": "[TODO official citation]",
+      "source_url": "https://www.my.gov.sa/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "Verify current co-op societies framework and English translations carefully."
+}

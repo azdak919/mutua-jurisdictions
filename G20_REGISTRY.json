@@ -1,0 +1,540 @@
+{
+  "schema_version": "1.0",
+  "title": "G20 co-operative law jurisdiction map for COOP-OS",
+  "updated": "2026-07-13",
+  "notes": [
+    "G20 members (countries + EU + AU as of 2023). Co-op statutes are often national, but several federations (like Canada) regulate co-ops primarily at the subnational level.",
+    "status: live = handbook compiler + bots wired; scaffold = folder + INTENT_MAP + bot stubs (fill concordance before live); planned = registry only until bootstrap.",
+    "source_url values are starting points for human verification — bots must not invent law text.",
+    "EU and AU are not single co-op statutes; they coordinate or offer optional forms (e.g. SCE)."
+  ],
+  "members": [
+    {
+      "g20_id": "AR",
+      "name": "Argentina",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "AR",
+          "name": "Argentina (national)",
+          "status": "scaffold",
+          "lang": "es",
+          "legal_system": "civil_law",
+          "law_name": "Ley de Cooperativas (Ley 20.337 y modificatorias)",
+          "source_url": "https://www.argentina.gob.ar/",
+          "notes": "National co-operative statute; verify current consolidation."
+        }
+      ]
+    },
+    {
+      "g20_id": "AU",
+      "name": "Australia",
+      "tier": "subnational",
+      "leaves": [
+        {
+          "path": "AU/NSW",
+          "name": "New South Wales",
+          "status": "scaffold",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Co-operatives National Law (NSW) / Co-operatives Act (as applied)",
+          "source_url": "https://legislation.nsw.gov.au/",
+          "notes": "Most states/territories apply Co-operatives National Law with local application Acts."
+        },
+        {
+          "path": "AU/VIC",
+          "name": "Victoria",
+          "status": "scaffold",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Co-operatives National Law Application Act 2013 (Vic)",
+          "source_url": "https://www.legislation.vic.gov.au/",
+          "notes": "Subnational application of CNL."
+        },
+        {
+          "path": "AU/QLD",
+          "name": "Queensland",
+          "status": "scaffold",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Co-operatives National Law Act 2020 (Qld) / CNL application",
+          "source_url": "https://www.legislation.qld.gov.au/",
+          "notes": "Subnational."
+        },
+        {
+          "path": "AU/WA",
+          "name": "Western Australia",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Co-operatives Act 2009 (WA) / CNL transition — verify",
+          "source_url": "https://www.legislation.wa.gov.au/",
+          "notes": "Confirm current statute vs CNL adoption."
+        },
+        {
+          "path": "AU/SA",
+          "name": "South Australia",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Co-operatives National Law (South Australia) Act 2013",
+          "source_url": "https://www.legislation.sa.gov.au/",
+          "notes": "Subnational."
+        },
+        {
+          "path": "AU/TAS",
+          "name": "Tasmania",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Co-operatives National Law (Tasmania) Act 2015",
+          "source_url": "https://www.legislation.tas.gov.au/",
+          "notes": "Subnational."
+        },
+        {
+          "path": "AU/ACT",
+          "name": "Australian Capital Territory",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Co-operatives National Law (ACT) Act 2017",
+          "source_url": "https://www.legislation.act.gov.au/",
+          "notes": "Territory."
+        },
+        {
+          "path": "AU/NT",
+          "name": "Northern Territory",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Co-operatives (National Uniform Legislation) Act 2015 (NT)",
+          "source_url": "https://legislation.nt.gov.au/",
+          "notes": "Territory."
+        }
+      ]
+    },
+    {
+      "g20_id": "BR",
+      "name": "Brazil",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "BR",
+          "name": "Brazil (national)",
+          "status": "scaffold",
+          "lang": "pt",
+          "legal_system": "civil_law",
+          "law_name": "Lei nº 5.764/1971 (Política Nacional de Cooperativismo) e alterações",
+          "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l5764.htm",
+          "notes": "National co-operative policy statute; sectoral rules may apply."
+        }
+      ]
+    },
+    {
+      "g20_id": "CA",
+      "name": "Canada",
+      "tier": "subnational",
+      "leaves": [
+        {
+          "path": "CA/QC",
+          "name": "Québec",
+          "status": "live",
+          "lang": "fr",
+          "legal_system": "civil_law",
+          "law_name": "Loi sur les coopératives (RLRQ, c. C-67.2)",
+          "source_url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.2",
+          "notes": "Live handbook + bots."
+        },
+        {
+          "path": "CA/ON",
+          "name": "Ontario",
+          "status": "live",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Co-operative Corporations Act (RSO 1990, c. C.35)",
+          "source_url": "https://www.ontario.ca/laws/statute/90c35",
+          "notes": "Live handbook + bots."
+        },
+        {
+          "path": "CA/MB",
+          "name": "Manitoba",
+          "status": "live",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "The Cooperatives Act (Manitoba)",
+          "source_url": "https://web2.gov.mb.ca/laws/statutes/ccsm/c223e.php",
+          "notes": "Live handbook + bots."
+        },
+        {
+          "path": "CA/BC",
+          "name": "British Columbia",
+          "status": "live",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Cooperative Association Act (SBC 1999, c. 28)",
+          "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/99028_01",
+          "notes": "Live handbook + bots."
+        },
+        {
+          "path": "CA/AB",
+          "name": "Alberta",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Cooperatives Act (Alberta)",
+          "source_url": "https://www.alberta.ca/",
+          "notes": "Provincial co-op statute — bootstrap next."
+        },
+        {
+          "path": "CA/SK",
+          "name": "Saskatchewan",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "The Co-operatives Act, 1996 (Saskatchewan)",
+          "source_url": "https://www.saskatchewan.ca/",
+          "notes": "Provincial."
+        },
+        {
+          "path": "CA/FED",
+          "name": "Canada (federal multi-provincial)",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Canada Cooperatives Act (S.C. 1998, c. 1)",
+          "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-1.7/",
+          "notes": "Optional federal charter for multi-jurisdictional co-ops — not a replacement for provincial modules."
+        }
+      ]
+    },
+    {
+      "g20_id": "CN",
+      "name": "China",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "CN",
+          "name": "China (national)",
+          "status": "scaffold",
+          "lang": "zh",
+          "legal_system": "civil_law",
+          "law_name": "Law of the People's Republic of China on Farmers' Professional Cooperatives (and related co-op forms)",
+          "source_url": "https://www.npc.gov.cn/",
+          "notes": "Multiple co-op vehicle types; verify English/official consolidation before concordance."
+        }
+      ]
+    },
+    {
+      "g20_id": "FR",
+      "name": "France",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "FR",
+          "name": "France (national)",
+          "status": "scaffold",
+          "lang": "fr",
+          "legal_system": "civil_law",
+          "law_name": "Loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération (et Code de commerce)",
+          "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684004",
+          "notes": "National; sectoral codes may layer on top."
+        }
+      ]
+    },
+    {
+      "g20_id": "DE",
+      "name": "Germany",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "DE",
+          "name": "Germany (national)",
+          "status": "scaffold",
+          "lang": "de",
+          "legal_system": "civil_law",
+          "law_name": "Genossenschaftsgesetz (GenG)",
+          "source_url": "https://www.gesetze-im-internet.de/geng/",
+          "notes": "Federal co-operative associations act; Länder administer."
+        }
+      ]
+    },
+    {
+      "g20_id": "IN",
+      "name": "India",
+      "tier": "mixed",
+      "leaves": [
+        {
+          "path": "IN/MULTI",
+          "name": "India (multi-state)",
+          "status": "scaffold",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Multi-State Cooperative Societies Act, 2002",
+          "source_url": "https://www.india.gov.in/",
+          "notes": "Federal for multi-state societies; most co-ops are under State Co-operative Societies Acts."
+        },
+        {
+          "path": "IN/MH",
+          "name": "Maharashtra (example state)",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Maharashtra Co-operative Societies Act, 1960",
+          "source_url": "https://www.maharashtra.gov.in/",
+          "notes": "Illustrative state leaf; add other states as needed (IN/<ST>)."
+        }
+      ]
+    },
+    {
+      "g20_id": "ID",
+      "name": "Indonesia",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "ID",
+          "name": "Indonesia (national)",
+          "status": "scaffold",
+          "lang": "id",
+          "legal_system": "civil_law",
+          "law_name": "Undang-Undang Perkoperasian (Cooperative Law — verify current number)",
+          "source_url": "https://www.peraturan.go.id/",
+          "notes": "Confirm current UU number and implementing regulations."
+        }
+      ]
+    },
+    {
+      "g20_id": "IT",
+      "name": "Italy",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "IT",
+          "name": "Italy (national)",
+          "status": "scaffold",
+          "lang": "it",
+          "legal_system": "civil_law",
+          "law_name": "Codice civile (titolo VI società cooperative) e leggi speciali",
+          "source_url": "https://www.normattiva.it/",
+          "notes": "Civil Code + special co-op legislation."
+        }
+      ]
+    },
+    {
+      "g20_id": "JP",
+      "name": "Japan",
+      "tier": "national_sectoral",
+      "leaves": [
+        {
+          "path": "JP",
+          "name": "Japan (national / multi-act)",
+          "status": "scaffold",
+          "lang": "ja",
+          "legal_system": "civil_law",
+          "law_name": "Sectoral co-op acts (e.g. Agricultural Co-operatives Act, Consumer Co-operative Act) — map by type",
+          "source_url": "https://www.japaneselawtranslation.go.jp/",
+          "notes": "Japan uses multiple type-specific statutes rather than one general co-op code."
+        }
+      ]
+    },
+    {
+      "g20_id": "KR",
+      "name": "Republic of Korea",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "KR",
+          "name": "Korea (national)",
+          "status": "scaffold",
+          "lang": "ko",
+          "legal_system": "civil_law",
+          "law_name": "Framework Act on Cooperatives / related sectoral acts",
+          "source_url": "https://www.law.go.kr/",
+          "notes": "Verify English title and sectoral layering."
+        }
+      ]
+    },
+    {
+      "g20_id": "MX",
+      "name": "Mexico",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "MX",
+          "name": "Mexico (national)",
+          "status": "scaffold",
+          "lang": "es",
+          "legal_system": "civil_law",
+          "law_name": "Ley General de Sociedades Cooperativas",
+          "source_url": "https://www.diputados.gob.mx/LeyesBiblio/",
+          "notes": "National general co-operative societies law."
+        }
+      ]
+    },
+    {
+      "g20_id": "RU",
+      "name": "Russia",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "RU",
+          "name": "Russia (national)",
+          "status": "scaffold",
+          "lang": "ru",
+          "legal_system": "civil_law",
+          "law_name": "Federal laws on production / consumer cooperatives (verify current titles)",
+          "source_url": "http://pravo.gov.ru/",
+          "notes": "Multiple federal acts; confirm before concordance."
+        }
+      ]
+    },
+    {
+      "g20_id": "SA",
+      "name": "Saudi Arabia",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "SA",
+          "name": "Saudi Arabia (national)",
+          "status": "scaffold",
+          "lang": "ar",
+          "legal_system": "islamic_civil_mix",
+          "law_name": "Cooperative Societies Law / related regulations (verify official title)",
+          "source_url": "https://www.my.gov.sa/",
+          "notes": "Verify current co-op societies framework and English translations carefully."
+        }
+      ]
+    },
+    {
+      "g20_id": "ZA",
+      "name": "South Africa",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "ZA",
+          "name": "South Africa (national)",
+          "status": "scaffold",
+          "lang": "en",
+          "legal_system": "mixed",
+          "law_name": "Co-operatives Act 14 of 2005 (as amended)",
+          "source_url": "https://www.gov.za/",
+          "notes": "National co-operatives statute."
+        }
+      ]
+    },
+    {
+      "g20_id": "TR",
+      "name": "Türkiye",
+      "tier": "national",
+      "leaves": [
+        {
+          "path": "TR",
+          "name": "Türkiye (national)",
+          "status": "scaffold",
+          "lang": "tr",
+          "legal_system": "civil_law",
+          "law_name": "Kooperatifler Kanunu (Cooperatives Law — verify number)",
+          "source_url": "https://www.mevzuat.gov.tr/",
+          "notes": "National cooperatives law."
+        }
+      ]
+    },
+    {
+      "g20_id": "GB",
+      "name": "United Kingdom",
+      "tier": "national_with_nations",
+      "leaves": [
+        {
+          "path": "GB/EWS",
+          "name": "England and Wales (and UK societies)",
+          "status": "scaffold",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Co-operative and Community Benefit Societies Act 2014",
+          "source_url": "https://www.legislation.gov.uk/ukpga/2014/14",
+          "notes": "Primary UK societies act; Scotland/NI nuances may need separate leaves later."
+        },
+        {
+          "path": "GB/SCT",
+          "name": "Scotland",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "UK societies framework as applied in Scotland — verify",
+          "source_url": "https://www.legislation.gov.uk/",
+          "notes": "May share 2014 Act with local practice differences."
+        }
+      ]
+    },
+    {
+      "g20_id": "US",
+      "name": "United States",
+      "tier": "subnational",
+      "leaves": [
+        {
+          "path": "US/NY",
+          "name": "New York",
+          "status": "scaffold",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "New York Cooperative Corporations Law",
+          "source_url": "https://www.nysenate.gov/legislation/laws/CCO",
+          "notes": "State-level co-op statute (example leaf). Add US/<ST> per state."
+        },
+        {
+          "path": "US/CA",
+          "name": "California",
+          "status": "scaffold",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "California Corporations Code — Cooperative Corporations",
+          "source_url": "https://leginfo.legislature.ca.gov/",
+          "notes": "State-level; worker co-ops often use specific code chapters."
+        },
+        {
+          "path": "US/FED",
+          "name": "United States (federal limited)",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "common_law",
+          "law_name": "Sectoral federal (e.g. farm credit, credit unions) — not general business co-ops",
+          "source_url": "https://www.congress.gov/",
+          "notes": "Most general co-ops are state law; federal is sectoral."
+        }
+      ]
+    },
+    {
+      "g20_id": "EU",
+      "name": "European Union",
+      "tier": "supranational_optional",
+      "leaves": [
+        {
+          "path": "EU/SCE",
+          "name": "European Cooperative Society (SCE)",
+          "status": "scaffold",
+          "lang": "en",
+          "legal_system": "civil_law",
+          "law_name": "Council Regulation (EC) No 1435/2003 on the Statute for a European Cooperative Society (SCE)",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003R1435",
+          "notes": "Optional EU-level form; does not replace national co-op laws of member states."
+        }
+      ]
+    },
+    {
+      "g20_id": "AU_UNION",
+      "name": "African Union",
+      "tier": "supranational_coordination",
+      "leaves": [
+        {
+          "path": "AU",
+          "name": "African Union (coordination only)",
+          "status": "planned",
+          "lang": "en",
+          "legal_system": "mixed",
+          "law_name": "No single AU co-op statute — member states keep national laws (e.g. ZA already listed)",
+          "source_url": "https://au.int/",
+          "notes": "G20 member as regional body; do not invent an AU co-op code. Point adopters to national leaves."
+        }
+      ]
+    }
+  ]
+}

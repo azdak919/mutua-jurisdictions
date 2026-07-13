@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CN",
+  "name": "China (national)",
+  "status": "scaffold",
+  "primary_language": "zh",
+  "country": "CN",
+  "legal_system": "civil_law",
+  "cooperative_type": "co-operative",
+  "g20": true,
+  "maintained_by": "COOP-OS scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Law of the People's Republic of China on Farmers' Professional Cooperatives (and related co-op forms)",
+      "citation": "[TODO official citation]",
+      "source_url": "https://www.npc.gov.cn/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "Multiple co-op vehicle types; verify English/official consolidation before concordance."
+}
