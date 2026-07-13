@@ -3,8 +3,8 @@
 **jurisdiction:** CA/MB
 **law:** French Language Services (Manitoba)
 **authority:** Government of Manitoba
-**source_url:** https://www.manitoba.ca (French services policy)
-**last_verified:** 2026-06-14
+**source_url:** https://www.gov.mb.ca/fls-slf/
+**last_verified:** 2026-07-13
 **law_version:** Current
 **schema_version:** 1.0
 **bot_type:** LANGUAGE_COMPLIANCE
