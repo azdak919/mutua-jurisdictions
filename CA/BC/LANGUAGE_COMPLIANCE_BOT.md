@@ -3,7 +3,7 @@
 **jurisdiction:** CA/BC
 **law:** French language services (designated areas and policies)
 **authority:** Government of British Columbia
-**source_url:** https://www.bclaws.gov.bc.ca (search French Language Services)
+**source_url:** https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/citz-policies/french-language-services
 **last_verified:** 2026-06-14
 **law_version:** Current policies
 **schema_version:** 1.0
