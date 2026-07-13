@@ -11,6 +11,11 @@ A jurisdiction module adapts the universal COOP-OS framework to a specific legal
 It does **not** modify the Core — it maps Core concepts onto local law equivalents
 and provides locally-compliant document templates for adopting cooperatives.
 
+**Top-down rule:** local law → Core intent → this module → adopter docs.  
+Work done in one jurisdiction should be *reproducible* elsewhere by adapting
+expression (statutes, concordance, language), never by contradicting Core or
+copy-pasting another country’s statute. See `07_AUTOMATION/TOP_DOWN_ADAPTATION.md`.
+
 Examples:
 - `CA/QC` — Quebec, Canada (civil law, Loi sur les coopératives, Charte de la langue française)
 - `CA/ON` — Ontario, Canada (common law, Co-operative Corporations Act)
