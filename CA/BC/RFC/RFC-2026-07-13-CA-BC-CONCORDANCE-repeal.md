@@ -1,3 +1,5 @@
+> **Maintenance note (2026-07-13):** This RFC may be a *false positive* from hash algorithm migration / dynamic page chrome. Prefer the later `amendment` or re-baseline after `CONTENT_HASH_ALGO_VERSION=2`. Close if no real law change.
+
 # RFC AUTO-CA-BC-CONCORDANCE: [BOT] CONCORDANCE change detected — CA/BC (repeal)
 
 **Proposer:** concordance-bot (automated)
