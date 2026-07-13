@@ -16,6 +16,9 @@ Work done in one jurisdiction should be *reproducible* elsewhere by adapting
 expression (statutes, concordance, language), never by contradicting Core or
 copy-pasting another country’s statute. See `07_AUTOMATION/TOP_DOWN_ADAPTATION.md`.
 
+**Required for intent bots:** copy `TEMPLATE/INTENT_MAP.md` → `INTENT_MAP.md` and
+map every ID from `00_CORE/core_intents.json` to local labels/refs.
+
 Examples:
 - `CA/QC` — Quebec, Canada (civil law, Loi sur les coopératives, Charte de la langue française)
 - `CA/ON` — Ontario, Canada (common law, Co-operative Corporations Act)
