@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "EU/SCE",
+  "name": "European Cooperative Society (SCE)",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "EU",
+  "legal_system": "civil_law",
+  "cooperative_type": "co-operative",
+  "g20": true,
+  "maintained_by": "COOP-OS scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Council Regulation (EC) No 1435/2003 on the Statute for a European Cooperative Society (SCE)",
+      "citation": "[TODO official citation]",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003R1435",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "Optional EU-level form; does not replace national co-op laws of member states."
+}

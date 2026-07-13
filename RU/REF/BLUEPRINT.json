@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "RU",
+  "name": "Russia (national)",
+  "status": "scaffold",
+  "primary_language": "ru",
+  "country": "RU",
+  "legal_system": "civil_law",
+  "cooperative_type": "co-operative",
+  "g20": true,
+  "maintained_by": "COOP-OS scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Federal laws on production / consumer cooperatives (verify current titles)",
+      "citation": "[TODO official citation]",
+      "source_url": "http://pravo.gov.ru/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "Multiple federal acts; confirm before concordance."
+}
