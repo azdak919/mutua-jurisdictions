@@ -64,7 +64,7 @@
         {
           "path": "AU/WA",
           "name": "Western Australia",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "Co-operatives Act 2009 (WA) / CNL transition — verify",
@@ -74,7 +74,7 @@
         {
           "path": "AU/SA",
           "name": "South Australia",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "Co-operatives National Law (South Australia) Act 2013",
@@ -84,7 +84,7 @@
         {
           "path": "AU/TAS",
           "name": "Tasmania",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "Co-operatives National Law (Tasmania) Act 2015",
@@ -94,7 +94,7 @@
         {
           "path": "AU/ACT",
           "name": "Australian Capital Territory",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "Co-operatives National Law (ACT) Act 2017",
@@ -104,7 +104,7 @@
         {
           "path": "AU/NT",
           "name": "Northern Territory",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "Co-operatives (National Uniform Legislation) Act 2015 (NT)",
@@ -178,7 +178,7 @@
         {
           "path": "CA/AB",
           "name": "Alberta",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "Cooperatives Act (Alberta)",
@@ -188,7 +188,7 @@
         {
           "path": "CA/SK",
           "name": "Saskatchewan",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "The Co-operatives Act, 1996 (Saskatchewan)",
@@ -198,7 +198,7 @@
         {
           "path": "CA/FED",
           "name": "Canada (federal multi-provincial)",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "Canada Cooperatives Act (S.C. 1998, c. 1)",
@@ -276,7 +276,7 @@
         {
           "path": "IN/MH",
           "name": "Maharashtra (example state)",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "Maharashtra Co-operative Societies Act, 1960",
@@ -456,7 +456,7 @@
         {
           "path": "GB/SCT",
           "name": "Scotland",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "UK societies framework as applied in Scotland — verify",
@@ -493,7 +493,7 @@
         {
           "path": "US/FED",
           "name": "United States (federal limited)",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "common_law",
           "law_name": "Sectoral federal (e.g. farm credit, credit unions) — not general business co-ops",
@@ -527,7 +527,7 @@
         {
           "path": "AU",
           "name": "African Union (coordination only)",
-          "status": "planned",
+          "status": "scaffold",
           "lang": "en",
           "legal_system": "mixed",
           "law_name": "No single AU co-op statute — member states keep national laws (e.g. ZA already listed)",

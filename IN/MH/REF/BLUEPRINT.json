@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "IN/MH",
+  "name": "Maharashtra (example state)",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "IN",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "g20": true,
+  "maintained_by": "COOP-OS scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Maharashtra Co-operative Societies Act, 1960",
+      "citation": "[TODO official citation]",
+      "source_url": "https://www.maharashtra.gov.in/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "Illustrative state leaf; add other states as needed (IN/<ST>)."
+}

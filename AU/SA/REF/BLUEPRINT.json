@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "AU/SA",
+  "name": "South Australia",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "AU",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "g20": true,
+  "maintained_by": "COOP-OS scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operatives National Law (South Australia) Act 2013",
+      "citation": "[TODO official citation]",
+      "source_url": "https://www.legislation.sa.gov.au/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "Subnational."
+}
