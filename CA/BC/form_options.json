@@ -55,5 +55,15 @@
     "Improve access to essential services",
     "Create dignified jobs",
     "Promote sustainable and local practices"
-  ]
+  ],
+  "_comment": "Generator options: plain language, SCIAN-aligned sectors for StatCan-comparable insight. Local analytics only (no PII).",
+  "analytics": {
+    "storage_key": "coop-os-insights-v1",
+    "fields": [
+      "type",
+      "scian",
+      "region",
+      "taille"
+    ]
+  }
 }

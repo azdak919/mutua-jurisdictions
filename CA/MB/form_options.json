@@ -1,5 +1,5 @@
 {
-  "_comment": "Manitoba-specific selectable options for the generator. Based on The Cooperatives Act (Manitoba). Flexible like Ontario.",
+  "_comment": "Generator options: plain language, SCIAN-aligned sectors for StatCan-comparable insight. Local analytics only (no PII).",
   "jurisdiction": "CA/MB",
   "inherits": "../TEMPLATE/form_options.json",
   "member_categories": {
@@ -37,8 +37,16 @@
     "Renewable energy",
     "Social services"
   ],
-  "board_size_suggestions": [3, 5, 7],
-  "term_length_suggestions": [1, 2, 3],
+  "board_size_suggestions": [
+    3,
+    5,
+    7
+  ],
+  "term_length_suggestions": [
+    1,
+    2,
+    3
+  ],
   "territory_suggestions": [
     "Province of Manitoba",
     "Winnipeg and region",
@@ -49,10 +57,32 @@
     "Create jobs",
     "Support local communities"
   ],
-  "fiscal_year_end_suggestions": ["31 December", "31 March"],
-  "share_value_suggestions": [10, 25, 50],
+  "fiscal_year_end_suggestions": [
+    "31 December",
+    "31 March"
+  ],
+  "share_value_suggestions": [
+    10,
+    25,
+    50
+  ],
   "language_options": [
-    {"value": "english", "label": "English (primary)"},
-    {"value": "bilingual", "label": "Bilingual where required"}
-  ]
+    {
+      "value": "english",
+      "label": "English (primary)"
+    },
+    {
+      "value": "bilingual",
+      "label": "Bilingual where required"
+    }
+  ],
+  "analytics": {
+    "storage_key": "coop-os-insights-v1",
+    "fields": [
+      "type",
+      "scian",
+      "region",
+      "taille"
+    ]
+  }
 }
