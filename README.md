@@ -39,3 +39,9 @@ Studio and the hub must display grades honestly. S0/S1 are never “ready to fil
 - **Matrix (hub):** https://github.com/azdak919/mutua/blob/main/LICENSING.md
 
 Jurisdiction modules are local expressions of Mutua. COSL-1.0 is preserved as the primary license for this normative/jurisdictional content. Attribution §3.1 and share-alike §3.2 are especially relevant for adaptations. Grade (S0–S3) is maturity, not a license change.
+
+## Registry (Mutua Atlas catalogue)
+
+Canonical catalogue: [`registry/registry.json`](./registry/registry.json) + [`registry/schema.json`](./registry/schema.json).
+
+This is **not** a source of legal rules. Legal truth remains in each leaf folder.
