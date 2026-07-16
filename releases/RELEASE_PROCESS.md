@@ -9,7 +9,7 @@
 
 ## 1. What Is a Release?
 
-A release is a **versioned, stable snapshot** of the COOP-OS framework at a specific point in time. It freezes the documents included in its scope and assigns them a version identifier, allowing adopting organizations to pin their implementation to a known, reviewed state.
+A release is a **versioned, stable snapshot** of Mutua framework at a specific point in time. It freezes the documents included in its scope and assigns them a version identifier, allowing adopting organizations to pin their implementation to a known, reviewed state.
 
 Releases do **not** replace the working documents in the main folders (`00_CORE` through `05_OPERATIONS`). They are read-only snapshots that reference those documents at the moment of publication.
 
@@ -17,7 +17,7 @@ Releases do **not** replace the working documents in the main folders (`00_CORE`
 
 ## 2. Versioning Scheme
 
-COOP-OS uses a three-level version identifier:
+Mutua uses a three-level version identifier:
 
 ```
 [MAJOR].[MINOR]-[QUALIFIER]_[SCOPE]
@@ -161,4 +161,4 @@ A bot-generated release is always a **minor bump**. To promote to a major versio
 
 ---
 
-*This document defines the release process for the Cooperative OS. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [COSL-1.0](../LICENSE.md).*
+*This document defines the release process for Mutua. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [COSL-1.0](../LICENSE.md).*

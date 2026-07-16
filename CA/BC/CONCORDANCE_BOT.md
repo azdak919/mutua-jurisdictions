@@ -13,6 +13,6 @@
 
 **Human-readable counterpart:** CONCORDANCE.md
 
-This bot monitors the BC Cooperative Association Act for changes that may affect COOP-OS alignment.
+This bot monitors the BC Cooperative Association Act for changes that may affect Mutua alignment.
 
 Add specific section IDs once the initial concordance is filled (e.g. incorporation, membership, directors sections).

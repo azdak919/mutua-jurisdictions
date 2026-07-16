@@ -6,7 +6,7 @@
 **Statut :** Draft
 **Maintainer :** Charles Tison
 
-> **Objectif :** Ce règlement établit les règles de fonctionnement interne de la coopérative. Il intègre les processus du Cooperative OS comme procédures internes, dans le respect de la loi applicable. Les champs entre crochets `[...]` doivent être complétés par l'organisation adoptante.
+> **Objectif :** Ce règlement établit les règles de fonctionnement interne de la coopérative. Il intègre les processus de Mutua comme procédures internes, dans le respect de la loi applicable. Les champs entre crochets `[...]` doivent être complétés par l'organisation adoptante.
 
 > **Avertissement :** Ce modèle ne constitue pas un avis juridique. Il doit être validé par un conseiller juridique et adopté en assemblée générale conformément à la loi.
 
@@ -27,13 +27,13 @@ Dans le présent règlement, à moins que le contexte n'indique un sens différe
 - **« Membre »** : toute personne ou société admise à titre de membre de la Coopérative, selon les catégories prévues aux statuts et au présent règlement.
 - **« Conseil »** : le conseil d'administration de la Coopérative.
 - **« Assemblée »** : l'assemblée générale des membres de la Coopérative (annuelle ou extraordinaire).
-- **« COOP-OS »** : le Cooperative Operating System, cadre opérationnel de gouvernance adopté par la Coopérative.
-- **« CORE »** : les principes fondamentaux du COOP-OS, définis dans le document `00_CORE/MISSION_AND_PRINCIPLES.md`.
-- **« Maintainer »** : rôle opérationnel défini par le COOP-OS. La correspondance avec les fonctions légales est établie dans le document [CONCORDANCE.md](./CONCORDANCE.md).
+- **« Mutua »** : Mutua, cadre opérationnel de gouvernance adopté par la Coopérative.
+- **« CORE »** : les principes fondamentaux de Mutua, définis dans le document `00_CORE/MISSION_AND_PRINCIPLES.md`.
+- **« Maintainer »** : rôle opérationnel défini par Mutua. La correspondance avec les fonctions légales est établie dans le document [CONCORDANCE.md](./CONCORDANCE.md).
 
 ### 1.2 Cadre opérationnel
 
-La Coopérative adopte le COOP-OS comme cadre opérationnel de gouvernance. Les processus définis par le COOP-OS s'appliquent en tant que procédures internes, dans le respect de la loi et des présents statuts.
+La Coopérative adopte Mutua comme cadre opérationnel de gouvernance. Les processus définis par Mutua s'appliquent en tant que procédures internes, dans le respect de la loi et des présents statuts.
 
 *(Réf. : Statuts, art. 14)*
 
@@ -62,7 +62,7 @@ Pour être admis comme membre, toute personne ou société doit :
 1. satisfaire aux conditions d'admissibilité de sa catégorie;
 2. présenter une demande d'adhésion écrite au Conseil;
 3. souscrire et payer les parts sociales de qualification prévues à l'article 7;
-4. prendre connaissance et accepter les termes de la Constitutional Charter du COOP-OS;
+4. prendre connaissance et accepter les termes de la Constitutional Charter de Mutua;
 5. être admise par résolution du Conseil.
 
 *(Réf. : art. 51, 38.3)*
@@ -73,9 +73,9 @@ Les membres travailleurs sont soumis à une période d'essai de [DURÉE] mois à
 
 *(Réf. : art. 224.2)*
 
-### 3.3 Correspondance COOP-OS
+### 3.3 Correspondance Mutua
 
-L'admission comme membre de la Coopérative confère le statut de Contributor au sens du COOP-OS. La progression vers d'autres rôles (Domain Maintainer, Lead Maintainer) s'effectue selon le processus défini dans le document `01_GOVERNANCE/GOVERNANCE_FRAMEWORK.md` et est formalisée conformément aux dispositions du présent règlement relatives aux administrateurs.
+L'admission comme membre de la Coopérative confère le statut de Contributor au sens de Mutua. La progression vers d'autres rôles (Domain Maintainer, Lead Maintainer) s'effectue selon le processus défini dans le document `01_GOVERNANCE/GOVERNANCE_FRAMEWORK.md` et est formalisée conformément aux dispositions du présent règlement relatives aux administrateurs.
 
 ## Article 4 — Droits des membres
 
@@ -96,7 +96,7 @@ Tout membre s'engage à :
 
 1. respecter la loi, les statuts, le présent règlement et les résolutions de l'Assemblée et du Conseil;
 2. faire affaire avec la Coopérative conformément aux exigences de sa catégorie;
-3. respecter le code de conduite défini dans la Constitutional Charter du COOP-OS;
+3. respecter le code de conduite défini dans la Constitutional Charter de Mutua;
 4. payer les parts de qualification selon les modalités prévues;
 5. participer, dans la mesure du possible, à la vie démocratique de la Coopérative.
 
@@ -153,7 +153,7 @@ Le Conseil peut, par résolution, émettre des parts privilégiées dont les car
 
 *(Réf. : art. 46)*
 
-## Article 9 — Responsabilité économique proportionnelle (COOP-OS)
+## Article 9 — Responsabilité économique proportionnelle (Mutua)
 
 En plus des parts de qualification obligatoires, le présent règlement établit des niveaux de responsabilité économique proportionnelle conformément au CORE (§6) :
 
@@ -161,7 +161,7 @@ En plus des parts de qualification obligatoires, le présent règlement établit
 2. **Domain Maintainer** — Parts de qualification standard plus un engagement financier additionnel de [MONTANT ou FORMULE] $, sous forme de parts privilégiées ou de contribution au fonds de réserve.
 3. **Lead Maintainer** — Parts de qualification standard plus un engagement financier additionnel de [MONTANT ou FORMULE] $, représentant le niveau maximum de responsabilité économique.
 
-Ces engagements additionnels sont volontaires et ne constituent pas une condition d'admissibilité comme membre au sens de la loi. Ils constituent une condition de progression dans le cadre opérationnel COOP-OS.
+Ces engagements additionnels sont volontaires et ne constituent pas une condition d'admissibilité comme membre au sens de la loi. Ils constituent une condition de progression dans le cadre opérationnel Mutua.
 
 ---
 
@@ -232,7 +232,7 @@ Les décisions suivantes requièrent une majorité qualifiée :
 | Emprunt / hypothèque | 2/3 des voix exprimées | art. 89, al. 3 |
 | Vente de la quasi-totalité des actifs | 3/4 des voix exprimées | art. 89, al. 4 |
 
-### 14.4 Processus délibératif COOP-OS
+### 14.4 Processus délibératif Mutua
 
 En complément du vote légal, la Coopérative applique le processus délibératif suivant pour toute décision majeure (telle que définie dans le `DECISION_PROCESS.md`) :
 
@@ -241,7 +241,7 @@ En complément du vote légal, la Coopérative applique le processus délibérat
 3. **Consentement éclairé** — La délibération vise l'absence d'objection fondée (objection démontrant une violation de la mission, des principes fondamentaux ou de la neutralité institutionnelle).
 4. **Vote formel** — Si le consentement est atteint, un vote formel conformément à la loi entérine la décision. Si le consentement n'est pas atteint, le Lead Maintainer (président du CA) peut soumettre la proposition au vote formel avec sa recommandation.
 
-Le processus délibératif COOP-OS précède et éclaire le vote légal. Il ne le remplace jamais.
+Le processus délibératif Mutua précède et éclaire le vote légal. Il ne le remplace jamais.
 
 ---
 
@@ -267,9 +267,9 @@ Pour l'élection des administrateurs, les membres sont divisés en groupes corre
 
 *(Réf. : art. 83)*
 
-### 15.2 Correspondance COOP-OS
+### 15.2 Correspondance Mutua
 
-Les administrateurs du Conseil correspondent aux rôles de Domain Maintainer et Lead Maintainer. Le président du Conseil correspond au Lead Maintainer. La progression COOP-OS opère comme processus de recommandation; l'Assemblée conserve le pouvoir exclusif d'élection.
+Les administrateurs du Conseil correspondent aux rôles de Domain Maintainer et Lead Maintainer. Le président du Conseil correspond au Lead Maintainer. La progression Mutua opère comme processus de recommandation; l'Assemblée conserve le pouvoir exclusif d'élection.
 
 ## Article 16 — Mandat
 
@@ -305,7 +305,7 @@ Les administrateurs peuvent participer aux réunions par moyen technologique per
 
 Le Conseil élit parmi ses membres les dirigeants suivants :
 
-1. **Président** — Préside les réunions du Conseil et de l'Assemblée. Correspond au rôle de Lead Maintainer dans le cadre COOP-OS.
+1. **Président** — Préside les réunions du Conseil et de l'Assemblée. Correspond au rôle de Lead Maintainer dans le cadre Mutua.
 2. **Vice-président** — Remplace le président en cas d'absence ou d'empêchement.
 3. **Secrétaire** — Responsable de la tenue des procès-verbaux, des registres et de la correspondance officielle.
 4. **Trésorier** — Responsable de la garde des fonds, de la tenue des livres comptables et de la présentation des états financiers.
@@ -316,17 +316,17 @@ Le Conseil peut créer tout autre poste de dirigeant qu'il estime nécessaire.
 
 ## Article 20 — Comités
 
-Le Conseil peut constituer des comités pour l'assister dans l'exercice de ses fonctions. Chaque comité correspond à un domaine au sens du COOP-OS, et son responsable correspond au rôle de Domain Maintainer.
+Le Conseil peut constituer des comités pour l'assister dans l'exercice de ses fonctions. Chaque comité correspond à un domaine au sens de Mutua, et son responsable correspond au rôle de Domain Maintainer.
 
 Les comités rendent compte au Conseil. Ils n'ont pas de pouvoir décisionnel autonome sauf délégation expresse du Conseil.
 
 ---
 
-# TITRE VI — PROCESSUS COOP-OS
+# TITRE VI — PROCESSUS Mutua
 
 ## Article 21 — Gouvernance opérationnelle
 
-La Coopérative intègre le cadre COOP-OS comme couche opérationnelle de gouvernance, en complément des structures légales. La correspondance entre les rôles et processus COOP-OS et les structures légales est définie dans le document [CONCORDANCE.md](./CONCORDANCE.md).
+La Coopérative intègre le cadre Mutua comme couche opérationnelle de gouvernance, en complément des structures légales. La correspondance entre les rôles et processus Mutua et les structures légales est définie dans le document [CONCORDANCE.md](./CONCORDANCE.md).
 
 ## Article 22 — Contribution vérifiée
 
@@ -336,16 +336,16 @@ La Coopérative applique le système de contribution vérifiée défini dans le 
 
 La progression d'un membre vers un rôle de Domain Maintainer ou de Lead Maintainer s'effectue en deux étapes :
 
-1. **Étape COOP-OS** — Le candidat satisfait aux critères de progression définis dans le `GOVERNANCE_FRAMEWORK.md` (Section 4) : historique de contribution, parrainage, revue par les pairs.
+1. **Étape Mutua** — Le candidat satisfait aux critères de progression définis dans le `GOVERNANCE_FRAMEWORK.md` (Section 4) : historique de contribution, parrainage, revue par les pairs.
 2. **Étape légale** — Le candidat est présenté comme candidat au Conseil et élu en Assemblée générale conformément à la loi.
 
-L'étape COOP-OS informe et recommande. L'Assemblée décide.
+L'étape Mutua informe et recommande. L'Assemblée décide.
 
 ## Article 24 — Révocation opérationnelle
 
-La révocation d'un rôle COOP-OS (Domain Maintainer, Lead Maintainer) s'effectue en deux étapes :
+La révocation d'un rôle Mutua (Domain Maintainer, Lead Maintainer) s'effectue en deux étapes :
 
-1. **Étape COOP-OS** — Le processus de révocation défini dans le `GOVERNANCE_FRAMEWORK.md` (Section 5) est enclenché : identification, période de refroidissement de 72 heures, vérification.
+1. **Étape Mutua** — Le processus de révocation défini dans le `GOVERNANCE_FRAMEWORK.md` (Section 5) est enclenché : identification, période de refroidissement de 72 heures, vérification.
 2. **Étape légale** — Si la révocation est confirmée, la destitution de l'administrateur est soumise à l'Assemblée générale par résolution.
 
 *(Réf. : art. 82)*
@@ -362,7 +362,7 @@ En cas de différend entre membres, ou entre un membre et la Coopérative, les p
 
 1. **Discussion directe** entre les parties concernées.
 2. **Médiation interne** par un administrateur non impliqué dans le différend.
-3. **Arbitrage par le Conseil** conformément au processus de résolution de conflits du COOP-OS (GOVERNANCE_FRAMEWORK, §6).
+3. **Arbitrage par le Conseil** conformément au processus de résolution de conflits de Mutua (GOVERNANCE_FRAMEWORK, §6).
 
 ### 26.2 Médiation externe
 
@@ -430,4 +430,4 @@ Le présent règlement entre en vigueur à la date de son adoption par l'Assembl
 
 ---
 
-*Ce document fait partie du module juridictionnel Québec du Cooperative OS (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../../LICENSE.md).*
+*Ce document fait partie du module juridictionnel Québec de Mutua (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../../LICENSE.md).*

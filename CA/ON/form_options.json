@@ -21,23 +21,23 @@
       }
     ],
     "minimum_required": 0,
-    "note": "Ontario co-operatives must have the categories appropriate to their type. The co-operative adopts corresponding COOP-OS roles."
+    "note": "Ontario co-operatives must have the categories appropriate to their type. The co-operative adopts corresponding Mutua roles."
   },
   "object_templates": [
     {
       "id": "basic_coop",
       "label": "Carry on a co-operative enterprise providing goods/services while advancing member interests",
-      "text": "To carry on a co-operative enterprise for the purpose of providing [SERVICES] to its members in the field of [ACTIVITY], while bringing together persons or corporations having an economic, social or cultural interest in achieving the present object, in accordance with co-operative principles and the COOP-OS framework."
+      "text": "To carry on a co-operative enterprise for the purpose of providing [SERVICES] to its members in the field of [ACTIVITY], while bringing together persons or corporations having an economic, social or cultural interest in achieving the present object, in accordance with co-operative principles and the Mutua framework."
     },
     {
       "id": "worker_focus_on",
       "label": "Provide employment and economic opportunities to worker members",
-      "text": "To provide employment, fair working conditions and economic opportunities to its worker members through a co-operative enterprise in [ACTIVITY], operating according to co-operative principles and the COOP-OS framework."
+      "text": "To provide employment, fair working conditions and economic opportunities to its worker members through a co-operative enterprise in [ACTIVITY], operating according to co-operative principles and the Mutua framework."
     },
     {
       "id": "community_benefit_on",
       "label": "Improve access to services and build community benefit",
-      "text": "To improve access to [SERVICE] and generate community benefit for members and the public through a co-operative enterprise focused on [ACTIVITY] and aligned with COOP-OS principles."
+      "text": "To improve access to [SERVICE] and generate community benefit for members and the public through a co-operative enterprise focused on [ACTIVITY] and aligned with Mutua principles."
     }
   ],
   "common_activities": [
@@ -98,7 +98,7 @@
     }
   ],
   "analytics": {
-    "storage_key": "coop-os-insights-v1",
+    "storage_key": "mutua-insights-v1",
     "fields": [
       "type",
       "scian",

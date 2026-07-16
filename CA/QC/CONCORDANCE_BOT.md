@@ -13,10 +13,10 @@
 
 | field | type | description |
 |---|---|---|
-| `coopOS_role` | string | Rôle défini dans le COOP-OS |
+| `coopOS_role` | string | Rôle défini dans Mutua |
 | `legal_equivalent` | string | Fonction juridique correspondante (C-67.2) |
 | `article` | string | Article(s) de la loi |
-| `binding` | enum | `mandatory` (la loi impose) / `recommended` (COOP-OS recommande) |
+| `binding` | enum | `mandatory` (la loi impose) / `recommended` (Mutua recommande) |
 | `notes` | string | Précisions d'implémentation |
 
 ## Registry — Roles
@@ -26,7 +26,7 @@
 | Lead Maintainer | Président du conseil d'administration | 89–96 | mandatory | Même personne dans la pratique. Le CA conserve les pouvoirs légaux. |
 | Domain Maintainer | Administrateur / Responsable de comité | 80, 83, 91 | mandatory | Chaque Domain Maintainer correspond à un administrateur ou responsable de comité constitué par le CA. |
 | Contributor | Membre de la coopérative | 4 par. 1, 51 | mandatory | Tout Contributor actif doit être membre (usager réel des services). |
-| Member (Charter) | Membre / Membre auxiliaire | 51, 52 | mandatory | Acceptation de la Charter COOP-OS ne remplace pas l'adhésion formelle. |
+| Member (Charter) | Membre / Membre auxiliaire | 51, 52 | mandatory | Acceptation de la Charter Mutua ne remplace pas l'adhésion formelle. |
 
 ---
 
@@ -34,10 +34,10 @@
 
 | field | type | description |
 |---|---|---|
-| `coopOS_process` | string | Processus défini dans le COOP-OS |
+| `coopOS_process` | string | Processus défini dans Mutua |
 | `legal_equivalent` | string | Mécanisme juridique correspondant (C-67.2) |
 | `article` | string | Article(s) de la loi |
-| `relationship` | enum | `precedes` (COOP-OS en amont du légal) / `implements` (COOP-OS met en œuvre le légal) / `supplements` (COOP-OS ajoute sans équivalent légal) |
+| `relationship` | enum | `precedes` (Mutua en amont du légal) / `implements` (Mutua met en œuvre le légal) / `supplements` (Mutua ajoute sans équivalent légal) |
 | `legal_override` | boolean | `true` si le mécanisme légal prévaut en cas de conflit |
 | `notes` | string | Précisions d'implémentation |
 
@@ -46,11 +46,11 @@
 | coopOS_process | legal_equivalent | article | relationship | legal_override | notes |
 |---|---|---|---|---|---|
 | RFC (Request for Comments) | Proposition au CA ou à l'assemblée générale | 72, 93 | precedes | true | RFC mineur = proposition au CA. RFC majeur = résolution d'assemblée. |
-| Consent-based decision | Résolution à la majorité des voix exprimées | 93 | precedes | true | Consentement COOP-OS en amont. Vote formel légal clôt la décision. |
-| 72-hour cooling-off | Aucun équivalent légal | — | supplements | false | Ajout COOP-OS. Compatible avec la loi. Inscrit au RRI. |
-| Progression (Contributor → Maintainer) | Élection des administrateurs par l'assemblée | 76 | precedes | true | COOP-OS recommande. Assemblée élit. |
-| Revocation of authority | Destitution d'un administrateur par l'assemblée | 82 | precedes | true | COOP-OS déclenche et recommande. Assemblée exécute. |
-| Mission Integrity Safeguard (unanimité + 30j) | Modification des statuts (2/3 voix, assemblée extraordinaire) | 3.8, 72 | precedes | true | Seuil COOP-OS plus exigeant. Filtre interne avant résolution statutaire. |
+| Consent-based decision | Résolution à la majorité des voix exprimées | 93 | precedes | true | Consentement Mutua en amont. Vote formel légal clôt la décision. |
+| 72-hour cooling-off | Aucun équivalent légal | — | supplements | false | Ajout Mutua. Compatible avec la loi. Inscrit au RRI. |
+| Progression (Contributor → Maintainer) | Élection des administrateurs par l'assemblée | 76 | precedes | true | Mutua recommande. Assemblée élit. |
+| Revocation of authority | Destitution d'un administrateur par l'assemblée | 82 | precedes | true | Mutua déclenche et recommande. Assemblée exécute. |
+| Mission Integrity Safeguard (unanimité + 30j) | Modification des statuts (2/3 voix, assemblée extraordinaire) | 3.8, 72 | precedes | true | Seuil Mutua plus exigeant. Filtre interne avant résolution statutaire. |
 
 ---
 
@@ -60,7 +60,7 @@
 |---|---|---|
 | `legal_category` | string | Catégorie de membre selon C-67.2 |
 | `article` | string | Article(s) de la loi |
-| `coopOS_roles_allowed` | string | Rôles COOP-OS accessibles |
+| `coopOS_roles_allowed` | string | Rôles Mutua accessibles |
 | `patronage_eligible` | boolean | Droit à la ristourne |
 | `vote_eligible` | boolean | Droit de vote en assemblée |
 | `ca_limit` | string | Limite de représentation au CA |
@@ -80,7 +80,7 @@
 
 | field | type | description |
 |---|---|---|
-| `coopOS_mechanism` | string | Mécanisme économique COOP-OS |
+| `coopOS_mechanism` | string | Mécanisme économique Mutua |
 | `legal_equivalent` | string | Mécanisme juridique correspondant |
 | `article` | string | Article(s) de la loi |
 | `alignment` | enum | `aligned` / `coopOS_stricter` / `friction` |
@@ -91,10 +91,10 @@
 
 | coopOS_mechanism | legal_equivalent | article | alignment | parameters | notes |
 |---|---|---|---|---|---|
-| Indivisible reserves (Core §6) | Réserve générale | 146, 149 | coopOS_stricter | Min 10 % excédents + 10 % additionnel tant que avoir < 40 % dettes. Impartageable. | COOP-OS pose le principe. Loi fixe les paramètres chiffrés. |
-| Economic accountability (Core §6) | Parts sociales obligatoires | 38.3, 40 | aligned | Nombre minimum de parts fixé par règlement. | COOP-OS peut exiger davantage via le RRI. |
-| Nullité de la démutualization (Charter §5) | Interdiction de continuation en société par actions | 188, 257+ | aligned | Réserve remise au mouvement coopératif en cas de liquidation. | Alignement complet. COOP-OS plus strict (nullité ab initio). |
-| Surplus allocation | Affectation des trop-perçus/excédents | 4 par. 5, 143–146 | friction | Ristournes au prorata des opérations. Part non-membres → réserve obligatoire. | COOP-OS ne traite pas explicitement des ristournes. Loi comble. |
+| Indivisible reserves (Core §6) | Réserve générale | 146, 149 | coopOS_stricter | Min 10 % excédents + 10 % additionnel tant que avoir < 40 % dettes. Impartageable. | Mutua pose le principe. Loi fixe les paramètres chiffrés. |
+| Economic accountability (Core §6) | Parts sociales obligatoires | 38.3, 40 | aligned | Nombre minimum de parts fixé par règlement. | Mutua peut exiger davantage via le RRI. |
+| Nullité de la démutualization (Charter §5) | Interdiction de continuation en société par actions | 188, 257+ | aligned | Réserve remise au mouvement coopératif en cas de liquidation. | Alignement complet. Mutua plus strict (nullité ab initio). |
+| Surplus allocation | Affectation des trop-perçus/excédents | 4 par. 5, 143–146 | friction | Ristournes au prorata des opérations. Part non-membres → réserve obligatoire. | Mutua ne traite pas explicitement des ristournes. Loi comble. |
 
 ---
 
@@ -112,9 +112,9 @@
 | level | norm | description | override_rule |
 |---|---|---|---|
 | 1 | Loi sur les coopératives (C-67.2) | Loi applicable. | Prévaut toujours. |
-| 2 | Statuts constitutifs | Choix fondamentaux de la coopérative. | Prévaut sur RRI et COOP-OS. |
-| 3 | Règlement de régie interne | Règles de fonctionnement. Intègre les processus COOP-OS. | Prévaut sur COOP-OS seul. |
-| 4 | COOP-OS (CORE, Governance, Operations) | Cadre opérationnel. | Peut être plus exigeant que la loi, jamais moins. |
+| 2 | Statuts constitutifs | Choix fondamentaux de la coopérative. | Prévaut sur RRI et Mutua. |
+| 3 | Règlement de régie interne | Règles de fonctionnement. Intègre les processus Mutua. | Prévaut sur Mutua seul. |
+| 4 | Mutua (CORE, Governance, Operations) | Cadre opérationnel. | Peut être plus exigeant que la loi, jamais moins. |
 
 ---
 
@@ -140,6 +140,6 @@ alignment_review:
 
 ---
 
-*Standardized bot-parseable file for the Cooperative OS. Jurisdiction: CA/QC. Maintained under [COSL-1.0](../../../LICENSE.md).*
+*Standardized bot-parseable file for Mutua. Jurisdiction: CA/QC. Maintained under [COSL-1.0](../../../LICENSE.md).*
 
 > **Human-readable counterpart:** The governance document for law monitoring is [`CONCORDANCE.md`](./CONCORDANCE.md). That file contains the human-readable concordance narrative; this file contains the machine-readable registries and bot configuration used by `concordance_bot.py`.

@@ -19,7 +19,7 @@
 | `domain` | enum | `labour` / `commerce` / `corporate` / `francisation` |
 | `threshold` | integer | Nombre minimum de personnes employées (`0` = toute taille) |
 | `obligation` | string | Description de l'obligation |
-| `coopOS_impact` | string | Document ou processus COOP-OS affecté |
+| `coopOS_impact` | string | Document ou processus Mutua affecté |
 | `status` | enum | `compliant` / `action_required` / `not_applicable` |
 | `notes` | string | Précisions |
 
@@ -88,6 +88,6 @@ status_review:
 
 ---
 
-*Standardized bot-parseable file for the Cooperative OS. Jurisdiction: CA/QC. Maintained under [COSL-1.0](../../../LICENSE.md).*
+*Standardized bot-parseable file for Mutua. Jurisdiction: CA/QC. Maintained under [COSL-1.0](../../../LICENSE.md).*
 
 > **Human-readable counterpart:** The governance document for language compliance is [`CONFORMITE_LINGUISTIQUE.md`](./CONFORMITE_LINGUISTIQUE.md). That file contains the interpretive narrative in French; this file contains the machine-readable obligation registry and bot configuration used by `language_compliance_bot.py`.

@@ -34,7 +34,7 @@
   "governance_documents": [
     {
       "file": "CONCORDANCE.md",
-      "title": "Correspondance COOP-OS ↔ Loi C-67.2",
+      "title": "Correspondance Mutua ↔ Loi C-67.2",
       "language": "fr",
       "bot_counterpart": "CONCORDANCE_BOT.md"
     },
@@ -46,7 +46,7 @@
     },
     {
       "file": "LEXIQUE.md",
-      "title": "Lexique COOP-OS ↔ OQLF",
+      "title": "Lexique Mutua ↔ OQLF",
       "language": "fr",
       "bot_counterpart": null
     },
@@ -78,7 +78,7 @@
     },
     {
       "file": "REGLEMENT_REGIE_INTERNE.md",
-      "description": "Règlement de régie interne intégrant les processus COOP-OS",
+      "description": "Règlement de régie interne intégrant les processus Mutua",
       "required_fields": ["nom_cooperative", "categories_membres", "quotas_ca", "duree_mandats"]
     }
   ],
@@ -88,14 +88,14 @@
     "governance_docs_language": "fr",
     "bot_config_language": "en",
     "core_reference_language": "en",
-    "note": "Les documents de gouvernance sont en français (conformité CLF). Les fichiers _BOT.md ont un titre en anglais pour compatibilité bot. Les documents du noyau COOP-OS (00_CORE, 01_GOVERNANCE) sont en anglais."
+    "note": "Les documents de gouvernance sont en français (conformité CLF). Les fichiers _BOT.md ont un titre en anglais pour compatibilité bot. Les documents du noyà Mutua (00_CORE, 01_GOVERNANCE) sont en anglais."
   },
 
   "norm_hierarchy": [
     { "level": 1, "norm": "Loi sur les coopératives (C-67.2)", "override_rule": "Prévaut toujours" },
-    { "level": 2, "norm": "Statuts constitutifs", "override_rule": "Prévaut sur RRI et COOP-OS" },
-    { "level": 3, "norm": "Règlement de régie interne", "override_rule": "Prévaut sur COOP-OS seul" },
-    { "level": 4, "norm": "COOP-OS (CORE, Governance, Operations)", "override_rule": "Peut être plus exigeant que la loi, jamais moins" }
+    { "level": 2, "norm": "Statuts constitutifs", "override_rule": "Prévaut sur RRI et Mutua" },
+    { "level": 3, "norm": "Règlement de régie interne", "override_rule": "Prévaut sur Mutua seul" },
+    { "level": 4, "norm": "Mutua (CORE, Governance, Operations)", "override_rule": "Peut être plus exigeant que la loi, jamais moins" }
   ],
 
   "rfc_directory": "03_JURISDICTIONS/CA/QC/RFC/",

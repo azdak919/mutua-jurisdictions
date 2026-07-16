@@ -16,7 +16,7 @@
 |---|---|---|---|---|
 | mission.single | But / mission (légal : « objet ») | STATUTS_TYPE.md ; handbook generator §2–3.3 | mandatory | Manuals use but/mission; filings may say objet (C-67.2) |
 | decisions.evidence | Décisions fondées sur des preuves | REGLEMENT_REGIE_INTERNE.md ; GOVERNANCE | recommended | Compatible with CA/board duties |
-| neutrality.institutional | Neutralité institutionnelle | REGLEMENT_REGIE_INTERNE.md | recommended | No equivalent forced by C-67.2 — COOP-OS supplement |
+| neutrality.institutional | Neutralité institutionnelle | REGLEMENT_REGIE_INTERNE.md | recommended | No equivalent forced by C-67.2 — Mutua supplement |
 | governance.rational | Gouvernance par compétence / rôles | CONCORDANCE.md §1 | mandatory | Maps to CA / administrateurs |
 | deliberation.cooling | Délai de réflexion 72 h | REGLEMENT_REGIE_INTERNE.md | supplements | Not required by C-67.2; internal procedure |
 | economy.reserves | Réserve générale impartageable | STATUTS_TYPE.md ; CONCORDANCE.md §4 | mandatory | Floor = art. 146–149 C-67.2 |

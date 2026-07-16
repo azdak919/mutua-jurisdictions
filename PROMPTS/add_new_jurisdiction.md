@@ -50,7 +50,7 @@ Do not add extra explanation outside the files unless asked.
 
 - The bootstrap script + this prompt + one small example jurisdiction typically stays under 8-12k tokens for the first pass.
 - Follow-up iterations can be done with even smaller diffs.
-- This is the recommended workflow for scaling COOP-OS to many jurisdictions without exploding context costs.
+- This is the recommended workflow for scaling Mutua to many jurisdictions without exploding context costs.
 
 ---
 

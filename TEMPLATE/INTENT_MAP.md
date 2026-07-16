@@ -19,11 +19,11 @@
 | decisions.evidence | [local label] | REGLEMENT_REGIE_INTERNE.md | recommended | |
 | neutrality.institutional | [local label] | REGLEMENT_REGIE_INTERNE.md | recommended | |
 | governance.rational | [local label] | CONCORDANCE.md | mandatory | Roles map |
-| deliberation.cooling | [e.g. 72h internal rule] | REGLEMENT_REGIE_INTERNE.md | supplements | Law may not require it — COOP-OS adds |
+| deliberation.cooling | [e.g. 72h internal rule] | REGLEMENT_REGIE_INTERNE.md | supplements | Law may not require it — Mutua adds |
 | economy.reserves | [reserve rule] | STATUTS_TYPE.md ; CONCORDANCE.md | mandatory | Floor = local law minimum |
 | anti.capture | [safeguards] | REGLEMENT_REGIE_INTERNE.md | recommended | |
 
-**binding values:** `mandatory` (law requires equivalent) · `recommended` (COOP-OS) · `supplements` (extra on top of law)
+**binding values:** `mandatory` (law requires equivalent) · `recommended` (Mutua) · `supplements` (extra on top of law)
 
 ---
 

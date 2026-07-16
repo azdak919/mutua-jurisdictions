@@ -4,9 +4,9 @@
 **Law :** Cooperative Association Act (SBC 1999, c 28)
 **Version :** 0.1 (scaffold)
 **Status :** Initial
-**Maintainer :** COOP-OS Automation
+**Maintainer :** Mutua Automation
 
-> **Objectif :** This is a template for the by-laws (rules) of a BC cooperative association, aligned with COOP-OS framework. Fill [PLACEHOLDERS]. Not legal advice.
+> **Objectif :** This is a template for the by-laws (rules) of a BC cooperative association, aligned with Mutua framework. Fill [PLACEHOLDERS]. Not legal advice.
 
 # TITLE I — GENERAL PROVISIONS
 
@@ -21,12 +21,12 @@ In these by-laws, unless the context indicates otherwise:
 - **“Member”** : any person or corporation admitted as a member of the Association, according to the categories provided in the memorandum and these by-laws.
 - **“Board”** : the board of directors of the Association.
 - **“Meeting”** : the general meeting of the members of the Association (annual or special).
-- **“COOP-OS”** : the Cooperative Operating System, governance operational framework adopted by the Association.
-- **“CORE”** : the fundamental principles of COOP-OS, defined in the document 00_CORE/MISSION_AND_PRINCIPLES.md.
+- **“Mutua”** : the Mutua, governance operational framework adopted by the Association.
+- **“CORE”** : the fundamental principles of Mutua, defined in the document 00_CORE/MISSION_AND_PRINCIPLES.md.
 
 ### 1.2 Operational Framework
 
-The Association adopts COOP-OS as its operational governance framework. The processes defined by COOP-OS apply as internal procedures, in compliance with the law and these by-laws.
+The Association adopts Mutua as its operational governance framework. The processes defined by Mutua apply as internal procedures, in compliance with the law and these by-laws.
 
 *(Réf. : Memorandum, art. 8)*
 
@@ -55,7 +55,7 @@ For a person or corporation to be admitted as a member, they must :
 1. satisfy the eligibility conditions of their category;
 2. submit a written application for admission to the Board;
 3. subscribe and pay the shares or fees provided in the rules;
-4. take knowledge of and accept the terms of the Constitutional Charter of COOP-OS;
+4. take knowledge of and accept the terms of the Constitutional Charter of Mutua;
 5. be admitted by resolution of the Board.
 
 *(Réf. : Act s. 25, 51)*
@@ -85,7 +85,7 @@ Every member undertakes to :
 
 1. respect the law, the memorandum, these by-laws and resolutions of the Meeting and the Board;
 2. do business with the Association in accordance with the requirements of their category;
-3. respect the code of conduct defined in the Constitutional Charter of COOP-OS;
+3. respect the code of conduct defined in the Constitutional Charter of Mutua;
 4. pay the shares or fees according to the terms provided;
 5. participate, to the extent possible, in the democratic life of the Association.
 
@@ -123,8 +123,8 @@ Each member has one vote, regardless of the number of shares held. Proxy voting 
 
 # TITLE V — BOARD OF DIRECTORS
 
-(Adapt from ON: composition, election, duties, COOP-OS roles, 72h cooling-off as internal, etc.)
+(Adapt from ON: composition, election, duties, Mutua roles, 72h cooling-off as internal, etc.)
 
 ---
 
-*This document is a template for the BC module of Cooperative OS. Maintained under COSL-1.0.*
+*This document is a template for the BC module of Mutua. Maintained under COSL-1.0.*

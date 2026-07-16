@@ -97,10 +97,10 @@ List other solutions that were evaluated and briefly explain why they were not r
 
 ---
 
-## Hierarchy reminder (COOP-OS top-down)
+## Hierarchy reminder (Mutua top-down)
 
 1. **Local statute / public law** always prevails.
-2. **COOP-OS Core** (`00_CORE/`) holds universal intent (mission, evidence, neutrality, deliberation, reserves).
+2. **Mutua Core** (`00_CORE/`) holds universal intent (mission, evidence, neutrality, deliberation, reserves).
 3. **Jurisdiction modules** adapt Core expression to local law — they do not invent cross-jurisdiction mixes.
 4. Prefer changing *local expression* in this jurisdiction; if universal intent must change, open a **main** RFC in `04_RFC/` and update Core after review.
 5. After a local improvement, bots should re-scan **sibling** jurisdictions for the same Core intent (adapted wording), never copy-paste foreign statute text.

@@ -7,7 +7,7 @@ BC's official language is English. French language services are provided in desi
 
 For co-operatives:
 - Rules and documents are typically in English.
-- COOP-OS documents (core) are in English reference; translations may be provided internally if needed.
+- Mutua documents (core) are in English reference; translations may be provided internally if needed.
 - No mandatory francisation like in Quebec.
 
 See BLUEPRINT.json language_policy and monitored laws (language entry is monitored: false by default).

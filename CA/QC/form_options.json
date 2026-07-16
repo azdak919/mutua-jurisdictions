@@ -74,7 +74,7 @@
     {"value": "bilingue", "label": "Bilingue (FR prioritaire)"}
   ],
   "analytics": {
-    "storage_key": "coop-os-insights-v1",
+    "storage_key": "mutua-insights-v1",
     "fields": ["type", "scian", "region", "taille"],
     "note": "Local only by default — no PII, no coop name. Enables StatCan/QC comparable rollups."
   }

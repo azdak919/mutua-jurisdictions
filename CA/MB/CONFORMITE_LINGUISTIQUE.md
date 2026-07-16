@@ -6,7 +6,7 @@
 
 Manitoba provides French language services under its French Language Services policy and related acts.
 
-COOP-OS alignment : Primary governance documents in English (core reference language), with French availability for services and communications where required by policy.
+Mutua alignment : Primary governance documents in English (core reference language), with French availability for services and communications where required by policy.
 
 The co-operative commits to the French language services obligations where applicable.
 

@@ -30,7 +30,7 @@
         "type": "textarea",
         "label": "Object / Mission",
         "required": true,
-        "help": "Must align with COOP-OS single mission principle"
+        "help": "Must align with Mutua single mission principle"
       },
       {
         "id": "member-categories",
@@ -47,7 +47,7 @@
     "include_annexes_on_accept": true
   },
   "core_integration": {
-    "accept_checkbox_label": "I accept the COOP-OS Fundamental Principles and Constitutional Charter. They will be embedded in the annexes.",
-    "link_to_core": "web/coop-os-viewer.html"
+    "accept_checkbox_label": "I accept the Mutua Fundamental Principles and Constitutional Charter. They will be embedded in the annexes.",
+    "link_to_core": "web/mutua-viewer.html"
   }
 }

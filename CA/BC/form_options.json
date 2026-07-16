@@ -27,7 +27,7 @@
     {
       "id": "standard_coop",
       "label": "Standard co-operative enterprise providing goods/services",
-      "text": "To carry on a co-operative enterprise for the purpose of providing [SERVICES] to its members in the field of [ACTIVITY], while bringing together persons having an economic, social or cultural interest, in accordance with co-operative principles and the COOP-OS framework."
+      "text": "To carry on a co-operative enterprise for the purpose of providing [SERVICES] to its members in the field of [ACTIVITY], while bringing together persons having an economic, social or cultural interest, in accordance with co-operative principles and the Mutua framework."
     }
   ],
   "common_activities": [
@@ -58,7 +58,7 @@
   ],
   "_comment": "Generator options: plain language, SCIAN-aligned sectors for StatCan-comparable insight. Local analytics only (no PII).",
   "analytics": {
-    "storage_key": "coop-os-insights-v1",
+    "storage_key": "mutua-insights-v1",
     "fields": [
       "type",
       "scian",
