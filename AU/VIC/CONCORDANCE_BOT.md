@@ -3,7 +3,7 @@
 **jurisdiction:** AU/VIC
 **law:** Co-operatives National Law Application Act 2013 (Vic)
 **source_url:** https://www.legislation.vic.gov.au/
-**last_verified:** 2026-07-13
+**last_verified:** 2026-07-15
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

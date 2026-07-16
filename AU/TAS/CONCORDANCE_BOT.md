@@ -3,7 +3,7 @@
 **jurisdiction:** AU/TAS
 **law:** Co-operatives National Law (Tasmania) Act 2015
 **source_url:** https://www.legislation.tas.gov.au/
-**last_verified:** 2026-07-13
+**last_verified:** 2026-07-15
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE
