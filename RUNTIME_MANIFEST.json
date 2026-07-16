@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-15T02:53:37.355547+00:00",
+  "generated_at": "2026-07-16T01:52:06.581301+00:00",
   "pack_keys": [
     "ab",
     "ar",
@@ -49,7 +49,7 @@
   "unattended": {
     "runtime_packs": "web/assets/jurisdictions/runtime-packs.json",
     "hub_index": "web/assets/jurisdictions/hub-index.json",
-    "registry": "03_JURISDICTIONS/G20_REGISTRY.json",
+    "registry": "G20_REGISTRY.json",
     "scaffold": "scripts/scaffold_g20_jurisdictions.py",
     "generate": "scripts/generate_g20_runtime.py",
     "ci": ".github/workflows/g20-runtime.yml"

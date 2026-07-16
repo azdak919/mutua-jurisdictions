@@ -3,7 +3,7 @@
 **jurisdiction:** AU/QLD
 **law:** Co-operatives National Law Act 2020 (Qld) / CNL application
 **source_url:** https://www.legislation.qld.gov.au/
-**last_verified:** 2026-07-13
+**last_verified:** 2026-07-15
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE
