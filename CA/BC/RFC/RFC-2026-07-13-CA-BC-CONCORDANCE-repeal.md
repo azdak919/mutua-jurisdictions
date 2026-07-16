@@ -90,7 +90,7 @@ List other solutions that were evaluated and briefly explain why they were not r
 
 ---
 
-*This proposal is governed by the [Decision Process](../01_GOVERNANCE/DECISION_PROCESS.md) and the [COSL-1.0](../LICENSE.md).*
+*This proposal is governed by the [Decision Process](../01_GOVERNANCE/DECISION_PROCESS.md) and the [project licensing](../LICENSE.md).*
 
 
 ---

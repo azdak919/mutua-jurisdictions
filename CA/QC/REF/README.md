@@ -40,4 +40,4 @@ Le dossier `REF/` n'est **pas** mis à jour automatiquement par les bots — il 
 
 ---
 
-*Dossier maintenu sous l'autorité du [COSL-1.0](../../../../LICENSE.md).*
+*Dossier maintenu sous le régime de licences Mutua ([LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md)).*

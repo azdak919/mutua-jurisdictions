@@ -34,4 +34,4 @@ Le gabarit commun se trouve dans [`04_RFC/RFC_TEMPLATE.md`](../../../../04_RFC/R
 
 ---
 
-*Dossier maintenu sous l'autorité du [COSL-1.0](../../../../LICENSE.md).*
+*Dossier maintenu sous le régime de licences Mutua ([LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md)).*

@@ -118,4 +118,4 @@ identifie :
 ---
 
 *Ce document fait partie du module juridictionnel CA/QC de Mutua.
-Maintenu sous l'autorité du [COSL-1.0](../../../../LICENSE.md).*
+Maintenu sous le régime de licences Mutua ([LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md)).*

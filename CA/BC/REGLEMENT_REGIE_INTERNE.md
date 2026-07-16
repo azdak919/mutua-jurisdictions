@@ -127,4 +127,4 @@ Each member has one vote, regardless of the number of shares held. Proxy voting 
 
 ---
 
-*This document is a template for the BC module of Mutua. Maintained under COSL-1.0.*
+*This document is a template for the BC module of Mutua. Maintained under project licensing.*
