@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "PH",
+  "name": "Philippines",
+  "name_en": "Philippines",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "PH",
+  "country_name": "Philippines",
+  "country_name_en": "Philippines",
+  "tier": "national",
+  "legal_system": "mixed",
+  "cooperative_type": "cooperative",
+  "maintained_by": "Unassigned — official source pointer verified 2026-07-15",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_code",
+      "name": "Philippine Cooperative Code of 2008",
+      "citation": "Republic Act No. 9520",
+      "source_url": "https://lawphil.net/statutes/repacts/ra2009/ra_9520_2009.html",
+      "bot_config": null,
+      "governance_doc": null,
+      "monitored": false
+    }
+  ],
+  "notes": "S0 source pointer only. Implementing rules, later amendments, Cooperative Development Authority practice and form options require review."
+}
