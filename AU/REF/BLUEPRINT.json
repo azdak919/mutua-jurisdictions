@@ -1,13 +1,12 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "AU",
-  "name": "African Union (coordination only)",
+  "name": "Union africaine (coordination)",
   "status": "scaffold",
   "primary_language": "en",
   "country": "AU",
   "legal_system": "mixed",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "G20 member as regional body; do not invent an AU co-op code. Point adopters to national leaves."
+  "notes": "jurisdiction as regional body; do not invent an AU co-op code. Point adopters to national leaves.",
+  "name_en": "African Union (coordination only)",
+  "country_name": "Union africaine",
+  "country_name_en": "African Union",
+  "tier": "supranational_coordination"
 }

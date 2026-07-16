@@ -7,7 +7,6 @@
   "country": "AU",
   "legal_system": "common_law",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "Confirm current statute vs CNL adoption."
+  "notes": "Confirm current statute vs CNL adoption.",
+  "name_en": "Western Australia",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "tier": "subnational"
 }

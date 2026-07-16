@@ -1,13 +1,12 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "IT",
-  "name": "Italy (national)",
+  "name": "Italia",
   "status": "scaffold",
   "primary_language": "it",
   "country": "IT",
   "legal_system": "civil_law",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "Civil Code + special co-op legislation."
+  "notes": "Civil Code + special co-op legislation.",
+  "name_en": "Italy (national)",
+  "country_name": "Italia",
+  "country_name_en": "Italy",
+  "tier": "national"
 }

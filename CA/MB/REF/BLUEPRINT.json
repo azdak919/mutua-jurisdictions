@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "CA/MB",
-  "name": "Manitoba, Canada",
+  "name": "Manitoba",
   "primary_language": "en",
   "country": "CA",
   "province": "MB",
@@ -71,12 +71,19 @@
     {
       "file": "STATUTS_TYPE.md",
       "description": "Template for articles of incorporation for a Manitoba cooperative.",
-      "required_fields": ["name", "object", "members"]
+      "required_fields": [
+        "name",
+        "object",
+        "members"
+      ]
     },
     {
       "file": "REGLEMENT_REGIE_INTERNE.md",
       "description": "Template for by-laws.",
-      "required_fields": ["membership", "governance"]
+      "required_fields": [
+        "membership",
+        "governance"
+      ]
     }
   ],
   "language_policy": {
@@ -87,13 +94,35 @@
     "note": "Governance primarily in English; French services per Manitoba policy in designated areas."
   },
   "norm_hierarchy": [
-    { "level": 1, "norm": "The Cooperatives Act", "override_rule": "Always prevails" },
-    { "level": 2, "norm": "Articles of incorporation", "override_rule": "Prevails over by-laws and Mutua" },
-    { "level": 3, "norm": "By-laws", "override_rule": "Prevails over Mutua alone" },
-    { "level": 4, "norm": "Mutua (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
+    {
+      "level": 1,
+      "norm": "The Cooperatives Act",
+      "override_rule": "Always prevails"
+    },
+    {
+      "level": 2,
+      "norm": "Articles of incorporation",
+      "override_rule": "Prevails over by-laws and Mutua"
+    },
+    {
+      "level": 3,
+      "norm": "By-laws",
+      "override_rule": "Prevails over Mutua alone"
+    },
+    {
+      "level": 4,
+      "norm": "Mutua (CORE, Governance, Operations)",
+      "override_rule": "May be stricter than law, never less"
+    }
   ],
   "rfc_directory": "03_JURISDICTIONS/CA/MB/RFC/",
   "ref_directory": "03_JURISDICTIONS/CA/MB/REF/",
   "bot_state_directory": "03_JURISDICTIONS/CA/MB/.bot_state/",
-  "release_directory": "06_RELEASES/"
+  "release_directory": "06_RELEASES/",
+  "name_en": "Manitoba",
+  "status": "live",
+  "country_name": "Canada",
+  "country_name_en": "Canada",
+  "tier": "subnational",
+  "notes": "Live handbook + bots."
 }

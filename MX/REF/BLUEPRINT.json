@@ -1,13 +1,12 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "MX",
-  "name": "Mexico (national)",
+  "name": "México",
   "status": "scaffold",
   "primary_language": "es",
   "country": "MX",
   "legal_system": "civil_law",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "National general co-operative societies law."
+  "notes": "National general co-operative societies law.",
+  "name_en": "Mexico (national)",
+  "country_name": "México",
+  "country_name_en": "Mexico",
+  "tier": "national"
 }

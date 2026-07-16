@@ -1,13 +1,12 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "EU/SCE",
-  "name": "European Cooperative Society (SCE)",
+  "name": "SCE — Société coopérative européenne",
   "status": "scaffold",
   "primary_language": "en",
   "country": "EU",
   "legal_system": "civil_law",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "Optional EU-level form; does not replace national co-op laws of member states."
+  "notes": "Optional EU-level form; does not replace national co-op laws of member states.",
+  "name_en": "European Cooperative Society (SCE)",
+  "country_name": "Union européenne",
+  "country_name_en": "European Union",
+  "tier": "supranational_optional"
 }

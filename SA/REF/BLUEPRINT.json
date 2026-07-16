@@ -1,13 +1,12 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "SA",
-  "name": "Saudi Arabia (national)",
+  "name": "السعودية",
   "status": "scaffold",
   "primary_language": "ar",
   "country": "SA",
   "legal_system": "islamic_civil_mix",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "Verify current co-op societies framework and English translations carefully."
+  "notes": "Verify current co-op societies framework and English translations carefully.",
+  "name_en": "Saudi Arabia (national)",
+  "country_name": "المملكة العربية السعودية",
+  "country_name_en": "Saudi Arabia",
+  "tier": "national"
 }

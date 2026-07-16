@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "CA/BC",
-  "name": "British Columbia, Canada",
+  "name": "British Columbia",
   "primary_language": "en",
   "country": "CA",
   "province": "BC",
@@ -71,12 +71,19 @@
     {
       "file": "STATUTS_TYPE.md",
       "description": "Template for articles of incorporation for a BC cooperative association.",
-      "required_fields": ["name", "object", "members"]
+      "required_fields": [
+        "name",
+        "object",
+        "members"
+      ]
     },
     {
       "file": "REGLEMENT_REGIE_INTERNE.md",
       "description": "Template for by-laws.",
-      "required_fields": ["membership", "governance"]
+      "required_fields": [
+        "membership",
+        "governance"
+      ]
     }
   ],
   "language_policy": {
@@ -87,13 +94,35 @@
     "note": "Governance primarily in English. French language services available in designated areas per BC government policy."
   },
   "norm_hierarchy": [
-    { "level": 1, "norm": "Cooperative Association Act (SBC 1999, c 28)", "override_rule": "Always prevails" },
-    { "level": 2, "norm": "Articles of incorporation / Memorandum and Rules", "override_rule": "Prevails over by-laws and Mutua" },
-    { "level": 3, "norm": "By-laws / Rules", "override_rule": "Prevails over Mutua alone" },
-    { "level": 4, "norm": "Mutua (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
+    {
+      "level": 1,
+      "norm": "Cooperative Association Act (SBC 1999, c 28)",
+      "override_rule": "Always prevails"
+    },
+    {
+      "level": 2,
+      "norm": "Articles of incorporation / Memorandum and Rules",
+      "override_rule": "Prevails over by-laws and Mutua"
+    },
+    {
+      "level": 3,
+      "norm": "By-laws / Rules",
+      "override_rule": "Prevails over Mutua alone"
+    },
+    {
+      "level": 4,
+      "norm": "Mutua (CORE, Governance, Operations)",
+      "override_rule": "May be stricter than law, never less"
+    }
   ],
   "rfc_directory": "03_JURISDICTIONS/CA/BC/RFC/",
   "ref_directory": "03_JURISDICTIONS/CA/BC/REF/",
   "bot_state_directory": "03_JURISDICTIONS/CA/BC/.bot_state/",
-  "release_directory": "06_RELEASES/"
+  "release_directory": "06_RELEASES/",
+  "name_en": "British Columbia",
+  "status": "live",
+  "country_name": "Canada",
+  "country_name_en": "Canada",
+  "tier": "subnational",
+  "notes": "Live handbook + bots."
 }

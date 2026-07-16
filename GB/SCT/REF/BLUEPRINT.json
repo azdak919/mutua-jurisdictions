@@ -1,13 +1,12 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "GB/SCT",
-  "name": "Scotland",
+  "name": "Alba / Scotland",
   "status": "scaffold",
   "primary_language": "en",
   "country": "GB",
   "legal_system": "common_law",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "May share 2014 Act with local practice differences."
+  "notes": "May share 2014 Act with local practice differences.",
+  "name_en": "Scotland",
+  "country_name": "United Kingdom",
+  "country_name_en": "United Kingdom",
+  "tier": "national_with_nations"
 }
