@@ -1,13 +1,12 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "FR",
-  "name": "France (national)",
+  "name": "France",
   "status": "scaffold",
   "primary_language": "fr",
   "country": "FR",
   "legal_system": "civil_law",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "National; sectoral codes may layer on top."
+  "notes": "National; sectoral codes may layer on top.",
+  "name_en": "France (national)",
+  "country_name": "France",
+  "country_name_en": "France",
+  "tier": "national"
 }

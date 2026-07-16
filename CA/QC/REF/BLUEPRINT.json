@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "CA/QC",
-  "name": "Québec, Canada",
+  "name": "Québec",
   "primary_language": "fr",
   "country": "CA",
   "province": "QC",
@@ -9,7 +9,6 @@
   "cooperative_type": "coopérative de solidarité",
   "maintained_by": "Charles Tison",
   "latest_release": "v1.0-beta_CA-QC",
-
   "monitored_laws": [
     {
       "id": "cooperative_law",
@@ -30,7 +29,6 @@
       "monitored": true
     }
   ],
-
   "governance_documents": [
     {
       "file": "CONCORDANCE.md",
@@ -69,20 +67,28 @@
       "bot_counterpart": null
     }
   ],
-
   "adoption_templates": [
     {
       "file": "STATUTS_TYPE.md",
       "description": "Statuts constitutifs à compléter et déposer au Registraire des entreprises du Québec",
-      "required_fields": ["nom_cooperative", "siege_social", "objet", "montant_part_sociale"]
+      "required_fields": [
+        "nom_cooperative",
+        "siege_social",
+        "objet",
+        "montant_part_sociale"
+      ]
     },
     {
       "file": "REGLEMENT_REGIE_INTERNE.md",
       "description": "Règlement de régie interne intégrant les processus Mutua",
-      "required_fields": ["nom_cooperative", "categories_membres", "quotas_ca", "duree_mandats"]
+      "required_fields": [
+        "nom_cooperative",
+        "categories_membres",
+        "quotas_ca",
+        "duree_mandats"
+      ]
     }
   ],
-
   "language_policy": {
     "primary_language": "fr",
     "governance_docs_language": "fr",
@@ -90,16 +96,36 @@
     "core_reference_language": "en",
     "note": "Les documents de gouvernance sont en français (conformité CLF). Les fichiers _BOT.md ont un titre en anglais pour compatibilité bot. Les documents du noyà Mutua (00_CORE, 01_GOVERNANCE) sont en anglais."
   },
-
   "norm_hierarchy": [
-    { "level": 1, "norm": "Loi sur les coopératives (C-67.2)", "override_rule": "Prévaut toujours" },
-    { "level": 2, "norm": "Statuts constitutifs", "override_rule": "Prévaut sur RRI et Mutua" },
-    { "level": 3, "norm": "Règlement de régie interne", "override_rule": "Prévaut sur Mutua seul" },
-    { "level": 4, "norm": "Mutua (CORE, Governance, Operations)", "override_rule": "Peut être plus exigeant que la loi, jamais moins" }
+    {
+      "level": 1,
+      "norm": "Loi sur les coopératives (C-67.2)",
+      "override_rule": "Prévaut toujours"
+    },
+    {
+      "level": 2,
+      "norm": "Statuts constitutifs",
+      "override_rule": "Prévaut sur RRI et Mutua"
+    },
+    {
+      "level": 3,
+      "norm": "Règlement de régie interne",
+      "override_rule": "Prévaut sur Mutua seul"
+    },
+    {
+      "level": 4,
+      "norm": "Mutua (CORE, Governance, Operations)",
+      "override_rule": "Peut être plus exigeant que la loi, jamais moins"
+    }
   ],
-
   "rfc_directory": "03_JURISDICTIONS/CA/QC/RFC/",
   "ref_directory": "03_JURISDICTIONS/CA/QC/REF/",
   "bot_state_directory": "03_JURISDICTIONS/CA/QC/.bot_state/",
-  "release_directory": "06_RELEASES/"
+  "release_directory": "06_RELEASES/",
+  "name_en": "Québec",
+  "status": "live",
+  "country_name": "Canada",
+  "country_name_en": "Canada",
+  "tier": "subnational",
+  "notes": "Live handbook + bots."
 }

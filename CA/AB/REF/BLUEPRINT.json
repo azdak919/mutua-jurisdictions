@@ -7,7 +7,6 @@
   "country": "CA",
   "legal_system": "common_law",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "Provincial co-op statute — bootstrap next."
+  "notes": "Provincial co-op statute — bootstrap next.",
+  "name_en": "Alberta",
+  "country_name": "Canada",
+  "country_name_en": "Canada",
+  "tier": "subnational"
 }

@@ -9,7 +9,7 @@ Local-law modules for Mutua. Each leaf (e.g. `CA/QC`) is an isolated unit for ma
 Jurisdiction leaves at repository root (`CA/QC`, `FR`, …), plus:
 
 - `registry/registry.json` — **canonical Atlas catalogue** (not a source of legal rules)
-- `G20_REGISTRY.json` — machine map of leaves
+- `registry/registry.json (catalogue) + leaf REF/BLUEPRINT.json` — machine map of leaves
 - `TEMPLATE/` — new leaf skeleton
 - `releases/` — versioned jurisdiction release notes
 - `PROMPTS/` — low-token maintainer prompts

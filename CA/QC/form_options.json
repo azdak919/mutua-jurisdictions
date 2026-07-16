@@ -1,8 +1,114 @@
 {
-  "_comment": "Options du générateur QC — alignées Loi C-67.2, régions admin. Québec, et secteurs SCIAN (Statistique Canada) pour portrait comparable de l'économie sociale / coopératives.",
+  "schema_version": "1.0",
+  "_comment": "Contrat de formulaire Québec — projection d’interface dérivée de la leaf CA/QC.",
   "jurisdiction": "CA/QC",
-  "inherits": "../TEMPLATE/form_options.json",
-  "regions_administratives_qc": [
+  "inherits": "../../TEMPLATE/form_options.json",
+  "ui": {
+    "language": "fr",
+    "region": {
+      "mode": "select",
+      "label": "Région administrative",
+      "auto_detect": true
+    }
+  },
+  "cooperative_types": [
+    {
+      "id": "producteurs",
+      "ir": "producer",
+      "label": "Coopérative de producteurs",
+      "hint": "Les membres utilisent les services de la coopérative pour leur profession ou leur entreprise.",
+      "legal_reference": "Loi sur les coopératives, titre II, chapitre I",
+      "defaultMembers": {
+        "user": true,
+        "worker": false,
+        "support": false
+      }
+    },
+    {
+      "id": "consommateurs",
+      "ir": "consumer",
+      "label": "Coopérative de consommateurs",
+      "hint": "La coopérative fournit à ses membres des biens ou services pour leur usage personnel.",
+      "legal_reference": "Loi sur les coopératives, titre II, chapitre IV",
+      "defaultMembers": {
+        "user": true,
+        "worker": false,
+        "support": false
+      }
+    },
+    {
+      "id": "travail",
+      "ir": "worker",
+      "label": "Coopérative de travail",
+      "hint": "La coopérative fournit du travail à ses membres et membres auxiliaires.",
+      "legal_reference": "Loi sur les coopératives, art. 222",
+      "defaultMembers": {
+        "user": false,
+        "worker": true,
+        "support": false
+      }
+    },
+    {
+      "id": "travailleurs_actionnaire",
+      "ir": "worker_shareholder",
+      "label": "Coopérative de travailleurs actionnaire",
+      "hint": "Les membres acquièrent et détiennent collectivement des actions de la société qui les emploie.",
+      "legal_reference": "Loi sur les coopératives, art. 225",
+      "defaultMembers": {
+        "user": false,
+        "worker": true,
+        "support": false
+      }
+    },
+    {
+      "id": "solidarite",
+      "ir": "multi_stakeholder",
+      "label": "Coopérative de solidarité",
+      "hint": "Au moins deux catégories parmi les membres utilisateurs, travailleurs et de soutien.",
+      "legal_reference": "Loi sur les coopératives, art. 226.1",
+      "defaultMembers": {
+        "user": true,
+        "worker": true,
+        "support": false
+      }
+    }
+  ],
+  "type_labels": {
+    "producer": "de producteurs",
+    "consumer": "de consommateurs",
+    "worker": "de travail",
+    "worker_shareholder": "de travailleurs actionnaire",
+    "multi_stakeholder": "de solidarité",
+    "general": ""
+  },
+  "lexicon": {
+    "mission": "but",
+    "missionLegal": "objet",
+    "articles": "statuts",
+    "bylaws": "règlement de régie interne",
+    "board": "conseil d’administration",
+    "shares": "parts",
+    "patronage": "ristournes",
+    "reserve": "réserve générale",
+    "office": "siège social",
+    "meeting": "assemblée des membres"
+  },
+  "constraints": {
+    "solidarityMinClasses": 2,
+    "supportBoardMaxThird": true,
+    "reserveMinPercent": 10,
+    "languageCharter": true
+  },
+  "mission_legal_note": "En droit québécois, ce but constitue l’« objet » de la coopérative au sens de la Loi sur les coopératives (C-67.2).",
+  "registry_label": "Registraire des entreprises du Québec (REQ)",
+  "defaults": {
+    "document_language": "français",
+    "board_size": 5,
+    "term_years": 3,
+    "fiscal_year_end": "31 décembre",
+    "share_value": 10
+  },
+  "regions": [
     {"code": "01", "label": "Bas-Saint-Laurent"},
     {"code": "02", "label": "Saguenay–Lac-Saint-Jean"},
     {"code": "03", "label": "Capitale-Nationale"},

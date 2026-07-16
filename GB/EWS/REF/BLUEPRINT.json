@@ -1,13 +1,12 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "GB/EWS",
-  "name": "England and Wales (and UK societies)",
+  "name": "England and Wales",
   "status": "scaffold",
   "primary_language": "en",
   "country": "GB",
   "legal_system": "common_law",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "Primary UK societies act; Scotland/NI nuances may need separate leaves later."
+  "notes": "Primary UK societies act; Scotland/NI nuances may need separate leaves later.",
+  "name_en": "England and Wales (and UK societies)",
+  "country_name": "United Kingdom",
+  "country_name_en": "United Kingdom",
+  "tier": "national_with_nations"
 }

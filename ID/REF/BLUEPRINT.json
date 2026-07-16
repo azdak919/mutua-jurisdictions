@@ -1,13 +1,12 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "ID",
-  "name": "Indonesia (national)",
+  "name": "Indonesia",
   "status": "scaffold",
   "primary_language": "id",
   "country": "ID",
   "legal_system": "civil_law",
   "cooperative_type": "co-operative",
-  "g20": true,
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
   "latest_release": null,
   "monitored_laws": [
@@ -21,5 +20,9 @@
       "monitored": true
     }
   ],
-  "notes": "Confirm current UU number and implementing regulations."
+  "notes": "Confirm current UU number and implementing regulations.",
+  "name_en": "Indonesia (national)",
+  "country_name": "Indonesia",
+  "country_name_en": "Indonesia",
+  "tier": "national"
 }
