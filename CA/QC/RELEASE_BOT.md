@@ -64,4 +64,4 @@ major_promotion:
 
 ---
 
-*Standardized bot-parseable file for Mutua. Jurisdiction: CA/QC. Maintained under [COSL-1.0](../../../LICENSE.md).*
+*Standardized bot-parseable file for Mutua. Jurisdiction: CA/QC. Maintained under Mutua licensing ([LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md)).*

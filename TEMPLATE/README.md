@@ -184,4 +184,4 @@ A dedicated bot `scripts/form_options_catalog_bot.py` helps generate and keep th
 
 ---
 
-*This template is part of Mutua framework. Governed under [COSL-1.0](../../LICENSE.md).*
+*This template is part of Mutua framework. Governed under [Mutua licensing](https://github.com/azdak919/mutua/blob/main/LICENSING.md).*

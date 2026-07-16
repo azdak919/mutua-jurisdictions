@@ -78,4 +78,4 @@ Le Mutua ne peut jamais être invoqué pour contourner une obligation légale. I
 | `01_GOVERNANCE/DECISION_PROCESS.md` | By-laws — Procedures of deliberation and voting |
 | `01_GOVERNANCE/CONTRIBUTION_GUIDELINES.md` | By-laws — Rights and obligations of members |
 
-*Ce document est une concordance initiale pour le module juridictionnel Manitoba de Mutua. Il est maintenu sous l'autorité du COSL-1.0.*
+*Ce document est une concordance initiale pour le module juridictionnel Manitoba de Mutua. Il est maintenu sous l'autorité du project licensing.*

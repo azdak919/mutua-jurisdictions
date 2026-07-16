@@ -87,7 +87,7 @@ Each release is documented in a single Markdown file in `06_RELEASES/`, followin
 5. **Adoption Instructions** — How an organization should use this release.
 6. **Changelog** — Changes relative to the previous release (or "initial release" for the first one).
 7. **Legal Disclaimer** — Standard disclaimer per [LICENSE.md](../LICENSE.md), Section 7.
-8. **Attribution** — COSL-1.0 attribution notice.
+8. **Attribution** — Mutua attribution notice.
 
 ---
 
@@ -161,4 +161,4 @@ A bot-generated release is always a **minor bump**. To promote to a major versio
 
 ---
 
-*This document defines the release process for Mutua. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [COSL-1.0](../LICENSE.md).*
+*This document defines the release process for Mutua. It operates under the authority of the [Core Principles](../00_CORE/) and is protected under the [Mutua licensing](https://github.com/azdak919/mutua/blob/main/LICENSING.md).*

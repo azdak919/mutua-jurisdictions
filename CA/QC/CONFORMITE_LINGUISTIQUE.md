@@ -51,7 +51,7 @@ Les documents suivants sont utilisés directement par les membres dans le cadre 
 
 ### 3.3 Traduction non requise
 
-- **LICENSE.md (COSL-1.0)** — Licence internationale. La version anglaise fait foi.
+- **LICENSING.md (Mutua multi-license)** — Licence internationale. La version anglaise fait foi.
 
 ---
 
@@ -89,4 +89,4 @@ Un lexique de correspondance entre les termes anglais de Mutua et leurs équival
 
 ---
 
-*Ce document fait partie du module juridictionnel Québec de Mutua (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../../LICENSE.md).*
+*Ce document fait partie du module juridictionnel Québec de Mutua (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous le régime de licences Mutua ([LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md)).*

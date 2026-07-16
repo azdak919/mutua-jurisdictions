@@ -140,6 +140,6 @@ alignment_review:
 
 ---
 
-*Standardized bot-parseable file for Mutua. Jurisdiction: CA/QC. Maintained under [COSL-1.0](../../../LICENSE.md).*
+*Standardized bot-parseable file for Mutua. Jurisdiction: CA/QC. Maintained under Mutua licensing ([LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md)).*
 
 > **Human-readable counterpart:** The governance document for law monitoring is [`CONCORDANCE.md`](./CONCORDANCE.md). That file contains the human-readable concordance narrative; this file contains the machine-readable registries and bot configuration used by `concordance_bot.py`.
