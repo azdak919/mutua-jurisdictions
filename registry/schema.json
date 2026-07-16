@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azdak919.github.io/mutua/schemas/jurisdiction-registry-v1.json",
+  "title": "Mutua Jurisdiction Registry",
+  "type": "object",
+  "required": ["schema_version", "github_owner", "jurisdictions"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "github_owner": { "type": "string" },
+    "generated_at": { "type": "string" },
+    "notes": { "type": "array", "items": { "type": "string" } },
+    "jurisdictions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "leaf_path", "status", "grade", "names"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+          "country": { "type": "string" },
+          "subdivision": { "type": ["string", "null"] },
+          "names": { "type": "object" },
+          "deposit_languages": { "type": "array", "items": { "type": "string" } },
+          "ui_languages": { "type": "array", "items": { "type": "string" } },
+          "status": { "enum": ["active", "scaffold", "stale", "unmaintained", "deprecated"] },
+          "grade": { "enum": ["S0", "S1", "S2", "S3", "SX"] },
+          "spec_compat": { "type": "string" },
+          "leaf_path": { "type": "string" },
+          "current_leaf_version": { "type": "string" },
+          "current_pack_version": { "type": "string" },
+          "last_verified": { "type": ["string", "null"] },
+          "maintainer_status": { "enum": ["maintained", "unmaintained", "unknown"] },
+          "law_name": { "type": "string" },
+          "source_url": { "type": "string" },
+          "legal_system": { "type": "string" },
+          "publication": {
+            "type": "object",
+            "properties": {
+              "visible_in_atlas": { "type": "boolean" },
+              "visible_in_studio": { "type": "boolean" }
+            }
+          },
+          "pack": {
+            "type": "object",
+            "properties": {
+              "path": { "type": "string" },
+              "content_hash": { "type": "string" },
+              "source_commit": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}
