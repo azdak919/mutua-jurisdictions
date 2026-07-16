@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-07-16T01:52:06.581301+00:00",
+  "generated_at": "2026-07-16T02:24:49.661157+00:00",
   "pack_keys": [
     "ab",
     "ar",
@@ -47,7 +47,7 @@
     "packs": 38
   },
   "unattended": {
-    "runtime_packs": "web/assets/jurisdictions/runtime-packs.json",
+    "runtime_packs": "deprecated — use registry + packs/<leafId>/",
     "hub_index": "web/assets/jurisdictions/hub-index.json",
     "registry": "G20_REGISTRY.json",
     "scaffold": "scripts/scaffold_g20_jurisdictions.py",
