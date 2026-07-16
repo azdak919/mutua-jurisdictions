@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ES",
+  "name": "España (ámbito estatal)",
+  "name_en": "Spain (national scope)",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "ES",
+  "country_name": "España",
+  "country_name_en": "Spain",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "sociedad cooperativa",
+  "maintained_by": "Unassigned — official source pointer verified 2026-07-15",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley 27/1999, de 16 de julio, de Cooperativas",
+      "citation": "BOE-A-1999-15681",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681",
+      "bot_config": null,
+      "governance_doc": null,
+      "monitored": false
+    }
+  ],
+  "notes": "S0 source pointer only. The national Act has a limited territorial scope; autonomous-community cooperative laws require separate leaves before local guidance can be offered. No filing guidance or form options have been validated."
+}

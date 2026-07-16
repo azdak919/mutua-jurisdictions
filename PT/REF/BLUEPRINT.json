@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "PT",
+  "name": "Portugal",
+  "name_en": "Portugal",
+  "status": "scaffold",
+  "primary_language": "pt",
+  "country": "PT",
+  "country_name": "Portugal",
+  "country_name_en": "Portugal",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "cooperativa",
+  "maintained_by": "Unassigned — official source pointer verified 2026-07-15",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_code",
+      "name": "Código Cooperativo — Lei n.º 119/2015, de 31 de agosto",
+      "citation": "Lei n.º 119/2015",
+      "source_url": "https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955",
+      "bot_config": null,
+      "governance_doc": null,
+      "monitored": false
+    }
+  ],
+  "notes": "S0 source pointer only. Sector-specific legislation, registration practice and form options have not been reviewed."
+}

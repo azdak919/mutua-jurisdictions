@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "SG",
+  "name": "Singapore",
+  "name_en": "Singapore",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "SG",
+  "country_name": "Singapore",
+  "country_name_en": "Singapore",
+  "tier": "national",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative society",
+  "maintained_by": "Unassigned — official source pointer verified 2026-07-15",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_societies_act",
+      "name": "Co-operative Societies Act 1979",
+      "citation": "2020 Revised Edition",
+      "source_url": "https://sso.agc.gov.sg/Act/CSA1979",
+      "bot_config": null,
+      "governance_doc": null,
+      "monitored": false
+    }
+  ],
+  "notes": "S0 source pointer only. Subsidiary legislation, Registrar practice and form options have not been reviewed."
+}

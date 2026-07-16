@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "FI",
+  "name": "Suomi",
+  "name_en": "Finland",
+  "status": "scaffold",
+  "primary_language": "fi",
+  "country": "FI",
+  "country_name": "Suomi",
+  "country_name_en": "Finland",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "osuuskunta",
+  "maintained_by": "Unassigned — official source pointer verified 2026-07-15",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperatives_act",
+      "name": "Osuuskuntalaki 421/2013",
+      "citation": "421/2013",
+      "source_url": "https://finlex.fi/fi/lainsaadanto/2013/421",
+      "bot_config": null,
+      "governance_doc": null,
+      "monitored": false
+    }
+  ],
+  "notes": "S0 source pointer only. The current Finnish text is canonical; translations, registration practice and form options have not been validated."
+}

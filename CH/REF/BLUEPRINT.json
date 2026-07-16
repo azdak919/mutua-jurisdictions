@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CH",
+  "name": "Suisse",
+  "name_en": "Switzerland",
+  "status": "scaffold",
+  "primary_language": "fr",
+  "country": "CH",
+  "country_name": "Suisse",
+  "country_name_en": "Switzerland",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "société coopérative",
+  "maintained_by": "Unassigned — official source pointer verified 2026-07-15",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "code_of_obligations_cooperative",
+      "name": "Code des obligations — société coopérative, art. 828 ss",
+      "citation": "RS 220, art. 828 ss",
+      "source_url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/fr#art_828",
+      "bot_config": null,
+      "governance_doc": null,
+      "monitored": false
+    }
+  ],
+  "notes": "S0 source pointer only. Multilingual terminology, commercial-register practice and form options have not been validated."
+}
