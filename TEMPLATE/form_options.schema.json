@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://azdak919.github.io/mutua/schemas/form-options-v1.json",
+  "title": "Mutua jurisdiction form options",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "jurisdiction",
+    "ui",
+    "cooperative_types",
+    "type_labels",
+    "lexicon",
+    "constraints",
+    "defaults",
+    "language_options"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "jurisdiction": { "type": "string", "pattern": "^[A-Z]{2}(/[A-Z0-9-]+)?$" },
+    "inherits": { "type": "string" },
+    "ui": {
+      "type": "object",
+      "required": ["language", "region"],
+      "properties": {
+        "language": { "type": "string", "minLength": 2 },
+        "region": {
+          "type": "object",
+          "required": ["mode", "label"],
+          "properties": {
+            "mode": { "enum": ["select", "text"] },
+            "label": { "type": "string", "minLength": 1 },
+            "auto_detect": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "cooperative_types": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "ir", "label", "hint", "legal_reference", "defaultMembers"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "ir": { "type": "string", "minLength": 1 },
+          "label": { "type": "string", "minLength": 1 },
+          "hint": { "type": "string", "minLength": 1 },
+          "legal_reference": { "type": "string", "minLength": 1 },
+          "defaultMembers": {
+            "type": "object",
+            "required": ["user", "worker", "support"]
+          }
+        }
+      }
+    },
+    "type_labels": { "type": "object", "minProperties": 1 },
+    "lexicon": { "type": "object", "minProperties": 10 },
+    "constraints": { "type": "object" },
+    "defaults": { "type": "object" },
+    "regions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "label"]
+      }
+    },
+    "language_options": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["value", "label"]
+      }
+    }
+  }
+}
