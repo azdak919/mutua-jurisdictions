@@ -7,7 +7,7 @@
   "province": "BC",
   "legal_system": "common_law",
   "cooperative_type": "Cooperative Association",
-  "maintained_by": "COOP-OS Automation",
+  "maintained_by": "Mutua Automation",
   "latest_release": null,
   "monitored_laws": [
     {
@@ -32,7 +32,7 @@
   "governance_documents": [
     {
       "file": "CONCORDANCE.md",
-      "title": "Concordance — COOP-OS to BC Cooperative Association Act",
+      "title": "Concordance — Mutua to BC Cooperative Association Act",
       "language": "en",
       "bot_counterpart": "CONCORDANCE_BOT.md"
     },
@@ -44,7 +44,7 @@
     },
     {
       "file": "LEXIQUE.md",
-      "title": "Glossary — COOP-OS to BC Co-op Terms",
+      "title": "Glossary — Mutua to BC Co-op Terms",
       "language": "en",
       "bot_counterpart": null
     },
@@ -88,9 +88,9 @@
   },
   "norm_hierarchy": [
     { "level": 1, "norm": "Cooperative Association Act (SBC 1999, c 28)", "override_rule": "Always prevails" },
-    { "level": 2, "norm": "Articles of incorporation / Memorandum and Rules", "override_rule": "Prevails over by-laws and COOP-OS" },
-    { "level": 3, "norm": "By-laws / Rules", "override_rule": "Prevails over COOP-OS alone" },
-    { "level": 4, "norm": "COOP-OS (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
+    { "level": 2, "norm": "Articles of incorporation / Memorandum and Rules", "override_rule": "Prevails over by-laws and Mutua" },
+    { "level": 3, "norm": "By-laws / Rules", "override_rule": "Prevails over Mutua alone" },
+    { "level": 4, "norm": "Mutua (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
   ],
   "rfc_directory": "03_JURISDICTIONS/CA/BC/RFC/",
   "ref_directory": "03_JURISDICTIONS/CA/BC/REF/",

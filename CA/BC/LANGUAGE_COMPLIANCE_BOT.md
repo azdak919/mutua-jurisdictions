@@ -26,6 +26,6 @@ Similar to QC but lighter obligations.
 | OBL-BC-LNG-001 | Policy | services | 0 | Provide services in French in designated areas upon request. | Services aux membres utilisateurs | compliant | Voluntary in most cases; comply where designated. |
 | OBL-BC-LNG-002 | Policy | corporate | 0 | Internal communications may be English primary; French available as needed. | Communications | not_applicable | No mandatory francisation thresholds like QC. |
 
-*For co-ops, follow general best practices for bilingualism if serving francophone members. COOP-OS neutrality applies.*
+*For co-ops, follow general best practices for bilingualism if serving francophone members. Mutua neutrality applies.*
 
 When the survey selects "bilingual", the generation should note compliance and provide key documents in both languages where practical.

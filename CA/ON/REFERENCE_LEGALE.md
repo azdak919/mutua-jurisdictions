@@ -14,6 +14,6 @@ Key provisions from the Co-operative Corporations Act (RSO 1990, c C.35):
 
 Full concordance in CONCORDANCE.md.
 
-COOP-OS aligns with these for governance (roles, decision process, economic accountability).
+Mutua aligns with these for governance (roles, decision process, economic accountability).
 
 *This document provides quick legal reference. See the Act for full text.*

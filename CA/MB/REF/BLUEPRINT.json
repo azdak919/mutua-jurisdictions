@@ -7,7 +7,7 @@
   "province": "MB",
   "legal_system": "common_law",
   "cooperative_type": "Cooperatives",
-  "maintained_by": "COOP-OS Automation",
+  "maintained_by": "Mutua Automation",
   "latest_release": null,
   "monitored_laws": [
     {
@@ -32,7 +32,7 @@
   "governance_documents": [
     {
       "file": "CONCORDANCE.md",
-      "title": "Concordance — COOP-OS to Manitoba Cooperatives Act",
+      "title": "Concordance — Mutua to Manitoba Cooperatives Act",
       "language": "en",
       "bot_counterpart": "CONCORDANCE_BOT.md"
     },
@@ -44,7 +44,7 @@
     },
     {
       "file": "LEXIQUE.md",
-      "title": "Glossary — COOP-OS to Manitoba Co-op Terms",
+      "title": "Glossary — Mutua to Manitoba Co-op Terms",
       "language": "en",
       "bot_counterpart": null
     },
@@ -88,9 +88,9 @@
   },
   "norm_hierarchy": [
     { "level": 1, "norm": "The Cooperatives Act", "override_rule": "Always prevails" },
-    { "level": 2, "norm": "Articles of incorporation", "override_rule": "Prevails over by-laws and COOP-OS" },
-    { "level": 3, "norm": "By-laws", "override_rule": "Prevails over COOP-OS alone" },
-    { "level": 4, "norm": "COOP-OS (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
+    { "level": 2, "norm": "Articles of incorporation", "override_rule": "Prevails over by-laws and Mutua" },
+    { "level": 3, "norm": "By-laws", "override_rule": "Prevails over Mutua alone" },
+    { "level": 4, "norm": "Mutua (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
   ],
   "rfc_directory": "03_JURISDICTIONS/CA/MB/RFC/",
   "ref_directory": "03_JURISDICTIONS/CA/MB/REF/",

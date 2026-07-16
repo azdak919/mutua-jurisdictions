@@ -27,7 +27,7 @@
     {
       "id": "standard_coop_mb",
       "label": "Carry on a co-operative enterprise",
-      "text": "To carry on a co-operative enterprise for the purpose of providing [SERVICES] to its members in the field of [ACTIVITY], in accordance with co-operative principles and the COOP-OS framework."
+      "text": "To carry on a co-operative enterprise for the purpose of providing [SERVICES] to its members in the field of [ACTIVITY], in accordance with co-operative principles and the Mutua framework."
     }
   ],
   "common_activities": [
@@ -77,7 +77,7 @@
     }
   ],
   "analytics": {
-    "storage_key": "coop-os-insights-v1",
+    "storage_key": "mutua-insights-v1",
     "fields": [
       "type",
       "scian",

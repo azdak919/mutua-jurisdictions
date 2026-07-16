@@ -10,7 +10,7 @@
 
 ## 1. Objet
 
-Ce document explique comment la Charte de la langue française s'applique à une coopérative opérant au Québec qui adopte le Cooperative OS, un cadre rédigé en anglais.
+Ce document explique comment la Charte de la langue française s'applique à une coopérative opérant au Québec qui adopte Mutua, un cadre rédigé en anglais.
 
 Le français est la seule langue officielle et la langue commune du Québec. Toute organisation y exerçant des activités est tenue de respecter cette réalité. Ce document fournit le contexte interprétatif; les obligations détaillées (registre structuré et liste complète) se trouvent dans [`LANGUAGE_COMPLIANCE_BOT.md`](./LANGUAGE_COMPLIANCE_BOT.md).
 
@@ -20,15 +20,15 @@ Le français est la seule langue officielle et la langue commune du Québec. Tou
 
 ## 2. Tension fondamentale
 
-Le COOP-OS est un standard international rédigé en anglais. La Charte de la langue française exige que les documents corporatifs, les communications aux membres et les relations de travail soient en français. Ces deux réalités coexistent selon le principe suivant :
+Mutua est un standard international rédigé en anglais. La Charte de la langue française exige que les documents corporatifs, les communications aux membres et les relations de travail soient en français. Ces deux réalités coexistent selon le principe suivant :
 
-- La version **anglaise** des documents COOP-OS est la version de référence du **standard international**.
+- La version **anglaise** des documents Mutua est la version de référence du **standard international**.
 - La version **française** est la version de référence pour toute **implémentation au Québec**.
 - En cas de divergence, la **version française prévaut** pour l'application locale.
 
 ---
 
-## 3. Documents COOP-OS — Exigences de traduction
+## 3. Documents Mutua — Exigences de traduction
 
 ### 3.1 Traduction obligatoire
 
@@ -75,7 +75,7 @@ Le nom de la coopérative doit être en français. Si un nom dans une autre lang
 
 ## 6. Terminologie
 
-Un lexique de correspondance entre les termes anglais du COOP-OS et leurs équivalents français est maintenu dans [LEXIQUE.md](./LEXIQUE.md). Ce lexique est annexable au règlement de régie interne et réutilisable par les outils de génération de documents.
+Un lexique de correspondance entre les termes anglais de Mutua et leurs équivalents français est maintenu dans [LEXIQUE.md](./LEXIQUE.md). Ce lexique est annexable au règlement de régie interne et réutilisable par les outils de génération de documents.
 
 ---
 
@@ -89,4 +89,4 @@ Un lexique de correspondance entre les termes anglais du COOP-OS et leurs équiv
 
 ---
 
-*Ce document fait partie du module juridictionnel Québec du Cooperative OS (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../../LICENSE.md).*
+*Ce document fait partie du module juridictionnel Québec de Mutua (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../../LICENSE.md).*

@@ -14,6 +14,6 @@ Key provisions from The Cooperatives Act (CCSM c C223):
 
 Full concordance in CONCORDANCE.md.
 
-COOP-OS aligns with these for governance (roles, decision process, economic accountability).
+Mutua aligns with these for governance (roles, decision process, economic accountability).
 
 *This document provides quick legal reference. See the Act for full text.*

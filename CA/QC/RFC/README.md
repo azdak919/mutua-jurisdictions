@@ -17,7 +17,7 @@ applicables au Québec. Elles couvrent exclusivement des modifications liées à
 | Type de RFC | Emplacement | Déclencheur |
 |---|---|---|
 | RFC juridictionnelle | `03_JURISDICTIONS/CA/QC/RFC/` ← **ici** | Changement de loi locale détecté par un bot |
-| RFC projet principal | `04_RFC/` | Proposition de modification du cadre COOP-OS lui-même |
+| RFC projet principal | `04_RFC/` | Proposition de modification du cadre Mutua lui-même |
 
 Les RFCs du projet principal (`04_RFC/`) suivent le processus complet de
 délibération décrit dans [`01_GOVERNANCE/DECISION_PROCESS.md`](../../../../01_GOVERNANCE/DECISION_PROCESS.md).

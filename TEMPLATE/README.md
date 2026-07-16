@@ -1,13 +1,13 @@
 # New Jurisdiction Template
 
-This folder is the **canonical template** for creating a new COOP-OS jurisdiction module.
+This folder is the **canonical template** for creating a new Mutua jurisdiction module.
 Copy its contents to `03_JURISDICTIONS/<COUNTRY>/<REGION>/` and fill in every `[PLACEHOLDER]`.
 
 ---
 
 ## What a jurisdiction module is
 
-A jurisdiction module adapts the universal COOP-OS framework to a specific legal system.
+A jurisdiction module adapts the universal Mutua framework to a specific legal system.
 It does **not** modify the Core — it maps Core concepts onto local law equivalents
 and provides locally-compliant document templates for adopting cooperatives.
 
@@ -50,12 +50,12 @@ Minimum required files (use CA/QC as reference):
 
 | File | Description | Language |
 |---|---|---|
-| `CONCORDANCE.md` | Human-readable COOP-OS ↔ local law mapping | jurisdiction language |
+| `CONCORDANCE.md` | Human-readable Mutua ↔ local law mapping | jurisdiction language |
 | `CONCORDANCE_BOT.md` | Machine-readable bot config + law registries | **English title**, jurisdiction language for values |
 | `CONFORMITE_[TOPIC].md` | Any compliance document (language, accessibility, etc.) | jurisdiction language |
 | `LANGUAGE_COMPLIANCE_BOT.md` | Machine-readable language law obligations (if applicable) | **English title** |
 | `REFERENCE_LEGALE.md` | Key legal articles for quick reference | jurisdiction language |
-| `LEXIQUE.md` | COOP-OS term ↔ local equivalent glossary | jurisdiction language |
+| `LEXIQUE.md` | Mutua term ↔ local equivalent glossary | jurisdiction language |
 | `STATUTS_TYPE.md` | Incorporation document template | jurisdiction language |
 | `REGLEMENT_REGIE_INTERNE.md` | Internal governance rules template | jurisdiction language |
 | `RELEASE_BOT.md` | Release bot config | **English title** |
@@ -184,4 +184,4 @@ A dedicated bot `scripts/form_options_catalog_bot.py` helps generate and keep th
 
 ---
 
-*This template is part of the COOP-OS framework. Governed under [COSL-1.0](../../LICENSE.md).*
+*This template is part of Mutua framework. Governed under [COSL-1.0](../../LICENSE.md).*

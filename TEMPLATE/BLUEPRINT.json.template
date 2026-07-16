@@ -95,9 +95,9 @@
 
   "norm_hierarchy": [
     { "level": 1, "norm": "[Main cooperative law]", "override_rule": "Always prevails" },
-    { "level": 2, "norm": "[Articles of incorporation / statuts]", "override_rule": "Prevails over internal rules and COOP-OS" },
-    { "level": 3, "norm": "[Internal rules / RRI]", "override_rule": "Prevails over COOP-OS alone" },
-    { "level": 4, "norm": "COOP-OS (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
+    { "level": 2, "norm": "[Articles of incorporation / statuts]", "override_rule": "Prevails over internal rules and Mutua" },
+    { "level": 3, "norm": "[Internal rules / RRI]", "override_rule": "Prevails over Mutua alone" },
+    { "level": 4, "norm": "Mutua (CORE, Governance, Operations)", "override_rule": "May be stricter than law, never less" }
   ],
 
   "rfc_directory": "03_JURISDICTIONS/[COUNTRY]/[REGION]/RFC/",

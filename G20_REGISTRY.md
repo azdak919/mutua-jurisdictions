@@ -1,4 +1,4 @@
-# G20 co-operative jurisdictions — COOP-OS map
+# G20 co-operative jurisdictions — Mutua map
 
 **Machine source:** [`G20_REGISTRY.json`](./G20_REGISTRY.json)  
 **Updated:** 2026-07-13
@@ -20,7 +20,7 @@ Like **Canada** (provincial co-op statutes + optional federal multi-provincial c
 ```
 Local co-op statute (national or subnational)
         ↓
-COOP-OS Core intents
+Mutua Core intents
         ↓
 Jurisdiction module (this tree)
         ↓
@@ -29,7 +29,7 @@ Adopter documents
 
 ## By G20 member
 
-| G20 | Level of co-op law | COOP-OS leaves (examples) |
+| G20 | Level of co-op law | Mutua leaves (examples) |
 |---|---|---|
 | **Argentina** | National | `AR` |
 | **Australia** | **State / territory** (Co-operatives National Law + application acts) | `AU/NSW`, `AU/VIC`, `AU/QLD`, … |

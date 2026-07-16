@@ -29,7 +29,7 @@ The bot hashes all Markdown files in this jurisdiction folder **except**:
 
 | File | Description |
 |---|---|
-| `CONCORDANCE.md` | Correspondance formelle COOP-OS ↔ C-67.2 |
+| `CONCORDANCE.md` | Correspondance formelle Mutua ↔ C-67.2 |
 | `CONFORMITE_LINGUISTIQUE.md` | Obligations linguistiques (CLF) |
 | `LEXIQUE.md` | Lexique terminologique OQLF |
 | `REFERENCE_LEGALE.md` | Dispositions légales de référence |
@@ -64,4 +64,4 @@ major_promotion:
 
 ---
 
-*Standardized bot-parseable file for the Cooperative OS. Jurisdiction: CA/QC. Maintained under [COSL-1.0](../../../LICENSE.md).*
+*Standardized bot-parseable file for Mutua. Jurisdiction: CA/QC. Maintained under [COSL-1.0](../../../LICENSE.md).*

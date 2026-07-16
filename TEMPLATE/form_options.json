@@ -31,12 +31,12 @@
     {
       "id": "worker_focus",
       "label": "Create dignified jobs and economic opportunities for worker-members",
-      "text": "To provide employment and economic opportunities to its worker members through a co-operative enterprise in the field of [ACTIVITY], while operating on co-operative principles and the COOP-OS framework."
+      "text": "To provide employment and economic opportunities to its worker members through a co-operative enterprise in the field of [ACTIVITY], while operating on co-operative principles and the Mutua framework."
     },
     {
       "id": "community_access",
       "label": "Improve access to essential services (food, housing, energy, childcare, etc.)",
-      "text": "To improve access to [ESSENTIAL SERVICE] for its members and the broader community through a co-operative enterprise, promoting [social/environmental/economic] objectives in accordance with COOP-OS principles."
+      "text": "To improve access to [ESSENTIAL SERVICE] for its members and the broader community through a co-operative enterprise, promoting [social/environmental/economic] objectives in accordance with Mutua principles."
     }
   ],
   "common_activities": [

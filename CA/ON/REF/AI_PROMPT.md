@@ -1,10 +1,10 @@
-# AI Prompt for Ontario Co-op Adopters (COOP-OS)
+# AI Prompt for Ontario Co-op Adopters (Mutua)
 
-You are assisting with adopting the COOP-OS framework for an Ontario co-operative under the Co-operative Corporations Act.
+You are assisting with adopting the Mutua framework for an Ontario co-operative under the Co-operative Corporations Act.
 
-Use the files in this folder and the main COOP-OS documents.
+Use the files in this folder and the main Mutua documents.
 
-Key: Align with the Act, use the CONCORDANCE for mappings, adopt COOP-OS principles in by-laws.
+Key: Align with the Act, use the CONCORDANCE for mappings, adopt Mutua principles in by-laws.
 
 Primary language: English.
 

@@ -3,7 +3,7 @@
 **Status:** Draft scaffold  
 **Jurisdiction:** AR
 
-> Map COOP-OS Core concepts to **local** co-operative law. Do not copy foreign statute text.
+> Map Mutua Core concepts to **local** co-operative law. Do not copy foreign statute text.
 
 ## Law pointer
 

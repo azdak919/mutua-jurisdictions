@@ -11,7 +11,7 @@
 
 ## 1. Objet
 
-Ce document identifie les dispositions de la Loi sur les coopératives (C-67.2) qui nécessitent une attention particulière lors de l'implémentation du Cooperative OS au Québec. Il sert de pont entre le cadre universel (CORE) et les exigences juridiques locales.
+Ce document identifie les dispositions de la Loi sur les coopératives (C-67.2) qui nécessitent une attention particulière lors de l'implémentation de Mutua au Québec. Il sert de pont entre le cadre universel (CORE) et les exigences juridiques locales.
 
 Ce document **ne remplace pas** un avis juridique. Chaque organisation adoptante est responsable de sa propre conformité (voir [LICENSE.md](../../../LICENSE.md), Section 9).
 
@@ -19,7 +19,7 @@ Ce document **ne remplace pas** un avis juridique. Chaque organisation adoptante
 
 ## 2. Protocole de surveillance
 
-Pour garantir que le COOP-OS reste conforme aux évolutions législatives :
+Pour garantir que Mutua reste conforme aux évolutions législatives :
 
 1. **Source stable :** Le lien ci-dessus pointe vers la version officielle sur LégisQuébec.
 2. **Vérification manuelle :** En l'absence d'automatisation, le Maintainer ou le Domain Maintainer (Legal) vérifie la page source au minimum une fois par trimestre et met à jour la date ci-dessus.
@@ -30,7 +30,7 @@ Pour garantir que le COOP-OS reste conforme aux évolutions législatives :
 
 ## 3. Points de conformité — Alignement avec le CORE
 
-Les dispositions suivantes de la loi C-67.2 s'alignent directement avec les principes fondamentaux du Cooperative OS :
+Les dispositions suivantes de la loi C-67.2 s'alignent directement avec les principes fondamentaux de Mutua :
 
 | Principe CORE | Disposition légale | Référence |
 |---|---|---|
@@ -51,7 +51,7 @@ Les articles suivants nécessitent une attention particulière car ils imposent 
 |---|---|
 | **Loi** | Un membre, une voix, quel que soit le nombre de parts détenues. Vote par procuration interdit. (Art. 4, par. 2; Art. 68) |
 | **CORE** | L'autorité est fonction de la contribution vérifiée, pas du statut de membre. |
-| **Friction** | Le modèle COOP-OS de progression par contribution ne peut pas remplacer le droit de vote égal en assemblée générale. Le système de Maintainers opère comme une couche de gouvernance opérationnelle, mais l'assemblée générale conserve le pouvoir souverain selon la loi. |
+| **Friction** | Le modèle Mutua de progression par contribution ne peut pas remplacer le droit de vote égal en assemblée générale. Le système de Maintainers opère comme une couche de gouvernance opérationnelle, mais l'assemblée générale conserve le pouvoir souverain selon la loi. |
 | **Adaptation** | Distinguer clairement la gouvernance opérationnelle (Maintainers, décisions courantes) de la gouvernance statutaire (assemblée générale, décisions majeures prévues par la loi). |
 
 ### 4.2 Réserve générale obligatoire
@@ -106,4 +106,4 @@ Les articles suivants nécessitent une attention particulière car ils imposent 
 
 ---
 
-*Ce document fait partie du module juridictionnel Québec du Cooperative OS (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../../LICENSE.md).*
+*Ce document fait partie du module juridictionnel Québec de Mutua (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous l'autorité du [COSL-1.0](../../../LICENSE.md).*

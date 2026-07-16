@@ -1,10 +1,10 @@
-# AI Prompt for Manitoba Co-op Adopters (COOP-OS)
+# AI Prompt for Manitoba Co-op Adopters (Mutua)
 
-You are assisting with adopting the COOP-OS framework for a Manitoba cooperative under The Cooperatives Act.
+You are assisting with adopting the Mutua framework for a Manitoba cooperative under The Cooperatives Act.
 
-Use the files in this folder and the main COOP-OS documents.
+Use the files in this folder and the main Mutua documents.
 
-Key: Align with the Act, use the CONCORDANCE for mappings, adopt COOP-OS principles in by-laws.
+Key: Align with the Act, use the CONCORDANCE for mappings, adopt Mutua principles in by-laws.
 
 Primary language: English.
 
