@@ -4,6 +4,8 @@ Local-law modules for Mutua. Each leaf (e.g. `CA/QC`) is an isolated unit for ma
 
 **GitHub owner:** `azdak919`
 
+**Dashboard :** [vue Juridictions dans Mutua Forge](https://azdak919.github.io/mutua/forge.html#jurisdictions)
+
 ## Layout
 
 Jurisdiction leaves at repository root (`CA/QC`, `FR`, …), plus:
@@ -38,3 +40,15 @@ Studio and the hub must display grades honestly. S0/S1 are never “ready to fil
 | Official statute texts / third-party | source rights + notices |
 
 See [`LICENSE.md`](./LICENSE.md) and the hub matrix: [LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md).
+
+## Validation locale
+
+Depuis un checkout où les cinq dépôts sont voisins :
+
+```bash
+python3 ../mutua-ops/scripts/build_pack_projections.py
+python3 ../mutua-ops/scripts/build_global_registry_and_packs.py
+python3 ../mutua-ops/scripts/test_registry_packs.py
+```
+
+Ce dépôt possède les sources locales et le Registry canonique; il ne possède ni l’interface Atlas ni les projections distribuées. Responsabilité et contact : owner `azdak919`, revue dans [CONTRIBUTING.md](./CONTRIBUTING.md).
