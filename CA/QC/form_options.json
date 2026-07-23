@@ -109,47 +109,173 @@
     "share_value": 10
   },
   "regions": [
-    {"code": "01", "label": "Bas-Saint-Laurent"},
-    {"code": "02", "label": "Saguenay–Lac-Saint-Jean"},
-    {"code": "03", "label": "Capitale-Nationale"},
-    {"code": "04", "label": "Mauricie"},
-    {"code": "05", "label": "Estrie"},
-    {"code": "06", "label": "Montréal"},
-    {"code": "07", "label": "Outaouais"},
-    {"code": "08", "label": "Abitibi-Témiscamingue"},
-    {"code": "09", "label": "Côte-Nord"},
-    {"code": "10", "label": "Nord-du-Québec"},
-    {"code": "11", "label": "Gaspésie–Îles-de-la-Madeleine"},
-    {"code": "12", "label": "Chaudière-Appalaches"},
-    {"code": "13", "label": "Laval"},
-    {"code": "14", "label": "Lanaudière"},
-    {"code": "15", "label": "Laurentides"},
-    {"code": "16", "label": "Montérégie"},
-    {"code": "17", "label": "Centre-du-Québec"}
+    {
+      "code": "01",
+      "label": "Bas-Saint-Laurent"
+    },
+    {
+      "code": "02",
+      "label": "Saguenay–Lac-Saint-Jean"
+    },
+    {
+      "code": "03",
+      "label": "Capitale-Nationale"
+    },
+    {
+      "code": "04",
+      "label": "Mauricie"
+    },
+    {
+      "code": "05",
+      "label": "Estrie"
+    },
+    {
+      "code": "06",
+      "label": "Montréal"
+    },
+    {
+      "code": "07",
+      "label": "Outaouais"
+    },
+    {
+      "code": "08",
+      "label": "Abitibi-Témiscamingue"
+    },
+    {
+      "code": "09",
+      "label": "Côte-Nord"
+    },
+    {
+      "code": "10",
+      "label": "Nord-du-Québec"
+    },
+    {
+      "code": "11",
+      "label": "Gaspésie–Îles-de-la-Madeleine"
+    },
+    {
+      "code": "12",
+      "label": "Chaudière-Appalaches"
+    },
+    {
+      "code": "13",
+      "label": "Laval"
+    },
+    {
+      "code": "14",
+      "label": "Lanaudière"
+    },
+    {
+      "code": "15",
+      "label": "Laurentides"
+    },
+    {
+      "code": "16",
+      "label": "Montérégie"
+    },
+    {
+      "code": "17",
+      "label": "Centre-du-Québec"
+    }
   ],
   "scian_sectors": [
-    {"code": "111", "label": "Agriculture, foresterie, pêche", "scian": "11"},
-    {"code": "311", "label": "Fabrication d'aliments et boissons", "scian": "311-312"},
-    {"code": "23", "label": "Construction", "scian": "23"},
-    {"code": "44", "label": "Commerce de détail", "scian": "44-45"},
-    {"code": "48", "label": "Transport et entreposage", "scian": "48-49"},
-    {"code": "51", "label": "Information et culture", "scian": "51"},
-    {"code": "52", "label": "Finance et assurances", "scian": "52"},
-    {"code": "53", "label": "Immobilier et location", "scian": "53"},
-    {"code": "54", "label": "Services professionnels", "scian": "54"},
-    {"code": "56", "label": "Services administratifs et soutien", "scian": "56"},
-    {"code": "61", "label": "Services d'enseignement", "scian": "61"},
-    {"code": "62", "label": "Soins de santé et assistance sociale", "scian": "62"},
-    {"code": "71", "label": "Arts, spectacles et loisirs", "scian": "71"},
-    {"code": "72", "label": "Hébergement et restauration", "scian": "72"},
-    {"code": "81", "label": "Autres services", "scian": "81"}
+    {
+      "code": "111",
+      "label": "Agriculture, foresterie, pêche",
+      "scian": "11"
+    },
+    {
+      "code": "311",
+      "label": "Fabrication d'aliments et boissons",
+      "scian": "311-312"
+    },
+    {
+      "code": "23",
+      "label": "Construction",
+      "scian": "23"
+    },
+    {
+      "code": "44",
+      "label": "Commerce de détail",
+      "scian": "44-45"
+    },
+    {
+      "code": "48",
+      "label": "Transport et entreposage",
+      "scian": "48-49"
+    },
+    {
+      "code": "51",
+      "label": "Information et culture",
+      "scian": "51"
+    },
+    {
+      "code": "52",
+      "label": "Finance et assurances",
+      "scian": "52"
+    },
+    {
+      "code": "53",
+      "label": "Immobilier et location",
+      "scian": "53"
+    },
+    {
+      "code": "54",
+      "label": "Services professionnels",
+      "scian": "54"
+    },
+    {
+      "code": "56",
+      "label": "Services administratifs et soutien",
+      "scian": "56"
+    },
+    {
+      "code": "61",
+      "label": "Services d'enseignement",
+      "scian": "61"
+    },
+    {
+      "code": "62",
+      "label": "Soins de santé et assistance sociale",
+      "scian": "62"
+    },
+    {
+      "code": "71",
+      "label": "Arts, spectacles et loisirs",
+      "scian": "71"
+    },
+    {
+      "code": "72",
+      "label": "Hébergement et restauration",
+      "scian": "72"
+    },
+    {
+      "code": "81",
+      "label": "Autres services",
+      "scian": "81"
+    }
   ],
   "size_bands_statcan_inspired": [
-    {"id": "startup", "label": "En démarrage (0–4 personnes)"},
-    {"id": "micro", "label": "Micro (5–19)"},
-    {"id": "petite", "label": "Petite (20–49)"},
-    {"id": "moyenne", "label": "Moyenne (50–99)"},
-    {"id": "grande", "label": "100 et plus"}
+    {
+      "id": "startup",
+      "label": "En démarrage (0–4 personnes)"
+    },
+    {
+      "id": "micro",
+      "label": "Micro (5–19)"
+    },
+    {
+      "id": "petite",
+      "label": "Petite (20–49)"
+    },
+    {
+      "id": "moyenne",
+      "label": "Moyenne (50–99)"
+    },
+    {
+      "id": "grande",
+      "label": "100 et plus"
+    }
   ],
   "member_categories": {
     "options": [
@@ -171,17 +297,46 @@
     ],
     "minimum_required_solidarity": 2
   },
-  "board_size_suggestions": [3, 5, 7],
-  "term_length_suggestions": [1, 2, 3],
-  "fiscal_year_end_suggestions": ["31 décembre", "31 mars", "30 juin"],
-  "share_value_suggestions": [5, 10, 25, 50, 100],
+  "board_size_suggestions": [
+    3,
+    5,
+    7
+  ],
+  "term_length_suggestions": [
+    1,
+    2,
+    3
+  ],
+  "fiscal_year_end_suggestions": [
+    "31 décembre",
+    "31 mars",
+    "30 juin"
+  ],
+  "share_value_suggestions": [
+    5,
+    10,
+    25,
+    50,
+    100
+  ],
   "language_options": [
-    {"value": "français", "label": "Français"},
-    {"value": "bilingue", "label": "Bilingue (FR prioritaire)"}
+    {
+      "value": "français",
+      "label": "Français"
+    },
+    {
+      "value": "bilingue",
+      "label": "Bilingue (FR prioritaire)"
+    }
   ],
   "analytics": {
     "storage_key": "mutua-insights-v1",
-    "fields": ["type", "scian", "region", "taille"],
+    "fields": [
+      "type",
+      "scian",
+      "region",
+      "taille"
+    ],
     "note": "Local only by default — no PII, no coop name. Enables StatCan/QC comparable rollups."
   }
 }
