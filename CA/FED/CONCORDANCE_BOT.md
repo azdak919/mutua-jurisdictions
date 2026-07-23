@@ -3,7 +3,7 @@
 **jurisdiction:** CA/FED
 **law:** Canada Cooperatives Act (S.C. 1998, c. 1)
 **source_url:** https://laws-lois.justice.gc.ca/eng/acts/C-1.7/
-**last_verified:** 2026-07-15
+**last_verified:** 2026-07-23
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

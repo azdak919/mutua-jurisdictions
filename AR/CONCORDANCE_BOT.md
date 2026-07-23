@@ -3,7 +3,7 @@
 **jurisdiction:** AR
 **law:** Ley de Cooperativas (Ley 20.337 y modificatorias)
 **source_url:** https://www.argentina.gob.ar/
-**last_verified:** 2026-07-15
+**last_verified:** 2026-07-23
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

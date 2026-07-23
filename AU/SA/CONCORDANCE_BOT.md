@@ -3,7 +3,7 @@
 **jurisdiction:** AU/SA
 **law:** Co-operatives National Law (South Australia) Act 2013
 **source_url:** https://www.legislation.sa.gov.au/
-**last_verified:** 2026-07-13
+**last_verified:** 2026-07-23
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

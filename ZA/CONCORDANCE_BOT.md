@@ -3,7 +3,7 @@
 **jurisdiction:** ZA
 **law:** Co-operatives Act 14 of 2005 (as amended)
 **source_url:** https://www.gov.za/
-**last_verified:** 2026-07-13
+**last_verified:** 2026-07-23
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

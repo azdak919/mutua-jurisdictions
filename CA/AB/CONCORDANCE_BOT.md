@@ -3,7 +3,7 @@
 **jurisdiction:** CA/AB
 **law:** Cooperatives Act (Alberta)
 **source_url:** https://www.alberta.ca/
-**last_verified:** 2026-07-15
+**last_verified:** 2026-07-23
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

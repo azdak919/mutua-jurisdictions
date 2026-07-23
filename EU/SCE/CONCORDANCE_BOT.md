@@ -3,7 +3,7 @@
 **jurisdiction:** EU/SCE
 **law:** Council Regulation (EC) No 1435/2003 on the Statute for a European Cooperative Society (SCE)
 **source_url:** https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003R1435
-**last_verified:** 2026-07-15
+**last_verified:** 2026-07-23
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE
