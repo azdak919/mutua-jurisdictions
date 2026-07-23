@@ -104,7 +104,8 @@
         "user": false,
         "worker": true,
         "support": false
-      }
+      },
+      "memberMode": "worker_only"
     },
     {
       "id": "consumer",
@@ -116,7 +117,8 @@
         "user": true,
         "worker": false,
         "support": false
-      }
+      },
+      "memberMode": "user_only"
     },
     {
       "id": "multi",
@@ -128,7 +130,8 @@
         "user": true,
         "worker": true,
         "support": true
-      }
+      },
+      "memberMode": "multi"
     },
     {
       "id": "producer",
@@ -140,7 +143,8 @@
         "user": true,
         "worker": false,
         "support": false
-      }
+      },
+      "memberMode": "user_only"
     },
     {
       "id": "other",
@@ -152,8 +156,14 @@
         "user": true,
         "worker": false,
         "support": false
-      }
+      },
+      "memberMode": "free"
     }
   ],
-  "mission_legal_note": "Objects under local co-operative law — CA/BC."
+  "mission_legal_note": "Objects under local co-operative law — CA/BC.",
+  "journey": {
+    "style": "question_choices",
+    "document_role": "founding_assembly_dossier",
+    "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  }
 }
