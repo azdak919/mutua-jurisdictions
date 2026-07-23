@@ -22,7 +22,8 @@
         "user": true,
         "worker": false,
         "support": false
-      }
+      },
+      "memberMode": "user_only"
     },
     {
       "id": "consommateurs",
@@ -34,7 +35,8 @@
         "user": true,
         "worker": false,
         "support": false
-      }
+      },
+      "memberMode": "user_only"
     },
     {
       "id": "travail",
@@ -46,7 +48,8 @@
         "user": false,
         "worker": true,
         "support": false
-      }
+      },
+      "memberMode": "worker_only"
     },
     {
       "id": "travailleurs_actionnaire",
@@ -58,7 +61,8 @@
         "user": false,
         "worker": true,
         "support": false
-      }
+      },
+      "memberMode": "worker_only"
     },
     {
       "id": "solidarite",
@@ -70,7 +74,8 @@
         "user": true,
         "worker": true,
         "support": false
-      }
+      },
+      "memberMode": "multi"
     }
   ],
   "type_labels": {
@@ -338,5 +343,10 @@
       "taille"
     ],
     "note": "Local only by default — no PII, no coop name. Enables StatCan/QC comparable rollups."
+  },
+  "journey": {
+    "style": "question_choices",
+    "document_role": "founding_assembly_dossier",
+    "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
   }
 }
