@@ -11,10 +11,11 @@
     "Global coverage — no grade ladder, no regional-club filter."
   ],
   "counts": {
-    "total": 46,
+    "total": 95,
     "peer": 46,
     "SX": 0,
-    "ready": 46
+    "ready": 46,
+    "us_states": 51
   },
   "jurisdictions": [
     {
@@ -2160,6 +2161,214 @@
       }
     },
     {
+      "id": "us-ak",
+      "country": "US",
+      "subdivision": "AK",
+      "names": {
+        "en": "Alaska",
+        "fr": "Alaska"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/AK",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Alaska co-operative / association statute (verify)",
+      "source_url": "https://www.akleg.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ak/us-ak@1.0.0.json",
+        "content_hash": "sha256:13b1ffd682cacb5246d0f37796b4322790c3edb9c275b8a06b1bd15b291f3ace",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-al",
+      "country": "US",
+      "subdivision": "AL",
+      "names": {
+        "en": "Alabama",
+        "fr": "Alabama"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/AL",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Alabama co-operative / association statute (verify)",
+      "source_url": "https://alison.legislature.state.al.us/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-al/us-al@1.0.0.json",
+        "content_hash": "sha256:cb5e6f73693c25c4c3669718529d5b9d408b5b2b4257bb6f34b331b568eb1b11",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ar",
+      "country": "US",
+      "subdivision": "AR",
+      "names": {
+        "en": "Arkansas",
+        "fr": "Arkansas"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/AR",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Arkansas co-operative / association statute (verify)",
+      "source_url": "https://www.arkleg.state.ar.us/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ar/us-ar@1.0.0.json",
+        "content_hash": "sha256:4f32e8c92766860c5297267aec996e6c893ff663714f18eb62ae10401808b15e",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-az",
+      "country": "US",
+      "subdivision": "AZ",
+      "names": {
+        "en": "Arizona",
+        "fr": "Arizona"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/AZ",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Arizona co-operative / association statute (verify)",
+      "source_url": "https://www.azleg.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-az/us-az@1.0.0.json",
+        "content_hash": "sha256:4329541724d619a6f2daa1010e598543251f1d1db889f941dbdf8690ce32fbfd",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "us-ca",
       "country": "US",
       "subdivision": "CA",
@@ -2191,7 +2400,7 @@
       },
       "pack": {
         "path": "packs/us-ca/us-ca@1.0.0.json",
-        "content_hash": "sha256:33dcaeb3b4dfbcbf2dbc52ff4df3de125f6f9cb77e188e36767bfb79375be4c5",
+        "content_hash": "sha256:cbc26f21a85d856d8926b1d37ff1b412b5967187a0dc25b791778a4918d1b48a",
         "source_commit": "7b22c097ac084d898287ebabc63d03686604bf4e",
         "readiness": {
           "status": "ready",
@@ -2211,9 +2420,217 @@
       }
     },
     {
+      "id": "us-co",
+      "country": "US",
+      "subdivision": "CO",
+      "names": {
+        "en": "Colorado",
+        "fr": "Colorado"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/CO",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Colorado Cooperative Corporations Act",
+      "source_url": "https://leg.colorado.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-co/us-co@1.0.0.json",
+        "content_hash": "sha256:5046f6450707a9c99ec0ef3552f057338a6b2ab90faa2835609e13db32a0fd03",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ct",
+      "country": "US",
+      "subdivision": "CT",
+      "names": {
+        "en": "Connecticut",
+        "fr": "Connecticut"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/CT",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Connecticut co-operative / association statute (verify)",
+      "source_url": "https://www.cga.ct.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ct/us-ct@1.0.0.json",
+        "content_hash": "sha256:6381cde7695a209fd52e033ea2850623c8fd64b4e1ae2d71124c7949598225ff",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-dc",
+      "country": "US",
+      "subdivision": "DC",
+      "names": {
+        "en": "District of Columbia",
+        "fr": "District of Columbia"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/DC",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "District of Columbia Cooperative Association Act",
+      "source_url": "https://code.dccouncil.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-dc/us-dc@1.0.0.json",
+        "content_hash": "sha256:2128cd2be2ef00045a70050d64e912a2e1b5e378133f2821f184988098d79877",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-de",
+      "country": "US",
+      "subdivision": "DE",
+      "names": {
+        "en": "Delaware",
+        "fr": "Delaware"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/DE",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Delaware co-operative / association statute (verify)",
+      "source_url": "https://legis.delaware.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-de/us-de@1.0.0.json",
+        "content_hash": "sha256:9310fd7716928a4e434326f210740725a39d700a5e6d084143ddd66898fb7adb",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "us-fed",
       "country": "US",
-      "subdivision": "FED",
+      "subdivision": null,
       "names": {
         "en": "United States (federal)",
         "fr": "United States (federal)"
@@ -2262,6 +2679,1306 @@
       }
     },
     {
+      "id": "us-fl",
+      "country": "US",
+      "subdivision": "FL",
+      "names": {
+        "en": "Florida",
+        "fr": "Florida"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/FL",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Florida co-operative / association statute (verify)",
+      "source_url": "http://www.leg.state.fl.us/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-fl/us-fl@1.0.0.json",
+        "content_hash": "sha256:89f657a3c53af679d3c818e9cb2b605478d15ba956cb5ee372900deade9464c9",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ga",
+      "country": "US",
+      "subdivision": "GA",
+      "names": {
+        "en": "Georgia",
+        "fr": "Georgia"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/GA",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Georgia co-operative / association statute (verify)",
+      "source_url": "https://www.legis.ga.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ga/us-ga@1.0.0.json",
+        "content_hash": "sha256:15ae42d3739bf5f014aeed84aa306b7a98383d5b4a2610e032a4fb556b6aca04",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-hi",
+      "country": "US",
+      "subdivision": "HI",
+      "names": {
+        "en": "Hawaii",
+        "fr": "Hawaii"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/HI",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Hawaii co-operative / association statute (verify)",
+      "source_url": "https://www.capitol.hawaii.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-hi/us-hi@1.0.0.json",
+        "content_hash": "sha256:c915d0f2d6ab7c7da00f30a36c4a47b1d3f16ba27176f58a9784d94ce4d146b3",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ia",
+      "country": "US",
+      "subdivision": "IA",
+      "names": {
+        "en": "Iowa",
+        "fr": "Iowa"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/IA",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Iowa co-operative / association statute (verify)",
+      "source_url": "https://www.legis.iowa.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ia/us-ia@1.0.0.json",
+        "content_hash": "sha256:dccc6865ab526848b997e88b49ada2284c52e2fd58d3363de3848d44c92963bc",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-id",
+      "country": "US",
+      "subdivision": "ID",
+      "names": {
+        "en": "Idaho",
+        "fr": "Idaho"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/ID",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Idaho co-operative / association statute (verify)",
+      "source_url": "https://legislature.idaho.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-id/us-id@1.0.0.json",
+        "content_hash": "sha256:9a8af903d79a1378c1523f8f527ee8e702c0998d9270aeffe0aba321611c3c85",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-il",
+      "country": "US",
+      "subdivision": "IL",
+      "names": {
+        "en": "Illinois",
+        "fr": "Illinois"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/IL",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Illinois Cooperative Act",
+      "source_url": "https://www.ilga.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-il/us-il@1.0.0.json",
+        "content_hash": "sha256:652308697c1e777057c994116ae354373d44481157196b3c3dcf08ebd4a59ed6",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-in",
+      "country": "US",
+      "subdivision": "IN",
+      "names": {
+        "en": "Indiana",
+        "fr": "Indiana"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/IN",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Indiana co-operative / association statute (verify)",
+      "source_url": "https://iga.in.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-in/us-in@1.0.0.json",
+        "content_hash": "sha256:b64f6398ea54ce87efadf5a6569c69451a69c4573bc606a5c996600f4ac0714a",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ks",
+      "country": "US",
+      "subdivision": "KS",
+      "names": {
+        "en": "Kansas",
+        "fr": "Kansas"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/KS",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Kansas co-operative / association statute (verify)",
+      "source_url": "http://www.kslegislature.org/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ks/us-ks@1.0.0.json",
+        "content_hash": "sha256:41bde14a0dd9b96f1930ab1d41d3a14ec4b5cfc97d6298a8b8efa84dd599e473",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ky",
+      "country": "US",
+      "subdivision": "KY",
+      "names": {
+        "en": "Kentucky",
+        "fr": "Kentucky"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/KY",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Kentucky co-operative / association statute (verify)",
+      "source_url": "https://legislature.ky.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ky/us-ky@1.0.0.json",
+        "content_hash": "sha256:4fbcd6f7b20ae76c4f459e5b500a18adb7201d84dd90a55c77ac4a8964f8eef1",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-la",
+      "country": "US",
+      "subdivision": "LA",
+      "names": {
+        "en": "Louisiana",
+        "fr": "Louisiana"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/LA",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Louisiana co-operative / association statute (verify)",
+      "source_url": "https://www.legis.la.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-la/us-la@1.0.0.json",
+        "content_hash": "sha256:51ad87ce257bb16cd689cfbc35a12f1f98c338afd6570d2ff88537d36ad5de57",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ma",
+      "country": "US",
+      "subdivision": "MA",
+      "names": {
+        "en": "Massachusetts",
+        "fr": "Massachusetts"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/MA",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Massachusetts General Laws — Cooperative Corporations",
+      "source_url": "https://malegislature.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ma/us-ma@1.0.0.json",
+        "content_hash": "sha256:5183f927d183303d1fc0c7be4d5657dadebb3eeb8003f4c780f3800cd6cf2872",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-md",
+      "country": "US",
+      "subdivision": "MD",
+      "names": {
+        "en": "Maryland",
+        "fr": "Maryland"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/MD",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Maryland co-operative / association statute (verify)",
+      "source_url": "https://mgaleg.maryland.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-md/us-md@1.0.0.json",
+        "content_hash": "sha256:318c7e7aaa894377004b6007537728c651e943f8ef19b154ff1ae15deb64704a",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-me",
+      "country": "US",
+      "subdivision": "ME",
+      "names": {
+        "en": "Maine",
+        "fr": "Maine"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/ME",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Maine Cooperative Associations",
+      "source_url": "https://legislature.maine.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-me/us-me@1.0.0.json",
+        "content_hash": "sha256:deda9e70e93b3272bfe9acba431cab2c835c6d8507ceffd6ef77727da037f2a6",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-mi",
+      "country": "US",
+      "subdivision": "MI",
+      "names": {
+        "en": "Michigan",
+        "fr": "Michigan"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/MI",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Michigan Cooperative Corporation Act",
+      "source_url": "https://www.legislature.mi.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-mi/us-mi@1.0.0.json",
+        "content_hash": "sha256:cfc5a40bff51aa8292e053f4c5ed2397ab55327ee12213fb4a1afbc9c4fc345b",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-mn",
+      "country": "US",
+      "subdivision": "MN",
+      "names": {
+        "en": "Minnesota",
+        "fr": "Minnesota"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/MN",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Minnesota Cooperative Associations Act",
+      "source_url": "https://www.revisor.mn.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-mn/us-mn@1.0.0.json",
+        "content_hash": "sha256:536252b307d421cbac240162e19404403af0da927972abb112cf5f1ac2640827",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-mo",
+      "country": "US",
+      "subdivision": "MO",
+      "names": {
+        "en": "Missouri",
+        "fr": "Missouri"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/MO",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Missouri co-operative / association statute (verify)",
+      "source_url": "https://www.mo.gov/government/legislative-branch/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-mo/us-mo@1.0.0.json",
+        "content_hash": "sha256:8aecc67c7605a4da3de78dac03d8fcbf7111e597f6a6da31caf536c1f9539c06",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ms",
+      "country": "US",
+      "subdivision": "MS",
+      "names": {
+        "en": "Mississippi",
+        "fr": "Mississippi"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/MS",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Mississippi co-operative / association statute (verify)",
+      "source_url": "https://www.legislature.ms.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ms/us-ms@1.0.0.json",
+        "content_hash": "sha256:feb55a040b961ab39c414476f4e46692f846618c4f0c2407fdc8b896bc01bf80",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-mt",
+      "country": "US",
+      "subdivision": "MT",
+      "names": {
+        "en": "Montana",
+        "fr": "Montana"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/MT",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Montana co-operative / association statute (verify)",
+      "source_url": "https://leg.mt.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-mt/us-mt@1.0.0.json",
+        "content_hash": "sha256:ed170c107a930e466897aa3d0ae851f4bdb5ee26d90d6f349b3972af09d38f46",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-nc",
+      "country": "US",
+      "subdivision": "NC",
+      "names": {
+        "en": "North Carolina",
+        "fr": "North Carolina"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/NC",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "North Carolina co-operative / association statute (verify)",
+      "source_url": "https://www.ncleg.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-nc/us-nc@1.0.0.json",
+        "content_hash": "sha256:3f9bbccd3bc436a26dd24fc4dcbe4e8df9d23a5ba2e9ae97f8ef9027572cf248",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-nd",
+      "country": "US",
+      "subdivision": "ND",
+      "names": {
+        "en": "North Dakota",
+        "fr": "North Dakota"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/ND",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "North Dakota co-operative / association statute (verify)",
+      "source_url": "https://www.ndlegis.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-nd/us-nd@1.0.0.json",
+        "content_hash": "sha256:971b72d59206c240d654ad432e92dbd7e4d258c83a21982378c241e847c12275",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ne",
+      "country": "US",
+      "subdivision": "NE",
+      "names": {
+        "en": "Nebraska",
+        "fr": "Nebraska"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/NE",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Nebraska co-operative / association statute (verify)",
+      "source_url": "https://nebraskalegislature.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ne/us-ne@1.0.0.json",
+        "content_hash": "sha256:839313b03e80a0b93f4ae64fac2a0ce8862686224b7baa02ba8664edde02dd1e",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-nh",
+      "country": "US",
+      "subdivision": "NH",
+      "names": {
+        "en": "New Hampshire",
+        "fr": "New Hampshire"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/NH",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "New Hampshire co-operative / association statute (verify)",
+      "source_url": "https://www.gencourt.state.nh.us/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-nh/us-nh@1.0.0.json",
+        "content_hash": "sha256:7dababbca5556b386b336e960647d7c441d80f023839d9552083df9932e5affc",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-nj",
+      "country": "US",
+      "subdivision": "NJ",
+      "names": {
+        "en": "New Jersey",
+        "fr": "New Jersey"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/NJ",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "New Jersey co-operative / association statute (verify)",
+      "source_url": "https://www.njleg.state.nj.us/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-nj/us-nj@1.0.0.json",
+        "content_hash": "sha256:80902abded1dfc93d022d9a613d6cab835307108c15ed836d76533bff95ea5ed",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-nm",
+      "country": "US",
+      "subdivision": "NM",
+      "names": {
+        "en": "New Mexico",
+        "fr": "New Mexico"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/NM",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "New Mexico co-operative / association statute (verify)",
+      "source_url": "https://www.nmlegis.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-nm/us-nm@1.0.0.json",
+        "content_hash": "sha256:4bb1a51368c32a245fd1c8c3cd0814d9e3986e660c0944d6fdf0ccc8b575e7d3",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-nv",
+      "country": "US",
+      "subdivision": "NV",
+      "names": {
+        "en": "Nevada",
+        "fr": "Nevada"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/NV",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Nevada co-operative / association statute (verify)",
+      "source_url": "https://www.leg.state.nv.us/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-nv/us-nv@1.0.0.json",
+        "content_hash": "sha256:c10c4b32a8a47a1364c3a49e8e6f1f794a388a340a50cc1f15e7c8b080b5bc13",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
       "id": "us-ny",
       "country": "US",
       "subdivision": "NY",
@@ -2293,7 +4010,7 @@
       },
       "pack": {
         "path": "packs/us-ny/us-ny@1.0.0.json",
-        "content_hash": "sha256:bfbbc8e597968c076092e11bd2a1f2412e0925bdcf883b061fd2878682c298d2",
+        "content_hash": "sha256:e086bd305bba62836b51fb8f5d20139ccee0933ece58d17c3ecedbc494ca581c",
         "source_commit": "7b22c097ac084d898287ebabc63d03686604bf4e",
         "readiness": {
           "status": "ready",
@@ -2307,6 +4024,838 @@
             "concordance": true,
             "statuts": true,
             "intent_map": true,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-oh",
+      "country": "US",
+      "subdivision": "OH",
+      "names": {
+        "en": "Ohio",
+        "fr": "Ohio"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/OH",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Ohio Cooperative Law",
+      "source_url": "https://www.legislature.ohio.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-oh/us-oh@1.0.0.json",
+        "content_hash": "sha256:2c4bfaebf1d131af0d11369e1b59a7582c145420abff35812746147e11e42108",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ok",
+      "country": "US",
+      "subdivision": "OK",
+      "names": {
+        "en": "Oklahoma",
+        "fr": "Oklahoma"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/OK",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Oklahoma co-operative / association statute (verify)",
+      "source_url": "http://www.oklegislature.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ok/us-ok@1.0.0.json",
+        "content_hash": "sha256:117d15f1e01789171219f5fac01bd613fbf381092d9a09e37307bfeb45008094",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-or",
+      "country": "US",
+      "subdivision": "OR",
+      "names": {
+        "en": "Oregon",
+        "fr": "Oregon"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/OR",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Oregon Cooperative Corporation Act",
+      "source_url": "https://www.oregonlegislature.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-or/us-or@1.0.0.json",
+        "content_hash": "sha256:59f130112a48ba13a47d4584d388e1847778caa58c16cd3c1fbdd5b9ba08c05f",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-pa",
+      "country": "US",
+      "subdivision": "PA",
+      "names": {
+        "en": "Pennsylvania",
+        "fr": "Pennsylvania"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/PA",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Pennsylvania Cooperative Corporation Law",
+      "source_url": "https://www.legis.state.pa.us/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-pa/us-pa@1.0.0.json",
+        "content_hash": "sha256:bc9742c56b781636e2e0061d7555ccc37a04348c72cbdc0dfd2ce50e3cd2b6dc",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ri",
+      "country": "US",
+      "subdivision": "RI",
+      "names": {
+        "en": "Rhode Island",
+        "fr": "Rhode Island"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/RI",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Rhode Island co-operative / association statute (verify)",
+      "source_url": "https://www.rilegislature.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ri/us-ri@1.0.0.json",
+        "content_hash": "sha256:a629b6ef34a95535aa015246bfc260e2a42d39477f46b8bc803aa67314b2c9cc",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-sc",
+      "country": "US",
+      "subdivision": "SC",
+      "names": {
+        "en": "South Carolina",
+        "fr": "South Carolina"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/SC",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "South Carolina co-operative / association statute (verify)",
+      "source_url": "https://www.scstatehouse.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-sc/us-sc@1.0.0.json",
+        "content_hash": "sha256:13173535b07ab75160f01b0d889617badd962c6b29e9092413a8c86b0c119509",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-sd",
+      "country": "US",
+      "subdivision": "SD",
+      "names": {
+        "en": "South Dakota",
+        "fr": "South Dakota"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/SD",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "South Dakota co-operative / association statute (verify)",
+      "source_url": "https://sdlegislature.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-sd/us-sd@1.0.0.json",
+        "content_hash": "sha256:0526f2037faa89e70fa3c21138a24502d3120da7579380360f5c2d3e8b79f6d9",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-tn",
+      "country": "US",
+      "subdivision": "TN",
+      "names": {
+        "en": "Tennessee",
+        "fr": "Tennessee"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/TN",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Tennessee co-operative / association statute (verify)",
+      "source_url": "https://www.capitol.tn.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-tn/us-tn@1.0.0.json",
+        "content_hash": "sha256:1f23c5d3563ac6758f6a16b12a24d3126acb98932f6ce859672f01e99b2095e1",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-tx",
+      "country": "US",
+      "subdivision": "TX",
+      "names": {
+        "en": "Texas",
+        "fr": "Texas"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/TX",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Texas Business Organizations Code — Cooperative Associations",
+      "source_url": "https://capitol.texas.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-tx/us-tx@1.0.0.json",
+        "content_hash": "sha256:830d133ad0a7546d9bbcb73dbf6061667b1028e7e86fd638c17df18f5bdfb6f7",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-ut",
+      "country": "US",
+      "subdivision": "UT",
+      "names": {
+        "en": "Utah",
+        "fr": "Utah"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/UT",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Utah co-operative / association statute (verify)",
+      "source_url": "https://le.utah.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-ut/us-ut@1.0.0.json",
+        "content_hash": "sha256:8a8a699ed89b1a5fa775674a07960b820ede13b62fb3cfd8885ff42a4bf08b74",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-va",
+      "country": "US",
+      "subdivision": "VA",
+      "names": {
+        "en": "Virginia",
+        "fr": "Virginia"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/VA",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Virginia co-operative / association statute (verify)",
+      "source_url": "https://lis.virginia.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-va/us-va@1.0.0.json",
+        "content_hash": "sha256:3202a2daa8d713bb8c7b256297cd6ca801b5e40fa60cef25834efb61706017d4",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-vt",
+      "country": "US",
+      "subdivision": "VT",
+      "names": {
+        "en": "Vermont",
+        "fr": "Vermont"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/VT",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Vermont Cooperative Corporations",
+      "source_url": "https://legislature.vermont.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-vt/us-vt@1.0.0.json",
+        "content_hash": "sha256:cfbe91243be06017fceeb437880b33d40aef7de775da976ce817f555c50fa697",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-wa",
+      "country": "US",
+      "subdivision": "WA",
+      "names": {
+        "en": "Washington",
+        "fr": "Washington"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/WA",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Washington Cooperative Associations Act",
+      "source_url": "https://leg.wa.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-wa/us-wa@1.0.0.json",
+        "content_hash": "sha256:9202293984e5b65ec313fcd8d8d216d135e4146dc87f85b53394d633d72f44dc",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-wi",
+      "country": "US",
+      "subdivision": "WI",
+      "names": {
+        "en": "Wisconsin",
+        "fr": "Wisconsin"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/WI",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Wisconsin Cooperative Associations Law",
+      "source_url": "https://docs.legis.wisconsin.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-wi/us-wi@1.0.0.json",
+        "content_hash": "sha256:3d8a5f86e3602da370c1994c48e3799ff468be166b083773e0c0151038ce6ba0",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-wv",
+      "country": "US",
+      "subdivision": "WV",
+      "names": {
+        "en": "West Virginia",
+        "fr": "West Virginia"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/WV",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "West Virginia co-operative / association statute (verify)",
+      "source_url": "https://www.wvlegislature.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-wv/us-wv@1.0.0.json",
+        "content_hash": "sha256:0a79af420f7679ba08f1989497c979930b14f10efa231efbbbc9183f6e87ee1a",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
+            "form_options": true
+          }
+        }
+      }
+    },
+    {
+      "id": "us-wy",
+      "country": "US",
+      "subdivision": "WY",
+      "names": {
+        "en": "Wyoming",
+        "fr": "Wyoming"
+      },
+      "deposit_languages": [
+        "en"
+      ],
+      "ui_languages": [
+        "en",
+        "es",
+        "fr"
+      ],
+      "status": "active",
+      "grade": "peer",
+      "spec_compat": ">=1.0 <2.0",
+      "leaf_path": "US/WY",
+      "current_leaf_version": "1.0.0",
+      "current_pack_version": "1.0.0",
+      "last_verified": null,
+      "maintainer_status": "scaffold",
+      "law_name": "Wyoming co-operative / association statute (verify)",
+      "source_url": "https://www.wyoleg.gov/",
+      "legal_system": "common_law",
+      "publication": {
+        "visible_in_atlas": true,
+        "visible_in_studio": true
+      },
+      "pack": {
+        "path": "packs/us-wy/us-wy@1.0.0.json",
+        "content_hash": "sha256:7cf97f90e22a3b2c304cca58ece9b67be4b25ffeacef76897f9968b822fd13bb",
+        "source_commit": "",
+        "readiness": {
+          "status": "ready",
+          "missing": []
+        },
+        "depth_signal": {
+          "label": "base",
+          "label_fr": "structure de base",
+          "label_en": "base structure",
+          "signals": {
+            "concordance": false,
+            "statuts": false,
+            "intent_map": false,
             "form_options": true
           }
         }

@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "US/AR",
+  "name": "Arkansas",
+  "name_en": "Arkansas",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "US",
+  "country_name": "United States",
+  "country_name_en": "United States",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "maintained_by": "Mutua scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "tier": "subnational",
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Arkansas co-operative / association statute (verify)",
+      "citation": "[TODO official citation]",
+      "source_url": "https://www.arkleg.state.ar.us/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "US state co-op law scaffold for Arkansas. Local statute must be verified before filing."
+}
