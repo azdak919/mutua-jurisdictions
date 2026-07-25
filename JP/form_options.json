@@ -99,5 +99,8 @@
     "style": "question_choices",
     "document_role": "founding_assembly_dossier",
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  },
+  "ui": {
+    "language": "ja"
   }
 }

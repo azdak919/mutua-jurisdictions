@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "US/FL",
+  "name": "Florida",
+  "name_en": "Florida",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "US",
+  "country_name": "United States",
+  "country_name_en": "United States",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "maintained_by": "Mutua scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "tier": "subnational",
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Florida co-operative / association statute (verify)",
+      "citation": "[TODO official citation]",
+      "source_url": "http://www.leg.state.fl.us/",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "notes": "US state co-op law scaffold for Florida. Local statute must be verified before filing."
+}
