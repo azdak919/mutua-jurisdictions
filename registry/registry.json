@@ -1,7 +1,7 @@
 {
   "schema_version": "1",
   "github_owner": "azdak919",
-  "generated_at": "2026-07-26T05:07:20Z",
+  "generated_at": "2026-07-26T05:11:38Z",
   "notes": [
     "Registry is a catalogue only — legal expression lives in jurisdiction leaves.",
     "Packs are derived projections built by mutua-ops bots.",
@@ -30,9 +30,9 @@
         "es"
       ],
       "ui_languages": [
-        "fr",
         "es",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -51,8 +51,8 @@
       },
       "pack": {
         "path": "packs/ar/ar@1.0.0.json",
-        "content_hash": "sha256:4f30c2a3d747da5ddb4091a2ea9bc2523a64c190d84c415cd241720bedce8c92",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:4b73609baea88e2bc02e7b7e3cf51bac15ebaedb2207824c09b6a0e0c87b7071",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -82,8 +82,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -102,8 +102,8 @@
       },
       "pack": {
         "path": "packs/au/au@1.0.0.json",
-        "content_hash": "sha256:e5624e392d14b86b351eea61df57928ec5dffaae4292accf096f5375c8357118",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:f6415eb620bb644322d351c7af52bbed3449a4a248271dcf64d27ab08a05721b",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -133,8 +133,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -153,8 +153,8 @@
       },
       "pack": {
         "path": "packs/au-act/au-act@1.0.0.json",
-        "content_hash": "sha256:7354b461e173e0a914df297b40ba2d877b2de3df35c48e2ca5a6e32713fe7f75",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:298d014fd4297bdc37bf458ee96c90393fe0946431dc536a09767d5f141d4469",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -184,8 +184,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -204,8 +204,8 @@
       },
       "pack": {
         "path": "packs/au-nsw/au-nsw@1.0.0.json",
-        "content_hash": "sha256:573d0cc89d58c401689f211136612aadb7f1635d132b21bdb9b788b7d81d4d1c",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:291ab1bb34fff20d7da26b67c1730a545db24468b3f338a7d2b6d32b8dbb776a",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -235,8 +235,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -255,8 +255,8 @@
       },
       "pack": {
         "path": "packs/au-nt/au-nt@1.0.0.json",
-        "content_hash": "sha256:456e2c29c187e64508496716ef1efbb4038d5d2d5f0be9b1ccf3094dd292a0ac",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:64b3d28a8986bd048cc387de0eccdb27f5f2750cce254f5bfd0f663fc3b2e46d",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -286,8 +286,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -306,8 +306,8 @@
       },
       "pack": {
         "path": "packs/au-qld/au-qld@1.0.0.json",
-        "content_hash": "sha256:dc54d70b5b634be1a82ad44d92baba827cc7c34c096a36ecb2760c3135cfe295",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:2fe426ee02cdcc934dcb13c2a0913f22be9bd773da6566c171392d0c98628c99",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -337,8 +337,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -357,8 +357,8 @@
       },
       "pack": {
         "path": "packs/au-sa/au-sa@1.0.0.json",
-        "content_hash": "sha256:4d3014b56d0a1f0080fa7da3d91b6ba2b7b7b1225779ee61207aad7476d0afa8",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:29f1e74d14cf8ec5af7bcba1c8363c2e77ad397e8c621fa1c2b5ca22848920c1",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -388,8 +388,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -408,8 +408,8 @@
       },
       "pack": {
         "path": "packs/au-tas/au-tas@1.0.0.json",
-        "content_hash": "sha256:eb7c8d6882a579fbdf2439aecf84681ca3a3d7903691d845a31981126332827f",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:de50d72a93d6bad06d1247c543dfece67c77c36d1d9396ced9a3a08a012a5ecc",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -439,8 +439,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -459,8 +459,8 @@
       },
       "pack": {
         "path": "packs/au-vic/au-vic@1.0.0.json",
-        "content_hash": "sha256:0ec875da4f7abc3742b3c1a645aa67307cd1d35f0699123bd0d0eaec239c4aea",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:e0dfe0ec1bd678354dcb48322ad95a11447e3b11eb0b73fbc5cd782b5bbe2d03",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -490,8 +490,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -510,8 +510,8 @@
       },
       "pack": {
         "path": "packs/au-wa/au-wa@1.0.0.json",
-        "content_hash": "sha256:29bacf12ba4f4c5e89eb0eed1347303cc36593e7785847f86321cd1627c59408",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:e3233fb66f73a3e4c3c15058d8c21f84bd78c009449aae968a8a4f2bf9b12510",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -542,9 +542,9 @@
         "pt"
       ],
       "ui_languages": [
-        "fr",
         "pt",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -563,8 +563,8 @@
       },
       "pack": {
         "path": "packs/br/br@1.0.0.json",
-        "content_hash": "sha256:f002e4a7d9be282205c406bc7252af0c36410e3f944c5a959f25cb2c1ca1ca10",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:ab39f377643e4164f127186d5c50c95b18bc90d28cbc028c1fc7e0f899ac33a7",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -594,8 +594,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -614,8 +614,8 @@
       },
       "pack": {
         "path": "packs/ca-ab/ca-ab@1.0.0.json",
-        "content_hash": "sha256:f537ba5097fbc31fc38433c41e14774d441f48658dbfecfad22118ae50590987",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:6d9c26218b57767f6730b713533978c1037c737caa349ddae1deef5987b37cb4",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -645,8 +645,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -665,8 +665,8 @@
       },
       "pack": {
         "path": "packs/ca-bc/ca-bc@1.0.0.json",
-        "content_hash": "sha256:000c888171617769e59b663f2e90cb1a04ec8a9a26f1cfdd0ba084c0ac293c61",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:f286635c506385b75f98077314c577121c95f7717e14904e0cf21e49df3d2b72",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -696,8 +696,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -716,8 +716,8 @@
       },
       "pack": {
         "path": "packs/ca-fed/ca-fed@1.0.0.json",
-        "content_hash": "sha256:38c0afeab3fd44c4a11d74f72d461493853b378fd2e0f8fe6641bfb487925109",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:f94ce103b7fdca426fa4e04e044ec7c135d5c8a9809d63961a677ecee02d223e",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -747,8 +747,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -767,8 +767,8 @@
       },
       "pack": {
         "path": "packs/ca-mb/ca-mb@1.0.0.json",
-        "content_hash": "sha256:f32f8260e028e9fc60839976b11e6524e6b635a3adf6d312d6486d93f6bacbdb",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:ce31db2ab6f6173dc8bb8354e17be471203426c5d928644a183f15637411a5d7",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -798,8 +798,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -818,8 +818,8 @@
       },
       "pack": {
         "path": "packs/ca-on/ca-on@1.0.0.json",
-        "content_hash": "sha256:d5a63fd2db9c3be410c95b0d039e4b9871f9d47d86080e61faf6ec3f654d9cda",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:47217b6e7527ff57e76617686f4f2d9e18363558b22939cb10cac845703ccdc2",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -869,8 +869,8 @@
       },
       "pack": {
         "path": "packs/ca-qc/ca-qc@1.0.0.json",
-        "content_hash": "sha256:42902cce0c95eba1e15c0052758d2fafa0e300561e5c694f10a8d1e2d5ed8468",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:5c4f0ceed7641cd4c1b3675d0016277f335e299b76e73043dfa746e082991133",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -900,8 +900,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -920,8 +920,8 @@
       },
       "pack": {
         "path": "packs/ca-sk/ca-sk@1.0.0.json",
-        "content_hash": "sha256:3ae3d03425c293bd51f90270932c0ead4e972687da52a332cae5adc50a36eed4",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:9d1f078135a4a25df166bb3b403a0c48cfc561ad344ffbc1cdc2ce99ba292ddc",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -953,8 +953,8 @@
       ],
       "ui_languages": [
         "de",
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -973,8 +973,8 @@
       },
       "pack": {
         "path": "packs/ch/ch@1.0.0.json",
-        "content_hash": "sha256:87b65eb3a30d79e7d70a6cc83a8ae16fc7b23b3f8c4b386a38686f6c219b717d",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:466ea9bfaa89de4437a1530566a2d65e7fd9485cf502944727d2560309d252de",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1005,9 +1005,9 @@
         "zh"
       ],
       "ui_languages": [
-        "fr",
         "zh",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1026,8 +1026,8 @@
       },
       "pack": {
         "path": "packs/cn/cn@1.0.0.json",
-        "content_hash": "sha256:dfc89e74522080939059d43b226827fd38ae8c2d11545d973ad74ff3af958034",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:ee1d2099062826c4e37a2c431cb215a0f8c9584793b6e809e0dd3e1baf83dc5f",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1059,8 +1059,8 @@
       ],
       "ui_languages": [
         "de",
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1079,8 +1079,8 @@
       },
       "pack": {
         "path": "packs/de/de@1.0.0.json",
-        "content_hash": "sha256:e4ec4a9734fef43a64285d78b6eae2689574ce331943f7d611440bbd450e8d6f",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:8d905bec469c7fd7be0fee1801e3f7a73c2d9d2287f1aa63c309bb09f8f6c99f",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1111,9 +1111,9 @@
         "es"
       ],
       "ui_languages": [
-        "fr",
         "es",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1132,8 +1132,8 @@
       },
       "pack": {
         "path": "packs/es/es@1.0.0.json",
-        "content_hash": "sha256:7f66ffbca534115aa04fe157f6533174a4934b69b76549ad2b7e18a5054345c6",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:6008764a10d15a016e8b7e9eb26ee6505afa2920ff9f6e4477ee0d1505011e49",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1163,8 +1163,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1183,8 +1183,8 @@
       },
       "pack": {
         "path": "packs/eu-sce/eu-sce@1.0.0.json",
-        "content_hash": "sha256:c6c1189fe3739d0d9db252e999b45af95e8fed5f06f718235869977b42184334",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:e9b383fd754c2f9b90c5a43366dfe07acb72b94b130934ce5bf939ddbdfcfcf9",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1216,8 +1216,8 @@
       ],
       "ui_languages": [
         "fi",
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1236,8 +1236,8 @@
       },
       "pack": {
         "path": "packs/fi/fi@1.0.0.json",
-        "content_hash": "sha256:6cabd63bd6d31466eb956970d9918dd02a32b69d0d9451a03d5aa1668f6192b6",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:d333b876a8468eabfe37c105a42a52fc6a6fce5851f4c9a442128ac5f7e3f6a0",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1287,8 +1287,8 @@
       },
       "pack": {
         "path": "packs/fr/fr@1.0.0.json",
-        "content_hash": "sha256:8d11a9ba354e91c83b6d4889728857b355623ffc7d1f547ca9b8fa7dac6d892e",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:0a10cf7cbc89fec8dd71d7a633af3cc5e9b67dda57a2d65869e5206b858bb794",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1318,8 +1318,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1338,8 +1338,8 @@
       },
       "pack": {
         "path": "packs/gb-ews/gb-ews@1.0.0.json",
-        "content_hash": "sha256:e5b19e9faed6c0e65fa73b289fa53104014e5982cf9d3f434eb52c94b54a7917",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:5386caa5b257aeb673ee0974b19285b403d4f1fad967e2ea210222e75f7fd8b7",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1369,8 +1369,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1389,8 +1389,8 @@
       },
       "pack": {
         "path": "packs/gb-sct/gb-sct@1.0.0.json",
-        "content_hash": "sha256:f59b82bdbbfea288de85340b7a5e7706c57b7fb344ad164aff9ac658c3003312",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:6f4df50662536aa7cc84ddf3680be9548430507ba4a18ba82ecec7be8e54fde2",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1422,8 +1422,8 @@
       ],
       "ui_languages": [
         "id",
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1442,8 +1442,8 @@
       },
       "pack": {
         "path": "packs/id/id@1.0.0.json",
-        "content_hash": "sha256:a1ba3869fc1765c9c40eedf6f4f0e239dd13197aeea33e277f8d5c3edb2d6ca1",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:7925ca588517059439750eeda726b3a753906b99ad89b25c0dd914726faed35d",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1473,8 +1473,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1493,8 +1493,8 @@
       },
       "pack": {
         "path": "packs/in-mh/in-mh@1.0.0.json",
-        "content_hash": "sha256:849e180055e9a52adbabef7cbea4d5d44637be5bb8373ba325d0b1f83a4c9003",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:65ab4f63b711b7ba04adcaf8a99d631d3956b9f87953e03d3d239cdad1de0b81",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1524,8 +1524,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1544,8 +1544,8 @@
       },
       "pack": {
         "path": "packs/in-multi/in-multi@1.0.0.json",
-        "content_hash": "sha256:72cea11341fb6b5dd63f02500f1856ce89cd2135e16689aca4709d1673718eb1",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:ff3a3bf7461d0d2f2580cc02dc3f19bf272f89fca07e57937dbbe46b99b1cd61",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1577,8 +1577,8 @@
       ],
       "ui_languages": [
         "it",
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1597,8 +1597,8 @@
       },
       "pack": {
         "path": "packs/it/it@1.0.0.json",
-        "content_hash": "sha256:e3133023ec6ca5912a4e66e0a995fc7acf9155a7891852b1b1b122b3b81eb393",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:3c9eb043f4728f435dd36d08ed9ed180b329b3bef7fba3e5bcede2c0ecf0a2ad",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1630,8 +1630,8 @@
       ],
       "ui_languages": [
         "ja",
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1650,8 +1650,8 @@
       },
       "pack": {
         "path": "packs/jp/jp@1.0.0.json",
-        "content_hash": "sha256:aee5116bd60251db4efd879578864a59cd6f97612b3eeb322bd5c314625eea9b",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:1f1c9d34a610c19eb36bf8d1f1fecce1cd722d494d1a83ce792a18062b69279e",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1681,8 +1681,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1701,8 +1701,8 @@
       },
       "pack": {
         "path": "packs/ke/ke@1.0.0.json",
-        "content_hash": "sha256:5e8db03e949198289d94ce0278fd753d3709300420f1e606c91c9ac2b95dbe1a",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:02d6bdf9f73473099743b8ed7a2d580c60ba46292ba79e1bbf805ba75830e51c",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1734,8 +1734,8 @@
       ],
       "ui_languages": [
         "ko",
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1754,8 +1754,8 @@
       },
       "pack": {
         "path": "packs/kr/kr@1.0.0.json",
-        "content_hash": "sha256:dfa5246248474180f55e000a85d62d9bac6b8bb602183611005ebf736b69de99",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:ed68913e6432b5ede38ba70ec14f82d3564e4a6f04613e5e51d25d1d5737e869",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1786,9 +1786,9 @@
         "es"
       ],
       "ui_languages": [
-        "fr",
         "es",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1807,8 +1807,8 @@
       },
       "pack": {
         "path": "packs/mx/mx@1.0.0.json",
-        "content_hash": "sha256:69d8a9c4ae9c314609d09f65ccef5462849922a7036b09fced833de11eb4e290",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:dabb9b489277337e551517d6deade298ca928ac0fb309ca6316dd451ffd8fa49",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1838,8 +1838,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1858,8 +1858,8 @@
       },
       "pack": {
         "path": "packs/nz/nz@1.0.0.json",
-        "content_hash": "sha256:61d55f43c19b998c04b9cca569f66d70cb3e0969d5ff9298f63fe3e4abaa1c20",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:161f64cf27179ad16d81307da53a546754dca0bb2239f2a0758bdd470737a3c7",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1891,8 +1891,8 @@
       ],
       "ui_languages": [
         "tl",
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1911,8 +1911,8 @@
       },
       "pack": {
         "path": "packs/ph/ph@1.0.0.json",
-        "content_hash": "sha256:44bf5c7b5c1a5771c1dd7407605c1ae774440400b0d874b148f5da1f98285c15",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:177199922867d47d1f5ace596c254bd02dfbc8ab61e58360d514ec0e6e761e35",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1943,9 +1943,9 @@
         "pt"
       ],
       "ui_languages": [
-        "fr",
         "pt",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -1964,8 +1964,8 @@
       },
       "pack": {
         "path": "packs/pt/pt@1.0.0.json",
-        "content_hash": "sha256:1840e75d3548dc3595ffd3d5bf9c53e834ce32fe107d7d7f87e2109d37b7dc3d",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:bfc7ee70d3f44a50676a0099f4a5572122a27d3167f41a9f4c6f6a9388765e87",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -1997,8 +1997,8 @@
       ],
       "ui_languages": [
         "ru",
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2017,8 +2017,8 @@
       },
       "pack": {
         "path": "packs/ru/ru@1.0.0.json",
-        "content_hash": "sha256:3b15d3e08218b2e7dfa1bcc0bdd091369f99babedfbe57017e57b1f82fc9e2cb",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:fdfd8cfe8ff9d2d6e911cd4713527892d1e7297d24bcb416c4c47b0d19199406",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2049,9 +2049,9 @@
         "ar"
       ],
       "ui_languages": [
+        "ar",
         "en",
-        "fr",
-        "ar"
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2070,8 +2070,8 @@
       },
       "pack": {
         "path": "packs/sa/sa@1.0.0.json",
-        "content_hash": "sha256:54e80c5c38183fc1a3c75741761658695c0d8cb127a731f87ea4638454994000",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:083dc3e584674094697efaf68878ee52a65c0f45b21699df92ad34c528d4c115",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2101,8 +2101,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2121,8 +2121,8 @@
       },
       "pack": {
         "path": "packs/sg/sg@1.0.0.json",
-        "content_hash": "sha256:a08fa62cd032ed03f880fafeef95798da1ce3db1cd06c31df5cd6bfeadd5d218",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:7a284cca9dafa58049caab56a276d198d5044be6e33e93495a10bb839512d793",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2154,8 +2154,8 @@
       ],
       "ui_languages": [
         "tr",
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2174,8 +2174,8 @@
       },
       "pack": {
         "path": "packs/tr/tr@1.0.0.json",
-        "content_hash": "sha256:93e45e726f2204555705ef291acce4508e19ab00c2c86cc0e20caca2a1d14c7e",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:e60d102adb3868b834c30a45afdff0c67bef4ea6ba6c0f05b471da5de7f25fdc",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2205,8 +2205,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2225,8 +2225,8 @@
       },
       "pack": {
         "path": "packs/us-ak/us-ak@1.0.0.json",
-        "content_hash": "sha256:760e8773d2f30190800a15d5944bab12a5da38cad856cf81be5309f2c82be0ea",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:b261594a210b40c44d0e62f7d64406d41f196b6bf1bd8e00abadd57678a74af0",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2256,8 +2256,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2276,8 +2276,8 @@
       },
       "pack": {
         "path": "packs/us-al/us-al@1.0.0.json",
-        "content_hash": "sha256:76fbdccd7a9a2b986a4d52d4f8c5a8bc77086fb12f880ec89096e5500f5f85b8",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:61552195dce9707c58c1de8d9ac61b59c15318913bbea1ae4177abec05b7a57c",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2307,8 +2307,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2327,8 +2327,8 @@
       },
       "pack": {
         "path": "packs/us-ar/us-ar@1.0.0.json",
-        "content_hash": "sha256:5b6d96d3ee17dc353a3e357a1fdbad9235a1f7a5462562fa05d41d2b4572d885",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:8c93bd83fa63f60ed5f36b71dc305fab3e2b5124b27cb4ec6179c48dac683626",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2358,8 +2358,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2378,8 +2378,8 @@
       },
       "pack": {
         "path": "packs/us-az/us-az@1.0.0.json",
-        "content_hash": "sha256:7b4dcc5fc7525962d29b7c63e85244ef95bad72b85a2a2020c47ff91db126127",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:a4845977f07fd1067fb9649b7cf03f8f1b7b5273c490cd5116f6615b6ff3252c",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2409,8 +2409,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2429,8 +2429,8 @@
       },
       "pack": {
         "path": "packs/us-ca/us-ca@1.0.0.json",
-        "content_hash": "sha256:dc128f22e3716e64ec03ccdc823185ba51eec46b245965fcdca25c60889985cd",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:106b83f850c60c8cc30417ed87c09e5e87f5452dd9ad1c116ef8aa5558a2a3e5",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2460,8 +2460,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2480,8 +2480,8 @@
       },
       "pack": {
         "path": "packs/us-co/us-co@1.0.0.json",
-        "content_hash": "sha256:bfc5b6bbfd7a3bbfa3f63a8345532ea0c9c6482f8ce98c408f1ecba7e3306d3d",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:5f9a74d22fbf887bdd9c5f72bf98ecc8f195c5f8d57ccc7f48fd7dbd9bc91182",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2511,8 +2511,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2531,8 +2531,8 @@
       },
       "pack": {
         "path": "packs/us-ct/us-ct@1.0.0.json",
-        "content_hash": "sha256:f9ad4fb1e288887a1ea665a016ded5130f3328208e4d462152512c2ebf6727a7",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:925b427f901a56a33d9fa853951d05fa548ccb4f0c2e70ce9d1ea290728957ea",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2562,8 +2562,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2582,8 +2582,8 @@
       },
       "pack": {
         "path": "packs/us-dc/us-dc@1.0.0.json",
-        "content_hash": "sha256:d5f3f3bf15db57ca3dff3b21ef461496b902226e75d4ca5c2ced0fdd9b54e9e0",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:ec3bc6d442bb3f26a39adf316d480b6655f5d4ea165cd99cdddd85d11a68ab72",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2613,8 +2613,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2633,8 +2633,8 @@
       },
       "pack": {
         "path": "packs/us-de/us-de@1.0.0.json",
-        "content_hash": "sha256:818d02b2b3baed5b12850f86b36059347bef0811e02dbe8b23a24fcc98e62269",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:c142dc8e4e2d21e2b0da58062cabb25c32bd9a4c704c04eb28befda02f19840d",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2664,8 +2664,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2684,8 +2684,8 @@
       },
       "pack": {
         "path": "packs/us-fed/us-fed@1.0.0.json",
-        "content_hash": "sha256:ba26296c046a56ba38e27d98d7aefd6ec81e4e5d66c409c94e34b55aa5396380",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:96b7ce415f200578e8b70b3b0df7f4d6943b94191fec199837406e5fda9ba3c1",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2715,8 +2715,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2735,8 +2735,8 @@
       },
       "pack": {
         "path": "packs/us-fl/us-fl@1.0.0.json",
-        "content_hash": "sha256:710e7bdf500fa4f991ff8f279ed191e5c2c1fbe3f564c176192867ab6361ee06",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:b11d1d90d6bc3e349b357e0207eb402bf258ee22a343366aa6bbedb83ff7bf91",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2766,8 +2766,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2786,8 +2786,8 @@
       },
       "pack": {
         "path": "packs/us-ga/us-ga@1.0.0.json",
-        "content_hash": "sha256:f55df5cffdf9ef12e5008a9de7f48000a2f69a6a7e7dbf8b7dfafa94bcc870e4",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:895db1ef27922ecdf9596db4fb4a1716b5ee138555e71bc8c843311f38a78cdc",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2817,8 +2817,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2837,8 +2837,8 @@
       },
       "pack": {
         "path": "packs/us-hi/us-hi@1.0.0.json",
-        "content_hash": "sha256:6c56d3383703a93ed2186595838ef3eaa6a0b7e2a5790595126de1b7099cb953",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:cbd42627925972ff2167f484ac33e8333a42ef1e5539c6fb4ea9645dba25117c",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2868,8 +2868,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2888,8 +2888,8 @@
       },
       "pack": {
         "path": "packs/us-ia/us-ia@1.0.0.json",
-        "content_hash": "sha256:7072396d9397ae3cb3f611aafd8ec2e163b998c31d648299f232cc5c2b135354",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:acb2897fe54c51e36801fa04cb2774c112adc80c6d88c774e717a7a40c233f68",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2919,8 +2919,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2939,8 +2939,8 @@
       },
       "pack": {
         "path": "packs/us-id/us-id@1.0.0.json",
-        "content_hash": "sha256:aa0bf5b85e627d9318a97437de6eb0d1aa8e7f5ac3a23eb5622e2cc33170b56f",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:bc88071f42fc9034b6eb427d7510509216e3c40025f7d8f9e2ffb05792eb4a3b",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -2970,8 +2970,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -2990,8 +2990,8 @@
       },
       "pack": {
         "path": "packs/us-il/us-il@1.0.0.json",
-        "content_hash": "sha256:60e175511d389364b050c3f5ac4e3b64c9193fb6b7b2f09a22e1493faa2391fb",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:388427a91a48448d13dde099f22abfafffc45a14aa68bd19249a8366b1b6f670",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3021,8 +3021,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3041,8 +3041,8 @@
       },
       "pack": {
         "path": "packs/us-in/us-in@1.0.0.json",
-        "content_hash": "sha256:3a4583b9247f3779292732b7a747a9ca904a0407777f04f9b1f4cef0ee53037c",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:1475b00434eae1ee1742db5fcf067718376f266704f1a80f7b46fe41b416f418",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3072,8 +3072,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3092,8 +3092,8 @@
       },
       "pack": {
         "path": "packs/us-ks/us-ks@1.0.0.json",
-        "content_hash": "sha256:1b48ebb6241adb21aa66eab9cb1baf98136419053c95c8f4c562a35d15ffeb05",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:2efa11c71d8fe061ba92ab28b13db96aa1976064d0e586e3a59fb2f3fca70fb7",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3123,8 +3123,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3143,8 +3143,8 @@
       },
       "pack": {
         "path": "packs/us-ky/us-ky@1.0.0.json",
-        "content_hash": "sha256:47ab5e86ae78d38ad2edb5b510e52158a94c560518e3db3f049cb9008d6b55cf",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:5add6aa2a2a6691895bc21a61e361cb1eda7734e94f44305e268cba10185f0d2",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3174,8 +3174,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3194,8 +3194,8 @@
       },
       "pack": {
         "path": "packs/us-la/us-la@1.0.0.json",
-        "content_hash": "sha256:8d94724b0f66faedaf8ae6c18a48132bbfaf60ee339cc15f8582dce3a2b39634",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:4c6139037658075f4316f6142755d663318e0ae7ac80dd89dcd2d2ede7d03658",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3225,8 +3225,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3245,8 +3245,8 @@
       },
       "pack": {
         "path": "packs/us-ma/us-ma@1.0.0.json",
-        "content_hash": "sha256:24034d152b89f2e48a20fc3bbe82384e8f7f3a425752a287bef5513056a21e1f",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:636ecf2c3bd8053aac686eb9b98b3394a6f33197c667fdd552e0c34def1e28d9",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3276,8 +3276,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3296,8 +3296,8 @@
       },
       "pack": {
         "path": "packs/us-md/us-md@1.0.0.json",
-        "content_hash": "sha256:74c8460924dec3eb3fb1d6e809bb99b9e476ca748e2c1fe04bd904b7b5479d8a",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:d017959a1cfd02a9d9f0dbc40b3b13dfd5e1e14f560c9609d7308f537c00333f",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3327,8 +3327,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3347,8 +3347,8 @@
       },
       "pack": {
         "path": "packs/us-me/us-me@1.0.0.json",
-        "content_hash": "sha256:6955607e4590ea9cf62555b2b7e585a0a872dff0863e90ed1033711c03e65267",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:6240881c1e5c6c4895c1158abbeadda351830e9e8f7489d633f4479ef6d68b03",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3378,8 +3378,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3398,8 +3398,8 @@
       },
       "pack": {
         "path": "packs/us-mi/us-mi@1.0.0.json",
-        "content_hash": "sha256:7e2020b3635c32a0db6d7624302e8f74eb40402391c4e5256acb06973f026aa6",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:576c4b7c1d746830e387384064253ed84b42cf2b3a077a38ab5de9ce403ab3fd",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3429,8 +3429,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3449,8 +3449,8 @@
       },
       "pack": {
         "path": "packs/us-mn/us-mn@1.0.0.json",
-        "content_hash": "sha256:71ebb7f8c4b0674c0bb1bd85f87574e777e138057b1ac921c3aaf91c6c45b63e",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:97f13088835a2a775404136bc58589f09c169ef633373ecc20198ef8a5345dec",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3480,8 +3480,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3500,8 +3500,8 @@
       },
       "pack": {
         "path": "packs/us-mo/us-mo@1.0.0.json",
-        "content_hash": "sha256:98335333add35a184b1d20d7d07acc7be697b53448cd9e79aff19c892105f5ac",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:74d3f6048ea719fb96f1e6c2690214091e29203cf1832507e8ad00d92845e3e3",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3531,8 +3531,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3551,8 +3551,8 @@
       },
       "pack": {
         "path": "packs/us-ms/us-ms@1.0.0.json",
-        "content_hash": "sha256:c21ce241c1fdeb6ddb427d58219b478ae0351c2501258a94b6139d5f53a8a3c9",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:f4fa329191801b5b7f219b2fcc7b90f16ab1b892ade5918b8c6c8b0bd5b136cf",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3582,8 +3582,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3602,8 +3602,8 @@
       },
       "pack": {
         "path": "packs/us-mt/us-mt@1.0.0.json",
-        "content_hash": "sha256:490c9c9515aff2ed53e2de1949a2fe8f89e0be232836fc62a8d09798e922b2f1",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:4fcf9f6c3ecde842c3dbf15b74e4cba8afeb05b9e22063a03179481060b01d0d",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3633,8 +3633,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3653,8 +3653,8 @@
       },
       "pack": {
         "path": "packs/us-nc/us-nc@1.0.0.json",
-        "content_hash": "sha256:656b7c4e73c8822db8c63b85a5cdf4ac28c50f5070505357cb9d48f4a53e6196",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:c049d450fa2e604d574ee4c52507b1e75921560f53eb464dba3f9144b7743bf9",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3684,8 +3684,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3704,8 +3704,8 @@
       },
       "pack": {
         "path": "packs/us-nd/us-nd@1.0.0.json",
-        "content_hash": "sha256:705ae519088e600cfebe0c8b7fadc7f6dc869c2500a8f4b4fbde194197c7098b",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:3fcc3d3205036475c5450641d641752ed02e9ed1cfb5607f5f39c84863b89d77",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3735,8 +3735,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3755,8 +3755,8 @@
       },
       "pack": {
         "path": "packs/us-ne/us-ne@1.0.0.json",
-        "content_hash": "sha256:a346836c204bf17474d286110a720daf2a113e2d896212d428504bf118e5b011",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:ef34d4810b57848003427da1ba06ce837c2e5539e489ca32d384e4a4245bd587",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3786,8 +3786,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3806,8 +3806,8 @@
       },
       "pack": {
         "path": "packs/us-nh/us-nh@1.0.0.json",
-        "content_hash": "sha256:01f7fc3d0473149543295ad5b40be3b9810d79672ac59e76692931baec654bc4",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:586e68bd96a45e03ad1e5683ca73fdfc9c8bb66aee3128cffea0dacb98ec1a7a",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3837,8 +3837,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3857,8 +3857,8 @@
       },
       "pack": {
         "path": "packs/us-nj/us-nj@1.0.0.json",
-        "content_hash": "sha256:cb6ecfcede4ecbbb24f9253eee5e5af506154bf290694d0e3c1bf9e869819e50",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:ab186f2ee063830b65994440a75b72d675ba3a931b15b831c51e384456943108",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3888,8 +3888,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3908,8 +3908,8 @@
       },
       "pack": {
         "path": "packs/us-nm/us-nm@1.0.0.json",
-        "content_hash": "sha256:465570a74ffcf6780d55d23b1e00a91437fe5bfdc9ddc0c6042929d6884861ce",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:9d0145f217af6e6375bc0fa33ee31124db714ee48083ab20ce0d4c05d9c4927c",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3939,8 +3939,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -3959,8 +3959,8 @@
       },
       "pack": {
         "path": "packs/us-nv/us-nv@1.0.0.json",
-        "content_hash": "sha256:91f9b07bde50f71fcf918689644712ba6407d92440c51a1cf405c81dc16e0459",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:8794aafe2d9525ba28caff365c7862c99f236615ca6f867720e00ca703dc715e",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -3990,8 +3990,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4010,8 +4010,8 @@
       },
       "pack": {
         "path": "packs/us-ny/us-ny@1.0.0.json",
-        "content_hash": "sha256:346cc3388ccd5fd5cc54284083f84ccc2be815b4b395b8ec31db1be49c594dc8",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:a2e255c272434f812f7db43c818d8173e9a7b26f8a8e37d33c3136bf0862b855",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4041,8 +4041,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4061,8 +4061,8 @@
       },
       "pack": {
         "path": "packs/us-oh/us-oh@1.0.0.json",
-        "content_hash": "sha256:c64aec1071fee3b8528ca5a1a53f802eb262ea03a00deee0828520903ae38ea7",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:59f1ada1e5b2383570bd6d5f18532c75b63ff5801c544a89a509775a7b67dcb0",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4092,8 +4092,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4112,8 +4112,8 @@
       },
       "pack": {
         "path": "packs/us-ok/us-ok@1.0.0.json",
-        "content_hash": "sha256:46681e4d75131f52f1bc31307e9c34e040724be1218e9a8bb69108884d42f6d5",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:72b001bb7e54bead77a053aa2a3b5e4232176f74696da45e16102c7099df5bfc",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4143,8 +4143,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4163,8 +4163,8 @@
       },
       "pack": {
         "path": "packs/us-or/us-or@1.0.0.json",
-        "content_hash": "sha256:33a32f40f9d24ea32dc1deb404c45dc5260c42b577caeaaef9e27ce4301a3612",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:7552a2975aa255920276be9240e1a99fc15304db7e751e6a33ccd5a941f18b7d",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4194,8 +4194,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4214,8 +4214,8 @@
       },
       "pack": {
         "path": "packs/us-pa/us-pa@1.0.0.json",
-        "content_hash": "sha256:909efb22e0fb48d7725a4989c5b94539be4bda7ee3ac05f126dff358792ddc96",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:9dc143361f18f200b4ef6ef26eb47fffb2f0bb65daf1ba13407c22264043df0c",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4245,8 +4245,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4265,8 +4265,8 @@
       },
       "pack": {
         "path": "packs/us-ri/us-ri@1.0.0.json",
-        "content_hash": "sha256:a2341613f23a6bb63279c7565eb5038a720f0015247d445fe3341cab2038916a",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:18f38eb30d06cf75b1303aa9d5c516f15a6075791f999eabb8ede08eced22f61",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4296,8 +4296,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4316,8 +4316,8 @@
       },
       "pack": {
         "path": "packs/us-sc/us-sc@1.0.0.json",
-        "content_hash": "sha256:72461349ca7af0f1c60992c9fe1d007a4276fd99698527d2f6599c690f38e496",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:4b6df2a48eaa5c3f018622f9c7435b2ce01818740833f0b66aca51bd2b32de7e",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4347,8 +4347,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4367,8 +4367,8 @@
       },
       "pack": {
         "path": "packs/us-sd/us-sd@1.0.0.json",
-        "content_hash": "sha256:17a3b54d820c48cac9995eaef9969e2c12fb7688465e878fc4ecab7086009455",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:40b29e005a6fdc6bbeb8a13a78f1ec828a3fbe7f80299ca9f719b2171d810a6b",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4398,8 +4398,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4418,8 +4418,8 @@
       },
       "pack": {
         "path": "packs/us-tn/us-tn@1.0.0.json",
-        "content_hash": "sha256:dad14e6b525c1c7c4305339c673481e1055c83635ddcee67a2ec636b743c1c30",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:3304d02e2612f08a375120fb47298534514cf03be831dbf13a531c390376512a",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4449,8 +4449,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4469,8 +4469,8 @@
       },
       "pack": {
         "path": "packs/us-tx/us-tx@1.0.0.json",
-        "content_hash": "sha256:f1356bf8c735482234e98ada1b831fde67c92f619eb28935b763d684ecf0942f",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:4769b306ca165a68a845d46c7a0c84087442c4d0eab270393237dba00750cc53",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4500,8 +4500,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4520,8 +4520,8 @@
       },
       "pack": {
         "path": "packs/us-ut/us-ut@1.0.0.json",
-        "content_hash": "sha256:12dab094c9fa7d61540b50346c865cf4496ab0ced5e640dc2b52d77596edbce3",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:d612aa127a104b4813d6069682e5b35f65d45842d2830ca1c5cca2383cd77527",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4551,8 +4551,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4571,8 +4571,8 @@
       },
       "pack": {
         "path": "packs/us-va/us-va@1.0.0.json",
-        "content_hash": "sha256:eea5a5937f4b316bec9258f360e0fb9b31476152aaf49b155da98dd975510ee8",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:5ba9e09c6b04554a8168b8a0762eeea90beb63983cef5042778bcd13db44ebb3",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4602,8 +4602,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4622,8 +4622,8 @@
       },
       "pack": {
         "path": "packs/us-vt/us-vt@1.0.0.json",
-        "content_hash": "sha256:99ebe636980af243395744aded145fd5cdb9153cc802a9a05cff28c7f43c12f2",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:94e02a014c1c41cd2165a64a790f56d3e94b30feb69e8aa69aa923fdefde154c",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4653,8 +4653,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4673,8 +4673,8 @@
       },
       "pack": {
         "path": "packs/us-wa/us-wa@1.0.0.json",
-        "content_hash": "sha256:5037500c18274193c220b18daff764b3f38648d03f2156e41aa4a458c7f0e548",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:ac1fbbb7097fc491000a276f91de359d0ecebab86d0efa08de1992b6617b4047",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4704,8 +4704,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4724,8 +4724,8 @@
       },
       "pack": {
         "path": "packs/us-wi/us-wi@1.0.0.json",
-        "content_hash": "sha256:4fd63121a3afca0606a20117ad02990dbf007d8996aa951f1a9754ec4a192010",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:22d329e6be4e5715b01ed6837a23017447048264822dea557ab6a0b572447f1d",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4755,8 +4755,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4775,8 +4775,8 @@
       },
       "pack": {
         "path": "packs/us-wv/us-wv@1.0.0.json",
-        "content_hash": "sha256:640af392eda2a7ff5f835f50536ce172bcafe0e91f1d2badc9c466c6bf946bb6",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:594f221faec00211afbea1b0f31e821f7206bd23209b055d6b8ccf5081a40f28",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4806,8 +4806,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4826,8 +4826,8 @@
       },
       "pack": {
         "path": "packs/us-wy/us-wy@1.0.0.json",
-        "content_hash": "sha256:cff227469d3d3b677fac90a9755864df46052ecd20e8089aaae8c1b53685b664",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:72f81e032c7cfd113d45992f94504697f12a4e6f329aa46edb5a6a253b2a5909",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
@@ -4857,8 +4857,8 @@
         "en"
       ],
       "ui_languages": [
-        "fr",
-        "en"
+        "en",
+        "fr"
       ],
       "status": "active",
       "grade": "peer",
@@ -4877,8 +4877,8 @@
       },
       "pack": {
         "path": "packs/za/za@1.0.0.json",
-        "content_hash": "sha256:0d10d6a918eda143222c7ba46854c474a23ae33eb4a839b5d33ebf4aeae6578e",
-        "source_commit": "7c69e6133e55398f776dd8f8bdb8363479cf7615",
+        "content_hash": "sha256:c15e5dacc708cf3b771634f7abb3473613fb1097eca99b0c0ea50ec47db6192f",
+        "source_commit": "cca00f36e181b250b25924c61961fdb1fd010f14",
         "readiness": {
           "status": "ready",
           "missing": []
