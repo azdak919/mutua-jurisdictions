@@ -3,7 +3,7 @@
 **jurisdiction:** US/CA
 **law:** California Corporations Code — Cooperative Corporations
 **source_url:** https://leginfo.legislature.ca.gov/
-**last_verified:** 2026-07-13
+**last_verified:** 2026-07-27
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

@@ -3,7 +3,7 @@
 **jurisdiction:** IT
 **law:** Codice civile (titolo VI società cooperative) e leggi speciali
 **source_url:** https://www.normattiva.it/
-**last_verified:** 2026-07-13
+**last_verified:** 2026-07-27
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

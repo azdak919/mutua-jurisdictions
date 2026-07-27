@@ -1,8 +1,9 @@
 {
-  "content_hash": "bf692a7e00e07cf3ad7ec32c285c1a49ad0fc4841eadbdb622780e55a0f86144",
+  "content_hash": "bc74bf86fbc31be6dd4708f2ef0eb52541c5fe408ca2ae30e9964813588040f0",
   "hash_algo_version": 2,
   "last_verified": "2026-07-15",
-  "last_attempt": "2026-07-15",
+  "last_attempt": "2026-07-27",
   "law_version": "draft-scaffold",
-  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003R1435"
+  "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003R1435",
+  "pending_human_review": true
 }
