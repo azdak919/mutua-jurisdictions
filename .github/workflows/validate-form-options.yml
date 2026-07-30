@@ -1,0 +1,30 @@
+name: Validate form_options
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**/form_options.json"
+      - "registry/registry.json"
+      - "scripts/validate_form_options.py"
+      - ".github/workflows/validate-form-options.yml"
+  pull_request:
+    paths:
+      - "**/form_options.json"
+      - "registry/registry.json"
+      - "scripts/validate_form_options.py"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Schema check form_options + registry
+        run: python3 scripts/validate_form_options.py
