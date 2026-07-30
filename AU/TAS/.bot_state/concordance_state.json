@@ -1,8 +1,9 @@
 {
-  "content_hash": "2daf9414555c25c1c10ca314c4507c32fca8709532d2a3bcf23b1d2fb2527670",
+  "content_hash": "7cb2dec9d94d62c35f573f1bea6288f3bda62b994e6d7a2d6c299f0a2c18a337",
   "hash_algo_version": 2,
   "last_verified": "2026-07-15",
-  "last_attempt": "2026-07-15",
+  "last_attempt": "2026-07-27",
   "law_version": "draft-scaffold",
-  "source_url": "https://www.legislation.tas.gov.au/"
+  "source_url": "https://www.legislation.tas.gov.au/",
+  "pending_human_review": true
 }
