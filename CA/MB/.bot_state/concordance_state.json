@@ -1,8 +1,9 @@
 {
-  "content_hash": "74b0a3466919934c1f91e163b8e1a351a2b4b402ebea6d6e19818fb4d40a78a8",
+  "content_hash": "d9a25cb15cd18cc8321235b3891e03be8966b4a68c587a7b94ce6d2e5c245711",
   "last_verified": "2026-07-15",
   "law_version": "2024",
-  "last_attempt": "2026-07-15",
+  "last_attempt": "2026-07-27",
   "source_url": "https://web2.gov.mb.ca/laws/statutes/ccsm/c223.php",
-  "hash_algo_version": 2
+  "hash_algo_version": 2,
+  "pending_human_review": true
 }

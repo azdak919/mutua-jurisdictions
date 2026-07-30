@@ -1,8 +1,9 @@
 {
-  "content_hash": "6cd5b9cbe76b3634d1282691ccac4f82c3eb8282d089f57c1b19249dce889d93",
+  "content_hash": "c71aaa36c17cbad3253872f43f0161fa0d95904bce00d9f4c3a77b959739e532",
   "hash_algo_version": 2,
   "last_verified": "2026-07-15",
-  "last_attempt": "2026-07-15",
+  "last_attempt": "2026-07-27",
   "law_version": "draft-scaffold",
-  "source_url": "https://www.legislation.qld.gov.au/"
+  "source_url": "https://www.legislation.qld.gov.au/",
+  "pending_human_review": true
 }
