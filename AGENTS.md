@@ -13,7 +13,7 @@ Statuts : `open` · `ready` (tech/tests OK pour tenter) · `blocked` · `wontfix
 
 | ID | Dette | Pourquoi c'est volontaire | Signaux « tech assez mûre » | Effort | Statut |
 |----|-------|---------------------------|------------------------------|--------|--------|
-| D1 | Pas de validation automatisée (schema/lint) des `form_options.json` / `registry.json` | Chaque leaf/juridiction est vérifiée à la main aujourd'hui ; ajouter un schéma trop tôt figerait un format encore mouvant (ex. ajout récent de `ui.language`) | Le format `form_options.json` s'est stabilisé sur plusieurs juridictions sans changement structurel | S–M | open |
+| D1 | Pas de validation automatisée (schema/lint) des `form_options.json` / `registry.json` | Chaque leaf/juridiction est vérifiée à la main aujourd'hui ; ajouter un schéma trop tôt figerait un format encore mouvant (ex. ajout récent de `ui.language`) | Le format `form_options.json` s'est stabilisé sur plusieurs juridictions sans changement structurel | S–M | resolved |
 
 *(Tableau vierge — ajouter une ligne seulement si le même problème revient 2× dans des sessions distinctes, ou si l'humain le demande.)*
 
@@ -21,6 +21,7 @@ Statuts : `open` · `ready` (tech/tests OK pour tenter) · `blocked` · `wontfix
 
 | ID | Résolu | Note |
 |----|--------|------|
+| D1 | 2026-07-30 | `scripts/validate_form_options.py` — clés requises jurisdiction/language_options + registry ids uniques |
 
 ### Balises anti-glouton
 
