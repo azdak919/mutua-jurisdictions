@@ -1,8 +1,9 @@
 {
-  "content_hash": "51166a61b9fdcfe110bd572c21ab39dc032aceb6ad42b5e98aaaea3693b9711a",
+  "content_hash": "898cb403433473dbf75dc983b77aea4577c1c0f5ea9f7efd6aa664845d565844",
   "hash_algo_version": 2,
-  "last_attempt": "2026-07-27",
+  "last_attempt": "2026-08-03",
   "last_verified": "2026-07-27",
   "law_version": "draft-scaffold",
-  "source_url": "https://leginfo.legislature.ca.gov/"
+  "source_url": "https://leginfo.legislature.ca.gov/",
+  "pending_human_review": true
 }

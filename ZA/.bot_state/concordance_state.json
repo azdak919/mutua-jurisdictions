@@ -1,6 +1,8 @@
 {
-  "last_attempt": "2026-07-13",
+  "last_attempt": "2026-08-03",
   "last_verified": "2026-07-13",
-  "fetch_error": "fetch_failed",
-  "source_url": "https://www.gov.za/"
+  "source_url": "https://www.gov.za/",
+  "content_hash": "97652e08b790a0e2e3b69bc6eca214b8c04c4aef18814b67855e05690759c774",
+  "hash_algo_version": 2,
+  "law_version": "draft-scaffold"
 }
