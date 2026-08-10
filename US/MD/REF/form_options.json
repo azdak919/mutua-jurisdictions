@@ -37,7 +37,8 @@
         "user": false,
         "worker": true,
         "support": false
-      }
+      },
+      "memberMode": "worker_only"
     },
     {
       "id": "consumer",
@@ -49,7 +50,8 @@
         "user": true,
         "worker": false,
         "support": false
-      }
+      },
+      "memberMode": "user_only"
     },
     {
       "id": "multi",
@@ -61,7 +63,8 @@
         "user": true,
         "worker": true,
         "support": false
-      }
+      },
+      "memberMode": "multi"
     },
     {
       "id": "producer",
@@ -73,7 +76,8 @@
         "user": true,
         "worker": false,
         "support": false
-      }
+      },
+      "memberMode": "user_only"
     },
     {
       "id": "other",
@@ -85,7 +89,8 @@
         "user": true,
         "worker": false,
         "support": false
-      }
+      },
+      "memberMode": "free"
     }
   ],
   "mission_legal_note": "",
