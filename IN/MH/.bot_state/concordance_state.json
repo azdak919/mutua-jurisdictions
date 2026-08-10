@@ -1,8 +1,9 @@
 {
-  "content_hash": "e0fc72b6c1e24c1285ba70dfbd0b966165b9107d2fbfed0b4774f914170d4fb1",
+  "content_hash": "1272c180b774c4f300406894e744401344ac89133ee68badc371571df280c85d",
   "hash_algo_version": 2,
-  "last_attempt": "2026-07-27",
+  "last_attempt": "2026-08-10",
   "last_verified": "2026-07-27",
   "law_version": "draft-scaffold",
-  "source_url": "https://www.maharashtra.gov.in/"
+  "source_url": "https://www.maharashtra.gov.in/",
+  "pending_human_review": true
 }
