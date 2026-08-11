@@ -2,8 +2,9 @@
   "content_hash": "963da295f935206710612f12a86c206f781deea9281519ed893b61fb3134729c",
   "hash_algo_version": 2,
   "last_verified": "2026-07-15",
-  "last_attempt": "2026-07-27",
+  "last_attempt": "2026-08-10",
   "law_version": "draft-scaffold",
   "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-1.7/",
-  "pending_human_review": true
+  "pending_human_review": true,
+  "fetch_error": "fetch_failed"
 }
