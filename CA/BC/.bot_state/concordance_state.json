@@ -1,10 +1,9 @@
 {
-  "content_hash": "a40d46510219a9e3d282aeb82c48ad4b9c60e8c71135f20c60a21423efec9f40",
+  "content_hash": "fbb83667e91df27c74645570ce556e94070cf6fbedc5c395992f8b29ffd8b32e",
   "last_verified": "2026-07-15",
   "law_version": "2026",
-  "last_attempt": "2026-08-11",
+  "last_attempt": "2026-08-17",
   "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/99028_01",
   "hash_algo_version": 2,
-  "pending_human_review": true,
-  "fetch_error": "fetch_failed"
+  "pending_human_review": true
 }
