@@ -1,4 +1,4 @@
-name: Validate form_options
+name: Vérification
 
 on:
   push:
@@ -19,7 +19,8 @@ permissions:
   contents: read
 
 jobs:
-  validate:
+  test:
+    name: test
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
