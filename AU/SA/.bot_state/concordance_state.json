@@ -1,8 +1,8 @@
 {
-  "last_attempt": "2026-08-17",
+  "last_attempt": "2026-08-24",
   "last_verified": "2026-07-15",
   "source_url": "https://www.legislation.sa.gov.au/",
-  "content_hash": "ea4b3e972d6b6368abd7f256cff475a223eae0d80b9185bd8609d8b385bcb4a1",
+  "content_hash": "c05976e1941da67398718a46ab9063fd70d83e51f96289dd510c4de349511c5e",
   "hash_algo_version": 2,
   "law_version": "draft-scaffold",
   "pending_human_review": true
