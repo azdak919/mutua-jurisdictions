@@ -2,8 +2,9 @@
   "content_hash": "fbb83667e91df27c74645570ce556e94070cf6fbedc5c395992f8b29ffd8b32e",
   "last_verified": "2026-07-15",
   "law_version": "2026",
-  "last_attempt": "2026-08-17",
+  "last_attempt": "2026-08-24",
   "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/99028_01",
   "hash_algo_version": 2,
-  "pending_human_review": true
+  "pending_human_review": true,
+  "fetch_error": "fetch_failed"
 }
