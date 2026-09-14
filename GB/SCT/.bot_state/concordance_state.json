@@ -1,9 +1,9 @@
 {
-  "content_hash": "b8503ae1cb07e7fe88bfdc64ca37e7b7f65846bc188f1008a9a080f0e0333b2f",
+  "content_hash": "91a74bca0aeb8896f74b136b6d37ff5e2f98f6edcf08f92fe235f3ff1861a09a",
   "hash_algo_version": 2,
   "last_verified": "2026-07-15",
-  "last_attempt": "2026-09-07",
+  "last_attempt": "2026-09-14",
   "law_version": "draft-scaffold",
   "source_url": "https://www.legislation.gov.uk/",
-  "pending_human_review": true
+  "pending_user_verification": true
 }

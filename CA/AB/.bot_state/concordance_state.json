@@ -1,9 +1,9 @@
 {
-  "content_hash": "acabd01a253d4a915362bb187a041968d22de688656662f407bcdadaaa32a14c",
+  "content_hash": "792dac41611b3b524772058fe149f3e4bc6ff47e89b0f8bc23f4e1d7b005450d",
   "hash_algo_version": 2,
   "last_verified": "2026-07-15",
-  "last_attempt": "2026-09-07",
+  "last_attempt": "2026-09-14",
   "law_version": "draft-scaffold",
   "source_url": "https://www.alberta.ca/",
-  "pending_human_review": true
+  "pending_user_verification": true
 }
