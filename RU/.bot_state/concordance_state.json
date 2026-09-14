@@ -1,9 +1,9 @@
 {
-  "content_hash": "c29f60089d54b73b2e60b3d28f1fe9887dc8e0440ccadf14e84546d98cf6eae5",
+  "content_hash": "bc88a75359dbf0680bcfbc370c678ca824d202dd9ca572ac87d7b47986bd6658",
   "hash_algo_version": 2,
-  "last_attempt": "2026-09-07",
+  "last_attempt": "2026-09-14",
   "last_verified": "2026-07-27",
   "law_version": "draft-scaffold",
   "source_url": "http://pravo.gov.ru/",
-  "pending_human_review": true
+  "pending_user_verification": true
 }
