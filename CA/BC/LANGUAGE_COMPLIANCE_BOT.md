@@ -4,7 +4,7 @@
 **law:** French language services (designated areas and policies)
 **authority:** Government of British Columbia
 **source_url:** https://www.bclaws.gov.bc.ca/
-**last_verified:** 2026-09-07
+**last_verified:** 2026-09-14
 **law_version:** Current policies
 **schema_version:** 1.0
 **bot_type:** LANGUAGE_COMPLIANCE
