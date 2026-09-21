@@ -1,9 +1,9 @@
 {
-  "content_hash": "e421dffaee769220d713ba759b5c7ee9893b22b9bcc84567240227071eda98e3",
+  "content_hash": "7bdc7d813dfac8935c1dffbeb30ad6f5212ce48d232d25aa3c264ca374291a00",
   "last_verified": "2026-07-15",
-  "last_attempt": "2026-08-31",
+  "last_attempt": "2026-09-21",
   "law_version": "Modifiée le 2026-02-24",
   "source_url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.2",
   "hash_algo_version": 2,
-  "pending_human_review": true
+  "pending_user_verification": true
 }
