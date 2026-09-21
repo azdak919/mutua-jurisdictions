@@ -1,9 +1,9 @@
 {
-  "content_hash": "d08653a3b95bf2f97d6455e8f5a6940f44c5fac01298d9b432d653577621194a",
+  "content_hash": "c5016c7fb15d8740b677eb1ef83fe714445317832426c58e9f8841dcc0910628",
   "hash_algo_version": 2,
-  "last_attempt": "2026-08-31",
+  "last_attempt": "2026-09-21",
   "last_verified": "2026-07-27",
   "law_version": "draft-scaffold",
   "source_url": "https://www.normattiva.it/",
-  "pending_human_review": true
+  "pending_user_verification": true
 }
