@@ -4,7 +4,7 @@
 **law:** Charte de la langue française (RLRQ, c. C-11)
 **authority:** Office québécois de la langue française (OQLF)
 **source_url:** https://www.legisquebec.gouv.qc.ca/fr/document/cs/C-11
-**last_verified:** 2026-09-28
+**last_verified:** 2026-10-05
 **law_version:** Incluant modifications en vigueur au 2025-06-01
 **schema_version:** 1.0
 
