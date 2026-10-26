@@ -1,10 +1,9 @@
 {
-  "last_attempt": "2026-10-19",
+  "last_attempt": "2026-10-26",
   "last_verified": "2026-07-13",
   "source_url": "https://www.gov.za/",
-  "content_hash": "70c86ec1aebc50a168b8191bcd32425826a1404226fa408b880a2105fed6a418",
+  "content_hash": "aeef02f81722a1deed15431cad57c0cd522760083b327155dd56c7b1ec1f25f9",
   "hash_algo_version": 2,
   "law_version": "draft-scaffold",
-  "pending_user_verification": true,
-  "fetch_error": "fetch_failed"
+  "pending_user_verification": true
 }
