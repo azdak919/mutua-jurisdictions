@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "pk-kp",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "The Co-operative Societies Act, 1925 (Sind Act VII of 1925), as in force in Khyber Pakhtunkhwa (enacted and published in English)",
+    "url": "https://kpcode.kp.gov.pk/homepage/lawDetails/912"
+  },
+  "default_reason": "Loi adoptée et publiée en anglais ; texte officiel du Khyber Pakhtunkhwa Code en anglais."
+}
