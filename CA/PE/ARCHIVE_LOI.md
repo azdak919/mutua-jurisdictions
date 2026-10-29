@@ -40,24 +40,25 @@ been given in the manner provided by the bylaws;
 person, or
 (ii) any other relative of that person or of his spouse who has the same home as
 that person;
-(g) “inspector” means the person appointed to perform the duties of the inspector of cooperatives incorporated under this Act or to which this Act applies;
+(g) “inspector” means the person appointed to perform the duties of the inspector of co-operatives incorporated under this Act or to which this Act applies;
 (h) “member” means a person, association, society, partnership, corporation or
 institution that, pursuant to the bylaws of an association is a member of the
-(i) (j)
-(k) (l)
-(m) association and, in any case, includes a person who has subscribed to the articles of
+REGULATIONS AND BYLAWS
+t c
+association and, in any case, includes a person who has subscribed to the articles of
 incorporation;
-“Minister” means the Minister of Justice and Public Safety and Attorney General;
-“officer” includes a president, chairman, secretary, treasurer, member of a board of
+(i) “Minister” means the Minister of Justice and Public Safety and Attorney General;
+(j) “officer” includes a president, chairman, secretary, treasurer, member of a board of
 directors or other person empowered under this Act, the regulations or the bylaws to
 give directions relating to the business of the association;
-“registrar” means the person appointed to perform the duties as registrar of cooperatives incorporated under this Act or to which this Act applies;
-“regulations” means regulations made by the Lieutenant Governor in Council
+(k) “registrar” means the person appointed to perform the duties as registrar of co-operatives incorporated under this Act or to which this Act applies;
+(l) “regulations” means regulations made by the Lieutenant Governor in Council
 pursuant to this Act;
-“co-op share” means a share in the capital stock of an association to which no
+(m) “co-op share” means a share in the capital stock of an association to which no
 special preferences, rights, conditions, restrictions, limitations of prohibitions are
 attached either by the articles of incorporation or amalgamation agreement of the
 association or by the by-laws thereof. 1976, c.7, s.1; 1980, c.2, s.3; 1993, c.29, s.4; 1994, c.48,
+s.8; 1997,c.20,s.3; 2000,c.5,s.3; 2010,c.14,s.3; 2012,c.17,s.2; 2015,c.28,s.3.
 ```
 
 ### s. 2 — Purpose of Act
@@ -67,25 +68,25 @@ The purpose of this Act is to provide for the incorporation, inspection, examina
 supervision of associations whose primary purpose is to provide service to their members and
 which belong to the people who use their services, the control of which rests equally with all
 their members, and the gains from which are distributed among the members in proportion to
+the use they make of these services. 1976, c.7, s.2.
 ```
 
 ### s. 3 — Application of Act
 
 ```text
-(1)
-This Act applies to all associations incorporated under this Act and to all associations to
+(1) This Act applies to all associations incorporated under this Act and to all associations to
 which the Co-operative Associations Act R.S.P.E.I. 1974, Cap. C-21 applied at the coming
 into force of this Act.
-(2) Companies Act
+Companies Act
+(2) The Companies Act R.S.P.E.I. 1988, Cap. C-14 does not apply to an association. 1976, c.7, s.3.
 ```
 
 ### s. 4 — Inspector of co-operatives
 
 ```text
-(1)
-There shall be appointed an inspector of co-operatives.
-(2) Duties of inspector
-The inspector
+(1) There shall be appointed an inspector of co-operatives.
+Duties of inspector
+(2) The inspector
 (a) shall examine the articles of incorporation and bylaws of all proposed associations
 desiring to be incorporated under this Act, inquire into the conditions under which
 any proposed association is intended to operate and approve or refuse to approve any
@@ -97,24 +98,23 @@ Act; and
 (e) repealed by 2005,c.29,s.1;
 (f) shall perform such other duties as may be required under this Act and as the Minister
 may direct.
-tc
-(3) Examination on oath
-Repealed by 2005,c.29,s.1.
-(4) Failure to comply with request, offence
-Repealed by 2005,c.29,s.1.
-```
-
-### s. 5 — Housing Corporation, re
-
-```text
-(1)
-(2) Notwithstanding any other provisions of this Act, the supervision and regulation of the
+REGULATIONS AND BYLAWS
+Examination on oath
+(3) Repealed by 2005,c.29,s.1.
+Failure to comply with request, offence
+(4) Repealed by 2005,c.29,s.1.
+Housing Corporation, re
+(5) Notwithstanding any other provisions of this Act, the supervision and regulation of the
 company referred to in subsection 5(2) and any matters relating to the supervision and
 regulation of the company shall be under the Prince Edward Island Housing Corporation
 established under the Housing Corporation Act R.S.P.E.I. 1988, Cap. H-11, and not under the
 inspector or any other person under this Act. 1976, c.7, s.4; 1980, c.2, s.3; 1994, c.48, s.8; 2005,c.29,s.1.
-Eligibility for incorporation
-Any three or more persons of the age of majority, or any two or more associations may by
+```
+
+### s. 5 — Eligibility for incorporation
+
+```text
+(1) Any three or more persons of the age of majority, or any two or more associations may by
 subscribing their names to articles of incorporation in a form approved by the inspector and
 otherwise complying with the requirements of this Act respecting incorporation, form an
 association for the purpose of establishing and carrying on, on a co-operative basis, any
@@ -128,12 +128,13 @@ limited by the articles of incorporation to the amount, if any, unpaid on the
 membership fee which each member undertakes to contribute to the association, in
 this Act termed “an association limited by membership”.
 Housing co-operatives
-Notwithstanding subsection (1), any five or more persons who desire to associate themselves
+(2) Notwithstanding subsection (1), any five or more persons who desire to associate themselves
 as an incorporated company for the purpose of building and providing sufficient and suitable
 dwelling houses in any part of the province and selling and leasing the dwelling houses or
 apartments or rooms therein and to carry out the purposes and powers which a company may
 have under the provisions of the Housing Corporation Act, may be incorporated under this
 Act in the same manner as provided for other associations under this Act. 1976, c.7, s.5;
+2005,c.29,s.2.
 ```
 
 ### s. 6 — Association limited by shares
@@ -148,13 +149,15 @@ name and with “Limited” as the last word in its name,
 (iv) the par value of the shares;
 (b) no subscriber to the articles of incorporation may subscribe for less than one share;
 and
+REGULATIONS AND BYLAWS
+t c
+(c) each subscriber shall write opposite to his name the number of shares he subscribes
+for and his address. 1976, c.7, s.6.
 ```
 
 ### s. 7 — Association limited by membership
 
 ```text
-each subscriber shall write opposite to his name the number of shares he subscribes
-for and his address. 1976, c.7, s.6.
 In the case of an association limited by membership,
 (a) the articles of incorporation shall state
 (i) the name of the association with the word “Co-operative” as a part of its
@@ -164,6 +167,7 @@ name and with “Limited” as the last word in its name,
 (iv) the amount of annual or other periodic membership fee as is prescribed by
 the bylaws; and
 (b) each subscriber shall write his address opposite to his name. 1976, c.7, s.7;
+2015,c.36,s.21(2).
 ```
 
 ### s. 8 — Provisional directors
@@ -172,25 +176,26 @@ the bylaws; and
 Articles of incorporation shall contain or be accompanied by a list of the names and addresses
 of not fewer than three persons to be provisional directors of the association and to hold
 office as such until the first meeting of members following incorporation of the association.
+1976, c.7, s.8.
 ```
 
 ### s. 9 — Subscribers to articles of incorporation
 
 ```text
 The articles of incorporation shall be signed by each subscriber in the presence of at least one
+witness, each of whom shall sign his name and write his address. 1976, c.7, s.9.
 ```
 
 ### s. 10 — Names
 
 ```text
-(1)
-Notwithstanding sections 6 and 7, an association
+(1) Notwithstanding sections 6 and 7, an association
 (a) may have the word “Co-opérative” or “Coopérative” as part of its name in place of
 the word “Co-operative”; or
 (b) may have the word “Limitée” or the contraction “Ltd.” or the contraction “Ltée.” as
 the last word of its name in place of the word “Limited”.
-(2) Holding out as a co-operative prohibited
-No person doing business in the province shall use the word “co-operative” or any
+Holding out as a co-operative prohibited
+(2) No person doing business in the province shall use the word “co-operative” or any
 abbreviation or derivation thereof as part of its name with respect to its services or its method
 of conducting business or hold itself out to the public in advertisements, literature, signs,
 announcements, or in any other manner to be co-operative unless
@@ -206,37 +211,29 @@ of the word “co-operative”. 1976, c.7, s.10; 2005,c.29,s.3; 2015,c.36,s.21(3
 ### s. 11 — Filing copies of articles of incorporation & deposit of fees
 
 ```text
-(1)
-Two copies of the articles of incorporation, together with a deposit of the fees payable to the
+(1) Two copies of the articles of incorporation, together with a deposit of the fees payable to the
 registrar and two copies of the bylaws signed by the subscribers to the articles of
 incorporation shall be submitted to the inspector, who on approval thereof shall endorse
 thereon a certificate to that effect, dated and signed by him, and shall thereupon transmit to
 the registrar one copy of the articles of incorporation and one copy of the bylaws.
-(2) Refusal of articles
-If the inspector does not approve the articles of incorporation and bylaws, he shall return
+Refusal of articles
+(2) If the inspector does not approve the articles of incorporation and bylaws, he shall return
 them together with the deposit to the proposed association with a statement of his reasons for
 not approving.
-(3) Appeal to Minister
-A subscriber who is dissatisfied by the refusal of the inspector to approve articles of
+Appeal to Minister
+(3) A subscriber who is dissatisfied by the refusal of the inspector to approve articles of
 incorporation and bylaws may within thirty days of the refusal appeal to the Minister who
 may confirm, vary or reverse the decision of the inspector. 1976, c.7, s.11; 1980, c.2, s.3; 1994, c.48,
+s.8.
 ```
 
-### s. 12 — s.8.
+### s. 12 — Registration of articles
 
 ```text
-(1)
-```
-
-### s. 13 — Registration of articles
-
-```text
-(1)
-(2) (3)
-Subject to subsection (2), on receipt of articles of incorporation and bylaws duly approved by
+(1) Subject to subsection (2), on receipt of articles of incorporation and bylaws duly approved by
 the inspector or the Minister in case of appeal, the registrar shall register them.
 Registrar not to register certain articles & bylaws
-The registrar shall not register articles of incorporation and bylaws of an association
+(2) The registrar shall not register articles of incorporation and bylaws of an association
 (a) whose name is identical with that of any other subsisting association or company,
 incorporated or otherwise, or so nearly resembling the same as to be calculated to
 deceive except where such subsisting association or company is in the course of
@@ -246,40 +243,46 @@ words “Royal” or “Imperial” or which in the opinion of the registrar sug
 calculated to suggest the patronage of the Sovereign or any member of the Royal
 Family or connection with the Sovereign’s Government or any department thereof; or
 (c) whose name is otherwise objectionable. 1976, c.7, s.12; 2022,c.62,s.13.
-Certification of incorporation
-On registration of articles of incorporation and bylaws, the registrar shall certify under his
+```
+
+### s. 13 — Certification of incorporation
+
+```text
+(1) On registration of articles of incorporation and bylaws, the registrar shall certify under his
 hand that the association is incorporated under this Act.
 Certificate as evidence
-A certificate of incorporation given by the registrar in respect of any association shall be
+(2) A certificate of incorporation given by the registrar in respect of any association shall be
 conclusive evidence that all the requirements of this Act respecting incorporation have been
 complied with and that the association is incorporated under this Act.
 Effect of incorporation
-From the date of incorporation mentioned in the certificate of incorporation, the subscribers
+(3) From the date of incorporation mentioned in the certificate of incorporation, the subscribers
 to the articles of incorporation, together with such other persons as may from time to time
 become members of the association, shall be a body corporate by the name mentioned in the
 certificate of incorporation, capable forthwith of exercising all the functions of an
 incorporated association and having perpetual succession and a common seal with power to
+REGULATIONS AND BYLAWS
+t c
 hold lands, but with such liability on the part of the members to contribute to the assets of the
+association in the event of its being wound up as is mentioned in this Act. 1976, c.7, s.13.
 ```
 
 ### s. 14 — Articles & bylaws binding upon
 
 ```text
-(1)
-(2) The articles of incorporation and bylaws shall bind the association and the members thereof
+(1) The articles of incorporation and bylaws shall bind the association and the members thereof
 to the same extent as if they respectively had been signed and sealed by each member, his
 heirs, executors and administrators, to observe all the provisions of the articles and of the
 bylaws subject to this Act.
 No set-off against share capital
-A member of an association is not entitled to set-off any balance that the member has in his
+(2) A member of an association is not entitled to set-off any balance that the member has in his
 share capital account against any debt due from that member to the association. 1976, c.7, s.14;
+1987, c.13, s.1.
 ```
 
 ### s. 15 — Powers of associations
 
 ```text
-(1)
-Every association shall have in like manner as if the same were included among the purposes
+(1) Every association shall have in like manner as if the same were included among the purposes
 and objects set out in its articles of incorporation all corporate powers and capacity necessary
 to enable it to do, in addition to the acts and things included in the objects set out in its
 articles of incorporation, all or any of the following acts or things, that is to say, to:
@@ -312,65 +315,62 @@ of the association;
 shares, stock, debentures or other securities of or acquire and hold membership in any
 other company, association or society incorporated under any Act of the Province of
 Prince Edward Island or under the Cooperative Associations Act (Canada) having
-tc
-(i) (j)
-(k) (l)
-(m) (n)
-(o) (p)
-(q) (r)
-(s) (t)
-(u) objects wholly or in part similar to those of the association, and to sell or otherwise
+REGULATIONS AND BYLAWS
+objects wholly or in part similar to those of the association, and to sell or otherwise
 deal with the same;
-enter into any agreement for co-operation, joint adventure, reciprocal concession or
+(i) enter into any agreement for co-operation, joint adventure, reciprocal concession or
 otherwise with any other association, with any person or company, having objects
 wholly or in part similar to the objects of the association or engaged in any business
 or enterprise capable of being conducted so as directly or indirectly to benefit the
 association;
-enter into arrangements with any authorities, governmental, municipal, local or
+(j) enter into arrangements with any authorities, governmental, municipal, local or
 otherwise, that may seem conducive to the attainment of the association’s objects, or
 any of them, and obtain from such authority any rights, privileges and concessions
 which the association may have capacity to receive and may think desirable to obtain,
 and carry out, exercise and comply with any such arrangements, rights, privileges and
 concessions;
-establish and support or aid in the establishment and support of associations,
+(k) establish and support or aid in the establishment and support of associations,
 institutions, funds, trusts and conveniences calculated to benefit employees or exemployees of the association or its predecessors in business, or the dependants or
 relatives of such persons, and grant pensions and allowances, and make payments
 towards insurance, and subscribe or guarantee money for charitable or benevolent
 objects, or for any public, general or useful object;
-draw, make, accept, endorse, discount, execute, and issue promissory notes, bills of
+(l) draw, make, accept, endorse, discount, execute, and issue promissory notes, bills of
 exchange, bills of lading, warrants, and other negotiable or transferable instruments;
-borrow and secure the payment of money in accordance with the provisions set forth
+(m) borrow and secure the payment of money in accordance with the provisions set forth
 in the bylaws and upon such terms and conditions as the board of directors may
 determine;
-invest the moneys of the association not immediately required in the business of the
+(n) invest the moneys of the association not immediately required in the business of the
 association in such manner as may be determined by the board of directors acting
 honestly and in good faith with a view to the best interest of the association and
 exercising the care, diligence and skill that a reasonably prudent person would
 exercise in comparable circumstances;
-take or hold mortgages, hypothecs, liens and charges to secure payment of the price
+(o) take or hold mortgages, hypothecs, liens and charges to secure payment of the price
 of any part of the property of the association of whatever kind sold by the association
 or any money due to the association from purchasers and others and to assign or
 otherwise dispose of the said mortgages, hypothecs, liens and charges;
-carry on, encourage and assist educational and advisory work relating to co-operative
+(p) carry on, encourage and assist educational and advisory work relating to co-operative
 activities;
-enlarge the area of its operations by the establishment of branches or other means
+(q) enlarge the area of its operations by the establishment of branches or other means
 subject to this Act with respect to the establishment of branches;
-accept money on deposit from its members for future purchase of goods or services
+(r) accept money on deposit from its members for future purchase of goods or services
 by the members, provided that an association accepting deposit money from its
 members shall keep such money available to the member on demand;
-generally carry on and undertake any business which may seem capable of being
+(s) generally carry on and undertake any business which may seem capable of being
 conveniently carried on in connection with the business of the association, or
 calculated, directly or indirectly, to enhance the value of or render profitable any
 property or rights of the association;
-do all or any of the above things as principal, agent, contractor, or otherwise and by
+(t) do all or any of the above things as principal, agent, contractor, or otherwise and by
 or through trustees, agents or otherwise and either alone or in conjunction with
 others;
-do all other things which are incidental or conductive to the attainment of the objects
+(u) do all other things which are incidental or conductive to the attainment of the objects
 and the exercise of the powers of the association.
-(2) Housing Corporation Act, application of
-Notwithstanding any other provisions of this Act, the company referred to in subsection 5(2)
+REGULATIONS AND BYLAWS
+t c
+Housing Corporation Act, application of
+(2) Notwithstanding any other provisions of this Act, the company referred to in subsection 5(2)
 shall be deemed to have all powers necessary to carry out its purposes, and to comply with
 any requirements under the provisions of the Housing Corporation Act and to make such
+bylaws as are deemed necessary for its purposes. 1976, c.7, s.15; 1994, c.48, s.8; 2005,c.29,s.4.
 ```
 
 ### s. 16 — Prohibited activities
@@ -378,42 +378,40 @@ any requirements under the provisions of the Housing Corporation Act and to make
 ```text
 No association may make any contribution either in money or in kind, either directly or
 indirectly, to any association or organization of any description which has for its objects or
+for one of its objects the furtherance of the interests of any political party. 1976, c.7, s.16.
 ```
 
 ### s. 17 — Amendment of articles
 
 ```text
-(1)
-An association, with the sanction of an extraordinary resolution, may alter or amend its
+(1) An association, with the sanction of an extraordinary resolution, may alter or amend its
 articles of incorporation with respect to the objects of the association so far as may be
 required to enable it
 (a) to carry on some business which under existing conditions may conveniently or
 advantageously be combined with the business of the association;
 (b) to restrict or abandon any of the objects or powers in the articles or in section 15; or
 (c) to enlarge or change the area of its operations.
-(2)
-```
-
-### s. 18 — Changes re admission of members
-
-```text
-(1)
+Changes re admission of members
 (2) An association with the sanction of an extraordinary resolution may alter or amend its articles
 of incorporation with respect to the qualifications for admission of members.
 Filing resolution, certificate of Registrar as evidence
-A certificate of the registrar that a certified copy of such extraordinary resolution has been
+(3) A certificate of the registrar that a certified copy of such extraordinary resolution has been
 filed together with a copy of the articles as altered shall be conclusive evidence that all the
 requirements of this Act with respect to the alteration of the articles have been complied with
 and thenceforth the articles as altered shall be the articles of the association. 1976, c.7, s.17.
-Change of name of association
-Subject to section 12 and with approval of the registrar, an association may by extraordinary
+```
+
+### s. 18 — Change of name of association
+
+```text
+(1) Subject to section 12 and with approval of the registrar, an association may by extraordinary
 resolution change its name and in the extraordinary resolution fix the date on which the
 change of name will become effective and, if such approval is given, the registrar shall, on
 the date on which the change of name becomes effective, enter the new name on the register
 in place of the former name and shall issue a certificate of incorporation altered to meet the
 circumstances of the case.
 Change of name upon direction of registrar
-If an association through inadvertence or otherwise is or has been registered by a name
+(2) If an association through inadvertence or otherwise is or has been registered by a name
 (a) identical with that of any other subsisting association or company incorporated or
 unincorporated, or which the registrar considers so nearly to resemble the same as to
 be calculated to deceive, or contains any words prohibited under section 12 except in
@@ -422,36 +420,37 @@ a case in which such consent as aforesaid has been given; or
 or otherwise,
 the association shall upon the direction of the registrar change its name, and if any association
 fails to change its name within two months after being so directed, the registrar may change
-tc
+REGULATIONS AND BYLAWS
 its name to any name he considers to be unobjectionable and, upon the change being made,
 the registrar shall issue a new certificate of incorporation altered to meet the circumstances of
 the case.
-(3) Effect of change of name
-No alteration of the name of an association shall affect the rights or obligations of the
+Effect of change of name
+(3) No alteration of the name of an association shall affect the rights or obligations of the
 association or render defective any legal proceedings instituted or to be instituted by or
 against the association and any legal proceedings may be continued or commenced against
 the association by its new name that might have been continued or commenced against the
+association by the former name. 1976, c.7, s.18.
 ```
 
 ### s. 19 — Regulations empowerment
 
 ```text
-(1)
-(2) (3)
-The Lieutenant Governor in Council may make regulations not inconsistent with this Act and
+(1) The Lieutenant Governor in Council may make regulations not inconsistent with this Act and
 such regulations shall apply to every association.
 Bylaws, empowerment
-An association may make bylaws not inconsistent with this Act or the regulations.
+(2) An association may make bylaws not inconsistent with this Act or the regulations.
 Bylaws, effect
-The bylaws when approved by the inspector and filed with the registrar bind the members of
+(3) The bylaws when approved by the inspector and filed with the registrar bind the members of
 the association to the same extent as if they had been signed and sealed by each member and
 contain covenants on the part of each member, his heirs, executors, administrators and
+successors to observe the bylaws subject to this Act. 1976, c.7, s.19.
 ```
 
 ### s. 20 — Registered office
 
 ```text
 Every association shall have a registered office in the province to which all communication
+and notices may be addressed. 1976, c.7, s.20.
 ```
 
 ### s. 21 — Notice of situation of registered office
@@ -459,36 +458,38 @@ Every association shall have a registered office in the province to which all co
 ```text
 An association shall give to the inspector and the registrar notice of the situation of the
 registered office and of any changes therein within twenty-eight days after the date of the
+incorporation of the association or of the change, as the case may be. 1976, c.7, s.21.
 ```
 
 ### s. 22 — Register of members
 
 ```text
-(1)
-Every association shall keep a register of members and enter therein the following particulars
+(1) Every association shall keep a register of members and enter therein the following particulars
 in respect of each member:
 (a) the names and addresses of members;
 (b) the date at which each person became a member;
 (c) the date at which each person ceased to be a member;
 (d) the name and address of each person nominated by a member as his beneficiary and
 the date of the nominations.
-(2) (3)
+REGULATIONS AND BYLAWS
+t c
 Share capital register
-Every association having share capital shall keep a share register and enter therein a
+(2) Every association having share capital shall keep a share register and enter therein a
 statement of the shares held by each member and of the amount paid and agreed to be
 considered as paid by the member.
 Share certificates
-An association may, but is not required to, issue share certificates to its members.
-(4) Inspection of register of members
-The register of members shall be kept at the registered office of the association and shall,
+(3) An association may, but is not required to, issue share certificates to its members.
+Inspection of register of members
+(4) The register of members shall be kept at the registered office of the association and shall,
 subject to such reasonable restrictions as the association may in general meeting impose, be
 open to the inspection of any member free of charge.
-(5) Inspection of share register
-The share register shall be kept at the registered office of the association and, subject to such
+Inspection of share register
+(5) The share register shall be kept at the registered office of the association and, subject to such
 reasonable restrictions as the association may in general meeting impose, a shareholder may
 inspect the portion of the register in which particulars of his shareholdings are entered.
-(6) Registers, as evidence
-The register of members and the share register shall be prima facie evidence of the facts set
+Registers, as evidence
+(6) The register of members and the share register shall be prima facie evidence of the facts set
+forth therein. 1976, c.7, s.22; 1987, c.13, s.2.
 ```
 
 ### s. 23 — Application for membership
@@ -498,19 +499,20 @@ Application for membership in any association shall be made in writing to the bo
 directors and no application for membership shall be accepted and no allotment, assignment
 or transfer of a share or membership shall be valid unless and until approved by the board of
 directors in accordance with the provisions set forth in the bylaws of the association. 1976, c.7,
+s.23.
 ```
 
 ### s. 24 — Recovery
 
 ```text
-(1)
-(2) All moneys payable by a member to an association shall be a debt due from the member to
+(1) All moneys payable by a member to an association shall be a debt due from the member to
 the association and is recoverable as such.
 Charge on shares or capital to secure debt
-An association has a charge upon the shares or interest in the capital and on the deposits of a
+(2) An association has a charge upon the shares or interest in the capital and on the deposits of a
 member or past member, and upon any dividend, bonus or accumulated funds payable to a
 member or past member, in respect of any debt due from that member or past member to the
 association, and may, but is not obliged to, set-off any sum credited or payable to the member
+or past member in or toward payment of any such debt. 1976, c.7, s.24; 1987, c.13, s.3.
 ```
 
 ### s. 25 — Instalment payment of shares
@@ -518,25 +520,24 @@ association, and may, but is not obliged to, set-off any sum credited or payable
 ```text
 Any share may be paid for by instalments at such times and in such manner as may be
 provided by the bylaws, but no member shall be entitled to draw from surplus anything based
+on more than the paid-up portion of his shares. 1976, c.7, s.25.
 ```
 
 ### s. 26 — Nomination of beneficiary
 
 ```text
-(1)
-A member of an association who has attained the age of majority may, by writing under his
+(1) A member of an association who has attained the age of majority may, by writing under his
 hand, delivered at or sent to the registered office of the association, nominate any person to
-tc
+REGULATIONS AND BYLAWS
 whom his shares, loan capital, deposits or other interest in the association shall be transferred
 at his decease and may revoke or vary the nomination by writing under his hand similarly
 delivered or sent.
-(2) (3)
 Transfer of shares to nominee
-Subject to approval of the board, the shares affected by the nomination shall be transferable
+(2) Subject to approval of the board, the shares affected by the nomination shall be transferable
 to the nominee although the bylaws of the association declare its shares to be generally not
 transferable.
 Idem
-Upon receiving satisfactory proof of the death of a member
+(3) Upon receiving satisfactory proof of the death of a member
 (a) who has filed a nomination pursuant to subsection (1); and
 (b) whose shares, loan capital, deposits and other interest do not at the date of his death
 exceed in value a total of $200, and
@@ -544,14 +545,8 @@ if no executor or administrator of the estate of such member is appointed within
 from the date of his death, the directors may either transfer such shares, loan capital, deposits
 and other interest in the manner directed by the nomination or, at their option, pay to the
 person entitled thereunder the full value of the same.
-(4)
-```
-
-### s. 27 — Death of member, no nomination or estate, transfer by directors
-
-```text
-(1)
-If a member of an association entitled at his death to an interest in the association of a total
+Death of member, no nomination or estate, transfer by directors
+(4) If a member of an association entitled at his death to an interest in the association of a total
 value of not more than $200 in respect of shares, loan capital, deposits and other interest, died
 intestate and without having made a nomination under this Act which remains unrevoked at
 his death and if no administrator of the estate of such member is appointed within six months
@@ -560,11 +555,15 @@ or, at their option, pay the value thereof to or among the persons who appear to
 the directors, upon such evidence as they may consider satisfactory, to be entitled by law to
 receive the same.
 Revocation of nomination by will
-Where a member who has made a nomination under subsection (1) subsequently makes a will
+(5) Where a member who has made a nomination under subsection (1) subsequently makes a will
 that is inconsistent with the nomination and is unrevoked at the time of his death, the will
 operates as a revocation of the nomination. 1976, c.7, s.26.
-Withdrawal from membership
-A member may in the manner prescribed by the bylaws and with the approval of the board of
+```
+
+### s. 27 — Withdrawal from membership
+
+```text
+(1) A member may in the manner prescribed by the bylaws and with the approval of the board of
 directors withdraw from membership in the association, whereupon he shall, subject to the
 regulations and the bylaws, be entitled to a refund of any amount held to his credit in share
 capital or otherwise in the association and upon which the association has no charge or other
@@ -578,8 +577,10 @@ and
 (c) the association shall not be required to permit the withdrawal of a member’s capital
 or other interest at any time when in the opinion of the board of directors such
 withdrawal would impair the financial stability of the association.
-(2) Exclusion of persons from membership
-A member who fails in the observance of any of the regulations or the bylaws of the
+REGULATIONS AND BYLAWS
+t c
+Exclusion of persons from membership
+(2) A member who fails in the observance of any of the regulations or the bylaws of the
 association may by resolution of the board of directors be excluded from membership in the
 association, whereupon, subject to clause (1)(c), he shall be entitled to a refund of any
 amount held to his credit in share capital or loan capital and deposits and upon which the
@@ -597,132 +598,130 @@ members; and
 have the right to appear personally before the meeting to give reasons why he should
 not be excluded after which the question shall be submitted to a vote of the meeting
 and the decision of the meeting thereon shall be final. 1976, c.7, s.27; 2005,c.29,s.5;
+2015,c.36,s.21(4).
 ```
 
 ### s. 28 — Organizational meeting
 
 ```text
-(1)
-Every association shall hold an organizational meeting within four months from the date of
+(1) Every association shall hold an organizational meeting within four months from the date of
 incorporation, and thereafter an annual meeting of every association shall be held not later
 than six months after the end of each fiscal year.
-(2) Default in holding organizational meeting
-When default has been made in holding an organizational meeting or an annual meeting of
+Default in holding organizational meeting
+(2) When default has been made in holding an organizational meeting or an annual meeting of
 the association in accordance with this section, the inspector may call, or direct the calling of,
 a special meeting of the association.
-(3) Special meeting
-A special meeting may be called at any time in the manner set forth in the bylaws of the
+Special meeting
+(3) A special meeting may be called at any time in the manner set forth in the bylaws of the
 association.
-(4) Notice, form & service
-The notice calling an annual or special meeting of the association shall be in such form and
+Notice, form & service
+(4) The notice calling an annual or special meeting of the association shall be in such form and
+given in such manner as may be set forth in the bylaws. 1976, c.7, s.28; 2009,s.67,s.1.
 ```
 
 ### s. 29 — Voting procedure
 
 ```text
-(1)
-(2) At all meetings of an association a member shall have one vote only on any question
+(1) At all meetings of an association a member shall have one vote only on any question
 regardless of the number of shares held by him and, excepting where provision is made for
 representation by delegates, no member may vote by proxy.
 Delegates of members appointed, effect
-Whenever by virtue of the bylaws of an association provision has been made for the
+(2) Whenever by virtue of the bylaws of an association provision has been made for the
 nomination and appointment of delegates to an annual or special meeting, the members who
 have so nominated or appointed delegates shall not thereafter so long as such nomination or
 appointment remains in force exercise the power of membership at any annual or special
-tc
+REGULATIONS AND BYLAWS
 meeting and any reference in this Act to members shall, with respect to the exercise of such
 power, be deemed to be a reference to delegates.
-(3) (4)
-(5) (6)
 Directors, election of
-Whenever by virtue of the bylaws of an association provision is made for the election of
+(3) Whenever by virtue of the bylaws of an association provision is made for the election of
 directors of the association by members or delegates voting by districts, directors so chosen
 shall be deemed elected by all the members or delegates attending the said meeting to the
 same extent as if all the members or delegates had been present at such meeting.
 Delegate of association, appointment & powers
-An association, if it is a member of another association formed under this Act, or of an
+(4) An association, if it is a member of another association formed under this Act, or of an
 association to which this Act or the Canada Cooperatives Act (Canada) applies, may in
 accordance with the provisions of its bylaws authorize such person as it thinks fit to act as its
 delegate at any meeting of such association or company, and a person so authorized shall be
 entitled to exercise the same powers on behalf of the association which it represents as that
 association could exercise if it were an individual member.
 Minutes of proceedings at annual special meetings
-Every association shall cause minutes of all proceedings of annual or special meetings to be
+(5) Every association shall cause minutes of all proceedings of annual or special meetings to be
 entered in a book kept for that purpose and any such minutes, if purporting to be signed by
 the chairman of the meeting at which the proceedings were had, or by the chairman of the
 next succeeding meeting, shall be evidence of the proceedings.
 Place where books kept
-The books containing the minutes of proceedings of any annual or special meeting of an
+(6) The books containing the minutes of proceedings of any annual or special meeting of an
 association shall be kept at the registered office of the association and shall, during at least
 two hours in each business day, be open to the inspection of any member without charge.
+1976, c.7, s.29; 2005,c.29,s.6.
 ```
 
 ### s. 30 — Extraordinary resolutions, forwarded to inspector
 
 ```text
-(1)
-A copy of every extraordinary resolution duly certified by the secretary of the association
+(1) A copy of every extraordinary resolution duly certified by the secretary of the association
 shall, within fifteen days from the passing thereof, be forwarded to the inspector.
-(2) Disapproval of resolution
-Repealed by 1994, c.48, s.8.
-(3) Filing resolution required
-An extraordinary resolution shall not be valid unless and until it is filed with the registrar.
+Disapproval of resolution
+(2) Repealed by 1994, c.48, s.8.
+Filing resolution required
+(3) An extraordinary resolution shall not be valid unless and until it is filed with the registrar.
+1976, c.7, s.30; 1994, c.48, s.8.
 ```
 
 ### s. 31 — Number of provisional directors of association
 
 ```text
-(1)
-(2) The articles of incorporation of an association shall include or be accompanied by a list of the
+(1) The articles of incorporation of an association shall include or be accompanied by a list of the
 names and addresses of not fewer than three and not more than seven persons to be
 provisional directors of the association and the persons so named shall hold office until a
 board of directors is elected pursuant to subsection (2).
 Board of directors, election
-The members of every association shall within four months after the date of its incorporation
+(2) The members of every association shall within four months after the date of its incorporation
 elect a board of directors of such number of members and in such manner and for such term
 as are provided in the regulations, but in no case shall the board of directors be fewer than
 three duly qualified members.
-(3) Management of directors
-Subject to the regulations and bylaws, the affairs of an association shall be managed by the
+REGULATIONS AND BYLAWS
+t c
+Management of directors
+(3) Subject to the regulations and bylaws, the affairs of an association shall be managed by the
 board of directors.
-(4) Qualifications, powers & duties
-The qualifications, powers and duties of the directors shall be as set forth in the regulations
+Qualifications, powers & duties
+(4) The qualifications, powers and duties of the directors shall be as set forth in the regulations
 and bylaws.
-(5) Declaration that office vacant, where
-If a director fails to qualify himself for the office of director in accordance with the
+Declaration that office vacant, where
+(5) If a director fails to qualify himself for the office of director in accordance with the
 regulations and bylaws within two months after the date of his election or if he fails in the
 discharge of any of the duties of his office, the board of directors may declare his office
 vacant and the vacancy so created shall be filled by appointment by the remaining directors
 until the date of the next annual meeting or until such other date as may be fixed by the
 bylaws.
-(6) Removal of a director at annual or special meeting
-At any annual meeting or at a special meeting called for the purpose the members of the
+Removal of a director at annual or special meeting
+(6) At any annual meeting or at a special meeting called for the purpose the members of the
 association by a vote of not less than two-thirds of the members who are present and entitled
 to vote may remove a director from office before his term of office has expired.
-(7) Vacancy on board from death, etc.
-If a vacancy occurs in the board of directors by reason of death or resignation or other cause,
+Vacancy on board from death, etc.
+(7) If a vacancy occurs in the board of directors by reason of death or resignation or other cause,
 the vacancy so created shall be filled by appointment by the remaining directors until the date
 of the next annual meeting or until such other date as may be fixed by the bylaws.
-(8) Defect in appointments, effect
-No act of the board shall be invalid by reason only of a defect in the appointment or
+Defect in appointments, effect
+(8) No act of the board shall be invalid by reason only of a defect in the appointment or
 qualification of any director.
-(9)
-```
-
-### s. 32 — Minutes of directors’ meetings
-
-```text
-(1)
-The board of directors shall cause minutes of all proceedings of directors’ meetings to be
+Minutes of directors’ meetings
+(9) The board of directors shall cause minutes of all proceedings of directors’ meetings to be
 entered in a book kept for that purpose and any such minutes if purporting to be signed by the
 chairman of the meeting at which the proceedings were had, or by the chairman of the next
 succeeding meeting shall be prima facie evidence of the proceedings.
 Custody of minutes, inspection
-The books containing the minutes of directors’ meetings shall be kept in the custody of such
+(10) The books containing the minutes of directors’ meetings shall be kept in the custody of such
 officer of the association as is designated in the bylaws and shall at least during two hours in
 each business day be open to the inspection of any director without charge. 1976, c.7, s.31.
-Contracts made by association, how
-Contracts on behalf of an association may be made as follows:
+```
+
+### s. 32 — Contracts made by association, how
+
+```text
+(1) Contracts on behalf of an association may be made as follows:
 (a) any contract which if made between private persons would be by law required to be
 in writing and to be under seal may be made on behalf of the association in writing
 under the common seal of the association and may in the same manner be varied or
@@ -731,106 +730,103 @@ discharged;
 in writing, signed by the parties thereto, may be made on behalf of the association in
 writing signed by any person acting under its authority, express or implied, and may
 in the same manner be varied or discharged;
-tc
-(c) (2)
-(3) (4)
-any contract which if made between private persons would by law be valid, although
+REGULATIONS AND BYLAWS
+(c) any contract which if made between private persons would by law be valid, although
 made by parol only and not reduced into writing, may be made by parol on behalf of
 the association by any person acting under its authority, express or implied, and may
 in the same manner be varied or discharged.
 Marketing contracts
-The association may make marketing contracts with any of its members or any group or class
+(2) The association may make marketing contracts with any of its members or any group or class
 or its members requiring them to sell for a period of time not over five years all or any part of
 their products specified in the contracts, exclusively to or through the association or any
 agency created or indicated by the association.
 Failure of member to deliver under marketing contract, penalty
-Where a member of an association having entered into a marketing contract with the
+(3) Where a member of an association having entered into a marketing contract with the
 association does not within twelve months of the date of a contract make delivery of the
 products or commodities which he is required by the contract to deliver, he may be excluded
 from membership in the association in accordance with subsection 27(2).
 Payment of price of commodities to members
-The board of directors shall have power by resolution to pay over to the members of the
+(4) The board of directors shall have power by resolution to pay over to the members of the
 association such part of the price of the commodity or commodities so sold as it shall
 consider advisable, but such resolution shall not be deemed to create a debt due or payable by
+the association to the members or any of them. 1976, c.7, s.32; 2015,c.36,s.21(5).
 ```
 
 ### s. 33 — Borrowing from members
 
 ```text
 An association may by bylaw authorize the borrowing of money from its members for
+definite periods of time and at specific rates of interest. 1976, c.7, s.33.
 ```
 
 ### s. 34 — Net savings of association, paid to members
 
 ```text
-(1)
-Subject to the other provisions of this section and sections 35 and 36, the net savings of the
+(1) Subject to the other provisions of this section and sections 35 and 36, the net savings of the
 association or other amounts available for distribution by the association at the close of each
 fiscal year shall be paid or allocated in the manner set forth in the regulations and bylaws.
-(2) (3)
-(4) Reserves, set aside
-An association
+Reserves, set aside
+(2) An association
 (a) shall set aside reserves in accordance with the regulations; and
 (b) may provide for payment of interest to shareholders at a rate not exceeding a rate
 specified in the bylaws.
 Deficit, not to be created
-An association shall not allocate or pay a patronage dividend which will create or increase a
+(3) An association shall not allocate or pay a patronage dividend which will create or increase a
 deficit.
 Proportionate payment to members
-Subject to the other provisions of this section and to the bylaws, the net savings arising from
+(4) Subject to the other provisions of this section and to the bylaws, the net savings arising from
 the business of an association in each fiscal year of the association shall be allocated, credited
 or paid to the members in proportion to the business done by each member with or through
 the association, at a rate in relation to the quantity, quality or value of the goods or products
 acquired, marketed, handled, dealt in or sold, or services rendered by the member or the
 association, from or on behalf of or to the member or to the association, whether as principal
+REGULATIONS AND BYLAWS
+t c
 or as agent of the member or otherwise, with the appropriate differences in the rate for
 different classes, grades or qualities thereof.
-(5) (6)
 Different payments for patrons than members
-An association may by bylaw provide that part of the savings referred to in subsection (1)
+(5) An association may by bylaw provide that part of the savings referred to in subsection (1)
 may be allocated, credited or paid to patrons of the association at the same or at lesser rates
 than to members.
 No patronage return allocated, where
-An association may by bylaw provide that, where the value of the goods or products acquired,
+(6) An association may by bylaw provide that, where the value of the goods or products acquired,
 marketed, handled, dealt in or sold, or services rendered by the association from or on behalf
 of or to any member or patron in any year does not exceed such amount as is specified in the
 bylaws, no patronage return shall be allocated, credited or paid to such member or patron.
+1976, c.7, s.34.
 ```
 
-### s. 35 — 1976, c.7, s.34.
+### s. 35 — Application of patronage payment to purchase of share
 
 ```text
-(1)
-(2)
-```
-
-### s. 36 — Application of patronage payment to purchase of share
-
-```text
-(1)
-An association may by bylaw provide that the whole, or such part as the directors may
+(1) An association may by bylaw provide that the whole, or such part as the directors may
 determine, of the patronage return of each member in respect of each fiscal year shall be
 applied to the purchase for the member of shares in the capital stock of the association, and
 any such bylaw shall provide for the giving of notice to each member of the number of shares
 to be purchased for him thereunder.
 Value of shares purchased under ss(1)
-No member shall be required under this section to purchase shares in the capital stock of an
+(2) No member shall be required under this section to purchase shares in the capital stock of an
 association at a price in excess of the par value thereof.
 Set-off against patronage shares
-Where all or a portion of a member’s patronage returns has been applied to the purchase for
+(3) Where all or a portion of a member’s patronage returns has been applied to the purchase for
 the member of shares in the capital stock of the association pursuant to subsection (1), the
 association is not required to set-off any amount of the purchased shares against any debt due
 from that member to the association. 1976, c.7, s.35; 1987, c.13, s.4.
-Lending patronage returns to directors
-An association may enact bylaws requiring its members to lend to it the whole or such part as
+```
+
+### s. 36 — Lending patronage returns to directors
+
+```text
+(1) An association may enact bylaws requiring its members to lend to it the whole or such part as
 the directors may determine of the patronage returns to which they may become entitled in
 each fiscal year, upon such terms and at such rate of interest as the directors may determine
 but not exceeding such rate of interest as is provided in any such bylaw.
-(2) Insolvent, association is
-Where an association is insolvent, no member shall be required under this section to lend its
+Insolvent, association is
+(2) Where an association is insolvent, no member shall be required under this section to lend its
 patronage return to the association and no member shall be required under section 35 to
 purchase shares in the capital stock of the association.
-(3) Payment of unloaned balance to member
+Payment of unloaned balance to member
+(3) Section 35 and this section shall not prevent a member of an association from receiving that
 portion of his patronage returns that has not been appropriated to loans to the association or to
 the purchase of shares of the association in accordance with its bylaws. 1976, c.7, s.36.
 ```
@@ -838,8 +834,7 @@ the purchase of shares of the association in accordance with its bylaws. 1976, c
 ### s. 37 — Status of payments of net savings
 
 ```text
-(1)
-Notwithstanding any other Act of this province, the allocation or payment by a co-operative
+(1) Notwithstanding any other Act of this province, the allocation or payment by a co-operative
 association of its net savings or any other amount available for distribution or any part of the
 savings or other amount to or among its patrons does not constitute
 (a) a payment or distribution of a premium, discount, fund, refund, rebate, interest or
@@ -848,72 +843,70 @@ dividend;
 (c) a failure to maintain the price for any commodity
 but does constitute the gains which are distributed among the members or patrons in
 proportion to the use they make of the co-operative services in their association.
-```
-
-### s. 38 — Sale under marketing plan deemed sale to association, where
-
-```text
-Where members of an association are required by a marketing plan established under an Act
+Sale under marketing plan deemed sale to association, where
+(2) Where members of an association are required by a marketing plan established under an Act
 of the Legislature or the Parliament of Canada to sell or deliver goods or render services to or
 for a marketing board, for the purpose of distributing the net savings of the association to the
 members thereof in accordance with this Act, the members shall be deemed to have sold,
 delivered or rendered those goods or services to the association. 1976, c.7, s.37.
-Exemption from s.39, when
+```
+
+### s. 38 — Exemption from s.39, when
+
+```text
 Where in a financial year at least two-thirds of the members of an association, present at an
 association meeting consent thereto upon a motion of which notice has been given the
 association is exempt from section 39 in respect of the year in which the consent is given.
+1976, c.7, s.38; 1980, c.2, s.3; 1994, c.48, s.8; 2005,c.29,s.7.
 ```
 
 ### s. 39 — Auditors, appointment
 
 ```text
-(1)
-The members or shareholders of every association shall at each annual membership meeting
+(1) The members or shareholders of every association shall at each annual membership meeting
 appoint an auditor, or auditors, to hold office until the next annual membership meeting.
-(2) Appointment of auditor by directors, when
-If an appointment of an auditor is not made at an annual membership meeting or if a vacancy
+Appointment of auditor by directors, when
+(2) If an appointment of an auditor is not made at an annual membership meeting or if a vacancy
 occurs in the office of auditor, the directors of the association shall appoint an auditor of the
 association to hold office until the next annual membership meeting.
-(3) Appointment of first auditor
-The first auditors of the association may be appointed by the board of directors at any time
+Appointment of first auditor
+(3) The first auditors of the association may be appointed by the board of directors at any time
 before the first annual membership meeting and auditors so appointed shall hold office until
 that meeting.
-(4) (5)
 Removal of auditor
-The shareholders may, by special resolution passed by a majority of the votes cast at a special
+(4) The shareholders may, by special resolution passed by a majority of the votes cast at a special
 membership meeting duly called for the purpose, remove an auditor before the expiration of
 his term of office, and shall by a majority of the votes cast at that meeting appoint another
 auditor in his stead for the remainder of his term.
 Notice of intent to remove auditor
-Before calling a special membership meeting for the purpose specified in subsection (4), the
+(5) Before calling a special membership meeting for the purpose specified in subsection (4), the
 association shall, fifteen days or more before the mailing of the notice of the meeting, give to
 the auditor
-(a) (b)
-(6) written notice of the intention to call the meeting, specifying therein the date on
+REGULATIONS AND BYLAWS
+t c
+(a) written notice of the intention to call the meeting, specifying therein the date on
 which the notice of the meeting is proposed to be mailed; and
-a copy of all material proposed to be sent to shareholders in connection with the
+(b) a copy of all material proposed to be sent to shareholders in connection with the
 meeting.
 Representations in writing by auditor
-The auditor has the right to make to the association, three days or more before the mailing of
+(6) The auditor has the right to make to the association, three days or more before the mailing of
 the notice of the meeting, representations in writing concerning
 (a) his proposed removal as auditor;
 (b) the appointment or election of another person to fill the office of auditor; or
 (c) his resignation as auditor,
 and the association, at its expense, shall forward with the notice of the meeting a copy of such
 representations to each shareholder entitled to receive notice of the meeting.
-(7) (8)
-(9) (10)
-(11) Ineligible as auditor
-None of the following persons shall be qualified for appointment as auditor of an association:
+Ineligible as auditor
+(7) None of the following persons shall be qualified for appointment as auditor of an association:
 (a) a director, officer or employee of the same association;
 (b) a person who is a partner of or in the employment of an officer or director of the
 association;
 (c) the immediate families of those mentioned in clauses (a) and (b).
 Disclosure of financial interest by auditor
-An auditor who has any financial interest in an association shall disclose this interest to the
+(8) An auditor who has any financial interest in an association shall disclose this interest to the
 inspector before accepting engagement as auditor of an association.
 Auditors report
-The auditors shall make a report to the members on the accounts examined by them and on
+(9) The auditors shall make a report to the members on the accounts examined by them and on
 every set of financial statements laid before the association in annual membership meeting
 during their tenure of office, and the report shall state
 (a) whether or not they reviewed the accounting procedures and performed such tests of
@@ -924,7 +917,7 @@ of the association and the results of its operations and the changes in its fina
 position for the period reported on, in accordance with generally accepted accounting
 principles applied on a basis consistent with that of the preceding period.
 Auditors right of access to books, accounts, vouchers, etc.
-Every auditor of an association has a right of access at all times to the books and accounts
+(10) Every auditor of an association has a right of access at all times to the books and accounts
 and vouchers of the association and is entitled to require from the directors and officers of the
 association such information and explanation as may be necessary for the performance of the
 duties of the auditors, and they are entitled to attend any annual or special membership
@@ -932,38 +925,26 @@ meeting of the association at which any accounts which have been examined or rep
 by them are to be laid before the association and to make any statement or explanation they
 desire with respect to the accounts.
 Examination of books, etc. by auditor report on irregularities
-The auditor shall make such examination as will enable him to report to the members as
+(11) The auditor shall make such examination as will enable him to report to the members as
 required by subsection (9) and shall also report any event, action or happening not in
 accordance with law to the association and inspector.
-tc
-(12) Failure to report, penalty
-Every auditor who wilfully fails to report on the accounts of an association as required by
+REGULATIONS AND BYLAWS
+Failure to report, penalty
+(12) Every auditor who wilfully fails to report on the accounts of an association as required by
 subsection (9) is liable to a penalty not exceeding $100 for each failure.
-(13) Appointment of auditor by Minister
-The Minister may at any time appoint an auditor to make an audit of the financial affairs of
+Appointment of auditor by Minister
+(13) The Minister may at any time appoint an auditor to make an audit of the financial affairs of
 an association and to submit a report of the audit to the Minister.
-(14) Powers of Minister appointed auditor
-An auditor appointed under subsection (13) has all the powers and privileges of an auditor
+Powers of Minister appointed auditor
+(14) An auditor appointed under subsection (13) has all the powers and privileges of an auditor
 appointed by the association or by the directors and may be paid by the Minister such fees
+and expenses as the Minister determines. 1976,c.7,s.39; 1980,c.2,s.3; 2005,c.29,s.8; 2015,c.36,s.21(6).
 ```
 
-### s. 40 — and expenses as the Minister determines. 1976,c.7,s.39; 1980,c.2,s.3; 2005,c.29,s.8; 2015,c.36,s.21(6).
+### s. 40 — Books of account to be kept by associations
 
 ```text
-(1)
-```
-
-### s. 41 — (2)
-
-```text
-(1)
-```
-
-### s. 42 — Books of account to be kept by associations
-
-```text
-(1)
-(2) Every association shall cause to be kept at its registered office or at such other place as the
+(1) Every association shall cause to be kept at its registered office or at such other place as the
 board of directors may direct proper books of account with respect to
 (a) all sums of money received and expended by the association and the matters in
 respect of which the receipt and expenditure takes place;
@@ -972,36 +953,38 @@ respect of which the receipt and expenditure takes place;
 (d) all other transactions affecting the financial position of the association; and
 (e) such other matters as the bylaws may set forth.
 Audited financial statements laid before annual meeting
-The board of directors shall lay before the association at each annual membership meeting
+(2) The board of directors shall lay before the association at each annual membership meeting
 and at such other times as the bylaws may provide the audited financial statements and
 accompanying auditor’s report for each fiscal year and such other periods as may be set forth
 in the bylaws. 1976, c.7, s.40.
-Annual general statement to inspector
-Every association shall, within two weeks after the annual membership meeting, send to the
+```
+
+### s. 41 — Annual general statement to inspector
+
+```text
+(1) Every association shall, within two weeks after the annual membership meeting, send to the
 inspector a general statement in such form and including such details as he may require of the
 affairs of the association accompanied by a copy of the audited financial statements for the
 preceding fiscal year.
 Notice of all meetings to inspector
-Every association shall provide the inspector with notice of all annual or special membership
+(2) Every association shall provide the inspector with notice of all annual or special membership
 meetings accompanied by a copy of the agenda and, for those meetings where financial
 statements are to be discussed, a copy of those financial statements. 1976, c.7, s.41.
-Amalgamation of associations
-Any two or more associations incorporated under this Act or to which this Act applies may
-amalgamate and continue as one association.
-Amalgamation agreement
-The associations proposing to amalgamate may enter into an amalgamation agreement which
-shall prescribe the terms and conditions of the amalgamation and the mode of carrying the
-amalgamation into effect.
-(3) (4)
-(5) (6)
-(7)
 ```
 
-### s. 43 — Contents of amalgamation agreement
+### s. 42 — Amalgamation of associations
 
 ```text
-(1)
-The amalgamation agreement shall further set out
+(1) Any two or more associations incorporated under this Act or to which this Act applies may
+amalgamate and continue as one association.
+Amalgamation agreement
+(2) The associations proposing to amalgamate may enter into an amalgamation agreement which
+shall prescribe the terms and conditions of the amalgamation and the mode of carrying the
+amalgamation into effect.
+REGULATIONS AND BYLAWS
+t c
+Contents of amalgamation agreement
+(3) The amalgamation agreement shall further set out
 (a) the name of the amalgamated association determined in accordance with this Act;
 (b) the objects for which the amalgamated association is to be established;
 (c) whether the amalgamated association is an association limited by shares or limited by
@@ -1013,7 +996,7 @@ association has contributed or undertakes to contribute to the association; and
 (d) such other details as may be necessary to perfect the amalgamation and to provide for
 the subsequent management and working of the amalgamated company.
 Adoption of amalgamation agreement, procedure
-The amalgamation agreement shall be submitted to the inspector and the members of each
+(4) The amalgamation agreement shall be submitted to the inspector and the members of each
 amalgamating association at special meeting thereof called for the purpose of considering the
 agreement and, if the amalgamation agreement is approved by an extraordinary resolution of
 each association and by the inspector,
@@ -1022,153 +1005,145 @@ the association; and
 (b) the amalgamating agreement shall be deemed to have been adopted by each of the
 amalgamating associations.
 Certificate of amalgamation
-On receipt of the amalgamation agreement, the approving order or any documents required,
+(5) On receipt of the amalgamation agreement, the approving order or any documents required,
 the registrar shall issue a certificate of amalgamation certifying that the amalgamating
 associations have amalgamated.
 Date amalgamation effective, effect
-On and from the date of the certificate of amalgamation, the amalgamating associations are
+(6) On and from the date of the certificate of amalgamation, the amalgamating associations are
 amalgamated and are continued as one association, hereinafter called the “amalgamated
 association”, under the name and having the objects and share capital or membership fees
 specified in the amalgamation agreement.
 Rights and liabilities of amalgamated association
-The amalgamated association thereafter possesses all the property, rights, privileges and
+(7) The amalgamated association thereafter possesses all the property, rights, privileges and
 franchises, and is subject to all the liabilities, contracts and debts of each of the amalgamating
 associations, and all the provisions of the amalgamation agreement respecting the name of the
 amalgamated associations, its objects and share capital or membership fees shall be deemed
 to constitute the articles of incorporation of the amalgamated association.
 Bylaws of amalgamated association
-Subject to the right to make bylaws, the bylaws of the amalgamated association shall be the
+(8) Subject to the right to make bylaws, the bylaws of the amalgamated association shall be the
 regulations. 1976, c.7, s.42.
-Dissolution of an association
-Subject to the approval of the inspector, an association may be dissolved by a special
+```
+
+### s. 43 — Dissolution of an association
+
+```text
+(1) Subject to the approval of the inspector, an association may be dissolved by a special
 resolution.
-tc
-(2) Resolution, contents of
-The resolution shall set forth in detail the assets, liabilities, and members’ equity as shown by
+REGULATIONS AND BYLAWS
+Resolution, contents of
+(2) The resolution shall set forth in detail the assets, liabilities, and members’ equity as shown by
 the records of the association and an estimate of the realizable value of the assets and the
 claims of the creditors and members.
-(3) Statutory declaration of officers
-A statutory declaration shall be made by the president and secretary of the association that
+Statutory declaration of officers
+(3) A statutory declaration shall be made by the president and secretary of the association that
 this Act has been complied with, and shall be sent to the inspector with a copy of the
 resolution certified by the president and secretary to be a true copy.
-(4) Notice of dissolution
-The inspector, if he approves the resolution, shall cause a notice of dissolution to be filed
+Notice of dissolution
+(4) The inspector, if he approves the resolution, shall cause a notice of dissolution to be filed
 with the registrar and advertised at the expense of the association in the Gazette and in a
 newspaper circulating in the district in which the head office of the association is situated.
-(5) 25% of total equity reflected in vote
-Before approving the resolution, the inspector may require evidence that those voting for the
+25% of total equity reflected in vote
+(5) Before approving the resolution, the inspector may require evidence that those voting for the
 resolution represent at least twenty-five per cent of the members’ total equity in the
 association.
-(6) (7)
-(8) (9)
-(10) Special meeting of directors where resolution rejected
-Where the inspector does not approve of the resolution on the ground that it did not receive
+Special meeting of directors where resolution rejected
+(6) Where the inspector does not approve of the resolution on the ground that it did not receive
 the approval of those representing at least twenty-five per cent of the members’ equity or on
 such other grounds as may to him appear reasonable, he may request the directors to call a
 special meeting of the members to reconsider the resolution.
 Distribution of assets
-Distribution of the assets of the association shall not be made until six weeks after publication
+(7) Distribution of the assets of the association shall not be made until six weeks after publication
 of the latest advertisement of dissolution; if, in the meantime, any new valid claims have been
 discovered, the amount of those claims shall be deducted from the amount of undistributed
 surplus set forth in the resolution; if the new claims discovered amount to more than the
 amount of undistributed surplus, the whole matter shall then be referred to the inspector who
 may refuse dissolution proceedings under this section.
 Annual or other returns
-The inspector may require annual or other returns showing progress of dissolution, the
+(8) The inspector may require annual or other returns showing progress of dissolution, the
 distribution of any surplus, or the progress of the administration of any trust in accordance
 with this section.
 Holders of claims cannot be discovered, deposit
-When the holder of any claims against the association, whether for debt, share capital
+(9) When the holder of any claims against the association, whether for debt, share capital
 invested or otherwise, cannot be discovered after reasonable investigation, the directors may
 deposit the amount of those claims in a chartered bank or credit union and, unless claimed by
 the holder within a period of three years after the deposit, the directors may, with the
 approval of the inspector, pay such amounts with any interest accrued thereon to such
 organizations or associations or for such purposes as are prescribed by the regulations.
 Statutory declarations re winding up
-When the affairs of an association have been wound up, a statutory declaration to that effect
+(10) When the affairs of an association have been wound up, a statutory declaration to that effect
 shall be made by the liquidator of the association and forwarded to the inspector and the
 registrar; the declaration shall state that the affairs of the association have been wound up and
+REGULATIONS AND BYLAWS
+t c
 that the provisions of this Act with respect to the dissolution of the association and the
 winding up of its affairs have been complied with.
-(11) (12)
-```
-
-### s. 44 — Liquidators appointment by members
-
-```text
-(1)
-(2) (3)
-(4) (5)
-Where an association is dissolved by a special resolution of the members, the members may
+Liquidators appointment by members
+(11) Where an association is dissolved by a special resolution of the members, the members may
 appoint one or more liquidators approved by the inspector to wind up the affairs of the
 association in accordance with the resolution and this Act, and the costs and expenses
 incurred in connection with the winding up shall be paid out of the funds of the association.
 Liquidators, appointment by inspector
-If the members of an association do not appoint a liquidator at the time the special resolution
+(12) If the members of an association do not appoint a liquidator at the time the special resolution
 to dissolve the association is passed, the inspector shall, upon approving the resolution,
 appoint a liquidator to wind up the affairs of the association in accordance with the resolution
 and this Act, and the costs and expenses incurred in connection with the winding up shall be
 paid out of the funds of the association.
 Disposal of net proceeds
-Any amount remaining after providing for all claims of creditors and members shall be paid
+(13) Any amount remaining after providing for all claims of creditors and members shall be paid
 out in accordance with the regulations. 1976, c.7, s.43.
-Association not carrying on business, inquiry from registrar
-When the registrar has reasonable cause to believe that an association is not carrying on
+```
+
+### s. 44 — Association not carrying on business, inquiry from registrar
+
+```text
+(1) When the registrar has reasonable cause to believe that an association is not carrying on
 business or is not in operation, the registrar shall send to the secretary of the association, by
 post, a letter inquiring whether the association is carrying on business or is in operation.
 Notice of intent to strike name off register
-If the registrar receives an answer from the association to the effect that the association is not
+(2) If the registrar receives an answer from the association to the effect that the association is not
 carrying on business or is not in operation, or does not within one month after sending the
 letter receive an answer thereto, the registrar may publish in the Gazette and send to the
 association a notice that, at the expiration of one month from the date of that notice, the name
 of the association mentioned therein will, unless cause is shown to the contrary, be struck off
 the register and the association shall be dissolved.
 Publication in Gazette of notice of striking name off register
-At the expiration of the time mentioned in the notice the registrar may, unless cause to the
+(3) At the expiration of the time mentioned in the notice the registrar may, unless cause to the
 contrary is previously shown by the association, strike the name of the association off the
 register, and in such cases the registrar shall publish notice thereof in the Gazette, whereupon
 the association shall be dissolved.
 Registrar strikes name off register
-Notwithstanding subsections (1) through (3), when the registrar has received notice in a form
+(4) Notwithstanding subsections (1) through (3), when the registrar has received notice in a form
 approved by the registrar from an association that it is not carrying on business or is not in
 operation and the association requests that the association be struck off the register and
 dissolved, the registrar may strike the name of the association off the register, and in such
 cases the registrar shall publish notice thereof in the Gazette, whereupon the association shall
 be dissolved.
 Application of ss.43(8), (9) & (10)
-In case of dissolution under this section, subsections 43(8), (9) and (10) apply.
-tc
-(6) 44.1
-(1) Distribution of undistributed surplus
-Where an association is dissolved under this section, subsection 43(13) applies to the
+(5) In case of dissolution under this section, subsections 43(8), (9) and (10) apply.
+REGULATIONS AND BYLAWS
+Distribution of undistributed surplus
+(6) Where an association is dissolved under this section, subsection 43(13) applies to the
 distribution of any undistributed surplus that remains after the claims of creditors, if any, and
 equities of members, including amounts paid on shares or membership certificates or loaned
 to the association through the retention of patronage refunds or otherwise, have been
 provided for. 1976, c.7, s.44; 2005,c.29,s.9.
-Application to restore dissolved association
-Where an association is dissolved under section 44, any interested person may apply to the
+44.1 Application to restore dissolved association
+(1) Where an association is dissolved under section 44, any interested person may apply to the
 registrar to have the association restored to the register.
-(2) Restoration
-The registrar shall, upon receipt of an application under subsection (1) and upon payment of
+Restoration
+(2) The registrar shall, upon receipt of an application under subsection (1) and upon payment of
 the fees prescribed for that purpose, restore the association to the register and shall publish in
 the Gazette a notice that the name of the association has been restored to the register.
-(3) Deemed continuation
-From the date of publication in the Gazette, the association shall be deemed to have
+Deemed continuation
+(3) From the date of publication in the Gazette, the association shall be deemed to have
 continued in existence, and the association and all persons shall be in the same position as if
+the name of the association had never been struck. 2005,c.29,s.10.
 ```
 
-### s. 45 — the name of the association had never been struck. 2005,c.29,s.10.
+### s. 45 — Direction by Minister to dissolve association, where
 
 ```text
-(1)
-(2)
-```
-
-### s. 46 — Direction by Minister to dissolve association, where
-
-```text
-(1)
-The Minister may direct the inspector to dissolve by order an association to which this Act
+(1) The Minister may direct the inspector to dissolve by order an association to which this Act
 applies if the Minister is satisfied that
 (a) the incorporation was obtained by fraud or mistake;
 (b) the association exists for an illegal purpose;
@@ -1178,43 +1153,47 @@ provisions of this Act or the regulations;
 (e) the number of members of the association has been reduced below the minimum
 number required by this Act for the incorporation of the association.
 Notice of proposed dissolution
-The inspector shall give the association not less than three months notice of the proposed
+(2) The inspector shall give the association not less than three months notice of the proposed
 dissolution, specifying the reason therefor and stating that, unless cause is shown to the
 contrary within the said period, the name of the association shall be struck off the register and
 the association dissolved.
 Striking name off register
-At the expiration of the time mentioned in the notice, the inspector, may, unless cause is
+(3) At the expiration of the time mentioned in the notice, the inspector, may, unless cause is
 shown to the contrary, notify the registrar who shall strike the name of the association off the
 register and, in such case, the registrar shall publish notice thereof in the Gazette, whereupon
 the association shall be dissolved. 1976, c.7, s.45; 1980, c.2, s.3.
-Failure to maintain books of account etc.
-If an association fails to maintain the books of account referred to in section 40, or to lay
+```
+
+### s. 46 — Failure to maintain books of account etc.
+
+```text
+(1) If an association fails to maintain the books of account referred to in section 40, or to lay
 before the members the audited financial statement in accordance with that section or to send
 to the inspector the statement required by section 41, the inspector may require the directors
+REGULATIONS AND BYLAWS
+t c
 to call a special meeting of the association for the purpose of considering the business
 transacted during the preceding fiscal year and arrangements for furnishing to the members
 and to the inspector the information specified in sections 40 and 41.
-(2) (3)
-(4) (5)
-(6) Failure of directors to call special meeting re financial position
-If the directors fail to call a special meeting of the association, the inspector may call a
+Failure of directors to call special meeting re financial position
+(2) If the directors fail to call a special meeting of the association, the inspector may call a
 special meeting to review the financial position of the association and the members’ interests
 therein, and to ascertain whether the members desire to continue the association in operation
 and to comply with sections 40 and 41.
 Notice of intent to dissolve
-If a quorum of members is not present at a special meeting called under subsection (2) or, if
+(3) If a quorum of members is not present at a special meeting called under subsection (2) or, if
 the members fail to pass a resolution to the effect that the association shall carry on business
 with an accounting to the members as provided in section 40, the inspector may notify the
 directors by registered mail that, unless the said section is complied with within one month
 from the date of the notice, the association will be struck off the register and dissolved.
 Extension of time period striking name off register
-The inspector may, at his discretion, extend the period mentioned in subsection (3) but, if the
+(4) The inspector may, at his discretion, extend the period mentioned in subsection (3) but, if the
 default is not remedied in accordance with the notice or within the extended time, as the case
 may be, the inspector shall notify the registrar who shall strike the name of the association off
 the register and, in such case, he shall publish notice thereof in the Gazette, whereupon the
 association shall be dissolved.
 Subsequent compliance by association struck off
-If an association that has been struck off the register in accordance with this section
+(5) If an association that has been struck off the register in accordance with this section
 subsequently complies with section 40 by furnishing to the members the information
 prescribed for the period of default and the members pass a resolution requesting that the
 association be restored to the register, the inspector shall, if he receives a satisfactory return
@@ -1224,8 +1203,9 @@ name of the association has been restored to the register and thereupon the asso
 be deemed to have continued in existence, and the association and all persons shall be in the
 same position as if the name of the association had never been struck off.
 Application s.43(8)-(10), s.44(6)
-Where an association is dissolved under this section and has not been restored to the register
+(6) Where an association is dissolved under this section and has not been restored to the register
 pursuant to subsection (5), subsections 43(8), (9) and (10) and subsection 44(6) apply. 1976,
+c.7, s.46.
 ```
 
 ### s. 47 — Liquidator, appointment
@@ -1248,6 +1228,7 @@ paid out of the funds of the association. 1976, c.7, s.47; 2005,c.29,s.11.
 A winding up shall be deemed to commence at the time the special resolution for dissolution
 of the association is approved by the inspector under section 43, or at the time the name of the
 association is struck off the register under section 44, 45 or 46, as the case may be. 1976, c.7,
+s.48.
 ```
 
 ### s. 49 — Cessation of business from date of commencing winding up
@@ -1257,50 +1238,51 @@ An association shall, from the date of the commencement of the winding up, cease
 its business except insofar as may be required for the beneficial winding up thereof; and any
 transfers of shares except transfers made to or with the sanction of the liquidator, or any
 alteration in the status of the members of the association after the commencement of the
+winding up, are void. 1976, c.7, s.49.
 ```
 
 ### s. 50 — Two or more liquidators, references to
 
 ```text
-(1)
-If two or more liquidators are appointed, all the provisions herein in reference to a liquidator
+(1) If two or more liquidators are appointed, all the provisions herein in reference to a liquidator
 apply to the liquidators.
-(2) Powers of directors re liquidators
-Upon the appointment of a liquidator under subsection 43(11) or (12) or section 47, all the
+Powers of directors re liquidators
+(2) Upon the appointment of a liquidator under subsection 43(11) or (12) or section 47, all the
 powers of the directors cease except insofar as the liquidator sanctions the continuance of
 those powers.
-(3) Individual powers of liquidators
-Where several liquidators are appointed, every power hereby given may be exercised by such
+Individual powers of liquidators
+(3) Where several liquidators are appointed, every power hereby given may be exercised by such
 one or more of them as may be determined at the time of their appointment or, in default of
 such determination, by any number of the liquidators not less than two.
-(4) Direction to liquidators by members
-The members of an association may, at the time they appoint a liquidator or at a subsequent
+Direction to liquidators by members
+(4) The members of an association may, at the time they appoint a liquidator or at a subsequent
 special membership meeting pass a resolution or order directing the liquidator how to dispose
 of the property, real or personal, of the association; and, in default of their doing so, the
 liquidator shall be subject to the directions, orders and instructions of the inspector with
 regard to the mode, terms and conditions on which he may dispose of the whole or any part of
 the property of the association.
-(5) Vacancy in office of liquidator
-If a vacancy in the office of liquidators occurs by reason of death, resignation or otherwise,
+Vacancy in office of liquidator
+(5) If a vacancy in the office of liquidators occurs by reason of death, resignation or otherwise,
 the inspector may appoint another person to fill the vacancy.
-(6) Description of liquidator in proceedings
-In all proceedings connected with the association, the liquidator shall be described as the
+Description of liquidator in proceedings
+(6) In all proceedings connected with the association, the liquidator shall be described as the
+liquidator of the (name of association) and not by his individual name only. 1976, c.7, s.50.
 ```
 
 ### s. 51 — Liquidator to take custody
 
 ```text
-(1)
-The liquidator, upon his appointment, shall take into his custody or under his control all the
+(1) The liquidator, upon his appointment, shall take into his custody or under his control all the
 property, effects and things in action to which the association is or appears to be entitled.
-(2) (3)
+REGULATIONS AND BYLAWS
+t c
 Statement of assets by liquidator
-The liquidator shall, within sixty days after his appointment, prepare a statement of the assets,
+(2) The liquidator shall, within sixty days after his appointment, prepare a statement of the assets,
 liabilities and members’ equity as shown by the records of the association and an estimate of
 the realizable value of the assets and the claims of the creditors and members, and shall
 forthwith send a copy thereof to the inspector.
 Powers of liquidator
-The liquidator may
+(3) The liquidator may
 (a) bring or defend any action or other legal proceeding in the name and on behalf of the
 association;
 (b) carry on the business of the association so far as may be necessary for the beneficial
@@ -1331,36 +1313,35 @@ the association as if the bill or note had been drawn, accepted, made or endorse
 or on behalf of the association in the course of its business; or
 (i) do such other things as are necessary for winding up the affairs of the association and
 distributing its assets.
-(4) Solicitor, employment of by liquidator
-The liquidator shall not employ a solicitor without the consent of the members of the
+Solicitor, employment of by liquidator
+(4) The liquidator shall not employ a solicitor without the consent of the members of the
 association or the approval in writing of the inspector.
-(5) Liquidator not to purchase
-The liquidator shall not purchase, directly or indirectly, any part of the stock-in-trade, debts
+Liquidator not to purchase
+(5) The liquidator shall not purchase, directly or indirectly, any part of the stock-in-trade, debts
 or assets of any description of the association.
-(6) Bank deposits
-The liquidator shall deposit in a chartered bank or credit union all sums of money that he has
+Bank deposits
+(6) The liquidator shall deposit in a chartered bank or credit union all sums of money that he has
 in his hands belonging to the association whenever those sums amount to $100.
-tc
-(7) Separate deposit account
-Such deposits shall not be made in the name of the liquidator generally but a separate deposit
+REGULATIONS AND BYLAWS
+Separate deposit account
+(7) Such deposits shall not be made in the name of the liquidator generally but a separate deposit
 account shall be kept for the association of the moneys belonging to the association, in the
 name of the liquidator as such.
-(8) Annual or other returns
-The liquidator shall furnish to the inspector such annual or other returns as he may require
+Annual or other returns
+(8) The liquidator shall furnish to the inspector such annual or other returns as he may require
 showing the progress of the winding up, the distribution of any surplus and any other
+information he may require. 1976, c.7, s.51; 2015,c.36,s.21(3).
 ```
 
 ### s. 52 — Return date for claims
 
 ```text
-(1)
-(2) (3)
-The liquidator may fix a certain day on or before which creditors of the association and others
+(1) The liquidator may fix a certain day on or before which creditors of the association and others
 having claims thereon are to send in their claims.
 Limitation on return date
-Such day shall be not less than two months from the first publication of the notice thereof.
+(2) Such day shall be not less than two months from the first publication of the notice thereof.
 Distribution of assets by liquidator
-Where the liquidator has given notice of such day by publication in an issue of a newspaper
+(3) Where the liquidator has given notice of such day by publication in an issue of a newspaper
 published at or nearest to the chief place of business of the association in each of the first four
 weeks of the said period of two months, the liquidator is, at the expiration of the time named
 for sending in such claims, at liberty to distribute the assets of the association, or any part
@@ -1368,6 +1349,7 @@ thereof, among the parties entitled thereto, having regard to the claims of whic
 then has notice, and the liquidator is not liable for the assets or any part thereof so distributed
 to any person of whose claim the liquidator had not notice at the time of distribution; but
 nothing in this Act prejudices the right of any creditor or claimant to follow assets into the
+hands of any person who has received them. 1976, c.7, s.52.
 ```
 
 ### s. 53 — Priority of payments
@@ -1378,45 +1360,47 @@ the ordinary or general creditors of the association, the wages or salary of all
 than directors, in the employment of the association at the time of the commencement of the
 winding up or within one month before, not exceeding three months wages or salary, and
 those persons are entitled to rank as ordinary or general creditors of the association for the
+residue, if any, of their claims. 1976, c.7, s.53.
 ```
 
-### s. 54 — residue, if any, of their claims. 1976, c.7, s.53.
+### s. 54 — Winding up costs, charges etc.
 
 ```text
-Winding up costs, charges etc.
 All costs, charges and expenses properly incurred in the winding up of an association,
 including the remuneration of the liquidator, are payable out of the assets of the association in
+priority to all other claims. 1976, c.7, s.54.
 ```
 
 ### s. 55 — Remuneration of liquidator
 
 ```text
-(1)
-Where there is no agreement or provision fixing the remuneration of the liquidator, he is
+(1) Where there is no agreement or provision fixing the remuneration of the liquidator, he is
 entitled to a commission on the amount realized on the disposition of the assets of the
 association less any expenses incurred on their dispositions, such commission to be five per
 cent on any amount realized not exceeding $1,000, the further sum of two and a half per cent
 on any amount realized in excess of $1,000 and not exceeding $5,000, and a further sum of
+REGULATIONS AND BYLAWS
+t c
 one and one-quarter per cent on any amount realized in excess of $5,000, which commission
 is in lieu of all fees and charges for his services.
+Increase in remuneration
+(2) Upon application to the inspector by the liquidator, the inspector may increase the fees and
+commissions set out in subsection (1). 1976, c.7, s.55.
 ```
 
-### s. 56 — Increase in remuneration
+### s. 56 — Declaration re winding up
 
 ```text
-(1)
-Upon application to the inspector by the liquidator, the inspector may increase the fees and
-commissions set out in subsection (1). 1976, c.7, s.55.
-Declaration re winding up
-When the affairs of an association have been wound up, a statutory declaration to that effect
+(1) When the affairs of an association have been wound up, a statutory declaration to that effect
 shall be made by the liquidator and forwarded to the inspector.
-(2) Contents of declaration
-The declaration shall state that the affairs of the association have been wound up and that the
+Contents of declaration
+(2) The declaration shall state that the affairs of the association have been wound up and that the
 provisions of this Act with respect to the winding up of the association have been complied
 with.
-(3) Statement of receipts & disbursements
-The liquidator shall prepare and file with the inspector together with the said declaration a
+Statement of receipts & disbursements
+(3) The liquidator shall prepare and file with the inspector together with the said declaration a
 detailed statement showing all receipts and disbursements and such other information as the
+inspector may require. 1976, c.7, s.56.
 ```
 
 ### s. 57 — Association is subsisting re unsettled matters
@@ -1426,15 +1410,16 @@ In the case of a dissolution of an association under this Act, the association s
 be considered as subsisting and be in all respects subject to this Act so long and so far as any
 matter relating to it remains unsettled, to the intent that the association may do all things
 necessary to the winding up of the concerns thereof; and may sue and be sued under this Act
+in respect of all unsettled matters. 1976, c.7, s.57.
 ```
 
-### s. 58 — in respect of all unsettled matters. 1976, c.7, s.57.
+### s. 58 — Limitations on liability of liquidators, etc.
 
 ```text
-Limitations on liability of liquidators, etc.
 After the lapse of five years from the date of dissolution, no responsibility shall rest on the
 association or liquidators or anyone to whom the custody of such books, accounts and
 documents has been committed, by reason that the same or any of them are not forthcoming
+to any party claiming to be interested in them. 1976, c.7, s.58.
 ```
 
 ### s. 59 — Liability of members after dissolution & settling creditor’s claims
@@ -1453,23 +1438,19 @@ funds of the association are alone made liable in respect of the contract;
 an allocation or payment of his net earnings, or any other amount available for
 distribution or otherwise, shall not be deemed to be a debt of the association, payable
 to that member in a case of competition between himself and any other creditor not a
-tc
-(e)
+REGULATIONS AND BYLAWS
+member of the association; but any such sum may be taken into account for the
+purpose of the final adjustment of the rights of the contributories among themselves;
+(e) the claims of all creditors shall be settled before any distribution of loan capital or
+share capital, and loan capital shall have preference over share capital;
+(f) every shareholder shall have equal rights with every other shareholder,
+notwithstanding the fact that shares may be acquired by different means. 1976, c.7, s.59.
 ```
 
-### s. 60 — (f)
+### s. 60 — Incorporation of a federation
 
 ```text
-(1)
-(2) (3)
-(4) member of the association; but any such sum may be taken into account for the
-purpose of the final adjustment of the rights of the contributories among themselves;
-the claims of all creditors shall be settled before any distribution of loan capital or
-share capital, and loan capital shall have preference over share capital;
-every shareholder shall have equal rights with every other shareholder,
-notwithstanding the fact that shares may be acquired by different means. 1976, c.7, s.59.
-Incorporation of a federation
-Subject to the other provisions of this section, any five or more associations that desire to
+(1) Subject to the other provisions of this section, any five or more associations that desire to
 associate themselves together as an incorporated association may be incorporated as a
 federation, with or without capital divided into shares, for the furtherance of their common
 interests and the benefit of their members and without limiting the generality of the
@@ -1489,10 +1470,10 @@ federation such services as are set forth in clauses (a) to (e); or
 (g) assisting prospective co-operatives in drawing up their applications for incorporation
 and their bylaws and recommending incorporation to the inspector.
 Articles of incorporation to be filed
-Two copies of articles of incorporation, signed in duplicate by one member of each cooperative association affected, who have been appointed to it for the purpose, shall be filed
+(2) Two copies of articles of incorporation, signed in duplicate by one member of each co-operative association affected, who have been appointed to it for the purpose, shall be filed
 with the inspector.
 Form & contents of articles
-The articles shall be in such form as the inspector may require and shall state the name of the
+(3) The articles shall be in such form as the inspector may require and shall state the name of the
 federation, the par value of the shares, if any, or the membership fee, if any, the objects of the
 federation, the place at which its registered office will be situated, the names and addresses of
 the subscribers to the application and the names of the co-operative associations which they
@@ -1500,28 +1481,28 @@ respectively represent, and shall be accompanied by a copy of the bylaws by whic
 federation is to be governed and such other documentary evidence as the inspector may
 require.
 Certificate of approval by inspector
-Upon approval of the articles of incorporation and other documents, the inspector, if satisfied
+(4) Upon approval of the articles of incorporation and other documents, the inspector, if satisfied
 that the registration is economically advisable and that it is otherwise expedient to do so, shall
 endorse thereon a certificate of approval and transmit one copy of the articles and one copy of
 the bylaws to the registrar and sections 12 and 13 apply.
-(5) (6)
+REGULATIONS AND BYLAWS
+t c
 Establishment of federation effective date
-Upon the issue of a certificate of incorporation, the co-operative associations mentioned in
+(5) Upon the issue of a certificate of incorporation, the co-operative associations mentioned in
 the articles of incorporation and such other co-operative associations as may thereafter
 become members of the federation shall thereupon become a body corporate and politic under
 the registered name of the federation, and the provisions of this Act shall, insofar as
 applicable, apply mutatis mutandis to the federation.
 Bylaws of federation
-A federation incorporated under this section may pass such bylaws as it deems advisable but
+(6) A federation incorporated under this section may pass such bylaws as it deems advisable but
 no bylaws shall become operative until approved by the inspector and filed with the registrar.
+1976, c.7, s.60; 2015,c.36,s.21(3).
 ```
 
 ### s. 61 — Offences
 
 ```text
-(1)
-(2) (3)
-It shall be an offence against this Act if any association
+(1) It shall be an offence against this Act if any association
 (a) fails to give notice, send any return or document, or do or allow to be done, any act or
 thing which the association is by this Act required to give, send, do or allow to be
 done;
@@ -1530,21 +1511,22 @@ the purposes of this Act by the inspector or registrar, or other person authoriz
 this Act, or does any act or thing forbidden by this Act; or
 (c) wilfully makes any false return or wilfully furnishes any false information.
 Idem
-Every person who, or association which, violates any provision of this Act is guilty of an
+(2) Every person who, or association which, violates any provision of this Act is guilty of an
 offence against this Act.
 Motion or vote leading to offence, an offence
-Every director or officer of an association who, having knowledge of the facts, moves,
+(3) Every director or officer of an association who, having knowledge of the facts, moves,
 seconds, puts or supports by his vote any motion, resolution or proposal which if carried out
 would constitute an offence against this Act is guilty of an offence against this Act and every
 act or default constituting an offence under this Act shall, if continued, constitute a new
 offence in every week during which it continues.
-(4) Penalties, individual
-Every person, not being an association or other corporation, guilty of an offence against this
+Penalties, individual
+(4) Every person, not being an association or other corporation, guilty of an offence against this
 Act for which no penalty has been specifically provided is liable on summary conviction to a
 penalty of not more than $2,500.
-(5) Penalties, corporate
-Every association or other corporation guilty of an offence against this Act for which no
+Penalties, corporate
+(5) Every association or other corporation guilty of an offence against this Act for which no
 penalty has been specifically provided is liable on summary conviction to a penalty of not
+more than $5,000. 1976, c.7, s.61; 1994, c.58, s.6; 2015,c.36,s.21(3).
 ```
 
 ### s. 62 — Services requiring payment of fees
@@ -1576,8 +1558,5 @@ The Lieutenant Governor in Council may make regulations
 (p) defining the scope of business activities; and
 (q) generally for the better administration of this Act and the management and conduct of
 the affairs of associations. 1976, c.7, s.63; 1995, c.32, s.1.
-Repealed by 2005,c.29,s.12.
-Repealed by 1995, c.32, s.1.
-tc
 ```
 
