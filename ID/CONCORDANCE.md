@@ -18,4 +18,4 @@
 - [ ] Economic mechanisms (reserves, patronage)
 - [ ] Norm hierarchy (local statute always first)
 
-**Automated monitoring:** [`CONCORDANCE_BOT.md`](./CONCORDANCE_BOT.md)
+**Automated monitoring:** configured in [`REF/BLUEPRINT.json`](./REF/BLUEPRINT.json)
