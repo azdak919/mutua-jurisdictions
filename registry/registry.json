@@ -9865,7 +9865,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Rhode Island co-operative / association statute (verify)",
+          "title": "R.I. Gen. Laws chs. 7-6.2 and 7-8 — Workers’ and Consumers’ Cooperatives",
           "url": "https://www.rilegislature.gov/"
         },
         "ui_ready": true,
@@ -9884,7 +9884,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Rhode Island co-operative / association statute (verify)",
+      "law_name": "R.I. Gen. Laws chs. 7-6.2 and 7-8 — Workers’ and Consumers’ Cooperatives",
       "source_url": "https://www.rilegislature.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -10195,7 +10195,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Utah co-operative / association statute (verify)",
+          "title": "Utah Code tit. 16 ch. 16 — Uniform Limited Cooperative Association Act",
           "url": "https://le.utah.gov/"
         },
         "ui_ready": true,
@@ -10214,7 +10214,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Utah co-operative / association statute (verify)",
+      "law_name": "Utah Code tit. 16 ch. 16 — Uniform Limited Cooperative Association Act",
       "source_url": "https://le.utah.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -10591,7 +10591,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Wyoming co-operative / association statute (verify)",
+          "title": "Wyo. Stat. tit. 17 ch. 10 — Cooperative Marketing Associations and Processing Cooperatives",
           "url": "https://www.wyoleg.gov/"
         },
         "ui_ready": true,
@@ -10610,7 +10610,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Wyoming co-operative / association statute (verify)",
+      "law_name": "Wyo. Stat. tit. 17 ch. 10 — Cooperative Marketing Associations and Processing Cooperatives",
       "source_url": "https://www.wyoleg.gov/",
       "legal_system": "common_law",
       "publication": {
