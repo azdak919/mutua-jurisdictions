@@ -458,7 +458,23 @@ def nc54():
     return arts
 
 
+def ct595():
+    url = 'https://www.cga.ct.gov/current/pub/chap_595.htm'
+    t = clean_html(wayback(url, '2025'))
+    ms = list(re.finditer(r'Sec\. (33-1(?:8[3-9]|9[0-3]))\. ([^.]*)\.', t))
+    last = {m.group(1): i for i, m in enumerate(ms)}
+    arts = []
+    for n, i in last.items():
+        m = ms[i]
+        end = ms[i + 1].start() if i + 1 < len(ms) else len(t)
+        body = re.split(r'(?i)\(Return to Chapter|\(Back to Top\)|\bTable of Contents\b', t[m.end():end])[0].strip()
+        arts.append((f'Sec. {n}', m.group(2).strip(), url, body))
+    return arts
+
+
 US_CRAWL = {
+    'CT': ('Connecticut — Cooperative Associations (Conn. Gen. Stat. ch. 595)', 'Conn. Gen. Stat. §§ 33-183 to 33-193',
+           'https://www.cga.ct.gov/current/pub/chap_595.htm', 'General Statutes of Connecticut (Connecticut General Assembly), Wayback snapshot of the official page (site unreachable)', ct595),
     'NC': ('North Carolina — Mutual and Marketing Associations (N.C. Gen. Stat. ch. 54, subch. III-IV)', 'N.C.G.S. §§ 54-111 to 54-166',
            'https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_54.html', 'North Carolina General Statutes (General Assembly), Wayback snapshot 2026-05-22 of the official page', nc54),
     'NV': ('Nevada — Cooperative Corporations and Associations (NRS ch. 81)', 'NRS 81.010-81.540, 81.901 et seq.',
