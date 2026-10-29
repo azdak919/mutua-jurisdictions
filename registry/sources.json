@@ -1,0 +1,541 @@
+{
+  "description": "Registre des sources officielles par juridiction, extrait des anciens fichiers *_BOT.md (retirés). Les textes de loi restent sous les droits de leur éditeur officiel.",
+  "sources": [
+    {
+      "jurisdiction": "AR",
+      "kind": "cooperatives",
+      "law": "Ley de Cooperativas (Ley 20.337 y modificatorias)",
+      "source_url": "https://www.argentina.gob.ar/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AR",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU",
+      "kind": "cooperatives",
+      "law": "No single AU co-op statute — member states keep national laws (e.g. ZA already listed)",
+      "source_url": "https://au.int/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/ACT",
+      "kind": "cooperatives",
+      "law": "Co-operatives National Law (ACT) Act 2017",
+      "source_url": "https://www.legislation.act.gov.au/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/ACT",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/NSW",
+      "kind": "cooperatives",
+      "law": "Co-operatives National Law (NSW) / Co-operatives Act (as applied)",
+      "source_url": "https://legislation.nsw.gov.au/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/NSW",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/NT",
+      "kind": "cooperatives",
+      "law": "Co-operatives (National Uniform Legislation) Act 2015 (NT)",
+      "source_url": "https://legislation.nt.gov.au/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/NT",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/QLD",
+      "kind": "cooperatives",
+      "law": "Co-operatives National Law Act 2020 (Qld) / CNL application",
+      "source_url": "https://www.legislation.qld.gov.au/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/QLD",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/SA",
+      "kind": "cooperatives",
+      "law": "Co-operatives National Law (South Australia) Act 2013",
+      "source_url": "https://www.legislation.sa.gov.au/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/SA",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/TAS",
+      "kind": "cooperatives",
+      "law": "Co-operatives National Law (Tasmania) Act 2015",
+      "source_url": "https://www.legislation.tas.gov.au/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/TAS",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/VIC",
+      "kind": "cooperatives",
+      "law": "Co-operatives National Law Application Act 2013 (Vic)",
+      "source_url": "https://www.legislation.vic.gov.au/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/VIC",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/WA",
+      "kind": "cooperatives",
+      "law": "Co-operatives Act 2009 (WA) / CNL transition — verify",
+      "source_url": "https://www.legislation.wa.gov.au/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "AU/WA",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "BR",
+      "kind": "cooperatives",
+      "law": "Lei nº 5.764/1971 (Política Nacional de Cooperativismo) e alterações",
+      "source_url": "https://www.planalto.gov.br/ccivil_03/leis/l5764.htm",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "BR",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "CA/AB",
+      "kind": "cooperatives",
+      "law": "Cooperatives Act (Alberta)",
+      "source_url": "https://www.alberta.ca/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "CA/AB",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "CA/BC",
+      "kind": "cooperatives",
+      "law": "Cooperative Association Act",
+      "source_url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/99028_01",
+      "law_version": "2026"
+    },
+    {
+      "jurisdiction": "CA/BC",
+      "kind": "language",
+      "law": "French language services (designated areas and policies)",
+      "authority": "Government of British Columbia",
+      "source_url": "https://www.bclaws.gov.bc.ca/",
+      "law_version": "Current policies"
+    },
+    {
+      "jurisdiction": "CA/FED",
+      "kind": "cooperatives",
+      "law": "Canada Cooperatives Act (S.C. 1998, c. 1)",
+      "source_url": "https://laws-lois.justice.gc.ca/eng/acts/C-1.7/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "CA/FED",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "CA/MB",
+      "kind": "cooperatives",
+      "law": "The Cooperatives Act",
+      "source_url": "https://web2.gov.mb.ca/laws/statutes/ccsm/c223.php",
+      "law_version": "2024"
+    },
+    {
+      "jurisdiction": "CA/MB",
+      "kind": "language",
+      "law": "French Language Services (Manitoba)",
+      "authority": "Government of Manitoba",
+      "source_url": "https://www.gov.mb.ca/fls-slf/",
+      "law_version": "Current"
+    },
+    {
+      "jurisdiction": "CA/ON",
+      "kind": "cooperatives",
+      "law": "Co-operative Corporations Act",
+      "source_url": "https://www.ontario.ca/laws/statute/90c35",
+      "law_version": "2024"
+    },
+    {
+      "jurisdiction": "CA/ON",
+      "kind": "language",
+      "law": "French Language Services Act (RSO 1990, c F.32)",
+      "authority": "Ontario government",
+      "source_url": "https://www.ontario.ca/laws/statute/90f32",
+      "law_version": "Current"
+    },
+    {
+      "jurisdiction": "CA/QC",
+      "kind": "cooperatives",
+      "law": "Loi sur les coopératives (RLRQ, c. C-67.2)",
+      "source_url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.2",
+      "law_version": "Modifiée le 2026-02-24"
+    },
+    {
+      "jurisdiction": "CA/QC",
+      "kind": "language",
+      "law": "Charte de la langue française (RLRQ, c. C-11)",
+      "authority": "Office québécois de la langue française (OQLF)",
+      "source_url": "https://www.legisquebec.gouv.qc.ca/fr/document/cs/C-11",
+      "law_version": "Incluant modifications en vigueur au 2025-06-01"
+    },
+    {
+      "jurisdiction": "CA/SK",
+      "kind": "cooperatives",
+      "law": "The Co-operatives Act, 1996 (Saskatchewan)",
+      "source_url": "https://www.saskatchewan.ca/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "CA/SK",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "CN",
+      "kind": "cooperatives",
+      "law": "Law of the People's Republic of China on Farmers' Professional Cooperatives (and related co-op forms)",
+      "source_url": "https://www.npc.gov.cn/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "CN",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "DE",
+      "kind": "cooperatives",
+      "law": "Genossenschaftsgesetz (GenG)",
+      "source_url": "https://www.gesetze-im-internet.de/geng/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "DE",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "EU/SCE",
+      "kind": "cooperatives",
+      "law": "Council Regulation (EC) No 1435/2003 on the Statute for a European Cooperative Society (SCE)",
+      "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003R1435",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "EU/SCE",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "FR",
+      "kind": "cooperatives",
+      "law": "Loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération (et Code de commerce)",
+      "source_url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684004",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "FR",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "GB/EWS",
+      "kind": "cooperatives",
+      "law": "Co-operative and Community Benefit Societies Act 2014",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2014/14",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "GB/EWS",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "GB/SCT",
+      "kind": "cooperatives",
+      "law": "UK societies framework as applied in Scotland — verify",
+      "source_url": "https://www.legislation.gov.uk/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "GB/SCT",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "ID",
+      "kind": "cooperatives",
+      "law": "Undang-Undang Perkoperasian (Cooperative Law — verify current number)",
+      "source_url": "https://www.peraturan.go.id/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "ID",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "IN/MH",
+      "kind": "cooperatives",
+      "law": "Maharashtra Co-operative Societies Act, 1960",
+      "source_url": "https://www.maharashtra.gov.in/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "IN/MH",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "IN/MULTI",
+      "kind": "cooperatives",
+      "law": "Multi-State Cooperative Societies Act, 2002",
+      "source_url": "https://www.india.gov.in/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "IN/MULTI",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "IT",
+      "kind": "cooperatives",
+      "law": "Codice civile (titolo VI società cooperative) e leggi speciali",
+      "source_url": "https://www.normattiva.it/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "IT",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "JP",
+      "kind": "cooperatives",
+      "law": "Sectoral co-op acts (e.g. Agricultural Co-operatives Act, Consumer Co-operative Act) — map by type",
+      "source_url": "https://www.japaneselawtranslation.go.jp/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "JP",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "KR",
+      "kind": "cooperatives",
+      "law": "Framework Act on Cooperatives / related sectoral acts",
+      "source_url": "https://www.law.go.kr/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "KR",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "MX",
+      "kind": "cooperatives",
+      "law": "Ley General de Sociedades Cooperativas",
+      "source_url": "https://www.diputados.gob.mx/LeyesBiblio/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "MX",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "RU",
+      "kind": "cooperatives",
+      "law": "Federal laws on production / consumer cooperatives (verify current titles)",
+      "source_url": "http://pravo.gov.ru/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "RU",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "SA",
+      "kind": "cooperatives",
+      "law": "Cooperative Societies Law / related regulations (verify official title)",
+      "source_url": "https://www.my.gov.sa/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "SA",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "TR",
+      "kind": "cooperatives",
+      "law": "Kooperatifler Kanunu (Cooperatives Law — verify number)",
+      "source_url": "https://www.mevzuat.gov.tr/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "TR",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "US/CA",
+      "kind": "cooperatives",
+      "law": "California Corporations Code — Cooperative Corporations",
+      "source_url": "https://leginfo.legislature.ca.gov/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "US/CA",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "US/FED",
+      "kind": "cooperatives",
+      "law": "Sectoral federal (e.g. farm credit, credit unions) — not general business co-ops",
+      "source_url": "https://www.congress.gov/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "US/FED",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "US/NY",
+      "kind": "cooperatives",
+      "law": "New York Cooperative Corporations Law",
+      "source_url": "https://www.nysenate.gov/legislation/laws/CCO",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "US/NY",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "ZA",
+      "kind": "cooperatives",
+      "law": "Co-operatives Act 14 of 2005 (as amended)",
+      "source_url": "https://www.gov.za/",
+      "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "ZA",
+      "kind": "language",
+      "law": "[TODO language / official languages rules if any]",
+      "authority": "[TODO]",
+      "law_version": "draft-scaffold"
+    }
+  ]
+}
