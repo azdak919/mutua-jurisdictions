@@ -12,3 +12,10 @@ Under the Cooperative Associations Act (RSY 2002, c 43), s. 11.
 8. **Dissolution** (s. 28).
 
 Official source: <https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0043/2002-0043_1.pdf>
+
+## Survival rules (Mutua defaults)
+
+1. **Annual meeting.** Held within 4 months after the financial year ends, or the legal deadline if shorter. The board presents the financial statements. Members receive a simple financial report at least twice a year.
+2. **Director training.** Each new director completes a short training within 6 months of election (roles, finances, conflicts of interest, co-operative principles) and receives the key documents.
+3. **Disputes, step by step.** Direct discussion; then mediation by a neutral person or the federation; then a decision by the assembly or arbitration. Sanctions are graduated: warning, suspension, expulsion by the assembly, always with the right to be heard.
+4. **Conflict of interest policy.** Annual written declaration of interests; a person with a conflict declares it, leaves the discussion and does not vote; the minutes record it; contracts with a director or a relative are approved without that person, at market terms.
