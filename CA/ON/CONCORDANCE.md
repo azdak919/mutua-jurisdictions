@@ -7,7 +7,7 @@
 
 > **Objectif :** Ce document établit la correspondance formelle entre les concepts de Mutua et les structures juridiques imposées par la Co-operative Corporations Act (RSO 1990, c C.35). Il sert de clé de traduction entre le cadre universel et l'implémentation légale ontarienne.
 
-> **Surveillance automatisée :** Ce document est couplé à `CONCORDANCE_BOT.md`, le fichier de configuration du bot de concordance. Le bot surveille la loi ontarienne et génère automatiquement un RFC lorsqu'un changement législatif est détecté.
+> **Surveillance automatisée :** Ce document est couplé à la configuration du bot de concordance dans `REF/BLUEPRINT.json`. Le bot surveille la loi ontarienne et génère automatiquement un RFC lorsqu'un changement législatif est détecté.
 
 > **Note linguistique :** Les termes juridiques sont présentés en anglais (langue principale). Les termes Mutua sont en anglais, conformément au reste du système. La French Language Services Act s'applique pour les services désignés.
 
