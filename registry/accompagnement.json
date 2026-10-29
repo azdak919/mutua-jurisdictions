@@ -1293,6 +1293,16 @@
       "reserve_law": "Ley 18.407, art. 70",
       "reserve_cap": "law"
     },
+    "vn": {
+      "name": "Liên minh Hợp tác xã Việt Nam",
+      "name_en": "Vietnam Cooperative Alliance",
+      "url": "https://vca.org.vn/",
+      "level": "national",
+      "leaf_path": "VN",
+      "reserve_min_pct": 5,
+      "reserve_law": "Luật Hợp tác xã số 17/2023/QH15, Điều 84",
+      "reserve_cap": "none"
+    },
     "za": {
       "name": "Alliance coopérative internationale (ICA)",
       "name_en": "International Cooperative Alliance (ICA)",

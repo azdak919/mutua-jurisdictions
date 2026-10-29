@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "VN",
+  "name": "Viet Nam",
+  "name_en": "Viet Nam",
+  "name_fr": "Viêt Nam",
+  "status": "scaffold",
+  "primary_language": "vi",
+  "country": "VN",
+  "country_name": "Viet Nam",
+  "country_name_en": "Viet Nam",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "hợp tác xã",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Luật Hợp tác xã số 17/2023/QH15 — Law on Cooperatives No. 17/2023/QH15",
+      "citation": "Luật số 17/2023/QH15 ngày 20/6/2023, Công báo số 861+862 (29/7/2023), sửa đổi bởi Luật số 142/2025/QH15",
+      "source_url": "https://congbao.chinhphu.vn/van-ban/luat-so-17-2023-qh15-39829.htm",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Luật Hợp tác xã số 17/2023/QH15 — Law on Cooperatives No. 17/2023/QH15",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Luật Hợp tác xã số 17/2023/QH15 — Law on Cooperatives No. 17/2023/QH15",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Viet Nam)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Viet Nam)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://congbao.chinhphu.vn/van-ban/luat-so-17-2023-qh15-39829.htm",
+  "examples": []
+}
