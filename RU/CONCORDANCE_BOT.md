@@ -3,7 +3,7 @@
 **jurisdiction:** RU
 **law:** Federal laws on production / consumer cooperatives (verify current titles)
 **source_url:** http://pravo.gov.ru/
-**last_verified:** 2026-07-27
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

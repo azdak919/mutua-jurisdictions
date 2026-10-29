@@ -3,7 +3,7 @@
 **jurisdiction:** IN/MULTI
 **law:** Multi-State Cooperative Societies Act, 2002
 **source_url:** https://www.india.gov.in/
-**last_verified:** 2026-07-13
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

@@ -3,7 +3,7 @@
 **jurisdiction:** AU/WA
 **law:** Co-operatives Act 2009 (WA) / CNL transition — verify
 **source_url:** https://www.legislation.wa.gov.au/
-**last_verified:** 2026-07-15
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE
