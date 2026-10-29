@@ -1,0 +1,921 @@
+# Austria — Genossenschaftsgesetz (GenG)
+
+- **Citation:** RGBl. Nr. 70/1873, as amended
+- **Official source:** <https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001680>
+- **Registry:** Firmenbuch (commercial register), Austrian courts
+
+> Article-by-article archive prepared by Mutua from the text linked below, for navigation. The official text prevails.
+
+Text source: consolidated text of the Rechtsinformationssystem des Bundes (RIS), version dated 10 April 2023, retrieved from the Internet Archive copy of the RIS page above (the RIS site did not answer at retrieval time). Later amendments, if any, are not reflected: always check the RIS.
+
+### § 1
+
+```text
+I. Hauptstück.
+Allgemeine Bestimmungen.
+Erster Abschnitt.
+Von der Errichtung der Genossenschaften und dem Rechtsverhältnisse ihrer Mitglieder.
+§ 1.
+(1) Dieses Gesetz gilt für Personenvereinigungen mit Rechtspersönlichkeit von nicht geschlossener Mitgliederzahl, die im wesentlichen der Förderung des Erwerbes oder der Wirtschaft ihrer Mitglieder dienen (Genossenschaften), wie für Kredit-, Einkauf-, Verkaufs-, Konsum-, Verwertungs-, Nutzungs,- Bau-, Wohnungs- und Siedlungsgenossenschaften.
+(2) Mittel zur Förderung kann auch die Beteiligung der Genossenschaft an juristischen Personen des Unternehmens-, des Genossenschafts- und des Vereinsrechts sowie an unternehmerisch tätigen eingetragenen Personengesellschaften sein, wenn diese Beteiligung der Erfüllung des satzungsmäßigen Zweckes der Genossenschaft und nicht überwiegend der Erzielung von Erträgnissen der Einlage dient.
+(3) Genossenschaften können auch die in Art. 1 Abs. 3 der Verordnung 2003/1435/EG über das Statut der Europäischen Genossenschaft (SCE), ABl. Nr. L 207 S. 1, genannten Zwecke verfolgen.
+```
+
+### § 2
+
+```text
+§. 2.
+(1) Erwerbs- und Wirthschaftsgenossenschaften können entweder mit unbeschränkter oder mit beschränkter Haftung ihrer Mitglieder errichtet werden.
+(2) Im ersten Falle haftet jeder Genossenschafter für die Verbindlichkeiten der Genossenschaft solidarisch mit seinem ganzen Vermögen, im zweiten Falle nur bis zu einem bestimmten, im Voraus festgesetzten Betrage.
+(3) Bei Erwerbs- und Wirtschaftsgenossenschaften, welche die gemeinschaftliche Beschaffung von Lebensmitteln und anderen Waren für den Haushalt im großen und deren Absatz im kleinen zum Zwecke haben (Konsumvereine), kann die Haftung auf den Geschäftsanteil beschränkt werden, wenn dieser mindestens einen Euro beträgt und wenn die Abgabe von Waren sowie, falls der Konsumverein Spareinlagen übernimmt, auch die Übernahme solcher statutenmäßig auf die Mitglieder beschränkt ist.
+```
+
+### § 3
+
+```text
+§. 3.
+(1) Zur Gründung der Genossenschaft ist erforderlich:
+1. die Annahme einer Genossenschaftsfirma;
+2. die schriftliche Abfassung des Genossenschaftsvertrages (Statuts);
+3. die Eintragung dieses Vertrages in das Firmenbuch.
+(2) Der Beitritt der einzelnen Genossenschafter geschieht durch schriftliche Erklärung.
+```
+
+### § 4
+
+```text
+§ 4.
+ Die Firma der Genossenschaft muss, auch wenn sie nach § 22 UGB oder nach anderen gesetzlichen Vorschriften fortgeführt wird, die Bezeichnung „eingetragene Genossenschaft“ enthalten; die Bezeichnung kann abgekürzt werden, insbesondere mit „e. Gen.“.
+```
+
+### § 5
+
+```text
+§. 5.
+Der Genossenschaftsvertrag muß enthalten:
+1. die Firma und den Sitz der Genossenschaft;
+2. den Gegenstand des Unternehmens;
+3. die Zeitdauer der Genossenschaft, im Falle dieselbe auf eine bestimmte Zeit beschränkt sein soll;
+4. die Bedingungen des Eintrittes der Genossenschafter, sowie die allfälligen besonderen Bestimmungen über das Ausscheiden (Austritt, Tod oder Ausschließung) derselben;
+5. den Betrag der Geschäftsantheile der einzelnen Genossenschafter und die Art der Bildung dieser Antheile;
+6. die Grundsätze, nach welchen die Bilanz aufzunehmen und der Gewinn zu berechnen ist, die Art und Weise, wie die Prüfung der Bilanz erfolgt, sowie die Bestimmung über die Vertheilung des Gewinnes und Verlustes unter die einzelnen Genossenschafter;
+7. die Art der Wahl und Zusammensetzung des Vorstandes und die Formen für die Legitimation der Mitglieder des Vorstandes, sowie der Stellvertreter derselben und der Beamten der Genossenschaft;
+8. die Form, in welcher die Zusammenberufung der Genossenschafter geschieht;
+9. die Bedingungen des Stimmrechtes der Genossenschafter und die Form, in welcher dasselbe ausgeübt wird;
+10. die Gegenstände, über welche nicht schon durch einfache Stimmenmehrheit der auf Zusammenberufung erschienenen Genossenschafter, sondern nur durch eine größere Stimmenmehrheit oder nach anderen Erfordernissen Beschluß gefaßt werden kann;
+11. die Art und Weise, in welcher die von der Genossenschaft ausgehenden Bekanntmachungen erfolgen;
+12. Die Angabe, ob die Haftung der Genossenschafter für die Verbindlichkeiten der Genossenschaft unbeschränkt, beschränkt oder auf den Geschäftsanteil eingeschränkt (§ 2, Absatz 3) ist, und im Falle der beschränkten Haftung, wenn die Haftung über das im § 76 bestimmte Maß ausgedehnt wird, die Angabe des Umfangs dieser Haftung.
+13. die Benennung der Mitglieder des ersten Vorstandes oder derjenigen Personen, welche die Registrirung der Genossenschaft zu erwirken haben.
+```
+
+### § 5a
+
+```text
+§ 5a.
+(1) Der Aufnahme in den Genossenschaftsvertrag bedarf es, wenn die Genossenschaft zulassen will
+1. die Ausdehnung des Zweckgeschäfts auf Nichtmitglieder, wobei die sich aus dem § 1 Abs. 1 ergebende Beschränkung ausdrücklich aufzunehmen ist, oder
+2. die Beteiligung an juristischen Personen des Unternehmens-, des Genossenschafts- oder des Vereinsrechts oder an unternehmerisch tätigen eingetragenen Personengesellschaften.
+(2) Der Genossenschaftsvertrag kann
+1. vorsehen, dass Personen, die für die Nutzung oder Produktion der Güter und die Nutzung oder Erbringung der Dienste der Genossenschaft nicht in Frage kommen, als investierende (nicht nutzende) Mitglieder zugelassen werden können;
+2. unmittelbar oder mittelbar einen Sockelbetrag bestimmen, den der Gesamtnennbetrag der Geschäftsanteile trotz gänzlichen oder teilweisen Ausscheidens von Mitgliedern nicht unterschreiten darf, wenn der Genossenschaftsvertrag die Übertragung der Geschäftsanteile und sonstigen aufgrund des Genossenschaftsverhältnisses zugeschriebenen Guthaben der Genossenschafter nicht ausschließt. Der Anspruch der ganz oder teilweise ausgeschiedenen Mitglieder auf Rückzahlung ihrer Geschäftsguthaben wird ausgesetzt, solange und soweit das Ausscheiden ein Absinken des Gesamtnennbetrags der Geschäftsanteile unter diesen Sockelbetrag zur Folge hätte. Eine danach mögliche Teilauszahlung ist innerhalb einer Gruppe von Personen, die zu einem bestimmten Zeitpunkt ganz oder teilweise ausgeschieden sind, aliquot nach der Höhe der rückzuzahlenden Geschäftsguthaben zu verteilen.
+```
+
+### § 5b
+
+```text
+§ 5b.
+ Sofern bei Anmeldung der Genossenschaft ein Aufsichtsrat bestellt ist, ist der Anmeldung ein Verzeichnis seiner Mitglieder mit Angabe ihres Namens und Geburtsdatums beizuschließen.
+```
+
+### § 6
+
+```text
+§. 6.
+(1) Der in das Firmenbuch eingetragene (registrirte) Genossenschaftsvertrag muß im Auszuge veröffentlicht werden.
+(2) Der Auszug muß enthalten:
+1. das Datum des Genossenschaftsvertrages;
+2. die Firma, den Sitz und die für Zustellungen maßgebliche Geschäftsanschrift der Genossenschaft;
+3. die Zeitdauer der Genossenschaft, im Falle dieselbe auf eine bestimmte Zeit beschränkt sein soll;
+4. Namen und Geburtsdaten der Mitglieder des Vorstandes, falls ein solcher schon in dem Genossenschaftsvertrag bestellt ist;
+5. die Art und Weise, in welcher die von der Genossenschaft ausgehenden Bekanntmachungen erfolgen;
+6. Die Angabe, ob die Haftung der Genossenschafter für die Verbindlichkeiten der Genossenschaft unbeschränkt, beschränkt oder auf den Geschäftsanteil eingeschränkt (§ 2, Absatz 3) ist, und im Falle der beschränkten Haftung, wenn die Haftung über das im § 76 bestimmte Maß ausgedehnt wird, die Angabe des Umfanges dieser Haftung.
+(3) Ist in dem Genossenschaftsvertrage eine Form bestimmt, in welcher der Vorstand seine Willenserklärungen kund gibt und für die Genossenschaft zeichnet, so ist auch diese Bestimmung zu veröffentlichen.
+```
+
+### § 7
+
+```text
+§ 7.
+(1) Bei allen Anmeldungen zur Eintragung in das Firmenbuch kann die gerichtliche oder notarielle Beglaubigung entfallen, wenn die Anmeldung oder die Vollmacht mit der firmenmäßigen Zeichnung der Genossenschaft versehen ist und die Unterschrift der Zeichnenden bei den Akten des Gerichtes (§ 120 JN) bereits in beglaubigter Form erliegen.
+(2) Zum Nachweis eines Beschlusses der Generalversammlung, des Vorstandes, des Aufsichtsrats oder eines anderen Organs der Genossenschaft genügt - sofern der Genossenschaftsvertrag nichts anderes bestimmt - die Vorlage einer von der Genossenschaft unter ihrer firmenmäßigen Zeichnung als richtig bestätigten Protokollabschrift, wenn die Unterschriften der Zeichnenden bei den Akten des Gerichtes (§ 120 JN) bereits in beglaubigter Form erliegen.
+(3) Von der Echtheit der Zeichnung hat sich das Gericht, wenn eine gerichtliche oder notarielle Beglaubigung der Unterschriften nicht vorliegt, durch Vergleich der Zeichnung mit den in den Akten erliegenden beglaubigten Unterschriften zu überzeugen.
+```
+
+### § 8
+
+```text
+§. 8.
+Vor erfolgter Eintragung in das Firmenbuch besteht die Genossenschaft als solche nicht. Wenn vor erfolgter Eintragung im Namen der Genossenschaft gehandelt wird, so haften die Handelnden persönlich und solidarisch.
+```
+
+### § 9
+
+```text
+§. 9.
+(1) Jede Abänderung des Genossenschaftsvertrages muß schriftlich erfolgen und dem Handelsgerichte unter Beilegung einer Abschrift des Genossenschaftsbeschlusses angemeldet werden.
+(2) Mit dem Abänderungsbeschlusse wird in gleicher Weise wie mit dem ursprünglichen Vertrage verfahren. Eine Veröffentlichung desselben findet nur insoweit statt, als sich dadurch die in den früheren Bekanntmachungen enthaltenen Bestimmungen ändern.
+(3) Der Beschluß hat keine rechtliche Wirkung, bevor derselbe bei dem Handelsgerichte, in dessen Bezirk die Genossenschaft ihren Sitz hat, in das Firmenbuch eingetragen ist.
+```
+
+### § 11
+
+```text
+§. 11.
+Das Rechtsverhältniß der Genossenschafter unter einander richtet sich zunächst nach dem Genossenschaftsvertrage. Letzterer darf von den Bestimmungen dieses Gesetzes nur in denjenigen Puncten abweichen, bei welchen dieß ausdrücklich für zulässig erklärt ist.
+```
+
+### § 12
+
+```text
+§. 12.
+(1) Die Genossenschaft kann unter ihrer Firma Rechte erwerben und Verbindlichkeiten eingehen, Eigenthum und andere dingliche Rechte auch an Grundstücken erwerben, vor Gericht klagen und geklagt werden.
+(2) Ihr ordentlicher Gerichtsstand ist bei dem Gerichte, in dessen Bezirk sie ihren Sitz hat.
+```
+
+### § 14
+
+```text
+§. 14.
+(1) Am Sitze der Genossenschaft ist ein Register zu führen, in welches der Vor- und Zuname und Stand eines jeden Genossenschafters, der Tag seines Eintrittes in die Genossenschaft und seines Ausscheidens aus derselben, die Anzahl der einem Jeden gehörigen Geschäftsantheile, sowie die Kündigung eines oder mehrerer Geschäftsantheile einzutragen ist.
+(2) Die Einsicht dieses Registers, sowie des Genossenschaftsvertrages und seiner allfälligen Abänderungen muß Jedermann gestattet werden.
+```
+
+### § 15
+
+```text
+Zweiter Abschnitt.
+Von dem Vorstande, dem Aufsichtsrathe und der Generalversammlung.
+§ 15.
+(1) Jede Genossenschaft muss einen von der Generalversammlung aus der Zahl der Genossenschafter oder deren vertretungsbefugter Organmitglieder zu wählenden Vorstand haben. Der Genossenschaftsvertrag kann statt dessen die Bestellung durch den Aufsichtsrat vorsehen.
+(2) Der Vorstand kann aus einem Mitglied oder mehreren Mitgliedern bestehen, diese können besoldet oder unbesoldet sein. Das Bestellungsorgan kann ihre Bestellung jederzeit widerrufen, unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen.
+(3) Sieht der Genossenschaftsvertrag die Bestellung des Vorstands durch den Aufsichtsrat vor und legt er für Vorstandsmitglieder jeweils eine Funktionsperiode fest, so kann er auch vorsehen, dass deren Bestellung vom Aufsichtsrat nur aus wichtigem Grund widerrufen werden kann. Ein in diesem Fall ohne Vorliegen eines wichtigen Grundes ausgesprochener Widerruf ist dennoch wirksam, solange nicht über seine Unwirksamkeit rechtskräftig entschieden ist. Die Generalversammlung kann die Entscheidung über den Widerruf der Bestellung auch bei einer solchen Satzungsregelung an sich ziehen und Vorstandsmitglieder ohne Vorliegen eines wichtigen Grundes abberufen.
+```
+
+### § 16
+
+```text
+§ 16.
+(1) Name und Geburtsdatum der Mitglieder des Vorstandes, ihre Stellvertreter und deren Vertretungsbefugnis sind unverzüglich zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung ist ihre Legitimation beizufügen. Sie haben ihre Namensunterschrift zur Aufbewahrung bei Gericht (§ 120 JN) zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+(2) Eine vorläufige Entbindung durch den Aufsichtsrat (§ 24e Abs. 2) gilt als Änderung der Vertretungsbefugnis.
+```
+
+### § 17
+
+```text
+§ 17.
+(1) Die Genossenschaft wird durch den Vorstand gerichtlich und außergerichtlich vertreten.
+(2) Besteht der Vorstand aus mehreren Personen, so sind, wenn der Genossenschaftsvertrag nicht anderes bestimmt, sämtliche Vorstandsmitglieder nur gemeinschaftlich zur Abgabe von Willenserklärungen und zur Zeichnung für die Genossenschaft befugt. Der Vorstand kann einzelne Vorstandsmitglieder zur Vornahme bestimmter Geschäfte oder bestimmter Arten von Geschäften ermächtigen. Ist eine Willenserklärung der Genossenschaft gegenüber abzugeben, so genügt die Abgabe gegenüber einem Vorstandsmitglied.
+(3) Der Genossenschaftsvertrag kann, wenn der Vorstand aus mehreren Personen besteht, auch bestimmen, daß einzelne von diesen allein oder in Gemeinschaft mit einem Prokuristen zur Vertretung der Genossenschaft befugt sind; es muß aber in jedem Fall die Möglichkeit bestehen, daß die Genossenschaft vom Vorstand auch ohne die Mitwirkung eines Prokuristen vertreten werden kann.
+(4) Der Vorstand hat in der Weise zu zeichnen, daß die Zeichnenden zu der Firma der Genossenschaft oder zu der Benennung des Vorstandes ihre Namensunterschrift hinzufügen.
+```
+
+### § 18
+
+```text
+§. 18.
+(1) Die Genossenschaft wird durch die vom Vorstande in ihrem Namen geschlossenen Rechtsgeschäfte berechtigt und verpflichtet. Es ist gleichgiltig, ob das Geschäft ausdrücklich im Namen der Genossenschaft geschlossen worden ist, oder ob die Umstände ergeben, daß es nach dem Willen der Contrahenten für die Genossenschaft geschlossen werden sollte.
+(2) Die Befugniß des Vorstandes zur Vertretung der Genossenschaft erstreckt sich auch auf alle Geschäfte, zu welchen nach dem allgemeinen bürgerlichen Rechte eine besondere, auf die Gattung des Geschäftes lautende Vollmacht erforderlich ist.
+```
+
+### § 19
+
+```text
+§. 19.
+Der Vorstand ist der Genossenschaft gegenüber verpflichtet, die Beschränkungen einzuhalten, welche in dem Genossenschaftsvertrage oder durch Beschlüsse der Generalversammlung für den Umfang seiner Befugniß, die Genossenschaft zu vertreten, festgesetzt sind. Gegen dritte Personen hat jedoch eine Beschränkung des Vorstandes, die Genossenschaft zu vertreten, keine rechtliche Wirkung. Dieß gilt insbesondere für den Fall, daß die Vertretung sich nur auf gewisse Geschäfte oder Arten von Geschäften erstrecken, oder nur unter gewissen Umständen, oder für eine gewisse Zeit oder an einzelnen Orten stattfinden soll, oder daß die Zustimmung der Generalversammlung, eines Aufsichtsrathes oder eines anderen Organes der Genossenschaft für einzelne Geschäfte erfordert wird.
+```
+
+### § 20
+
+```text
+§. 20.
+Eide Namens der Genossenschaft werden durch den Vorstand geleistet.
+```
+
+### § 21
+
+```text
+§. 21.
+Zur Behändigung von Vorladungen und anderen Zustellungen an die Genossenschaft genügt es, wenn dieselbe an ein Mitglied des Vorstandes, welches zu zeichnen oder mitzuzeichnen befugt ist, oder an einen Beamten der Genossenschaft, welcher dieselbe vor Gericht zu vertreten berechtigt ist, geschieht.
+```
+
+### § 22
+
+```text
+§. 22.
+§ 22.
+(1) Der Vorstand hat dafür zu sorgen, dass ein Rechnungswesen geführt wird, das den Anforderungen des Unternehmens entspricht. Eine aufsichtsratspflichtige Genossenschaft (§ 24 Abs. 1) hat ein den Anforderungen des Unternehmens entsprechendes internes Kontrollsystem einzurichten.
+(2) Er hat ferner in den ersten fünf Monaten eines jeden Geschäftsjahres für das vorangegangene Geschäftsjahr einen Abschluß (Jahresabschluß oder sonstiger Rechnungsabschluß) sowie einen Bericht zu erstellen, der Angaben über den Geschäftsverlauf und die Lage des Unternehmens, über die Entwicklung des Mitgliederstandes, der Geschäftsanteile und der darauf entfallenden Haftsummen und geleisteten Beträge enthält, und dem Aufsichtsrat der Genossenschaft, falls ein solcher besteht, zur Prüfung und Weiterleitung an die Generalversammlung vorzulegen. Im Bericht ist auch auf die Erfüllung des Genossenschaftszwecks einzugehen.
+(3) Der Vorstand einer aufsichtsratspflichtigen Genossenschaft (§ 24 Abs. 1) hat dem Aufsichtsrat mindestens einmal jährlich über grundsätzliche Fragen der künftigen Geschäftspolitik des Unternehmens zu berichten sowie die künftige Entwicklung der Vermögens-, Ertrags- und – sofern vom Jahresabschluss umfasst – Finanzlage anhand einer Vorschaurechnung darzustellen (Jahresbericht). Der Vorstand hat weiters dem Aufsichtsrat regelmäßig, mindestens vierteljährlich, über den Gang der Geschäfte und die Lage des Unternehmens im Vergleich zur Vorschaurechnung unter Berücksichtigung der künftigen Entwicklung zu berichten (Quartalsbericht). Bei wichtigem Anlass ist dem Vorsitzenden des Aufsichtsrats unverzüglich zu berichten; ferner ist über Umstände, die für die Rentabilität oder Liquidität der Genossenschaft von erheblicher Bedeutung sind, dem Aufsichtsrat unverzüglich zu berichten (Sonderbericht). Der Jahresbericht ist schriftlich zu erstatten und auf Verlangen des Aufsichtsrats mündlich zu erläutern.
+(4) Für Genossenschaften, die mindestens zwei der in § 221 Abs. 1 UGB bezeichneten Merkmale überschreiten, gelten die ergänzenden Vorschriften des Zweiten Abschnitts des Dritten Buches des UGB mit der Maßgabe, daß das „eingeforderte Nennkapital“ im Sinn des § 224 Abs. 3 UGB als „Gesamtnennbetrag der Geschäftsanteile“ zu bezeichnen ist. Von den in Abs. 2 vorgesehenen Berichtsangaben sind jene über den Geschäftsverlauf und die Lage des Unternehmens in den Lagebericht, die übrigen in den Anhang aufzunehmen.
+(5) Stehen Unternehmen unter der einheitlichen Leitung einer Genossenschaft (Mutterunternehmen) mit Sitz im Inland oder stehen ihr bei diesen Unternehmen die Rechte nach § 244 Abs. 2 UGB zu, so gelten die Bestimmungen des Dritten Abschnitts des Dritten Buches des UGB und die Bestimmungen über die Offenlegung und Prüfung des Konzernabschlusses nach dem Vierten Abschnitt des Dritten Buches einschließlich des § 283 UGB mit der Maßgabe, daß Abschlußprüfer des Konzerns der für das Mutterunternehmen bestellte Revisor ist, sofern nicht von dem für die Bestellung des Revisors des Mutterunternehmens zuständigen Revisionsverband oder dem für die Bestellung des Revisors des Mutterunternehmens zuständigen Gericht ein anderer Revisor als Abschlußprüfer des Konzerns gemäß den §§ 2 und 3 GenRevG 1997 bestellt wird. Für Betriebe, die unter die Bestimmungen des II. Teils des ArbVG, BGBl. Nr. 22/1974 , fallen, gilt überdies § 108 Abs. 4 ArbVG.
+(6) Für Genossenschaften, die mindestens zwei der in § 221 Abs. 1 UGB bezeichneten Merkmale überschreiten, gelten die Vorschriften des Vierten Abschnitts des Dritten Buches des UGB über die Prüfung, Offenlegung, Veröffentlichung und Zwangsstrafen mit der Maßgabe, dass Abschlussprüfer und Gutachter im Sinn des § 26 Abs. 1 URG die gemäß den §§ 2 und 3 GenRevG 1997 bestellten Revisoren sind.
+(7) Auf die Abschlussprüfung von Genossenschaften von öffentlichem Interesse im Sinn des § 189a Z 1 lit. a und lit. d UGB sind die Bestimmungen der Verordnung (EU) Nr. 537/2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG, ABl. Nr. L 158 vom 27.05.2014 S. 77, in der Fassung der Berichtigung ABl. Nr. L 170 vom 11.06.2014 S. 66, mit Ausnahme der Art. 10 und Art. 11 Abs. 1, Abs. 2 lit. f bis lit. p und Abs. 3 bis Abs. 5 nicht anzuwenden. Die Bestimmungen des Ersten Titels des Vierten Abschnitts des UGB sind anzuwenden, soweit nicht Art. 10 und 11 Abs. 1, Abs. 2 lit. f bis lit. p und Abs. 3 bis Abs. 5 dieser Verordnung maßgeblich sind. § 271a Abs. 1 bis 4 UGB ist unabhängig von der Größe einer solchen Genossenschaft anzuwenden.
+```
+
+### § 23
+
+```text
+§. 23.
+Mitglieder des Vorstandes, welche in dieser ihrer Eigenschaft außer den Gränzen ihres Auftrages oder den Vorschriften dieses Gesetzes oder des Genossenschaftsvertrages entgegen handeln, haften persönlich und solidarisch für den dadurch entstandenen Schaden.
+```
+
+### § 24
+
+```text
+Bestellung und Abberufung des Aufsichtsrats
+§ 24.
+(1) Die Genossenschaft hat einen Aufsichtsrat zu bestellen, wenn sie dauernd mindestens vierzig Arbeitnehmer beschäftigt. Dieser hat aus drei Mitgliedern zu bestehen, sofern nicht der Genossenschaftsvertrag eine höhere Anzahl festsetzt. § 86 Abs. 7 bis 9 AktG ist sinngemäß anzuwenden. Die Aufsichtsratsmitglieder sind von der Generalversammlung aus dem Kreis der Genossenschafter und deren Organmitglieder, mit Ausschluss der Vorstandsmitglieder der Genossenschaft, zu wählen. Die Bestellung zum Aufsichtsratsmitglied kann von der Generalversammlung jederzeit widerrufen werden.
+(2) Der Vorstand hat nach Maßgabe der folgenden Bestimmungen jeweils zum 1. Jänner festzustellen, ob die Genossenschaft dauernd mindestens vierzig Arbeitnehmer beschäftigt. Stellt er dies fest, so hat er es dem Firmenbuchgericht im Monat Jänner, in dem der vorgenannte Stichtag liegt, mitzuteilen; die nächste Feststellung der Arbeitnehmeranzahl ist jeweils drei Jahre nach dem im ersten Satz genannten Stichtag zum 1. Jänner durchzuführen. Eine Änderung der Arbeitnehmeranzahl innerhalb der jeweiligen drei Jahre ist auf die Notwendigkeit des Vorhandenseins eines Aufsichtsrats ohne Einfluss. Wird bei einer der Feststellungen ermittelt, dass die Arbeitnehmerzahl vierzig nicht erreicht, so ist die nächste Feststellung jeweils zum 1. Jänner der folgenden Jahre bis zur Feststellung des Erreichens der Zahl vierzig zu wiederholen.
+(3) In anderen Fällen als in dem im Abs. 1 erster Satz genannten Fall kann die Bestellung eines Aufsichtsrats im Genossenschaftsvertrag festgesetzt werden. Für diesen Aufsichtsrat gilt Abs. 1 dritter und vierter Satz entsprechend.
+```
+
+### § 24a
+
+```text
+§ 24a.
+(1) Ist im Fall des § 24 Abs. 1 erster Satz ein Aufsichtsrat nicht bestellt oder umfaßt er nicht wenigstens drei Mitglieder, so hat das Firmenbuchgericht von Amts wegen zur Bestellung oder Ergänzung des Aufsichtsrats eine dreimonatige Frist zu bestimmen und, wenn die Frist fruchtlos verstrichen ist, für die Zeit bis zur Vornahme der Wahl die erforderlichen Mitglieder des Aufsichtsrats aus der Mitte der Genossenschafter selbst zu ernennen.
+(2) Ist im Fall des § 24 Abs. 1 erster Satz im Genossenschaftsvertrag eine höhere Anzahl als drei Aufsichtsratsmitglieder festgesetzt, so hat das Firmenbuchgericht die im Abs. 1 vorgesehenen Verfügungen zur Ergänzung bezüglich der die Zahl 3 übersteigenden Aufsichtsratsmitglieder nur auf Antrag eines Genossenschafters zu treffen.
+```
+
+### § 24b
+
+```text
+§ 24b.
+ Der Vorstand hat jede Neubestellung und Abberufung von Aufsichtsratsmitgliedern unverzüglich nach § 5 Z 11 zu veröffentlichen und die Veröffentlichung zum Firmenbuch einzureichen. Die Veröffentlichung muß die Angaben nach § 5b enthalten.
+```
+
+### § 24c
+
+```text
+Innere Ordnung des Aufsichtsrats
+§ 24c.
+(1) Der Aufsichtsrat hat aus seiner Mitte einen Vorsitzenden und mindestens einen Stellvertreter zu wählen, sofern der Genossenschaftsvertrag nicht die Wahl durch die Generalversammlung vorsieht.
+(2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
+(3) Der Aufsichtsrat fasst seine Beschlüsse, falls der Genossenschaftsvertrag keine andere Art der Abstimmung zulässt, in Sitzungen. Beschlussfassungen außerhalb von Sitzungen sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht.
+(4) Beschlüsse bedürfen der einfachen Mehrheit der abgegebenen Stimmen. Jedes Aufsichtsratsmitglied hat eine Stimme. Der Aufsichtsrat ist nur beschlussfähig, wenn an der Sitzung wenigstens die Hälfte der Mitglieder teilnehmen. Der Genossenschaftsvertrag, die Generalversammlung oder der Aufsichtsrat können eine höhere Zahl festsetzen.
+(5) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bilden, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten, die Ausführung seiner Beschlüsse zu überwachen oder selbst Beschlüsse zu fassen.
+(6) In Genossenschaften im Sinn des § 189a Z 1 lit. a und lit. d UGB sowie in großen Genossenschaften, bei denen das Fünffache eines der in Euro ausgedrückten Größenmerkmale einer großen Gesellschaft (§ 221 Abs. 3 erster Satz in Verbindung mit Abs. 4 bis 6 UGB) überschritten wird (fünffach große Genossenschaften), ist ein Prüfungsausschuss nach folgenden Bestimmungen zu bestellen:
+1. Dem Prüfungsausschuss muss eine Person angehören, die über den Anforderungen des Unternehmens entsprechende Kenntnisse und praktische Erfahrung im Finanz- und Rechnungswesen und in der Berichterstattung verfügt (Finanzexperte). Der Finanzexperte kann abweichend von § 24 Abs. 1 in den Aufsichtsrat gewählt werden, ohne Mitglied der Genossenschaft zu sein. Vorsitzender des Prüfungsausschusses oder Finanzexperte darf nicht sein, wer in den letzten drei Jahren Vorstandsmitglied, leitender Angestellter (§ 80 AktG) oder Abschlussprüfer (Revisor) der Gesellschaft war, den Bestätigungsvermerk unterfertigt hat oder aus anderen Gründen nicht unabhängig oder unbefangen ist. Eine bloße Mitgliedschaft bei der Genossenschaft berührt die Unabhängigkeit nicht. Die Ausschussmitglieder müssen in ihrer Gesamtheit mit dem Sektor, in dem das geprüfte Unternehmen tätig ist, vertraut sein. Der Prüfungsausschuss hat zumindest zwei Sitzungen im Geschäftsjahr abzuhalten.
+2. Der Abschlussprüfer (Revisor) hat spätestens mit dem Bestätigungsvermerk einen zusätzlichen Bericht an den Prüfungsausschuss nach Art. 11 Abs. 1, Abs. 2 lit. f bis lit. p und Abs. 3 bis 5 der Verordnung (EU) Nr. 537/2014 über spezifische Anforderungen an die Abschlussprüfung bei Unternehmen von öffentlichem Interesse und zur Aufhebung des Beschlusses 2005/909/EG, ABl. Nr. L 158 vom 27.5.2014, S. 77, in der Fassung der Berichtigung ABl. Nr. L 170 vom 11.6.2014, S. 66, zu erstatten. Der Abschlussprüfer ist den Sitzungen des Prüfungsausschusses, die sich mit der Vorbereitung der Feststellung des Jahresabschlusses (Konzernabschlusses) und dessen Prüfung beschäftigen, beizuziehen und hat über die Abschlussprüfung zu berichten.
+3. Die Bestellung eines Prüfungsausschusses kann bei fünffach großen Gesellschaften auch unterbleiben, wenn der Aufsichtsrat aus nicht mehr als vier Mitgliedern besteht, wie ein Prüfungsausschuss zusammengesetzt ist und dessen Aufgaben und sonstige Pflichten wahrnimmt; der zusätzliche Bericht ist diesfalls dem Aufsichtsrat zu erstatten.
+4. Zu den Aufgaben des Prüfungsausschusses gehören:
+a.
+die Überwachung des Rechnungslegungsprozesses sowie die Erteilung von Empfehlungen oder Vorschlägen zur Gewährleistung seiner Zuverlässigkeit;
+b.
+die Überwachung der Wirksamkeit des internen Kontrollsystems, gegebenenfalls des internen Revisionssystems, und des Risikomanagementsystems der Gesellschaft;
+c.
+die Überwachung der Abschlussprüfung und der Konzernabschlussprüfung unter Einbeziehung von Erkenntnissen und Schlussfolgerungen in Berichten, die von der Abschlussprüferaufsichtsbehörde nach § 4 Abs. 2 Z 12 APAG veröffentlicht werden;
+d.
+die Erstattung des Berichts über das Ergebnis der Abschlussprüfung an den Aufsichtsrat und die Darlegung, wie die Abschlussprüfung zur Zuverlässigkeit der Finanzberichterstattung beigetragen hat, sowie die Rolle des Prüfungsausschusses dabei;
+e.
+die Prüfung des Jahresabschlusses und die Vorbereitung seiner Feststellung, die Prüfung des Vorschlags für die Gewinnverteilung und des Lageberichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat;
+f.
+gegebenenfalls die Prüfung des Konzernabschlusses und des Konzernlageberichts sowie die Erstattung des Berichts über die Prüfungsergebnisse an den Aufsichtsrat.
+(7) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, dass ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlussfähigkeit nach Abs. 4 nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
+```
+
+### § 24d
+
+```text
+Einberufung des Aufsichtsrats
+§ 24d.
+(1) Jedes Aufsichtsratsmitglied oder der Vorstand kann unter Angabe des Zwecks und der Gründe verlangen, dass der Vorsitzende des Aufsichtsrats unverzüglich den Aufsichtsrat einberuft. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden.
+(2) Wird einem von mindestens zwei Aufsichtsratsmitgliedern oder vom Vorstand geäußerten Verlangen nicht entsprochen, so können die Antragsteller unter Mitteilung des Sachverhalts selbst den Aufsichtsrat einberufen.
+(3) In einer aufsichtsratspflichtigen Genossenschaft (§ 24 Abs. 1) muss der Aufsichtsrat mindestens vierteljährlich eine Sitzung abhalten.
+```
+
+### § 24e
+
+```text
+Aufgaben, Rechte und Verantwortlichkeit des Aufsichtsrats
+§ 24e.
+(1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen. Er kann vom Vorstand jederzeit einen Bericht über die Angelegenheiten der Genossenschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Aufsichtsratsmitglied kann einen Bericht, jedoch nur an den Aufsichtsrat als solchen, verlangen; lehnt der Vorstand die von einem einzelnen Mitglied verlangte Berichterstattung ab, so kann das Mitglied auf dem Verlangen nur dann beharren, wenn ein anderes Aufsichtsratsmitglied dies unterstützt. Der Vorsitzende des Aufsichtsrats kann einen Bericht auch ohne Unterstützung eines anderen Aufsichtsratsmitglieds verlangen. Der Aufsichtsrat kann die Bücher und Schriften der Genossenschaft sowie ihren Vermögensstand, namentlich die Bestände an Geld, Wertpapieren und Waren, einsehen und prüfen; er kann damit auch zwei oder mehrere Mitglieder oder mit bestimmten Aufgaben besondere Sachverständige betrauen.
+(2) Der Aufsichtsrat kann, sobald es ihm notwendig erscheint, Vorstandsmitglieder und Beamte vorläufig, und zwar bis zur Entscheidung der demnächst zu berufenden Generalversammlung, von ihren Befugnissen entbinden und wegen einstweiliger Fortführung der Geschäfte die nötigen Anstalten treffen. Ist für die endgültige Abberufung von Vorstandsmitgliedern die Generalversammlung zuständig, so hat der Aufsichtsrat diese – nötigenfalls nach Klärung des Sachverhalts – unverzüglich einzuberufen.
+(3) Der Genossenschaftsvertrag, die Generalversammlung oder der Aufsichtsrat können anordnen, dass bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden dürfen. Mindestens folgende Geschäfte sollen in aufsichtsratspflichtigen Genossenschaften (§ 24 Abs. 1) nur mit Zustimmung des Aufsichtsrats vorgenommen werden:
+1. der Erwerb und die Veräußerung von Beteiligungen 
+§ 189a Z 2 UGB
+) sowie der Erwerb, die Veräußerung und die Stilllegung von Unternehmen und Betrieben;
+2. der Erwerb, die Veräußerung und die Belastung von Liegenschaften, soweit dies nicht zum gewöhnlichen Geschäftsbetrieb gehört;
+3. die Errichtung und die Schließung von Zweigniederlassungen;
+4. Investitionen, die bestimmte Anschaffungskosten im Einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+5. die Aufnahme von Anleihen, Darlehen und Krediten, die einen bestimmten Betrag im Einzelnen und insgesamt in einem Geschäftsjahr übersteigen;
+6. die Gewährung von Darlehen und Krediten, soweit sie nicht zum gewöhnlichen Geschäftsbetrieb gehört;
+7. die Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
+8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik;
+9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an leitende Angestellte (§ 80 Aktiengesetz 1965);
+10. die Erteilung der Prokura;
+11. sofern der Genossenschaftsvertrag die Bestellung der Geschäftsleiter gemäß § 2 Z 1 lit. b BWG durch den Vorstand vorsieht, deren Bestellung;
+12. der Abschluss von Verträgen mit Mitgliedern des Aufsichtsrats, durch die sich diese außerhalb ihrer Tätigkeit im Aufsichtsrat und außerhalb des Bereichs der Zweckgeschäfte gegenüber der Genossenschaft oder einem Tochterunternehmen (
+§ 189a Z 7 UGB
+) zu einer Leistung gegen ein nicht bloß geringfügiges Entgelt verpflichten. Dies gilt auch für derartige Verträge mit Unternehmen, an denen ein Aufsichtsratsmitglied ein erhebliches wirtschaftliches Interesse hat;
+13. die Übernahme einer leitenden Stellung (§ 80 Aktiengesetz 1965) in der Genossenschaft innerhalb von zwei Jahren nach Zeichnung des Bestätigungsvermerks durch den Abschlussprüfer (Revisor), durch den Konzernabschlussprüfer (Revisor), durch den Abschlussprüfer (Revisor) eines bedeutenden verbundenen Unternehmens oder durch den den jeweiligen Bestätigungsvermerk unterzeichnenden Wirtschaftsprüfer sowie eine für ihn tätige Person, die eine maßgeblich leitende Funktion bei der Prüfung ausgeübt hat, soweit dies nicht gemäß § 271c UGB untersagt ist.
+Zu den in Z 1 und 2 genannten Geschäften können die Satzung oder der Aufsichtsrat Betragsgrenzen festsetzen; zu den in Z 4, 5 und 6 genannten Geschäften haben die Satzung oder der Aufsichtsrat eine Betragsgrenze festzusetzen.
+(4) Der Aufsichtsrat hat die Rechnungen über die einzelnen Geschäftsperioden, insbesondere die Jahresrechnungen, die Bilanzen und allfällige Vorschläge zur Gewinnverteilung zu prüfen und darüber alljährlich der Generalversammlung Bericht zu erstatten.
+(5) Er hat eine Generalversammlung einzuberufen, wenn dies im Interesse der Genossenschaft erforderlich ist.
+(6) Die Mitglieder des Aufsichtsrats haften für den Schaden, welchen sie durch die Nichterfüllung ihrer Obliegenheiten verursachen.
+```
+
+### § 25
+
+```text
+§. 25.
+(1) Der Aufsichtsrath ist ermächtigt, gegen die Vorstandsmitglieder die Processe zu führen, welche die Generalversammlung beschließt.
+(2) Wenn die Genossenschaft gegen die Mitglieder des Aufsichtsrathes einen Proceß zu führen hat, so wird sie durch Bevollmächtigte vertreten, welche in der Generalversammlung gewählt werden.
+(3) Jeder Genossenschafter ist befugt, als Intervenient in die vorerwähnten Processe auf seine Kosten einzutreten.
+```
+
+### § 26
+
+```text
+§. 26.
+Der Betrieb von Geschäften der Genossenschaft, sowie die Vertretung der Genossenschaft in Beziehung auf diesen Geschäftsbetrieb kann auch Beamten der Genossenschaft oder anderen Personen als Bevollmächtigten der Genossenschaft zugewiesen werden. In diesem Falle bestimmt sich die Befugniß derselben nach der ihnen ertheilten Vollmacht, sie erstreckt sich im Zweifel auf alle Rechtshandlungen, welche die Ausführung derartiger Geschäfte gewöhnlich mit sich bringt.
+```
+
+### § 27
+
+```text
+§. 27.
+(1) Die Rechte, welche den Genossenschaftern in Angelegenheiten der Genossenschaft, insbesondere in Beziehung auf die Führung der Geschäfte, die Einsicht und Prüfung der Bilanz und die Bestimmung der Gewinnvertheilung zustehen, werden von der Gesammtheit der Genossenschafter in der Generalversammlung ausgeübt.
+(2) Jeder Genossenschafter hat hiebei Eine Stimme, wenn nicht der Genossenschaftsvertrag etwas Anderes festsetzt.
+(3) Im Genossenschaftsvertrag kann bestimmt werden, daß die Generalversammlung, solange die Mitgliederzahl mindestens fünfhundert beträgt, aus Abgeordneten besteht, die von bestimmten im Genossenschaftsvertrag zu bezeichnenden Gruppen von Mitgliedern für längstens fünf Jahre aus den Mitgliedern gewählt oder bevollmächtigt werden. Die Art des Wahlvorganges ist im Genossenschaftsvertrag zu regeln.
+```
+
+### § 27a
+
+```text
+§ 27a.
+ Die Generalversammlung hat in den ersten acht Monaten jedes Geschäftsjahrs für das abgeschlossene Geschäftsjahr über den Abschluß und den Bericht des Vorstands (§ 22 Abs. 2), über die Ergebnisverwendung und über die Entlastung des Vorstands und des Aufsichtsrats zu beschließen.
+```
+
+### § 28
+
+```text
+§. 28.
+Die Generalversammlung der Genossenschafter wird durch den Vorstand berufen, soweit nicht nach dem Genossenschaftsvertrage oder nach diesem Gesetze auch andere Personen dazu befugt sind.
+```
+
+### § 29
+
+```text
+§. 29.
+(1) Eine Generalversammlung der Genossenschafter ist außer den im Genossenschaftsvertrage ausdrücklich bestimmten Fällen zu berufen, wenn dieß im Interesse der Genossenschaft erforderlich erscheint.
+(2) Die Generalversammlung muß sofort berufen werden, wenn mindestens der zehnte Theil der Mitglieder der Genossenschaft in einer von ihnen unterzeichneten Eingabe unter Anführung des Zweckes und der Gründe darauf anträgt. Ist in dem Genossenschaftsvertrage das Recht, die Berufung einer Generalversammlung zu verlangen, einer größeren oder geringeren Zahl von Genossenschaftern beigelegt, so hat es dabei sein Bewenden.
+(3) Die zur Einberufung der Generalversammlung Verpflichteten sind hiezu erforderlichen Falles auf Begehren der Antragsteller von dem Handelsgerichte durch Geldstrafen bis zu 3 500 Euro zu verhalten.
+```
+
+### § 30
+
+```text
+§. 30.
+(1) Die Berufung der Generalversammlung hat in der durch den Genossenschaftsvertrag bestimmten Weise zu erfolgen.
+(2) Der Zweck der Generalversammlung (Tagesordnung) muß jederzeit bei der Berufung, und zwar möglichst bestimmt bekanntgemacht werden; bei beabsichtigten Abänderungen des Genossenschaftsvertrages ist deren wesentlicher Inhalt anzugeben. Über Gegenstände, deren Verhandlung nicht in dieser Weise angekündigt ist, können Beschlüsse nicht gefaßt werden; Hievon ist jedoch der Beschluß über den in einer Generalversammlung gestellten Antrag auf Berufung einer außerordentlichen Generalversammlung ausgenommen.
+(3) Zur Stellung von Anträgen und zu Verhandlungen ohne Beschlußfassung bedarf es der Ankündigung nicht.
+```
+
+### § 31
+
+```text
+§. 31.
+Zur Beschlußfähigkeit der Generalversammlung ist, insoferne der Genossenschaftsvertrag nichts Anderes bestimmt, erforderlich, daß in derselben wenigstens der zehnte Theil der Mitglieder anwesend oder vertreten ist.
+```
+
+### § 32
+
+```text
+§ 32.
+ Im Falle der Beschlußunfähigkeit der Generalversammlung kann, wenn der Genossenschaftsvertrag dies nicht ausschließt, über die in der Tagesordnung angekündigten Gegenstände nach Abwarten einer halben Stunde ohne Rücksicht auf die Anzahl der anwesenden oder vertretenen Mitglieder (§§ 31, 33 Abs. 3 zweiter Halbsatz) beschlossen werden, Hierauf muß in der Einladung hingewiesen worden sein. Die zur Beurteilung der Beschlußfähigkeit erforderlichen Tatsachen sind im Protokollbuch (§ 34 Abs. 2) festzuhalten.
+```
+
+### § 33
+
+```text
+§. 33.
+(1) Wenn der Genossenschaftsvertrag über die Art der Beschlußfassung nichts Anderes bestimmt, werden die Beschlüsse der Generalversammlung mit absoluter Stimmenmehrheit gefaßt; der Vorsitzende nimmt an der Abstimmung Theil und bei Stimmengleichheit gilt jene Meinung als Beschluß, welcher der Vorsitzende beigetreten ist.
+(2) Eine Abänderung des Genossenschaftsvertrages, sowie die Auflösung der Genossenschaft kann, vorbehaltlich einer abweichenden Bestimmung des Genossenschaftsvertrages, nur mit einer Mehrheit von wenigstens zwei Dritteln der abgegebenen Stimmen beschlossen werden.
+(3) Generalversammlungsbeschlüsse auf Umwandlung der Haftungsart (§ 2) oder Herabsetzung der Haftung oder der Geschäftsanteile können nur mit einer Mehrheit von wenigstens zwei Dritteln der abgegebenen Stimmen gefaßt werden; zur Beschlußfassung ist bei dem erstmaligen Zusammentritte der Generalversammlung (§ 31) erforderlich, daß wenigstens ein Drittel der Mitglieder anwesend oder vertreten ist. Der Genossenschaftsvertrag kann weitergehende Erfordernisse aufstellen.
+(4) Beschlüsse auf eine Erhöhung der Haftung oder der Geschäftsanteile haben gegen Mitglieder, die bei der Generalversammlung weder anwesend noch vertreten waren oder die gegen den Beschluß gestimmt und noch vor Schluß der Generalversammlung dagegen Widerspruch zu Protokoll erklärt haben, keine rechtliche Wirkung, wenn sie spätestens am vierzehnten Tage nach der Eintragung des Beschlusses in das Protokollbuch die Mitgliedschaft kündigen und gemäß dieser Kündigung ausscheiden.
+```
+
+### § 33a
+
+```text
+§ 33a.
+(1) Die Herabsetzung der Haftung oder der Geschäftsanteile ist nur innerhalb der gesetzlichen Grenzen (§ 2, Absatz 3, und § 76) und nur nach Durchführung eines Aufgebotsverfahrens zulässig. Der Generalversammlungsbeschluß ist vom Vorstande zur Anmerkung im Firmenbuch beim Handelsgericht anzumelden und von diesem mit dem Beifügen zu veröffentlichen, daß die Genossenschaft allen Gläubigern für Forderungen, die am Tage dieser Veröffentlichung bestehen, auf Verlangen Befriedigung oder Sicherstellung zu leisten bereit ist und daß Gläubiger, die sich nicht binnen drei Monaten nach dem bezeichneten Tage bei der Genossenschaft melden, als zustimmend erachtet würden. Bekannten Gläubigern hat die Genossenschaft diese Mitteilung unmittelbar zu machen.
+(2) Die Statutenänderung ist nach Ablauf der Anmeldungsfrist von sämtlichen Vorstandsmitgliedern zur Eintragung im Firmenbuch anzumelden. Mit der Anmeldung ist der Nachweis, daß die Gläubiger, die sich gemeldet haben, befriedigt oder sichergestellt sind, und die Erklärung beizubringen, daß sämtlichen bekannten Gläubigern die Mitteilung nach Absatz 1 gemacht worden ist und daß andere Gläubiger sich innerhalb der Frist nicht gemeldet haben. Ist der Nachweis oder die Erklärung falsch, so haften die Vorstandsmitglieder, denen dabei eine Außerachtlassung ihrer Obliegenheiten zur Last fällt, den Gläubigern, bezüglich deren eine falsche Angabe gemacht wurde, für den verursachten Schaden zur ungeteilten Hand.
+```
+
+### § 34
+
+```text
+§. 34.
+(1) Der Vorstand ist zur Beobachtung und Ausführung aller Bestimmungen des Genossenschaftsvertrages und der in Gemäßheit desselben von der Generalversammlung giltig gefaßten Beschlüsse verpflichtet und dafür der Genossenschaft verantwortlich.
+(2) Die Beschlüsse der Generalversammlung sind in ein Protokollbuch einzutragen, dessen Einsicht jedem Genossenschafter und der Verwaltungsbehörde freisteht.
+```
+
+### § 35
+
+```text
+§. 35.
+(1) Der Vorstand ist verpflichtet, jedem, Genossenschafter auf Verlangen eine Abschrift (Abdruck) des Genossenschaftsvertrages mit den allfälligen Aenderungen und Ergänzungen desselben, dann eine Abschrift der genehmigten Rechnungsabschlüsse und Bilanzen gegen Ersatz der Kosten zu erfolgen und diese Schriftstücke auf Begehren mit seiner Unterschrift zu versehen.
+(2) (Anm.: Aufgehoben durch Art. 22, BGBl. Nr. 277/1925 ).
+```
+
+### § 36
+
+```text
+Dritter Abschnitt.
+Von der Auflösung der Genossenschaft.
+§. 36.
+Die Genossenschaft wird aufgelöst:
+1. durch Ablauf der im Genossenschaftsvertrage bestimmten Zeit;
+2. durch einen Beschluß der Genossenschaft;
+3. durch Eröffnung des Conkurses.
+4
+.
+(Anm.: aufgehoben durch BGBl. I Nr. 104/2006 )
+```
+
+### § 40
+
+```text
+§. 40.
+(1) Die Auflösung der Genossenschaft muß, wenn sie nicht eine Folge des eröffneten Concurses oder nicht von der Verwaltungsbehörde verfügt ist, durch den Vorstand zur Eintragung in das Firmenbuch angemeldet werden.
+(2) In der Veröffentlichung der Eintragung der Auflösung sind die Gläubiger zugleich aufzufordern, sich bei der Genossenschaft zu melden.
+```
+
+### § 41
+
+```text
+Vierter Abschnitt.
+Von der Liquidation der Genossenschaft.
+§. 41.
+Nach Auflösung der Genossenschaft außer dem Falle des Concurses erfolgt die Liquidation durch den Vorstand, wenn nicht dieselbe durch den Genossenschaftsvertrag oder einen Beschluß der Genossenschaft an andere Personen übertragen wird. Die Bestellung der Liquidatoren ist jederzeit widerruflich.
+```
+
+### § 42
+
+```text
+§ 42.
+ Die Bestellung und Änderung in den Personen der Liquidatoren und deren Vertretungsbefugnis sind vom Vorstand unverzüglich zur Eintragung in das Firmenbuch anzumelden. Die Liquidatoren haben ihre Namensunterschrift zur Aufbewahrung bei Gericht (§ 120 JN) zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+```
+
+### § 43
+
+```text
+§. 43.
+(1) (Anm.: Aufgehoben durch BGBl. Nr. 10/1991 , Art. V Z 9.)
+(2) Sind mehrere Liquidatoren vorhanden, so können sie die zur Liquidation gehörenden Handlungen mit rechtlicher Wirkung nur in Gemeinschaft vornehmen, sofern nicht ausdrücklich bestimmt ist, daß sie einzeln handeln können.
+```
+
+### § 44
+
+```text
+§. 44.
+(1) Die Liquidatoren haben die laufenden Geschäfte zu beendigen, die Verpflichtungen der aufgelösten Genossenschaft zu erfüllen, die Forderungen derselben einzuziehen und das Vermögen der Genossenschaft in Geld umzusetzen; sie haben die Genossenschaft gerichtlich und außergerichtlich zu vertreten, sie können für dieselbe Vergleiche schließen und Compromisse eingehen. Neue Geschäfte können die Liquidatoren nur zur Beendigung schwebender Geschäfte eingehen.
+(2) Die Veräußerung von unbeweglichen Sachen kann durch die Liquidatoren, sofern nicht der Genossenschaftsvertrag oder ein Beschluß der Genossenschaft anders bestimmt, nur durch öffentliche Versteigerung bewirkt werden.
+```
+
+### § 45
+
+```text
+§. 45.
+Eine Beschränkung des Umfanges der Geschäftsbefugnisse der Liquidatoren (§. 44) hat gegen dritte Personen keine rechtliche Wirkung.
+```
+
+### § 46
+
+```text
+§. 46.
+Die Liquidatoren haben ihre Unterschrift in der Weise abzugeben, daß sie der bisherigen nunmehr als Liquidationsfirma zu bezeichnenden Firma ihre Namen beifügen.
+```
+
+### § 47
+
+```text
+§. 47.
+Die Liquidatoren haben der Genossenschaft gegenüber bei der Geschäftsführung den von der Generalversammlung gefaßten Beschlüssen Folge zu geben, widrigenfalls sie der Genossenschaft für den durch ihr Entgegenhandeln erwachsenen Schaden persönlich und solidarisch haften.
+```
+
+### § 48
+
+```text
+§. 48.
+Die bei Auflösung der Genossenschaft vorhandenen und die während der Liquidation eingehenden Gelder werden, wie folgt, verwendet:
+1. Es werden zunächst die Gläubiger der Genossenschaft je nach der Fälligkeit ihrer Forderungen befriedigt und die zur Deckung noch nicht fälliger Forderungen nöthigen Summen zurückbehalten;
+2. aus den verbleibenden Ueberschüssen werden die auf die Geschäftsantheile eingezahlten Beträge an die Genossenschafter zurückgezahlt. Reicht der Bestand zur vollständigen Deckung nicht aus, so erfolgt die Vertheilung desselben nach Verhältniß der Höhe der einzelnen Guthaben, wenn in dem Genossenschaftsvertrage nichts Anderes bestimmt ist;
+3. der nach Deckung der Schulden der Genossenschaft, sowie der Geschäftsantheile der Genossenschafter noch vorhandene Ueberschuß wird, nach den Bestimmungen des Genossenschaftsvertrages über die Gewinnstvertheilung (§. 5, Abs. 6) unter die Genossenschafter vertheilt.
+```
+
+### § 49
+
+```text
+§ 49.
+ Die Liquidatoren haben sofort beim Beginn der Liquidation eine Bilanz aufzustellen. Ergibt diese oder eine später aufgestellte Bilanz, daß die Aktiven der Genossenschaft einschließlich des Reservefonds und der Geschäftsanteile der Genossenschafter nicht hinreichen, so haben die Liquidatoren bei eigener Verantwortlichkeit sofort der Generalversammlung zu berichten.
+```
+
+### § 50
+
+```text
+§. 50.
+(1) Ungeachtet der Auflösung der Genossenschaft kommen bis zur Beendigung der Liquidation im Uebrigen in Bezug auf die Rechtsverhältnisse der bisherigen Genossenschafter unter einander, sowie zu dritten Personen die Anordnungen des ersten und zweiten Abschnittes zur Anwendung, soweit sich aus den Bestimmungen des gegenwärtigen Abschnittes und aus dem Wesen der Liquidation nicht ein Anderes ergibt.
+(2) Der Gerichtsstand, welchen die Genossenschaft zur Zeit ihrer Auflösung hatte, bleibt bis zur Beendigung der Liquidation für die aufgelöste Genossenschaft bestehen. Zustellungen an die Genossenschaft geschehen mit rechtlicher Wirkung an einen der Liquidatoren.
+```
+
+### § 51
+
+```text
+§. 51.
+(1) Nach Beendigung der Liquidation werden die Bücher und Schriften der aufgelösten Genossenschaft einem der gewesenen Genossenschafter oder einem Dritten in Verwahrung gegeben. Der Genossenschafter oder der Dritte wird in Ermangelung einer gütlichen Uebereinkunft durch das Handelsgericht bestimmt.
+(2) Die Genossenschafter und deren Rechtsnachfolger behalten das Recht auf Einsicht und Benützung der Bücher und Papiere.
+```
+
+### § 53
+
+```text
+II. Hauptstück.
+Besondere Bestimmungen für Genossenschaften mit unbeschränkter Haftung.
+§. 53.
+(1) Die Mitglieder einer mit unbeschränkter Haftung errichteten Genossenschaft haften für alle Verbindlichkeiten der Genossenschaft, insoferne zur Deckung derselben im Falle der Liquidation oder des Concurses die Activen der Genossenschaft nicht ausreichen, solidarisch mit ihrem ganzen Vermögen.
+(2) Wer in eine bestehende Genossenschaft eintritt, haftet gleich den anderen Genossenschaftern für alle von der Genossenschaft vor seinem Eintritte eingegangenen Verbindlichkeiten.
+(3) Ein entgegenstehender Vertrag ist gegen Dritte ohne rechtliche Wirkung.
+```
+
+### § 54
+
+```text
+§. 54.
+(1) Jeder Genossenschafter hat das Recht, aus der Genossenschaft auszutreten, auch wenn der Genossenschaftsvertrag auf bestimmte Zeit geschlossen ist.
+(2) Ist über die Kündigungsfrist und den Zeitpunct des Austrittes im Genossenschaftsvertrage nichts festgesetzt, so findet der Austritt nur mit dem Schlusse des Geschäftsjahres nach vorheriger mindestens vierwöchentlicher Kündigung statt. Ferner erlischt die Mitgliedschaft durch den Tod, sofern der Genossenschaftsvertrag keine entgegengesetzten Bestimmungen enthält.
+```
+
+### § 55
+
+```text
+§. 55.
+(1) Die Forderungen an einen Genossenschafter aus seiner Deckungspflicht verjähren in drei Jahren. Diese Frist beginnt im Fall der Auflösung der Genossenschaft mit der Eintragung der Auflösung in das Firmenbuch, im Fall des vorherigen Ausscheidens des Genossenschafters mit der Eintragung seines Ausscheidens in das bei der Genossenschaft zu führende Register der Mitglieder (§ 14). Wird die Forderung eines Gläubigers, zu deren Befriedigung die Deckungspflicht eines Genossenschafters in Anspruch genommen wird, erst nach diesen Zeitpunkten fällig, so beginnt die Verjährung mit dem Eintritt der Fälligkeit oder dem frühesten Zeitpunkt, zu dem der Gläubiger seine Forderung fälligstellen kann.
+(2) Die Deckungspflicht vor der Auflösung der Genossenschaft ausgeschiedener Genossenschafter erstreckt sich auf alle Verbindlichkeiten der Genossenschaft, die vor dem Zeitpunkt entstanden sind, in dem ihr Ausscheiden in das Register der Mitglieder eingetragen worden ist.
+(3) Wenn der Genossenschaftsvertrag nichts Anderes bestimmt, haben sie an den Reservefond und an das sonst vorhandene Vermögen der Genossenschaft keinen Anspruch, sie sind nur berechtigt zu verlangen, daß ihnen ihr Geschäftsantheil, wie er sich nach dem Rechnungsabschlusse für das Jahr, in welchem der Genossenschafter ausgeschieden ist, darstellt, einen Monat nach Feststellung dieses Rechnungsabschlusses ausgezahlt werde, insoferne nicht bis dahin die Auflösung der Genossenschaft beschlossen oder verfügt ist.
+```
+
+### § 56
+
+```text
+§. 56.
+Die Privatgläubiger eines Genossenschafters sind nicht befugt, die zum Genossenschaftsvermögen gehörigen Sachen, Forderungen oder Rechte, oder einen Antheil an denselben zum Behufe ihrer Befriedigung oder Sicherstellung in Anspruch zu nehmen. Gegenstand der Execution oder des Verbotes kann für sie nur Dasjenige sein, was der Genossenschafter selbst an Zinsen und an Gewinnantheilen zu fordern berechtigt ist, und was ihm im Falle der Auflösung der Genossenschaft oder des Ausscheidens aus derselben bei der Auseinandersetzung zukommt.
+```
+
+### § 57
+
+```text
+§. 57.
+(1) Die Bestimmung des vorigen Paragraphes gilt auch in Betreff der Privatgläubiger, zu deren Gunsten ein Pfandrecht an dem Vermögen eines Genossenschafters besteht. Ihr Pfandrecht erstreckt sich nicht auf die zum Genossenschaftsvermögen gehörigen Sachen, Forderungen und Rechte oder auf einen Antheil an denselben, sondern nur auf Dasjenige, was in dem letzten Satze des vorigen Paragraphes bezeichnet ist.
+(2) Jedoch werden die Rechte, welche an dem von einem Genossenschafter in das Vermögen der Genossenschaft eingebrachten Gegenstande bereits zur Zeit des Einbringens bestanden, durch die vorstehenden Bestimmungen nicht berührt.
+```
+
+### § 58
+
+```text
+§. 58.
+Eine Compensation zwischen Forderungen der Genossenschaft und Privatforderungen des Genossenschaftsschuldners gegen einen Genossenschafter findet während der Dauer der Genossenschaft weder ganz noch theilweise statt. Nach Auflösung der Genossenschaft ist sie zulässig, wenn und soweit die Genossenschaftsforderung dem Genossenschafter bei der Auseinandersetzung überwiesen ist.
+```
+
+### § 60
+
+```text
+§. 60.
+(1) Die Eröffnung des Concurses über das Genossenschaftsvermögen zieht den Concurs über das Privatvermögen der einzelnen Genossenschafter nicht nach sich.
+(2) Der Beschluß über die Eröffnung des Concurses hat die Namen der solidarisch haftenden Genossenschafter nicht zu enthalten.
+(3) Dem Vorstande, rücksichtlich den Liquidatoren kommt im Concursverfahren die rechtliche Stellung zu, welche die Concursordnung dem Gemeinschuldner einräumt.
+(4) (Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982 ).
+(5) (Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982 ).
+```
+
+### § 76
+
+```text
+III. Hauptstück.
+Besondere Bestimmungen für Genossenschaften mit beschränkter Haftung.
+§. 76.
+Jedes Mitglied einer mit beschränkter Haftung errichteten Genossenschaft haftet im Falle des Concurses oder der Liquidation für deren Verbindlichkeiten, in soferne der Gesellschaftsvertrag nicht einen höheren Haftungsbetrag festsetzt, nicht nur mit seinen Geschäftsantheilen, sondern auch noch mit einem weiteren Betrage in der Höhe derselben.
+```
+
+### § 77
+
+```text
+§. 77.
+(1) Der Austritt eines Genossenschafters darf nicht vor Ablauf des Geschäftsjahres und nur nach vorausgegangener, mindestens vierwöchentlicher Kündigung geschehen.
+(2) Ebenso wird die Kündigung eines oder mehrerer Geschäftsantheile, ohne gleichzeitigen Austritt eines Genossenschafters, welcher mit anderen Geschäftsantheilen in der Genossenschaft verbleibt, nicht vor Ablauf des Geschäftsjahres wirksam und muß mindestens vier Wochen vorher erfolgen.
+(3) Jede Kündigung ist sogleich in das nach §. 14 zu führende Register der Mitglieder einzutragen.
+```
+
+### § 78
+
+```text
+§ 78.
+(1) Die Forderungen an einen Genossenschafter aus seiner Deckungspflicht verjähren in drei Jahren. Diese Frist beginnt im Fall der Auflösung der Genossenschaft mit deren Löschung im Firmenbuch, im Fall des vorherigen Ausscheidens des Genossenschafters mit der Eintragung seines Ausscheidens in das bei der Genossenschaft zu führende Register der Mitglieder (§ 14).
+(2) Die Deckungspflicht von Genossenschaftern, die vor der Auflösung der Genossenschaft ausgeschieden sind, ist durch die Gesamthöhe der Verbindlichkeiten nach Maßgabe der Bilanz des Jahres des Ausscheidens begrenzt.
+```
+
+### § 79
+
+```text
+§. 79.
+(1) Der Geschäftsanteil des ausgeschiedenen Genossenschafters und das ihm sonst auf Grund des Genossenschaftsverhältnisses gebührende Guthaben dürfen erst ein Jahr nach Ablauf des Geschäftsjahrs ausgezahlt werden, in dem der Genossenschafter ausgeschieden ist.
+(2) An den Reservefond und an das sonst vorhandene Vermögen der Genossenschaft hat der ausgeschiedene Genossenschafter keinen Anspruch, wenn nicht in dem Genossenschaftsvertrage etwas Anderes bestimmt ist.
+```
+
+### § 80
+
+```text
+§. 80.
+Die Bestimmungen der §§. 78 und 79 haben auch in Beziehung auf die Fortdauer der Haftung des Genossenschafters aus gekündigten Geschäftsantheilen (§. 77, Absatz 2) und in Beziehung auf deren Rückzahlung zur Anwendung zu kommen.
+```
+
+### § 81
+
+```text
+§. 81.
+(1) Im Falle der Auflösung der Genossenschaft darf die Zurückzahlung der eingezahlten Geschäftsantheile, sowie die Vertheilung des Ueberschusses an die Genossenschafter (§. 48, Z 2 und 3) nicht eher stattfinden, als nach Ablauf eines Jahresab dem Tag der Eintragung der Auflösung (§ 40).
+(2) Die Bestimmung hat auch für jene Geschäftsantheile zu gelten, welche zur Zeit des Auflösungsbeschlusses bereits gekündigt waren.
+```
+
+### § 82
+
+```text
+§. 82.
+Mitglieder des Vorstandes und Liquidatoren, welche den Vorschriften der §§. 79 - 81 entgegenhandeln, sind persönlich und solidarisch zur Erstattung der geleisteten Zahlungen verpflichtet.
+```
+
+### § 83
+
+```text
+§. 83.
+(1) Die Geschäftsantheile und sonstigen auf Grund des Genossenschaftsverhältnisses zugeschriebenen Guthaben der Genossenschafter können mit Bewilligung des Vorstandes an Andere übertragen werden, wenn nicht der Genossenschaftsvertrag etwas Anderes bestimmt.
+(2) Auch in diesem Falle bleibt jedoch der übertragende Genossenschafter subsidiarisch nach den Bestimmungen der §§. 78 und 80 in Haftung.
+```
+
+### § 84
+
+```text
+§. 84.
+(1) Ergibt sich aus der Bilanz, daß die Hälfte des auf die Geschäftsantheile eingezahlten Betrages verloren ist, so hat der Vorstand unverzüglich eine Generalversammlung zu berufen und ihr von der Lage der Genossenschaft die Anzeige zu machen.
+(2) (Anm.: Aufgehoben durch Art. III Z 2, BGBl. Nr. 371/1982 ).
+```
+
+### § 86a
+
+```text
+Besondere Bestimmungen für Genossenschaften mit Geschäftsanteilshaftung
+§ 86a.
+ Auf die Genossenschaften mit Geschäftsanteilshaftung finden die Bestimmungen über Genossenschaften mit beschränkter Haftung mit den Änderungen sinngemäß Anwendung, die sich aus der Beschränkung der Haftung auf den Geschäftsanteil ergeben.
+```
+
+### § 87
+
+```text
+IV. Hauptstück.
+Strafbestimmungen.
+§. 87.
+(1) (Aufgehoben durch BGBl. Nr. 10/1991 , Art. V Z 10.)
+(2) Die Nichtbefolgung der in den §§. 14, 22 (3. Absatz), 34 (2. Absatz), 35 (1. Absatz). 49, 61-69, 71 und 77 (3. Absatz) dieses Gesetzes enthaltenen Vorschriften, sowie Unrichtigkeiten in den durch dieses Gesetz angeordneten Nachweisungen und Mittheilungen sind von dem Handelsgerichte an den Mitgliedern des Vorstandes und Aufsichtsrathes, beziehungsweise den Liquidatoren mit Ordnungsstrafen bis zu 3 500 Euro zu ahnden. Auch diese Ordnungsstrafen gleichwie die im §. 29 und im §. 35 (2. Absatz) erwähnten Geldstrafen fließen in den Armenfond des Ortes, an welchem die Genossenschaft ihren Sitz hat und können nicht in Arreststrafen umgeändert werden.
+```
+
+### § 90
+
+```text
+V. Hauptstück.
+Schlußbestimmungen.
+§. 90.
+Auf die in Gemäßheit dieses Gesetzes errichteten Erwerbs- und Wirthschaftsgenossenschaften findet das Vereinsgesetz vom 26. November 1852 (R. G. Bl. Nr. 253) keine Anwendung.
+```
+
+### § 91
+
+```text
+§. 91.
+(1) Auch die vor Beginn der Wirksamkeit dieses Gesetzes errichteten Vereine, welche die im §. 1 bezeichneten Zwecke verfolgen, sind, wenn ihre Statuten dem gegenwärtigen Gesetze entsprechen, oder mit demselben auf statutenmäßigem Wege in Uebereinstimmung gesetzt worden sind, auf ihr Ansuchen in das Firmenbuch einzutragen und sohin als Genossenschaften nach diesem Gesetze zu behandeln.
+(2) Aenderungen der Statuten von solchen Vereinen sind nur zu dem Zwecke zulässig, um dieselben mit dem gegenwärtigen Gesetze in Uebereinstimmung zu setzen, und bedürfen keiner staatlichen Genehmigung.
+```
+
+### § 92
+
+```text
+§. 92.
+Wenn eine Genossenschaft Unternehmungen betreiben will, zu welchen eine staatliche Bewilligung (Concession) gesetzlich erforderlich ist, bleibt sie zur Erwirkung dieser Bewilligung nach den bestehenden Vorschriften verpflichtet.
+```
+
+### § 94
+
+```text
+§. 94.
+Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten Geschäften besitzen, haben im Falle der Aenderung ihrer gegenwärtigen Statuten (§. 91, Absatz 2) die Ausstellung einer abgesonderten Urkunde über die Bedingungen für den Betrieb der concessionirten Unternehmung (Concessionsurkunde) bei sonstigem Erlöschen der Concession zu erwirken.
+```
+
+### § 94a
+
+```text
+§ 94a.
+ § 93 tritt am 31. Dezember 1991 außer Kraft.
+```
+
+### § 94b
+
+```text
+§ 94b.
+ § 2 Abs. 3, § 29 Abs. 3 und § 87 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2000  treten mit 1. Jänner 2002 in Kraft.
+```
+
+### § 94c
+
+```text
+§ 94c.
+ § 1, § 4, § 5a und § 22 in der Fassung des Handelsrechts-Änderungsgesetz, BGBl. I Nr. 120/2005 , treten mit 1. Jänner 2007 in Kraft. § 13 tritt mit Ablauf des 31. Dezember 2006 außer Kraft. Bestehende Genossenschaften können in ihrer Firma die Bezeichnung „registrierte Genossenschaft“ beibehalten.
+```
+
+### § 94d
+
+```text
+§ 94d.
+(1) §§ 5a, 24, 27, 32, 78 und 89 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2006  treten am 18. August 2006 in Kraft, § 36 Z 4, §§ 37 bis 39 und 88 treten am 18. August 2006 außer Kraft.
+(2) Vor dem 18. August 2006 erlassene Satzungsbestimmungen, die die Beschlussfähigkeit der Generalversammlung ohne Rücksicht auf die Anzahl der anwesenden oder vertretenen Mitglieder nach Abwarten einer Stunde vorsehen, gelten nicht als Ausschluss der Beschlussfähigkeit der Generalversammlung nach Abwarten von nur einer halben Stunde.
+```
+
+### § 94e
+
+```text
+§ 94e.
+ Die §§ 15 Abs. 2 und 3, 22, 24, 24c, 24d und 24e in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2008  treten mit 1. Oktober 2008 in Kraft. § 15 Abs. 1 ist auch auf Vorstandsbestellungen anzuwenden, die vor seinem Inkrafttreten erfolgt sind. § 22 Abs. 6 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2007 begonnen haben. § 24c Abs. 6 ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2008 beginnen; bis dorthin ist § 24c Abs. 6 in der bisher geltenden Fassung anzuwenden.
+```
+
+### § 94f
+
+```text
+§ 94f.
+ § 22 Abs. 5 und § 24e Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2015  treten mit 20. Juli 2015 in Kraft und sind erstmalig auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Auf Geschäftsjahre, die vor dem 1. Jänner 2016 begonnen haben, sind die Bestimmungen in der Fassung vor dem Bundesgesetzes BGBl. I Nr. 22/2015  weiterhin anzuwenden.
+```
+
+### § 94g
+
+```text
+§ 94g.
+ § 89 tritt mit Ablauf des 31. Dezember 2015 außer Kraft.
+```
+
+### § 94h
+
+```text
+§ 94h.
+ § 22 Abs. 7 und § 24c Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016  treten mit 17. Juni 2016 in Kraft. § 22 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016  tritt mit 20. Juli 2015 in Kraft; die Anwendbarkeit richtet sich nach § 94f. § 24c Abs. 6 Z 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016  ist erstmals auf die Abschlussprüfung von Geschäftsjahren anzuwenden, die nach dem 16. Juni 2016 beginnen.
+```
+
+### § 94i
+
+```text
+§ 94i.
+§ 24 Abs. 1 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2017  tritt mit 1. Jänner 2018 in Kraft und ist auf Wahlen und Entsendungen in den Aufsichtsrat anzuwenden, die nach dem 31. Dezember 2017 erfolgen. Bestehende Aufsichtsratsmandate bleiben davon unberührt; das Mindestanteilsgebot ist bei einem Nachrücken von vor dem 1. Jänner 2018 gewählten oder entsandten Ersatzmitgliedern zu beachten.
+```
+
+### § 94j
+
+```text
+§ 94j.
+ § 59 in der Fassung vor der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021  tritt mit Ablauf des 30. Juni 2021 außer Kraft.
+```
+
+### § 94k
+
+```text
+§ 94k.
+ § 33a Abs. 1, § 40 Abs. 1 und 2 sowie § 81 Abs. 1 in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022 , treten mit 1. Dezember 2022 in Kraft:
+```
+
+### § 95
+
+```text
+§. 95.
+(1) In Ansehung des Betriebes von concessionspflichtigen Unternehmungen unterstehen die Genossenschaften der Staatsaufsicht nach den Bestimmungen, welche für die der staatlichen Genehmigung unterliegenden Vereine gelten.
+(2) Soweit dieses Gesetz nicht anderes anordnet, ist mit seiner Vollziehung der Bundesminister für Justiz betraut.
+    Art. 11 § 1
+Text
+Artikel XI
+Hinweis auf Umsetzung
+(Anm.: aus BGBl. I Nr. 70/2008 , zu den §§ 1, 15, 22, 24 und 24c bis 24e, 
+RGBl. Nr. 70/1873
+)
+§ 1.
+ Durch dieses Bundesgesetz werden die Richtlinie 2006/43/EG des Europäischen Parlaments und des Rates vom 17.5.2006 über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, zur Änderung der Richtlinien 78/660/EWG und 83/349/EWG des Rates und zur Aufhebung der Richtlinie 48/253/EWG des Rates, ABl. Nr. L 157 S. 87 vom 9.6.2006, sowie die Richtlinie 2006/46/EG des Europäischen Parlaments und des Rates vom 14.6.2006 zur Änderung der Richtlinien des Rats 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen, 83/349/EWG über den konsolidierten Abschluss, 86/635/EWG über den Jahresabschluss und den konsolidierten Abschluss von Banken und anderen Finanzinstituten und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Versicherungsunternehmen, ABl. Nr. L 224 S. 1 vom 16.8.2006, umgesetzt.
+```
+
+### Art. 8
+
+```text
+Artikel 8
+Umsetzungshinweis
+(Anm.: aus BGBl. I Nr. 186/2022 , zu den §§ 33a, 40 und 81 BGBl. Nr. 70/1873 )
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/1151 zur Änderung der Richtlinie (EU) 2017/1132 im Hinblick auf den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, 
+ABl. Nr. L 186 vom 11.07.2019 S. 80
+.
+```
+
+### Art. 15
+
+```text
+Artikel 15
+Umsetzungshinweis
+(Anm.: aus BGBl. I Nr. 43/2016 , zu den §§ 22 und 24c, 
+RGBl. Nr. 70/1873
+)
+Mit diesem Bundesgesetz wird die Richtlinie 2014/56/EU Richtlinie 2014/56/EU zur Änderung der Richtlinie 2006/43/EG über Abschlussprüfungen von Jahresabschlüssen und konsolidierten Abschlüssen, ABl. Nr. L 158 vom 27.05.2014 S. 196 umgesetzt.
+```
+
+### Art. 2
+
+```text
+Artikel II
+(Anm.: aus BGBl. Nr. 81/1974 , zu 
+RGBl. Nr. 70/1873
+)
+Durch dieses Bundesgesetz werden für Genossenschaften geltende Bestimmungen in anderen Rechtsvorschriften nicht berührt.
+    Art. 3 § 2
+Text
+(Anm.: aus BGBl. Nr. 81/1974 , zu 
+RGBl. Nr. 70/1873
+)
+§ 2.
+(1) Soweit der Genossenschaftsvertrag einer am 1. Juli 1974 bestehenden Genossenschaft diesem Bundesgesetz nicht entspricht, ist die Anpassung des Genossenschaftsvertrags zu beschließen und spätestens am 30. Juni 1975 dem Handelsgericht anzumelden (§ 9 des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften). Für den Beschluß genügt die einfache Mehrheit. Innerhalb derselben Frist haben die Genossenschaften den Aufsichtsrat im Sinn dieses Bundesgesetz zu bestellen.
+(2) Melden solche Genossenschaften (Abs. 1) einen diesem Bundesgesetz entsprechenden Genossenschaftsvertrag nicht rechtzeitig an, so ist ihnen eine Nachfrist von sechs Monaten zu setzen. In dem diesbezüglichen Beschluß ist für den Fall des fruchtlosen Verstreichens der Nachfrist die Auflösung der Genossenschaft anzudrohen. Die Auflösung ist vom Handelsgericht von Amts wegen auszusprechen. Sie darf nur wegen solcher Mängel ausgesprochen werden, die in dem Beschluß, mit dem die Nachfrist gesetzt wurde, bezeichnet worden sind. Sie tritt mit dem Tag ihrer Eintragung in das Firmenbuch in Wirksamkeit.
+    Art. 3 § 3
+Text
+(Anm.: aus BGBl. Nr. 81/1974 , zu den §§ 55, 78 und 79, 
+RGBl. Nr. 70/1873
+)
+§ 3.
+ Der Art. I Z 9 bis 11 gilt nicht für Genossenschaften, die vor dem Inkrafttreten dieses Bundesgesetzes aufgelöst worden, und für Genossenschafter, die vor diesem Zeitpunkt ausgeschieden sind. Auf sie sind die diesbezüglichen bisherigen Bestimmungen anzuwenden.
+```
+
+### Art. 23
+
+```text
+Artikel XXIII
+Übergangsbestimmungen
+(Anm.: aus BGBl. Nr. 10/1991 , zu den §§ 5b, 6 und 24b, 
+RGBl. Nr. 70/1873
+)
+(1) Das Gericht hat den Beginn der Umstellung des Firmenbuchs auf ADV und den nach § 28 FBG angeordneten Umfang der Umstellung mit Edikt kundzumachen.
+(2) Ab diesem Zeitpunkt werden Neueintragungen nach §§ 3 ff. FBG ausschließlich in der Datenbank des Firmenbuchs (§ 29 FBG) vorgenommen, Folgeeintragungen nur dann, wenn der Rechtsträger nach § 2 FBG bereits zur Gänze in der Datenbank des Firmenbuchs eingetragen ist.
+(3) Das Edikt ist vor Beginn der Umstellung im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren.
+(4) Aus dem noch nicht auf ADV umgestellten Firmenbuch, den bisher bei den Gerichten geführten Handels- und Genossenschaftsregistern sowie den hiezu geführten Akten sind die aufrechten samt den nach §§ 3 ff. FBG zusätzlich vorzunehmenden Eintragungen - letztere nach Maßgabe der in den Akten vorhandenen Unterlagen - in die Datenbank des Firmenbuchs zu übertragen (Datenersterfassung). Bereits gelöschte Eintragungen dürfen in die Datenbank des Firmenbuchs übertragen werden; der Umfang dieser Übertragung ist nach § 28 FBG zu bestimmen.
+(5) Sind die aufrechten Eintragungen eines Rechtsträgers nach § 2 FBG zur Gänze in die Datenbank des Firmenbuchs übertragen, so sind die Blätter im noch nicht auf ADV umgestellten Firmenbuch bzw. in den bisher bei den Gerichten geführten Handels- und Genossenschaftsregistern durch einen entsprechenden Vermerk abzuschließen. Die Einsicht in diese Register ist weiterhin jedermann gestattet.
+(6) Ab dem Zeitpunkt der vollständigen Übertragung eines Rechtsträgers (Abs. 5) sind Firmenbuchauszüge nur noch nach § 33 FBG auszufertigen.
+(7) Mit diesem Zeitpunkt ist weiters ein solcher Auszug (einschließlich der übertragenen gelöschten Eintragungen) dem Rechtsträger (§ 2 FBG) mit dem Beifügen zuzustellen, daß er binnen vier Wochen die Berichtigung von Erfassungsfehlern begehren kann. Die Berichtigung umfaßt auch die Aufnahme fehlender Eintragungen.
+(8) Ein solcher Auszug (Abs. 7) ist auch der zuständigen gesetzlichen Interessenvertretung und der zuständigen Gewerbebehörde zuzustellen, die sodann für den betreffenden Rechtsträger die Mitteilung nach § 13 Abs. 2 FBG zu machen hat.
+(9) Die Tatsache, daß die Berichtigungsfrist noch nicht abgelaufen ist, ist in der Datenbank des Firmenbuchs zu vermerken.
+(10) Das Bezirksgericht hat die Tatsache, daß die technischen Möglichkeiten nach § 33 Abs. 3 FBG gegeben sind, mit Edikt bekanntzumachen.
+(11) Die §§ 3 bis 11, 13 Abs. 2 und 29 bis 37 FBG, die §§ 9, 13, 13a des HGB in der Fassung des Art. II dieses Bundesgesetzes, die §§ 29 Abs. 2 Z 3, 33 Abs. 1 Z 3, 91, 233 Abs. 7, 240 Abs. 1 zweiter Satz, 249 des AktG in der Fassung des Art. III dieses Bundesgesetzes, die §§ 9 Abs. 2 Z 2, 3 und 4, 12 und 30f GmbHG in der Fassung des Art. IV dieses Bundesgesetzes, die §§ 5b, 6, 24b des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften in der Fassung des Art. V dieses Bundesgesetzes, Art. 6 Nr. 7 Abs. 2 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich in der Fassung des Art. VII dieses Bundesgesetzes, § 38 des VAG in der Fassung des Art. X dieses Bundesgesetzes, § 120 Abs. 2 und 3 der Jurisdiktionsnorm in der Fassung des Art. XII dieses Bundesgesetzes, § 55 des Gerichtsorganisationsgesetzes in der Fassung des Art. XIII dieses Bundesgesetzes sowie Art. XXII Abs. 3 dritter Satz sind auf einen Rechtsträger ab dem Zeitpunkt seiner vollständigen Übertragung (Abs. 5) anzuwenden.
+(12) § 14 HGB in der Fassung des Art. II Z 5 dieses Bundesgesetzes tritt mit 1. Jänner 1993 in Kraft, kann jedoch schon vor diesem Zeitpunkt vom Rechtsträger angewendet werden.
+(13) Die Liste nach § 26 Abs. 3 GmbHG ist letztmalig im Jänner 1991 vorzulegen.
+(14) Art. XX ist nur auf Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 1. Jänner 1991 begründet wird.
+(15) Eintragungen über Einzelkaufleute, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften, die in der Datenbank des Firmenbuchs vorgenommen wurden, gelten als bekanntgemacht und müssen nicht veröffentlicht werden.
+(16) Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf den Fortschritt der Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung und die technischen Möglichkeiten für die einzelnen Amtsstellen von Amts wegen mit Bescheid den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Firmenbuchabfrage in der Amtsstelle geschaffen werden müssen.
+```
+
+### Art. 35
+
+```text
+Artikel XXXV
+(Anm.: aus BGBl. Nr. 91/1976 , zu § 87, 
+RGBl. Nr. 70/1873
+)
+1. Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, mit dem 1. April 1976 in Kraft.
+2. Die Art. III, IV, V, VI Z 2, VIII, IX, XI Z 2, 3 und 4, XII Z 2, XVIII, XIX, XX Z 3, XXV, XXVIII, XXXI Z 2, XXXIII Z 2 und 3 sind auf Verhalten nicht anzuwenden, die vor Inkrafttreten dieses Bundesgesetzes gesetzt worden sind.
+(Anm.: Z 3 - 10 betreffen Übergangsrecht zu verschiedenen Artikeln der Sammelnovelle, BGBl. Nr. 91/1976 .)
+```
+
+### Art. 41
+
+```text
+Artikel XLI
+Inkrafttreten, Übergangsbestimmungen
+(Anm.: aus BGBl. Nr. 343/1989 , zu den §§ 29 und 87, 
+RGBl. Nr. 70/1873
+)
+1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+(Anm.: Z 2 - 5 betreffen Übergangsrecht zu verschiedenen Artikeln der Sammelnovelle, BGBl. Nr. 343/1989 )
+6. Die Art. III (WinkelschreibereiV), VI Z 1 (§ 29 GenG) und 2 (§ 87 GenG), VII (GenossenschaftsregisterV), VIII Z 1 (§ 53 EisenbahnbuchanlegungsG), X Z 4 bis 6 (§§ 199, 200 und 220 ZPO), XI Z 5 (§ 359 EO), XIII Z 1 (Art. X Tiroler GrundbuchsanlegungsG), soweit er sich auf den § 11 bezieht, XIV Z 1 (Art. IV Vorarlberger GrundbuchsanlegungsG), soweit er sich auf den § 11 bezieht, XV (§ 11 RevisionsG), XVIII Z 3 (§ 28 LiegenschaftsteilungsG), XX (Art. 6 Nr. 4 der 4. EV zHGB), XXIII (§ 5 UmwandlungsG), XXV (Art. 67 ScheckG) und XXXV (§ 20 MRG) sind auf Verhalten anzuwenden, die nach dem 31. Juli 1989 gesetzt worden sind.
+(Anm.: Z 7 - 19 betreffen Übergangsrecht zu verschiedenen Artikeln der Sammelnovelle, BGBl. Nr. 343/1989 )
+      Zum Seitenanfang
+.
+    Über diese Seite
+      © 2023 Bundesministerium für Finanzen
+```
+
