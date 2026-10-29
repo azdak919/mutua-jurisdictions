@@ -14,7 +14,8 @@
   "rules": {
     "members": {
       "workers": {
-        "worker": 3
+        "worker": 3,
+        "worker_shareholder": 3
       },
       "users": {
         "consumer": 3
@@ -28,7 +29,8 @@
     },
     "work": {
       "most": {
-        "worker": 2
+        "worker": 2,
+        "worker_shareholder": 2
       },
       "some": {
         "multi_stakeholder": 1
@@ -40,7 +42,8 @@
     },
     "purpose": {
       "jobs": {
-        "worker": 2
+        "worker": 2,
+        "worker_shareholder": 2
       },
       "access": {
         "consumer": 2
@@ -56,7 +59,8 @@
       "one": {
         "worker": 1,
         "consumer": 1,
-        "producer": 1
+        "producer": 1,
+        "worker_shareholder": 1
       },
       "several": {
         "multi_stakeholder": 3
@@ -64,7 +68,8 @@
     },
     "surplus": {
       "work": {
-        "worker": 2
+        "worker": 2,
+        "worker_shareholder": 2
       },
       "purchases": {
         "consumer": 2
@@ -78,7 +83,8 @@
     },
     "capital": {
       "workers": {
-        "worker": 1
+        "worker": 1,
+        "worker_shareholder": 1
       },
       "users": {
         "consumer": 1
@@ -98,8 +104,7 @@
     },
     "existing": {
       "yes": {
-        "worker_shareholder": 4,
-        "worker": 1
+        "worker_shareholder": 4
       },
       "no": {}
     }
