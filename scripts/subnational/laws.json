@@ -710,5 +710,59 @@
     }
    }
   ]
+ },
+ {
+  "id": "pk-kp",
+  "path": "PK/KP",
+  "name": "Khyber Pakhtunkhwa",
+  "name_en": "Khyber Pakhtunkhwa",
+  "name_fr": "Khyber Pakhtunkhwa",
+  "country": "PK",
+  "country_name": "Pakistan",
+  "country_name_en": "Pakistan",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "registered co-operative society",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_source": {
+   "title": "The Co-operative Societies Act, 1925 (Sind Act VII of 1925), as in force in Khyber Pakhtunkhwa (enacted and published in English)",
+   "url": "https://kpcode.kp.gov.pk/homepage/lawDetails/912"
+  },
+  "lang_reason": "Loi adoptée et publiée en anglais ; texte officiel du Khyber Pakhtunkhwa Code en anglais.",
+  "support": [
+   "Co-operative Department, Government of Khyber Pakhtunkhwa",
+   "https://www.pakp.gov.pk/department/cooperative/"
+  ],
+  "law": "Co-operative Societies Act, 1925 (Khyber Pakhtunkhwa)",
+  "citation": "The Co-operative Societies Act, 1925 (Sind Act VII of 1925), as extended to and amended in Khyber Pakhtunkhwa, including Khyber Pakhtunkhwa Act No. XXXIV of 2020 — text of the Khyber Pakhtunkhwa Code",
+  "source_url": "https://kpcode.kp.gov.pk/homepage/lawDetails/912",
+  "registry": "Registrar of Co-operative Societies, Khyber Pakhtunkhwa (Co-operative Department)",
+  "scope_note": "Co-operative societies registered in Khyber Pakhtunkhwa (s. 2: the whole Province except the Tribal Areas). Pakistan has no national co-operatives law for new societies: each Province applies its own Act (Punjab, Sindh, Balochistan) and the Islamabad Capital Territory has its own text. Sections inserted later with a letter (e.g. 4-A, 16-A) are archived inside the preceding section.",
+  "minimums": {
+   "founding_members_min": {
+    "value": 10,
+    "article": "s. 7(1)"
+   }
+  },
+  "parts": [
+   {
+    "key": "pk-kp-1925",
+    "kind": "pdf",
+    "parser": "margin_pdf",
+    "fetch": "https://kpcode.kp.gov.pk/uploads/THE_COOPERATIVE_SOCIETIES_ACT_1925.pdf",
+    "source_url": "https://kpcode.kp.gov.pk/homepage/lawDetails/912",
+    "main": true,
+    "title": "The Co-operative Societies Act, 1925 (as in force in Khyber Pakhtunkhwa)",
+    "citation": "Sind Act VII of 1925, Khyber Pakhtunkhwa Code (Law, Parliamentary Affairs and Human Rights Department)",
+    "note": "Marginal notes and footnotes of the official PDF (amendment history) are not reproduced; bracketed numbers are footnote markers of the official text. The official text prevails.",
+    "opts": {
+     "body_start": "^THE CO-OPERATIVE SOCIETIES ACT, 1925$"
+    }
+   }
+  ]
  }
 ]

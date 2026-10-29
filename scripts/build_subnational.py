@@ -284,6 +284,76 @@ def au_pdf(S):
     return [a for a in arts if a["seg"] not in o.get("drop_segments", []) and (keep is None or a["seg"] in keep)]
 
 
+def margin_strip(x, head):
+    """Retire la note marginale (titre de la section, parfois coupé sur plusieurs lignes) en fin de ligne."""
+    hw = head.lower().replace("‟", "'").split()
+    if x.rstrip(".").lower().endswith(" " + " ".join(hw)):
+        return x[:len(x.rstrip(".")) - len(" ".join(hw))].rstrip()
+    w = x.split()
+    for n in range(min(len(hw), len(w) - 3), 1, -1):  # note marginale collée (un seul espace), au moins deux mots
+        frag = [t.lower().replace("‟", "'").rstrip(".") for t in w[-n:]]
+        if any([h.rstrip(".") for h in hw[i:i + n]] == frag for i in range(len(hw) - n + 1)):
+            return x[:x.rstrip().rfind(w[-n])].rstrip()
+    m = re.search(r"^(.*\S)\s{2,}(\S.*)$", x)
+    if m:
+        frag = m.group(2).lower().replace("‟", "'").rstrip(".").split()
+        if frag and any(hw[i:i + len(frag)] == frag for i in range(len(hw))):
+            return m.group(1)
+    elif x.strip() and len(x) - len(x.lstrip()) > 40:
+        frag = x.strip().lower().rstrip(".").split()
+        if any(hw[i:i + len(frag)] == frag for i in range(len(hw))):
+            return ""
+    return x
+
+
+# --- Pakistan : PDF des codes provinciaux (notes marginales à droite, notes de bas de page numérotées) ---
+def margin_pdf(S):
+    o = S.get("opts", {})
+    lines = (CACHE / f"{S['key']}.txt").read_text(errors="ignore").replace("\f", "\n").split("\n")
+    body_at = next(k for k, x in enumerate(lines) if re.match(o["body_start"], x.strip()) and k > 50)
+    toc = []
+    for x in lines[:body_at]:
+        m = re.match(r"^\s{0,12}(\d{1,3}(?:[-.]?[A-Z]{1,2})?)\.\s{2,}(\S.*?)\s*$", x)
+        if m:
+            toc.append([m.group(1).replace("-", "").replace(".", ""), " ".join(m.group(2).split()).rstrip(".")])
+        elif toc and re.match(r"^\s{14,}[a-z(]", x) and not toc[-1][1].endswith("."):
+            toc[-1][1] += " " + x.strip()
+    out, cur, foot, ti = [], None, False, 0
+    FN = r"(Sub|Subs|Added|Ins|Inserted|Section|Substituted|Deleted|Omitted|The (word|Original|words)|Renumbered|Words|Proviso|Clause|Re-numbered|Amended|Rep|Repealed|For)\b"
+    rest = lines[body_at:]
+    for k, x in enumerate(rest):
+        st = x.strip()
+        if re.fullmatch(r"\d{1,3}\s*\|\s*P\s*a\s*g\s*e|\d{1,3}\|Page", st):
+            foot = False
+            continue
+        if foot:
+            continue
+        nxt = next((y.strip() for y in rest[k + 1:k + 3] if y.strip()), "")
+        if re.match(r"^\d{1,2}\s+" + FN, st) and not re.match(r"^\s{8,}", x) or \
+                re.fullmatch(r"\d{1,2}", st) and not re.match(r"^\s{8,}", x) and re.match(FN, nxt):
+            foot = True
+            continue
+        m = re.match(r"^\s{0,10}\[?(\d{1,3})(?:[-.]?([A-Z]{1,2}))?\.\s", x)
+        if m and ti < len(toc) and (m.group(1) + (m.group(2) or "")) == toc[ti][0]:
+            cur = {"num": toc[ti][0], "head": toc[ti][1], "text": []}
+            out.append(cur); ti += 1
+            x = x[m.end():]
+        if not cur:
+            continue
+        x = margin_strip(x.rstrip(), cur["head"])
+        st = " ".join(re.sub(r"(?<=\w)\d{1,2}\[", "[", x).split())
+        if not st or re.fullmatch(r"\d{1,2}", st):
+            continue
+        t = cur["text"]
+        if t and not re.match(r"^(\(\w{1,5}\)|\[\(|Provided|Explanation)", st) and not t[-1].endswith((".", ":", ";", "]", "—", "–")):
+            t[-1] += " " + st
+        else:
+            t.append(st)
+    for a in out:
+        a["text"] = a["text"] or ["[No text.]"]
+    return out
+
+
 INTENTS = [
     ("Co-operative basis / principles", r"principle|objet|objetivo|autonom|societies which may|meaning of|principio"),
     ("Name", r"\bname\b|nombre|razón social"),
