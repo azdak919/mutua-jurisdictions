@@ -583,6 +583,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "pl": {
+      "name": "Krajowa Rada Spółdzielcza",
+      "name_en": "National Cooperative Council of Poland",
+      "url": "https://krs.org.pl/",
+      "level": "national",
+      "leaf_path": "PL",
+      "reserve_min_pct": 5,
+      "reserve_law": "Prawo spółdzielcze, art. 76",
+      "reserve_cap": "capital"
+    },
     "pt": {
       "name": "CASES",
       "name_en": "CASES",
@@ -613,6 +623,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "se": {
+      "name": "Coompanion",
+      "name_en": "Coompanion",
+      "url": "https://coompanion.se/",
+      "level": "national",
+      "leaf_path": "SE",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
     "sg": {
       "name": "Singapore National Co-operative Federation",
       "name_en": "Singapore National Co-operative Federation",
@@ -621,6 +641,26 @@
       "leaf_path": "SG",
       "reserve_min_pct": 10,
       "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "si": {
+      "name": "Zadružna zveza Slovenije",
+      "name_en": "Cooperative Union of Slovenia",
+      "url": "https://www.zzs.si/",
+      "level": "national",
+      "leaf_path": "SI",
+      "reserve_min_pct": 5,
+      "reserve_law": "Zakon o zadrugah, art. 43",
+      "reserve_cap": "none"
+    },
+    "sk": {
+      "name": "Družstevná únia Slovenskej republiky",
+      "name_en": "Cooperative Union of the Slovak Republic",
+      "url": "https://www.dusr.sk/",
+      "level": "national",
+      "leaf_path": "SK",
+      "reserve_min_pct": 10,
+      "reserve_law": "Obchodný zákonník, § 235(1)",
       "reserve_cap": "half"
     },
     "tr": {
