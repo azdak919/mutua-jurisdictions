@@ -4,7 +4,7 @@ Scaffold leaf for United States — Missouri.
 
 - Primary language: English
 - Legal system: common law
-- Statute pointer: Missouri co-operative / association statute (verify)
+- Statute pointer: RSMo ch. 357 — Cooperative Companies
 - Source: https://www.mo.gov/government/legislative-branch/
 
 Status: **scaffold / peer**. Domain maintainers enrich concordance and form options.

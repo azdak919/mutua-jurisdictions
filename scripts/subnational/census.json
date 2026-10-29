@@ -332,7 +332,7 @@
     },
     {
      "name": "Maryland",
-     "law": "Maryland co-operative / association statute (verify)",
+     "law": "Md. Code, Corps. & Ass’ns tit. 5 subtit. 5 — Cooperatives",
      "url": "https://mgaleg.maryland.gov/",
      "leaf": "us-md"
     },
@@ -356,7 +356,7 @@
     },
     {
      "name": "Missouri",
-     "law": "Missouri co-operative / association statute (verify)",
+     "law": "RSMo ch. 357 — Cooperative Companies",
      "url": "https://www.mo.gov/government/legislative-branch/",
      "leaf": "us-mo"
     },
@@ -368,7 +368,7 @@
     },
     {
      "name": "Montana",
-     "law": "Montana co-operative / association statute (verify)",
+     "law": "Mont. Code Ann. tit. 35 ch. 15 — Cooperative Associations",
      "url": "https://leg.mt.gov/",
      "leaf": "us-mt"
     },
@@ -428,7 +428,7 @@
     },
     {
      "name": "Oklahoma",
-     "law": "Oklahoma co-operative / association statute (verify)",
+     "law": "18 O.S. ch. 10 (§§ 421-437) — Cooperative Corporations",
      "url": "http://www.oklegislature.gov/",
      "leaf": "us-ok"
     },
@@ -446,7 +446,7 @@
     },
     {
      "name": "Rhode Island",
-     "law": "Rhode Island co-operative / association statute (verify)",
+     "law": "R.I. Gen. Laws chs. 7-6.2 and 7-8 — Workers’ and Consumers’ Cooperatives",
      "url": "https://www.rilegislature.gov/",
      "leaf": "us-ri"
     },
@@ -476,7 +476,7 @@
     },
     {
      "name": "Utah",
-     "law": "Utah co-operative / association statute (verify)",
+     "law": "Utah Code tit. 16 ch. 16 — Uniform Limited Cooperative Association Act",
      "url": "https://le.utah.gov/",
      "leaf": "us-ut"
     },
@@ -506,13 +506,13 @@
     },
     {
      "name": "Virginie-Occidentale",
-     "law": "West Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
+     "law": "W. Va. Code ch. 19 art. 4 — Cooperative Associations",
      "url": "https://www.wvlegislature.gov/",
      "leaf": "us-wv"
     },
     {
      "name": "Wyoming",
-     "law": "Wyoming co-operative / association statute (verify)",
+     "law": "Wyo. Stat. tit. 17 ch. 10 — Cooperative Marketing Associations and Processing Cooperatives",
      "url": "https://www.wyoleg.gov/",
      "leaf": "us-wy"
     },

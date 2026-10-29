@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Montana co-operative / association statute (verify)",
+      "name": "Mont. Code Ann. tit. 35 ch. 15 — Cooperative Associations",
       "citation": "[TODO official citation]",
       "source_url": "https://leg.mt.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

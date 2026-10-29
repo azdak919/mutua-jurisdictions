@@ -5,7 +5,7 @@ Usage : python3 scripts/archive_laws.py de [ch jp ...]
 Chaque article de <feuille>/ARCHIVE_LOI.md cite sa source officielle (lien par article).
 Le texte officiel prévaut ; l'archive sert à la navigation et à l'audit des PDF.
 """
-import io, json, re, sys, zipfile, urllib.request, html
+import io, json, os, re, sys, zipfile, urllib.request, html
 from datetime import date
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -366,7 +366,7 @@ def us(states=None):
 
 
 UA = {'User-Agent': 'Mutua law archiver (contact azdak-qc@proton.me)'}
-FOOT = r'(?im)^\s*(?:Disclaimer|Copyright ©|Previous Section|Next Section|Previous \| Next|View Statute|Back to Top|Facebook|Print This Page|Source:? ?Laws).*'
+FOOT = r'(?im)^\s*(?:Disclaimer|Copyright ©|Previous ?(?:§|Section|\| Next)|Next ?(?:§|Section)|Loading Articles|View Statute|Back to Top|Facebook|Print This Page|Source:? ?Laws).*'
 
 
 def section_body(t, num):
@@ -374,9 +374,14 @@ def section_body(t, num):
     ms = list(re.finditer(r'(?:^|\s)(?:§\s*)?' + re.escape(num) + r'\.\s', t, re.M))
     if not ms:
         return ''
-    body = t[ms[-1].start():]
-    f = re.search(FOOT, body)
-    body = body[:f.start()] if f else body
+    best = ''
+    for i, m in enumerate(ms):  # le segment le plus long entre deux mentions : le texte, pas la navigation
+        seg = t[m.start():ms[i + 1].start() if i + 1 < len(ms) else len(t)]
+        f = re.search(FOOT, seg)
+        seg = seg[:f.start()] if f else seg
+        if len(seg) > len(best):
+            best = seg
+    body = best
     return re.sub(r'\n{2,}', '\n', re.sub(r'[ \t]+', ' ', body)).strip()[:20000]
 
 
@@ -428,13 +433,79 @@ US_CRAWL = {
            lambda: [(a, b, u, c) for a, b, u, c in crawl(['https://www.ksrevisor.gov/statutes/ksa_ch17.html'], r'ch17/(017_015_\d{4}[a-z]?)\.html',
                     lambda n: f'https://www.ksrevisor.gov/statutes/chapters/ch17/{n}.html',
                     num_of=lambda n: '17-15' + n.split('_')[2][2:])]),
+    'MT': ('Montana — Cooperative Associations (MCA tit. 35 ch. 15)', 'Mont. Code Ann. §§ 35-15-101 et seq.',
+           'https://archive.legmt.gov/bills/mca/title_0350/chapter_0150/parts_index.html', 'Montana Code Annotated (Legislative Services Division)',
+           lambda: crawl([f'https://archive.legmt.gov/bills/mca/title_0350/chapter_0150/part_00{p}0/sections_index.html' for p in range(1, 6)],
+                         r'(0350-0150-00\d0-0\d\d0)\.html',
+                         lambda n: 'https://archive.legmt.gov/bills/mca/title_0350/chapter_0150/part_{0}/section_{1}/{2}.html'.format(n[10:14], n[15:19], n),
+                         num_of=lambda n: '35-15-' + str(int(n[10:14]) // 10) + n[16:18])),
+    'MO': ('Missouri — Cooperative Companies (RSMo ch. 357)', 'Mo. Rev. Stat. ch. 357',
+           'https://revisor.mo.gov/main/OneChapter.aspx?chapter=357', 'Revised Statutes of Missouri (Revisor of Statutes)',
+           lambda: crawl(['https://revisor.mo.gov/main/OneChapter.aspx?chapter=357'], r'section=(357\.\d{3})',
+                         lambda n: f'https://revisor.mo.gov/main/PageSelect.aspx?section={n}')),
+    'WV': ('West Virginia — Cooperative Associations (W. Va. Code ch. 19 art. 4)', 'W. Va. Code §§ 19-4-1 et seq.',
+           'https://code.wvlegislature.gov/19-4/', 'West Virginia Code (West Virginia Legislature)',
+           lambda: crawl(['https://code.wvlegislature.gov/19-4/'], r'§(19-4-\d+[a-z]?)\.',
+                         lambda n: f'https://code.wvlegislature.gov/{n}/')),
+    'UT': ('Utah — Uniform Limited Cooperative Association Act (Utah Code tit. 16 ch. 16)', 'Utah Code §§ 16-16-101 et seq.',
+           'https://le.utah.gov/xcode/Title16/Chapter16/C16-16_1800010118000101.pdf', 'Utah Code (Office of Legislative Research and General Counsel)',
+           lambda: split_seq(pdf_text('https://le.utah.gov/xcode/Title16/Chapter16/C16-16_1800010118000101.pdf'),
+                             r'(?m)^16-16-(?P<n>\d{3,4}(?:\.\d+)?) [A-Z]', '§ 16-16-', 'https://le.utah.gov/xcode/Title16/Chapter16/C16-16_1800010118000101.pdf', max_jump=200)),
+    'WY': ('Wyoming — Cooperative Marketing Associations and Processing Cooperatives (W.S. tit. 17 ch. 10)', 'Wyo. Stat. §§ 17-10-101 et seq.',
+           'https://wyoleg.gov/statutes/compress/title17.pdf', 'Wyoming Statutes, Title 17 (Legislative Service Office)',
+           lambda: (lambda t: split_seq(t[t.index('CHAPTER 10 - COOPERATIVE MARKETING'):t.index('CHAPTER 11 - INDUSTRIAL')],
+                                        r'(?m)^17-10-(?P<n>\d{3})\.', '§ 17-10-', 'https://wyoleg.gov/statutes/compress/title17.pdf', max_jump=110))(
+                    pdf_text('https://wyoleg.gov/statutes/compress/title17.pdf'))),
+    'RI': ("Rhode Island — Workers' Cooperatives and Consumers' Cooperatives (R.I. Gen. Laws chs. 7-6.2 and 7-8)", 'R.I. Gen. Laws §§ 7-6.2-1 et seq., 7-8-1 et seq.',
+           'https://webserver.rilegislature.gov/Statutes/TITLE7/INDEX.HTM', 'Rhode Island General Laws (State of Rhode Island General Assembly)',
+           lambda: crawl([f'https://webserver.rilegislature.gov/Statutes/TITLE7/{c}/INDEX.htm' for c in ('7-6.2', '7-8')],
+                         r'href="(7-(?:6\.2|8)-\d+(?:\.\d+)?)\.htm"',
+                         lambda n: 'https://webserver.rilegislature.gov/Statutes/TITLE7/{0}/{1}.htm'.format(n.rsplit('-', 1)[0], n))),
+    'MD': ('Maryland — Cooperatives (Corps. & Ass\'ns tit. 5 subtit. 5)', 'Md. Code, Corps. & Ass\'ns §§ 5-501 et seq.',
+           'https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section=5-501', 'Annotated Code of Maryland (Department of Legislative Services)',
+           lambda: md_rendered()),
+    'OK': ('Oklahoma — Cooperative Corporations (18 O.S. ch. 10)', '18 O.S. §§ 421-437',
+           'https://www.oscn.net/applications/oscn/index.asp?ftdb=STOKST18&level=1', 'Oklahoma Statutes (Oklahoma State Courts Network)',
+           lambda: ok_oscn()),
 }
+
+
+def md_rendered():
+    d = json.load(open(os.environ['MD_RENDERED']))
+    arts = []
+    for s, v in d.items():
+        t = v['t'].replace('\u00a0', ' ')
+        k = t.find('§' + s.replace('-', '–') + '.')
+        if k < 0:
+            continue
+        body = re.sub(r'\n{2,}', '\n', re.sub(r'[ \t]+', ' ', t[k:])).strip()
+        arts.append(('§ ' + s, '', f'https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section={s}', body))
+    return arts
+
+
+def ok_oscn():
+    import time
+    idx = 'https://www.oscn.net/applications/oscn/index.asp?ftdb=STOKST18&level=1'
+    s = get(idx).decode('cp1252', 'replace')
+    s = s[s.find('Chapter 10 - Cooperative'):]
+    arts, seen = [], set()
+    for cid, n, title in re.findall(r'CiteID=(\d+)[^>]*>\s*(?:<[^>]+>\s*)*§ (\d+)\. ([^<]+)', s):
+        if not 421 <= int(n) <= 450 or n in seen or 'Reserved' in title:
+            continue
+        seen.add(n)
+        url = 'https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=' + cid
+        t = html_text(url, 'cp1252')
+        a, b = t.find('Section ' + n + ' - '), t.find('Citationizer')
+        body = re.sub(r'(?m)^Cite as:.*\n', '', t[a:b if b > a else None]).strip()
+        arts.append(('§ ' + n, '', url, body))
+        time.sleep(0.3)
+    return arts
 
 
 def us2(states=None):
     for st in (states or US_CRAWL):
         title, cit, url, version, fn = US_CRAWL[st]
-        arts = fn()
+        arts = [(a.replace('- ', '-'), b, u, c) for a, b, u, c in fn()]
         write('US/' + st, (title, cit, url, version), arts, None)
 
 
