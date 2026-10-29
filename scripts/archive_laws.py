@@ -169,7 +169,7 @@ def jp():
             body = jp_text(a)
             if body:
                 arts.append((f'Art. {n}', head, f'https://laws.e-gov.go.jp/law/{law_id}#Mp-At_{a.get("Num")}', body))
-    write('JP', ('Japan — Sectoral co-op acts (e.g. Agricultural Co-operatives Act, Consumer Co-operative Act) — map by type',
+    write('JP', ('Japan — 労働者協同組合法、消費生活協同組合法、中小企業等協同組合法、農業協同組合法（協同組合の種類ごとの個別法）',
                  '; '.join(f'{t}' for t in vers),
                  'https://laws.e-gov.go.jp/', 'e-Gov 法令検索 API v2 (Digital Agency), current revisions'),
           arts, 'This leaf maps each cooperative type to its sectoral act; the four main acts are archived below, '
