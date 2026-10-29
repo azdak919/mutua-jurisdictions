@@ -40,7 +40,7 @@ The BC Act allows flexible membership structures defined in the rules. Categorie
 
 | Mécanisme Mutua | Équivalent légal (BC Act) | Notes |
 |---|---|---|
-| Indivisible reserves | Reserves per rules / Act | The Act allows for reserves; Mutua requires indivisibility for mission protection. |
+| Indivisible reserves | Reserves per rules / Act | no legal minimum in the archived act | 10% minimum (Mutua default) 
 | Economic accountability | Shares / membership fees | Qualifying shares or contributions as per rules. |
 | Nullité de la démutualization | Restrictions on conversion | The Act has provisions; Mutua strengthens with charter. |
 
@@ -61,9 +61,11 @@ See BLUEPRINT.json for detailed hierarchy.
 
 | Clause | Mutua default | Law | Rule applied |
 |---|---|---|---|
-| Indivisible reserve | 10% of surplus, up to 50% of capital | No higher minimum found in the archived act | 10% minimum (Mutua default) |
-| Asset lock, conversion at 3/4 | yes | where the law forbids it or sets another destination, the law applies | Mutua default unless the law says otherwise |
+| Indivisible reserve | 10% of surplus, up to 50% of capital | no legal minimum in the archived act | 10% minimum (Mutua default) |
+| Asset lock, conversion at 3/4 | yes | the memorandum may direct property to similar associations or charities and make it unalterable (s. 196); imposed for a community service cooperative (s. 178.1(4)–(5)) | written into the memorandum under s. 196 |
 | Share redemption | par value, 3 years, 10%/year, suspension | the law may set other deadlines or limits | the stricter rule |
 | Annual meeting, training, disputes, conflicts of interest | see REGLEMENT_REGIE_INTERNE.md | legal deadlines if shorter | the stricter rule |
 
 Research sources: `mutua-studio/docs/SOURCES-SURVIE.md`.
+
+Article-by-article archive: [`ARCHIVE_LOI.md`](./ARCHIVE_LOI.md).
