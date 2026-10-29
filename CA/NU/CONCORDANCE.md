@@ -10,19 +10,19 @@
 
 | Mutua intent | Section(s) |
 |---|---|
-| Co-operative basis / principles | see official consolidation |
+| Co-operative basis / principles | 3 |
 | Who can incorporate | memorandum of association and by-laws, s. 3 |
-| Articles / memorandum | 3 |
-| By-laws | 21 |
-| Membership and admission | see official consolidation |
-| Withdrawal / termination | see official consolidation |
-| Members’ meetings | see official consolidation |
-| One member, one vote | see official consolidation |
-| Board of directors | see official consolidation |
-| Audit and financial statements | see official consolidation |
-| Surplus / patronage / reserves | see official consolidation |
-| Amendments | see official consolidation |
-| Dissolution and remaining assets | see official consolidation |
+| Articles / memorandum | 3, 5–6 |
+| By-laws | 5, 21 |
+| Membership and admission | 10–12 |
+| Withdrawal / termination | 12–13 |
+| Members’ meetings | 20 |
+| One member, one vote | 20 |
+| Board of directors | 17–19 |
+| Audit and financial statements | 31 |
+| Surplus / patronage / reserves | 29–30 |
+| Amendments | 23 |
+| Dissolution and remaining assets | 37–49 |
 
 **Minimum to incorporate:** five or more individuals (memorandum of association and by-laws, s. 3).
 
