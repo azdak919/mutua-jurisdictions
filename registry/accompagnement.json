@@ -13,6 +13,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "at": {
+      "name": "Österreichischer Genossenschaftsverband (ÖGV)",
+      "name_en": "Austrian Co-operative Association (ÖGV)",
+      "url": "https://genossenschaftsverband.at/",
+      "level": "national",
+      "leaf_path": "AT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
     "au": {
       "name": "Business Council of Co-operatives and Mutuals",
       "name_en": "Business Council of Co-operatives and Mutuals",
