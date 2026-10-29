@@ -24,9 +24,11 @@
 
 | Clause | Mutua default | Law | Rule applied |
 |---|---|---|---|
-| Indivisible reserve | 10% of surplus, up to 50% of capital | Regulation (EC) No 1435/2003, art. 65: at least 15% until the reserve equals the minimum capital | 15% minimum (law) |
-| Asset lock, conversion at 3/4 | yes | where the law forbids it or sets another destination, the law applies | Mutua default unless the law says otherwise |
+| Indivisible reserve | 10% of surplus, up to 50% of capital | Regulation (EC) No 1435/2003, art. 65(2): at least 15% of the surplus until the legal reserve equals the capital referred to in art. 3(2); members leaving have no claim on it (art. 65(3)) | 15% minimum (law) |
+| Asset lock, conversion at 3/4 | yes | imposed: net assets are distributed on the principle of disinterested distribution, unless the law of the seat allows another arrangement in the statutes (art. 75) | rule of the law (art. 75) |
 | Share redemption | par value, 3 years, 10%/year, suspension | the law may set other deadlines or limits | the stricter rule |
 | Annual meeting, training, disputes, conflicts of interest | see REGLEMENT_REGIE_INTERNE.md | legal deadlines if shorter | the stricter rule |
 
 Research sources: `mutua-studio/docs/SOURCES-SURVIE.md`.
+
+Article-by-article archive: [`ARCHIVE_LOI.md`](./ARCHIVE_LOI.md).
