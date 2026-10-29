@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "cl",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley General de Cooperativas (DFL N° 5 de 2003) — General Law on Cooperatives",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=221322"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ca-nl",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operatives Act",
+    "url": "https://www.assembly.nl.ca/legislation/sr/statutes/c35-1.htm"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

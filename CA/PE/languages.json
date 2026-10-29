@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ca-pe",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operative Associations Act",
+    "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/c-23-co-operative_associations_act.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

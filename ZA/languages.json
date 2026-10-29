@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "za",
+  "official": [
+    "en",
+    "af",
+    "zu",
+    "xh",
+    "st",
+    "tn",
+    "nso",
+    "ts",
+    "ss",
+    "ve",
+    "nr"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Constitution of South Africa, s. 6",
+    "url": "https://www.gov.za/documents/constitution/chapter-1-founding-provisions"
+  },
+  "default_reason": "Douze langues officielles ; loi signée en anglais."
+}

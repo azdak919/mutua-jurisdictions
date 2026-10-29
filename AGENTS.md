@@ -46,3 +46,12 @@ node scripts/agents-ledger.mjs --json
 ## Git safety
 
 Obey `../../GIT-AND-TEST-SAFETY.md` (VisualCode root). Branch + local tests before main.
+
+## Langues (`<feuille>/languages.json`)
+
+Langues officielles et langue par défaut de chaque juridiction. Généré par
+`python3 scripts/build_languages.py` (table curée pour les cas bilingues ou
+multilingues, avec la source officielle : constitution, loi sur les langues,
+langue du texte de loi). Les bots ne modifient cette table qu’à partir d’une
+source officielle citée dans `source`. Vérifié en CI (`--check`). Lu par
+mutua-ops pour le registre, le Studio et le hub.

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "gb-sct",
+  "official": [
+    "en",
+    "gd"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Gaelic Language (Scotland) Act 2005",
+    "url": "https://www.legislation.gov.uk/asp/2005/7"
+  },
+  "default_reason": "Loi applicable adoptée en anglais."
+}

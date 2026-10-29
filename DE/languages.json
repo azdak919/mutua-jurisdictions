@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "de",
+  "official": [
+    "de"
+  ],
+  "default": "de",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Genossenschaftsgesetz (GenG)",
+    "url": "https://www.gesetze-im-internet.de/geng/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

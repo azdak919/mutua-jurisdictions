@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ie",
+  "official": [
+    "ga",
+    "en"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Bunreacht na hÉireann, art. 8",
+    "url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+  },
+  "default_reason": "Loi adoptée en anglais."
+}

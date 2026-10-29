@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "gb-ews",
+  "official": [
+    "en",
+    "cy"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Welsh Language (Wales) Measure 2011",
+    "url": "https://www.legislation.gov.uk/mwa/2011/1"
+  },
+  "default_reason": "Loi applicable adoptée en anglais."
+}

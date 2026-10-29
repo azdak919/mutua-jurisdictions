@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "sk",
+  "official": [
+    "sk"
+  ],
+  "default": "sk",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Obchodný zákonník (Commercial Code), Part Two, Title II — Družstvo",
+    "url": "https://www.slov-lex.sk/ezbierka/pravne-predpisy/SK/ZZ/1991/513/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

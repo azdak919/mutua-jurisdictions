@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "au-nsw",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operatives National Law (NSW) / Co-operatives Act (as applied)",
+    "url": "https://legislation.nsw.gov.au/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

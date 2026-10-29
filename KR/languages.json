@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "kr",
+  "official": [
+    "ko"
+  ],
+  "default": "ko",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Framework Act on Cooperatives / related sectoral acts",
+    "url": "https://www.law.go.kr/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

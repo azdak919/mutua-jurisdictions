@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "au",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "No single AU co-op statute — member states keep national laws (e.g. ZA already listed)",
+    "url": "https://au.int/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}
