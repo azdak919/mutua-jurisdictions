@@ -6,5 +6,5 @@
 | Open, voluntary membership | s. 22–23 |
 | Member economic participation | s. 34–37 |
 | Autonomy and governance | s. 8, 31 |
-| Transparency | s. 39–42 |
+| Transparency | s. 39–41 |
 | Founding | s. 5–9 |
