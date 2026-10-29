@@ -1,0 +1,1482 @@
+{
+ "generated": "2026-10-29",
+ "countries": [
+  {
+   "country": "Canada",
+   "model": "mixed",
+   "national": "Loi canadienne sur les coopératives (coops actives dans plus d'une province)",
+   "units": [
+    {
+     "name": "Alberta",
+     "law": "Cooperatives Act (Alberta)",
+     "url": "https://www.alberta.ca/",
+     "leaf": "ca-ab"
+    },
+    {
+     "name": "Colombie-Britannique",
+     "law": "Cooperative Association Act",
+     "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/99028_01",
+     "leaf": "ca-bc"
+    },
+    {
+     "name": "Manitoba",
+     "law": "The Cooperatives Act",
+     "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/c223.php",
+     "leaf": "ca-mb"
+    },
+    {
+     "name": "Nouveau-Brunswick",
+     "law": "Cooperatives Act",
+     "url": "https://laws.gnb.ca/en/document/cs/2019-C.24",
+     "leaf": "ca-nb"
+    },
+    {
+     "name": "Terre-Neuve-et-Labrador",
+     "law": "Co-operatives Act",
+     "url": "https://www.assembly.nl.ca/legislation/sr/statutes/c35-1.htm",
+     "leaf": "ca-nl"
+    },
+    {
+     "name": "Nouvelle-Écosse",
+     "law": "Co-operative Associations Act",
+     "url": "https://nslegislature.ca/sites/default/files/legc/statutes/co-operative%20associations.pdf",
+     "leaf": "ca-ns"
+    },
+    {
+     "name": "Territoires du Nord-Ouest",
+     "law": "Co-operative Associations Act",
+     "url": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/cooperative-associations/cooperative-associations.a.pdf",
+     "leaf": "ca-nt"
+    },
+    {
+     "name": "Nunavut",
+     "law": "Co-operative Associations Act",
+     "url": "https://www.nunavutlegislation.ca/en/consolidated-law/co-operative-associations-act-consolidation",
+     "leaf": "ca-nu"
+    },
+    {
+     "name": "Ontario",
+     "law": "Co-operative Corporations Act",
+     "url": "https://www.ontario.ca/laws/statute/90c35",
+     "leaf": "ca-on"
+    },
+    {
+     "name": "Île-du-Prince-Édouard",
+     "law": "Co-operative Associations Act",
+     "url": "https://www.princeedwardisland.ca/sites/default/files/legislation/c-23-co-operative_associations_act.pdf",
+     "leaf": "ca-pe"
+    },
+    {
+     "name": "Québec",
+     "law": "Loi sur les coopératives",
+     "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.2",
+     "leaf": "ca-qc"
+    },
+    {
+     "name": "Saskatchewan",
+     "law": "The Co-operatives Act, 1996 (Saskatchewan)",
+     "url": "https://www.saskatchewan.ca/",
+     "leaf": "ca-sk"
+    },
+    {
+     "name": "Yukon",
+     "law": "Cooperative Associations Act",
+     "url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0043/2002-0043_1.pdf",
+     "leaf": "ca-yt"
+    }
+   ],
+   "source": [
+    "Justice Canada",
+    "https://laws-lois.justice.gc.ca/eng/acts/C-1.7/"
+   ],
+   "note": "13 provinces et territoires ont leur propre loi ; question de portée ajoutée sur la fiche fédérale."
+  },
+  {
+   "country": "Espagne",
+   "model": "mixed",
+   "national": "Ley 27/1999 (plusieurs communautés, Ceuta, Melilla)",
+   "units": [
+    {
+     "name": "Andalousie",
+     "law": "Ley 14/2011, de 23 de diciembre, de Sociedades Cooperativas Andaluzas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2012-877",
+     "leaf": "es-an"
+    },
+    {
+     "name": "Aragon",
+     "law": "Decreto Legislativo 2/2014, de 29 de agosto, texto refundido de la Ley de Cooperativas de Aragón",
+     "url": "https://www.boe.es/buscar/act.php?id=BOA-d-2014-90375",
+     "leaf": "es-ar"
+    },
+    {
+     "name": "Asturies",
+     "law": "Ley del Principado de Asturias 4/2026, de 28 de mayo, de Cooperativas",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-13298",
+     "leaf": "es-as"
+    },
+    {
+     "name": "Cantabrie",
+     "law": "Ley 6/2013, de 6 de noviembre, de Cooperativas de Cantabria",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12424",
+     "leaf": "es-cb"
+    },
+    {
+     "name": "Castille-et-León",
+     "law": "Ley 4/2002, de 11 de abril, de Cooperativas de la Comunidad de Castilla y León",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2002-9331",
+     "leaf": "es-cl"
+    },
+    {
+     "name": "Castille-La Manche",
+     "law": "Ley 11/2010, de 4 de noviembre, de Cooperativas de Castilla-La Mancha",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2011-2707",
+     "leaf": "es-cm"
+    },
+    {
+     "name": "Canaries",
+     "law": "Ley 4/2022, de 31 de octubre, de Sociedades Cooperativas de Canarias",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-19625",
+     "leaf": "es-cn"
+    },
+    {
+     "name": "Catalogne",
+     "law": "Llei 12/2015, del 9 de juliol, de cooperatives",
+     "url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2015/07/09/12",
+     "leaf": "es-ct"
+    },
+    {
+     "name": "Estrémadure",
+     "law": "Ley 9/2018, de 30 de octubre, de sociedades cooperativas de Extremadura",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16345",
+     "leaf": "es-ex"
+    },
+    {
+     "name": "Galice",
+     "law": "Ley 5/1998, de 18 de diciembre, de Cooperativas de Galicia",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-6940",
+     "leaf": "es-ga"
+    },
+    {
+     "name": "Îles Baléares",
+     "law": "Ley 5/2023, de 8 de marzo, de sociedades cooperativas de las Illes Balears",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13762",
+     "leaf": "es-ib"
+    },
+    {
+     "name": "Région de Murcie",
+     "law": "Ley 8/2006, de 16 de noviembre, de Sociedades Cooperativas de la Región de Murcia",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-9417",
+     "leaf": "es-mc"
+    },
+    {
+     "name": "Communauté de Madrid",
+     "law": "Ley 2/2023, de 24 de febrero, de Cooperativas de la Comunidad de Madrid",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13672",
+     "leaf": "es-md"
+    },
+    {
+     "name": "Navarre",
+     "law": "Ley Foral 14/2006, de 11 de diciembre, de Cooperativas de Navarra",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-191",
+     "leaf": "es-nc"
+    },
+    {
+     "name": "Pays basque (Euskadi)",
+     "law": "Ley 11/2019, de 20 de diciembre, de Cooperativas de Euskadi",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2020-615",
+     "leaf": "es-pv"
+    },
+    {
+     "name": "La Rioja",
+     "law": "Ley 4/2001, de 2 de julio, de Cooperativas de La Rioja",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13944",
+     "leaf": "es-ri"
+    },
+    {
+     "name": "Communauté valencienne",
+     "law": "Decreto Legislativo 2/2015, de 15 de mayo, texto refundido de la Ley de Cooperativas de la Comunitat Valenciana",
+     "url": "https://www.boe.es/buscar/act.php?id=DOGV-r-2015-90416",
+     "leaf": "es-vc"
+    }
+   ],
+   "source": [
+    "BOE",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681"
+   ],
+   "note": "17 communautés autonomes avec loi propre."
+  },
+  {
+   "country": "États-Unis",
+   "model": "subnational",
+   "national": "Pas de loi générale fédérale (lois sectorielles : Federal Credit Union Act, Capper-Volstead)",
+   "units": [
+    {
+     "name": "Alaska",
+     "law": "Alaska co-operative / association statute (verify)",
+     "url": "https://www.akleg.gov/",
+     "leaf": "us-ak"
+    },
+    {
+     "name": "Alabama",
+     "law": "Alabama co-operative / association statute (verify)",
+     "url": "https://alison.legislature.state.al.us/",
+     "leaf": "us-al"
+    },
+    {
+     "name": "Arkansas",
+     "law": "Arkansas co-operative / association statute (verify)",
+     "url": "https://www.arkleg.state.ar.us/",
+     "leaf": "us-ar"
+    },
+    {
+     "name": "Arizona",
+     "law": "Arizona co-operative / association statute (verify)",
+     "url": "https://www.azleg.gov/",
+     "leaf": "us-az"
+    },
+    {
+     "name": "Californie",
+     "law": "California Corporations Code — Cooperative Corporations",
+     "url": "https://leginfo.legislature.ca.gov/",
+     "leaf": "us-ca"
+    },
+    {
+     "name": "Colorado",
+     "law": "Colorado Cooperative Corporations Act",
+     "url": "https://leg.colorado.gov/",
+     "leaf": "us-co"
+    },
+    {
+     "name": "Connecticut",
+     "law": "Connecticut co-operative / association statute (verify)",
+     "url": "https://www.cga.ct.gov/",
+     "leaf": "us-ct"
+    },
+    {
+     "name": "District de Columbia",
+     "law": "District of Columbia Cooperative Association Act",
+     "url": "https://code.dccouncil.gov/",
+     "leaf": "us-dc"
+    },
+    {
+     "name": "Delaware",
+     "law": "Delaware co-operative / association statute (verify)",
+     "url": "https://legis.delaware.gov/",
+     "leaf": "us-de"
+    },
+    {
+     "name": "Floride",
+     "law": "Florida co-operative / association statute (verify)",
+     "url": "http://www.leg.state.fl.us/",
+     "leaf": "us-fl"
+    },
+    {
+     "name": "Géorgie (États-Unis)",
+     "law": "Georgia co-operative / association statute (verify)",
+     "url": "https://www.legis.ga.gov/",
+     "leaf": "us-ga"
+    },
+    {
+     "name": "Hawaï",
+     "law": "Hawaii co-operative / association statute (verify)",
+     "url": "https://www.capitol.hawaii.gov/",
+     "leaf": "us-hi"
+    },
+    {
+     "name": "Iowa",
+     "law": "Iowa co-operative / association statute (verify)",
+     "url": "https://www.legis.iowa.gov/",
+     "leaf": "us-ia"
+    },
+    {
+     "name": "Idaho",
+     "law": "Idaho co-operative / association statute (verify)",
+     "url": "https://legislature.idaho.gov/",
+     "leaf": "us-id"
+    },
+    {
+     "name": "Illinois",
+     "law": "Illinois Cooperative Act",
+     "url": "https://www.ilga.gov/",
+     "leaf": "us-il"
+    },
+    {
+     "name": "Indiana",
+     "law": "Indiana co-operative / association statute (verify)",
+     "url": "https://iga.in.gov/",
+     "leaf": "us-in"
+    },
+    {
+     "name": "Kansas",
+     "law": "Kansas co-operative / association statute (verify)",
+     "url": "http://www.kslegislature.org/",
+     "leaf": "us-ks"
+    },
+    {
+     "name": "Kentucky",
+     "law": "Kentucky co-operative / association statute (verify)",
+     "url": "https://legislature.ky.gov/",
+     "leaf": "us-ky"
+    },
+    {
+     "name": "Louisiane",
+     "law": "Louisiana co-operative / association statute (verify)",
+     "url": "https://www.legis.la.gov/",
+     "leaf": "us-la"
+    },
+    {
+     "name": "Massachusetts",
+     "law": "Massachusetts General Laws — Cooperative Corporations",
+     "url": "https://malegislature.gov/",
+     "leaf": "us-ma"
+    },
+    {
+     "name": "Maryland",
+     "law": "Maryland co-operative / association statute (verify)",
+     "url": "https://mgaleg.maryland.gov/",
+     "leaf": "us-md"
+    },
+    {
+     "name": "Maine",
+     "law": "Maine Cooperative Associations",
+     "url": "https://legislature.maine.gov/",
+     "leaf": "us-me"
+    },
+    {
+     "name": "Michigan",
+     "law": "Michigan Cooperative Corporation Act",
+     "url": "https://www.legislature.mi.gov/",
+     "leaf": "us-mi"
+    },
+    {
+     "name": "Minnesota",
+     "law": "Minnesota Cooperative Associations Act",
+     "url": "https://www.revisor.mn.gov/",
+     "leaf": "us-mn"
+    },
+    {
+     "name": "Missouri",
+     "law": "Missouri co-operative / association statute (verify)",
+     "url": "https://www.mo.gov/government/legislative-branch/",
+     "leaf": "us-mo"
+    },
+    {
+     "name": "Mississippi",
+     "law": "Mississippi co-operative / association statute (verify)",
+     "url": "https://www.legislature.ms.gov/",
+     "leaf": "us-ms"
+    },
+    {
+     "name": "Montana",
+     "law": "Montana co-operative / association statute (verify)",
+     "url": "https://leg.mt.gov/",
+     "leaf": "us-mt"
+    },
+    {
+     "name": "Caroline du Nord",
+     "law": "North Carolina co-operative / association statute (verify)",
+     "url": "https://www.ncleg.gov/",
+     "leaf": "us-nc"
+    },
+    {
+     "name": "Dakota du Nord",
+     "law": "North Dakota co-operative / association statute (verify)",
+     "url": "https://www.ndlegis.gov/",
+     "leaf": "us-nd"
+    },
+    {
+     "name": "Nebraska",
+     "law": "Nebraska co-operative / association statute (verify)",
+     "url": "https://nebraskalegislature.gov/",
+     "leaf": "us-ne"
+    },
+    {
+     "name": "New Hampshire",
+     "law": "New Hampshire co-operative / association statute (verify)",
+     "url": "https://www.gencourt.state.nh.us/",
+     "leaf": "us-nh"
+    },
+    {
+     "name": "New Jersey",
+     "law": "New Jersey co-operative / association statute (verify)",
+     "url": "https://www.njleg.state.nj.us/",
+     "leaf": "us-nj"
+    },
+    {
+     "name": "Nouveau-Mexique",
+     "law": "New Mexico co-operative / association statute (verify)",
+     "url": "https://www.nmlegis.gov/",
+     "leaf": "us-nm"
+    },
+    {
+     "name": "Nevada",
+     "law": "Nevada co-operative / association statute (verify)",
+     "url": "https://www.leg.state.nv.us/",
+     "leaf": "us-nv"
+    },
+    {
+     "name": "New York",
+     "law": "New York Cooperative Corporations Law",
+     "url": "https://www.nysenate.gov/legislation/laws/CCO",
+     "leaf": "us-ny"
+    },
+    {
+     "name": "Ohio",
+     "law": "Ohio Cooperative Law",
+     "url": "https://www.legislature.ohio.gov/",
+     "leaf": "us-oh"
+    },
+    {
+     "name": "Oklahoma",
+     "law": "Oklahoma co-operative / association statute (verify)",
+     "url": "http://www.oklegislature.gov/",
+     "leaf": "us-ok"
+    },
+    {
+     "name": "Oregon",
+     "law": "Oregon Cooperative Corporation Act",
+     "url": "https://www.oregonlegislature.gov/",
+     "leaf": "us-or"
+    },
+    {
+     "name": "Pennsylvanie",
+     "law": "Pennsylvania Cooperative Corporation Law",
+     "url": "https://www.legis.state.pa.us/",
+     "leaf": "us-pa"
+    },
+    {
+     "name": "Rhode Island",
+     "law": "Rhode Island co-operative / association statute (verify)",
+     "url": "https://www.rilegislature.gov/",
+     "leaf": "us-ri"
+    },
+    {
+     "name": "Caroline du Sud",
+     "law": "South Carolina co-operative / association statute (verify)",
+     "url": "https://www.scstatehouse.gov/",
+     "leaf": "us-sc"
+    },
+    {
+     "name": "Dakota du Sud",
+     "law": "South Dakota co-operative / association statute (verify)",
+     "url": "https://sdlegislature.gov/",
+     "leaf": "us-sd"
+    },
+    {
+     "name": "Tennessee",
+     "law": "Tennessee co-operative / association statute (verify)",
+     "url": "https://www.capitol.tn.gov/",
+     "leaf": "us-tn"
+    },
+    {
+     "name": "Texas",
+     "law": "Texas Business Organizations Code — Cooperative Associations",
+     "url": "https://capitol.texas.gov/",
+     "leaf": "us-tx"
+    },
+    {
+     "name": "Utah",
+     "law": "Utah co-operative / association statute (verify)",
+     "url": "https://le.utah.gov/",
+     "leaf": "us-ut"
+    },
+    {
+     "name": "Virginie",
+     "law": "Virginia co-operative / association statute (verify)",
+     "url": "https://lis.virginia.gov/",
+     "leaf": "us-va"
+    },
+    {
+     "name": "Vermont",
+     "law": "Vermont Cooperative Corporations",
+     "url": "https://legislature.vermont.gov/",
+     "leaf": "us-vt"
+    },
+    {
+     "name": "Washington (État)",
+     "law": "Washington Cooperative Associations Act",
+     "url": "https://leg.wa.gov/",
+     "leaf": "us-wa"
+    },
+    {
+     "name": "Wisconsin",
+     "law": "Wisconsin Cooperative Associations Law",
+     "url": "https://docs.legis.wisconsin.gov/",
+     "leaf": "us-wi"
+    },
+    {
+     "name": "Virginie-Occidentale",
+     "law": "West Virginia co-operative / association statute (verify)",
+     "url": "https://www.wvlegislature.gov/",
+     "leaf": "us-wv"
+    },
+    {
+     "name": "Wyoming",
+     "law": "Wyoming co-operative / association statute (verify)",
+     "url": "https://www.wyoleg.gov/",
+     "leaf": "us-wy"
+    },
+    {
+     "name": "Porto Rico",
+     "law": "Ley General de Sociedades Cooperativas de 2004 (Ley 239-2004)",
+     "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cooperativas/239-2004/239-2004.pdf",
+     "leaf": "us-pr"
+    },
+    {
+     "name": "Guam",
+     "law": "Guam Code Annotated, coopératives (titre à confirmer)",
+     "status": "source_missing"
+    },
+    {
+     "name": "Îles Vierges des États-Unis",
+     "law": "Virgin Islands Code, coopératives (titre à confirmer)",
+     "status": "source_missing"
+    },
+    {
+     "name": "Samoa américaines",
+     "law": "American Samoa Code Annotated (à confirmer)",
+     "status": "source_missing"
+    },
+    {
+     "name": "Îles Mariannes du Nord",
+     "law": "Commonwealth Code (à confirmer)",
+     "status": "source_missing"
+    }
+   ],
+   "source": [
+    "Office of the Law Revision Counsel",
+    "https://uscode.house.gov/"
+   ],
+   "note": "Lois d'État souvent multiples selon le type (agricole, consommation, travail) ; la fiche d'État porte la loi générale."
+  },
+  {
+   "country": "Australie",
+   "model": "subnational",
+   "national": "Aucune loi fédérale ; Co-operatives National Law adoptée par chaque État/territoire, sauf WA",
+   "units": [
+    {
+     "name": "Territoire de la capitale australienne",
+     "law": "Co-operatives National Law (ACT) Act 2017",
+     "url": "https://www.legislation.act.gov.au/",
+     "leaf": "au-act"
+    },
+    {
+     "name": "Nouvelle-Galles du Sud",
+     "law": "Co-operatives National Law (NSW) / Co-operatives Act (as applied)",
+     "url": "https://legislation.nsw.gov.au/",
+     "leaf": "au-nsw"
+    },
+    {
+     "name": "Territoire du Nord",
+     "law": "Co-operatives (National Uniform Legislation) Act 2015 (NT)",
+     "url": "https://legislation.nt.gov.au/",
+     "leaf": "au-nt"
+    },
+    {
+     "name": "Queensland",
+     "law": "Co-operatives National Law Act 2020 (Qld) / CNL application",
+     "url": "https://www.legislation.qld.gov.au/",
+     "leaf": "au-qld"
+    },
+    {
+     "name": "Australie-Méridionale",
+     "law": "Co-operatives National Law (South Australia) Act 2013",
+     "url": "https://www.legislation.sa.gov.au/",
+     "leaf": "au-sa"
+    },
+    {
+     "name": "Tasmanie",
+     "law": "Co-operatives National Law (Tasmania) Act 2015",
+     "url": "https://www.legislation.tas.gov.au/",
+     "leaf": "au-tas"
+    },
+    {
+     "name": "Victoria",
+     "law": "Co-operatives National Law Application Act 2013 (Vic)",
+     "url": "https://www.legislation.vic.gov.au/",
+     "leaf": "au-vic"
+    },
+    {
+     "name": "Australie-Occidentale",
+     "law": "Co-operatives Act 2009 (WA) / CNL transition — verify",
+     "url": "https://www.legislation.wa.gov.au/",
+     "leaf": "au-wa"
+    }
+   ],
+   "source": [
+    "Co-operatives National Law",
+    "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029a"
+   ],
+   "note": "Attention : la fiche parente `AU` désigne l'Union africaine, pas l'Australie (à corriger dans le registre)."
+  },
+  {
+   "country": "Royaume-Uni",
+   "model": "subnational",
+   "national": "Co-operative and Community Benefit Societies Act 2014 (Grande-Bretagne)",
+   "units": [
+    {
+     "name": "Angleterre et pays de Galles",
+     "law": "Co-operative and Community Benefit Societies Act 2014",
+     "url": "https://www.legislation.gov.uk/ukpga/2014/14",
+     "leaf": "gb-ews"
+    },
+    {
+     "name": "Écosse",
+     "law": "Co-operative and Community Benefit Societies Act 2014 (même loi)",
+     "url": "https://www.legislation.gov.uk/ukpga/2014/14",
+     "leaf": "gb-sct"
+    },
+    {
+     "name": "Irlande du Nord",
+     "law": "Co-operative and Community Benefit Societies Act (Northern Ireland) 1969",
+     "url": "https://www.legislation.gov.uk/apni/1969/24",
+     "leaf": "gb-nir"
+    }
+   ],
+   "source": [
+    "legislation.gov.uk",
+    "https://www.legislation.gov.uk/"
+   ],
+   "note": "Jersey, Guernesey et l'île de Man ne font pas partie du Royaume-Uni : lois propres, non recensées ici."
+  },
+  {
+   "country": "Inde",
+   "model": "mixed",
+   "national": "Multi-State Co-operative Societies Act 2002 (coops de plusieurs États)",
+   "units": [
+    {
+     "name": "Maharashtra (Inde)",
+     "law": "Maharashtra Co-operative Societies Act, 1960",
+     "url": "https://www.maharashtra.gov.in/",
+     "leaf": "in-mh"
+    },
+    {
+     "name": "Inde — multi-États",
+     "law": "Multi-State Cooperative Societies Act, 2002",
+     "url": "https://www.india.gov.in/",
+     "leaf": "in-multi"
+    },
+    {
+     "name": "Andhra Pradesh",
+     "law": "Andhra Pradesh Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Assam",
+     "law": "Assam Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Bihar",
+     "law": "Bihar Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Gujarat",
+     "law": "Gujarat Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Haryana",
+     "law": "Haryana Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Karnataka",
+     "law": "Karnataka Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Kerala",
+     "law": "Kerala Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Madhya Pradesh",
+     "law": "Madhya Pradesh Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Odisha",
+     "law": "Odisha Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Punjab",
+     "law": "Punjab Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Rajasthan",
+     "law": "Rajasthan Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Tamil Nadu",
+     "law": "Tamil Nadu Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Telangana",
+     "law": "Telangana Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Uttar Pradesh",
+     "law": "Uttar Pradesh Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "West Bengal",
+     "law": "West Bengal Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Delhi (UT)",
+     "law": "Delhi (UT) Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    },
+    {
+     "name": "Jammu-et-Cachemire (UT)",
+     "law": "Jammu-et-Cachemire (UT) Co-operative Societies Act",
+     "url": "https://www.indiacode.nic.in/"
+    }
+   ],
+   "source": [
+    "India Code",
+    "https://www.indiacode.nic.in/"
+   ],
+   "note": "Les coopératives relèvent des États (Constitution, 7e annexe, liste II, entrée 32) ; chaque État a sa loi (liste partielle, 28 États et 8 territoires)."
+  },
+  {
+   "country": "Pakistan",
+   "model": "subnational",
+   "national": "Cooperative Societies Act 1912/1925, adopté et modifié par chaque province",
+   "units": [
+    {
+     "name": "Pendjab",
+     "law": "Punjab Cooperative Societies Act 1925",
+     "url": "https://punjabcode.punjab.gov.pk/"
+    },
+    {
+     "name": "Sindh",
+     "law": "Sindh Cooperative Societies Act 2020",
+     "url": "http://www.sindhlaws.gov.pk/"
+    },
+    {
+     "name": "Khyber Pakhtunkhwa",
+     "law": "Cooperative Societies Act 1925 (tel qu'appliqué au KP)",
+     "url": "https://www.pakp.gov.pk/"
+    },
+    {
+     "name": "Baloutchistan",
+     "law": "Balochistan Cooperative Societies Act (à confirmer)",
+     "status": "source_missing"
+    },
+    {
+     "name": "Territoire de la capitale Islamabad",
+     "law": "Cooperative Societies Act 1925 (ICT)",
+     "url": "https://pakistancode.gov.pk/"
+    }
+   ],
+   "source": [
+    "Pakistan Code",
+    "https://pakistancode.gov.pk/"
+   ],
+   "note": "Pas de fiche nationale Mutua pour le Pakistan."
+  },
+  {
+   "country": "Malaisie",
+   "model": "national",
+   "national": "Co-operative Societies Act 1993 (Act 502)",
+   "units": [
+    {
+     "name": "Sabah, Sarawak",
+     "law": "Statut au regard de l'Act 502 à confirmer",
+     "status": "source_missing"
+    }
+   ],
+   "source": [
+    "Suruhanjaya Koperasi Malaysia",
+    "https://www.skm.gov.my/"
+   ],
+   "note": "À vérifier : application de l'Act 502 à Sabah et au Sarawak."
+  },
+  {
+   "country": "Nigeria",
+   "model": "mixed",
+   "national": "Nigerian Cooperative Societies Act (Cap. N98, LFN 2004)",
+   "units": [
+    {
+     "name": "36 États",
+     "law": "Lois coopératives des États (ex. Lagos State Cooperative Societies Law)",
+     "status": "source_missing"
+    }
+   ],
+   "source": null,
+   "note": "Fiche NG masquée en attente d'un texte officiel ; lois d'État non publiées en ligne de façon fiable."
+  },
+  {
+   "country": "Mexique",
+   "model": "national",
+   "national": "Ley General de Sociedades Cooperativas (fédérale)",
+   "units": [
+    {
+     "name": "Ciudad de México et autres États",
+     "law": "Lois de promotion (fomento) coopérative, sans règles de constitution",
+     "url": "https://www.congresocdmx.gob.mx/"
+    }
+   ],
+   "source": [
+    "Cámara de Diputados",
+    "https://www.diputados.gob.mx/LeyesBiblio/ref/lgsc.htm"
+   ],
+   "note": "Constitution régie par la loi fédérale ; les lois d'État portent sur le soutien public."
+  },
+  {
+   "country": "Argentine",
+   "model": "national",
+   "national": "Ley 20.337 de Cooperativas",
+   "units": [],
+   "source": [
+    "InfoLEG",
+    "https://www.argentina.gob.ar/normativa/nacional/ley-20337-18462"
+   ],
+   "note": "Les provinces ont des organes locaux compétents (fomento, contrôle), pas de loi de constitution propre."
+  },
+  {
+   "country": "Brésil",
+   "model": "national",
+   "national": "Lei 5.764/1971 et Código Civil (arts. 1.093–1.096)",
+   "units": [],
+   "source": [
+    "Planalto",
+    "https://www.planalto.gov.br/ccivil_03/leis/l5764.htm"
+   ],
+   "note": "Les États ont des politiques de soutien, pas de règles de constitution."
+  },
+  {
+   "country": "Italie",
+   "model": "mixed",
+   "national": "Codice civile (artt. 2511–2548) ; L. 381/1991 (coop sociales)",
+   "units": [
+    {
+     "name": "20 régions",
+     "law": "Lois régionales sur les coopératives sociales (albo regionale, conventions)",
+     "url": "https://www.normattiva.it/"
+    }
+   ],
+   "source": [
+    "Normattiva",
+    "https://www.normattiva.it/"
+   ],
+   "note": "Constitution nationale ; les régions tiennent l'albo des coops sociales et fixent les aides : pas de fiche régionale distincte."
+  },
+  {
+   "country": "Allemagne",
+   "model": "national",
+   "national": "Genossenschaftsgesetz (GenG)",
+   "units": [],
+   "source": [
+    "Gesetze im Internet",
+    "https://www.gesetze-im-internet.de/geng/"
+   ],
+   "note": "Les Länder surveillent les fédérations de révision ; pas de loi propre."
+  },
+  {
+   "country": "Autriche",
+   "model": "national",
+   "national": "Genossenschaftsgesetz (GenG)",
+   "units": [],
+   "source": [
+    "RIS",
+    "https://www.ris.bka.gv.at/"
+   ],
+   "note": ""
+  },
+  {
+   "country": "Suisse",
+   "model": "national",
+   "national": "Code des obligations, art. 828–926",
+   "units": [],
+   "source": [
+    "Fedlex",
+    "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/fr"
+   ],
+   "note": "Registres du commerce cantonaux, droit fédéral."
+  },
+  {
+   "country": "Belgique",
+   "model": "national",
+   "national": "Code des sociétés et des associations (livre 6)",
+   "units": [],
+   "source": [
+    "Justel",
+    "https://www.ejustice.just.fgov.be/"
+   ],
+   "note": "Agrément CNC fédéral ; aides régionales seulement."
+  },
+  {
+   "country": "Portugal",
+   "model": "national",
+   "national": "Código Cooperativo (Lei 119/2015)",
+   "units": [
+    {
+     "name": "Açores, Madère",
+     "law": "Décrets législatifs régionaux d'aide, pas de code propre",
+     "url": "https://dre.pt/"
+    }
+   ],
+   "source": [
+    "Diário da República",
+    "https://dre.pt/"
+   ],
+   "note": ""
+  },
+  {
+   "country": "France",
+   "model": "mixed",
+   "national": "Loi n° 47-1775 du 10 septembre 1947",
+   "units": [
+    {
+     "name": "Alsace-Moselle",
+     "law": "Droit local des coopératives (loi d'Empire de 1889) — statut actuel à confirmer",
+     "status": "source_missing"
+    },
+    {
+     "name": "Nouvelle-Calédonie",
+     "law": "Compétence en droit commercial transférée (2013) ; texte coopératif local à confirmer",
+     "status": "source_missing"
+    },
+    {
+     "name": "Polynésie française",
+     "law": "Réglementation locale des coopératives à confirmer",
+     "status": "source_missing"
+    }
+   ],
+   "source": [
+    "Légifrance",
+    "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684004"
+   ],
+   "note": ""
+  },
+  {
+   "country": "Pays-Bas",
+   "model": "mixed",
+   "national": "Burgerlijk Wetboek, boek 2 (coöperatie)",
+   "units": [
+    {
+     "name": "Pays-Bas caribéens (BES)",
+     "law": "Burgerlijk Wetboek BES",
+     "status": "source_missing"
+    }
+   ],
+   "source": [
+    "wetten.overheid.nl",
+    "https://wetten.overheid.nl/"
+   ],
+   "note": "Aruba, Curaçao et Saint-Martin sont des pays du Royaume avec code civil propre (non recensés)."
+  },
+  {
+   "country": "Danemark",
+   "model": "national",
+   "national": "Pas de loi coopérative générale (andelsselskab : lov om visse erhvervsdrivende virksomheder)",
+   "units": [
+    {
+     "name": "Groenland",
+     "law": "Droit local à confirmer",
+     "status": "source_missing"
+    },
+    {
+     "name": "Îles Féroé",
+     "law": "Droit local à confirmer",
+     "status": "source_missing"
+    }
+   ],
+   "source": [
+    "Retsinformation",
+    "https://www.retsinformation.dk/"
+   ],
+   "note": ""
+  },
+  {
+   "country": "Finlande",
+   "model": "national",
+   "national": "Osuuskuntalaki 421/2013",
+   "units": [
+    {
+     "name": "Åland",
+     "law": "Loi finlandaise applicable (droit des sociétés de la compétence de l'État) — à confirmer",
+     "url": "https://www.finlex.fi/"
+    }
+   ],
+   "source": [
+    "Finlex",
+    "https://www.finlex.fi/"
+   ],
+   "note": ""
+  },
+  {
+   "country": "Bosnie-Herzégovine",
+   "model": "subnational",
+   "national": "Loi-cadre de l'État sur les coopératives (à confirmer)",
+   "units": [
+    {
+     "name": "Fédération de BiH",
+     "law": "Zakon o zadrugama FBiH",
+     "status": "source_missing"
+    },
+    {
+     "name": "Republika Srpska",
+     "law": "Zakon o zadrugama RS",
+     "status": "source_missing"
+    },
+    {
+     "name": "District de Brčko",
+     "law": "Loi du District",
+     "status": "source_missing"
+    }
+   ],
+   "source": null,
+   "note": "Pas de fiche nationale ; textes officiels consolidés non trouvés en ligne."
+  },
+  {
+   "country": "Irak",
+   "model": "mixed",
+   "national": "Loi fédérale sur les coopératives",
+   "units": [
+    {
+     "name": "Région du Kurdistan",
+     "law": "Loi régionale à confirmer",
+     "status": "source_missing"
+    }
+   ],
+   "source": null,
+   "note": ""
+  },
+  {
+   "country": "Tanzanie",
+   "model": "subnational",
+   "national": "Cooperative Societies Act 2013 (Tanzanie continentale)",
+   "units": [
+    {
+     "name": "Zanzibar",
+     "law": "Cooperative Societies Act de Zanzibar (à confirmer)",
+     "status": "source_missing"
+    }
+   ],
+   "source": [
+    "Tanzania Laws",
+    "https://www.parliament.go.tz/"
+   ],
+   "note": ""
+  },
+  {
+   "country": "Éthiopie",
+   "model": "mixed",
+   "national": "Proclamation fédérale 985/2016",
+   "units": [
+    {
+     "name": "États régionaux",
+     "law": "Proclamations coopératives régionales",
+     "status": "source_missing"
+    }
+   ],
+   "source": null,
+   "note": ""
+  },
+  {
+   "country": "Soudan",
+   "model": "mixed",
+   "national": "Loi fédérale sur les coopératives",
+   "units": [
+    {
+     "name": "États",
+     "law": "Lois d'État",
+     "status": "source_missing"
+    }
+   ],
+   "source": null,
+   "note": ""
+  },
+  {
+   "country": "Philippines",
+   "model": "mixed",
+   "national": "Philippine Cooperative Code of 2008 (RA 9520)",
+   "units": [
+    {
+     "name": "BARMM",
+     "law": "Code coopératif du Bangsamoro (loi BTA, à confirmer)",
+     "status": "source_missing"
+    }
+   ],
+   "source": [
+    "Official Gazette",
+    "https://www.officialgazette.gov.ph/2009/02/17/republic-act-no-9520/"
+   ],
+   "note": ""
+  },
+  {
+   "country": "Chine",
+   "model": "mixed",
+   "national": "Loi sur les coopératives spécialisées d'agriculteurs",
+   "units": [
+    {
+     "name": "Hong Kong (RAS)",
+     "law": "Co-operative Societies Ordinance (Cap. 33)",
+     "url": "https://www.elegislation.gov.hk/hk/cap33"
+    },
+    {
+     "name": "Macao (RAS)",
+     "law": "Régime juridique des coopératives (à confirmer)",
+     "status": "source_missing"
+    }
+   ],
+   "source": null,
+   "note": "Hong Kong : texte officiel en ligne, intégration au prochain lot."
+  },
+  {
+   "country": "Russie",
+   "model": "national",
+   "national": "Lois fédérales par type (coopératives de production, de consommation, agricoles)",
+   "units": [],
+   "source": [
+    "pravo.gov.ru",
+    "http://pravo.gov.ru/"
+   ],
+   "note": "Les sujets de la fédération n'ont pas de loi de constitution propre."
+  },
+  {
+   "country": "Afrique du Sud",
+   "model": "national",
+   "national": "Co-operatives Act 14 of 2005",
+   "units": [],
+   "source": [
+    "gov.za",
+    "https://www.gov.za/documents/co-operatives-act"
+   ],
+   "note": "Provinces : soutien seulement."
+  },
+  {
+   "country": "Kenya",
+   "model": "mixed",
+   "national": "Co-operative Societies Act (Cap. 490)",
+   "units": [
+    {
+     "name": "47 comtés",
+     "law": "Lois de comté (fonction coopérative, Constitution, 4e annexe)",
+     "status": "source_missing"
+    }
+   ],
+   "source": [
+    "Kenya Law",
+    "https://new.kenyalaw.org/"
+   ],
+   "note": ""
+  },
+  {
+   "country": "Bulgarie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Chili",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Colombie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Chypre",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Tchéquie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Estonie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Égypte",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Grèce",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Croatie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Hongrie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Indonésie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Irlande",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Israël",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Islande",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Japon",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Corée du Sud",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Lituanie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Luxembourg",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Lettonie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Maroc",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Malte",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Norvège",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Nouvelle-Zélande",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Pérou",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Pologne",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Roumanie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Arabie saoudite",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Suède",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Singapour",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Slovénie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Slovaquie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Sénégal",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Thaïlande",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Tunisie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Turquie",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Uruguay",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Viêt Nam",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  },
+  {
+   "country": "Ghana",
+   "model": "national",
+   "national": "Loi nationale (fiche Mutua existante)",
+   "units": [],
+   "source": null,
+   "note": "État unitaire : aucune loi coopérative infranationale relevée."
+  }
+ ]
+}
