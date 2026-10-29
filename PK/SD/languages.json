@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "pk-sd",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "The Sindh Co-operative Societies Act, 2020 (Sindh Act No. XXVIII of 2020), enacted and published in English (Sindh Government Gazette, 28 September 2020)",
+    "url": "https://www.sindhlaws.gov.pk/GazetteDetail.aspx?X=ACT&Year=2020"
+  },
+  "default_reason": "Loi adoptée et publiée en anglais par l'Assemblée provinciale du Sindh (Gazette du Sindh, 28 septembre 2020)."
+}

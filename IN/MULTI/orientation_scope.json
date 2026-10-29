@@ -22,6 +22,10 @@
     {
       "option": "tg",
       "jur": "in-tg"
+    },
+    {
+      "option": "kl",
+      "jur": "in-kl"
     }
   ],
   "text": {
@@ -34,13 +38,15 @@
         "mh": "In Maharashtra",
         "gj": "In Gujarat",
         "hr": "In Haryana",
-        "tg": "In Telangana"
+        "tg": "In Telangana",
+        "kl": "In Kerala"
       },
       "names": {
         "mh": "Maharashtra",
         "gj": "Gujarat",
         "hr": "Haryana",
-        "tg": "Telangana"
+        "tg": "Telangana",
+        "kl": "Kerala"
       }
     },
     "fr": {
@@ -52,13 +58,15 @@
         "mh": "Maharashtra",
         "gj": "Gujarat",
         "hr": "Haryana",
-        "tg": "Telangana"
+        "tg": "Telangana",
+        "kl": "Kerala"
       },
       "names": {
         "mh": "Maharashtra",
         "gj": "Gujarat",
         "hr": "Haryana",
-        "tg": "Telangana"
+        "tg": "Telangana",
+        "kl": "Kerala"
       }
     }
   }

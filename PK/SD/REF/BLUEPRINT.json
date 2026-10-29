@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "PK/SD",
+  "name": "Sindh",
+  "name_en": "Sindh",
+  "name_fr": "Sindh",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "PK",
+  "country_name": "Pakistan",
+  "country_name_en": "Pakistan",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "registered co-operative society",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Sindh Co-operative Societies Act, 2020",
+      "citation": "The Sindh Co-operative Societies Act, 2020 (Sindh Act No. XXVIII of 2020), Sindh Government Gazette Extraordinary, Part IV, 28 September 2020",
+      "source_url": "https://www.sindhlaws.gov.pk/GazetteDetail.aspx?X=ACT&Year=2020",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Co-operative societies registered in the Province of Sindh (s. 1(2)). The Act repeals the Co-operative Societies Act, 1925 in its application to Sindh (s. 119). At least 30 persons are required, and at least 50 for producers' and housing societies, unless a member is itself a society (s. 7(1)). Pakistan has no national co-operatives law for new societies: each Province applies its own Act.",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Sindh Co-operative Societies Act, 2020",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Sindh Co-operative Societies Act, 2020",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Sindh)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Sindh)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

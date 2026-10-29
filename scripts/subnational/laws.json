@@ -766,6 +766,61 @@
   ]
  },
  {
+  "id": "pk-sd",
+  "path": "PK/SD",
+  "name": "Sindh",
+  "name_en": "Sindh",
+  "name_fr": "Sindh",
+  "country": "PK",
+  "country_name": "Pakistan",
+  "country_name_en": "Pakistan",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "registered co-operative society",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_source": {
+   "title": "The Sindh Co-operative Societies Act, 2020 (Sindh Act No. XXVIII of 2020), enacted and published in English (Sindh Government Gazette, 28 September 2020)",
+   "url": "https://www.sindhlaws.gov.pk/GazetteDetail.aspx?X=ACT&Year=2020"
+  },
+  "lang_reason": "Loi adoptée et publiée en anglais par l'Assemblée provinciale du Sindh (Gazette du Sindh, 28 septembre 2020).",
+  "support": [
+   "Co-operation Department, Government of Sindh",
+   "https://sindh.gov.pk/"
+  ],
+  "law": "Sindh Co-operative Societies Act, 2020",
+  "citation": "The Sindh Co-operative Societies Act, 2020 (Sindh Act No. XXVIII of 2020), Sindh Government Gazette Extraordinary, Part IV, 28 September 2020",
+  "source_url": "https://www.sindhlaws.gov.pk/GazetteDetail.aspx?X=ACT&Year=2020",
+  "registry": "Registrar of Co-operative Societies, Sindh (Co-operation Department)",
+  "scope_note": "Co-operative societies registered in the Province of Sindh (s. 1(2)). The Act repeals the Co-operative Societies Act, 1925 in its application to Sindh (s. 119). At least 30 persons are required, and at least 50 for producers' and housing societies, unless a member is itself a society (s. 7(1)). Pakistan has no national co-operatives law for new societies: each Province applies its own Act.",
+  "minimums": {
+   "founding_members_min": {
+    "value": 30,
+    "article": "s. 7(1)"
+   }
+  },
+  "parts": [
+   {
+    "key": "pk-sd-2020",
+    "kind": "pdf",
+    "parser": "column_pdf",
+    "fetch": "https://www.pas.gov.pk/uploads/acts/Sindh%20Act%20No.XXVIII%20of%202020%20.pdf",
+    "source_url": "https://www.sindhlaws.gov.pk/GazetteDetail.aspx?X=ACT&Year=2020",
+    "main": true,
+    "title": "The Sindh Co-operative Societies Act, 2020 (Sindh Act No. XXVIII of 2020)",
+    "citation": "Sindh Act No. XXVIII of 2020 — text published by the Provincial Assembly of Sindh (notification of 28 September 2020)",
+    "note": "Text as enacted (Provincial Assembly of Sindh PDF; the Gazette copy on sindhlaws.gov.pk is a scan). Marginal notes are shown as section titles. The official Gazette text prevails.",
+    "opts": {
+     "body_start": "^THE SINDH CO-OPERATIVE SOCIETIES ACT, 2020$",
+     "stop": "^BY ORDER OF THE SPEAKER"
+    }
+   }
+  ]
+ },
+ {
   "id": "in-tg",
   "path": "IN/TG",
   "name": "Telangana",
@@ -928,6 +983,61 @@
      "body_back": 1,
      "window": 14,
      "skip": "\\[?1962: Guj\\. X\\]?.*|\\d{1,4}"
+    }
+   }
+  ]
+ },
+ {
+  "id": "in-kl",
+  "path": "IN/KL",
+  "name": "Kerala",
+  "name_en": "Kerala",
+  "name_fr": "Kerala",
+  "country": "IN",
+  "country_name": "India",
+  "country_name_en": "India",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative society",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_source": {
+   "title": "Kerala Co-operative Societies Act, 1969 — English text published on India Code",
+   "url": "https://indiacode.gov.in/handle/123456789/565177"
+  },
+  "lang_reason": "Texte anglais officiel publié sur India Code (Legislative Department, Government of India).",
+  "support": [
+   "Ministry of Cooperation, Government of India — State co-operative Acts",
+   "https://www.cooperation.gov.in/en/state-act"
+  ],
+  "law": "Kerala Co-operative Societies Act, 1969",
+  "citation": "The Kerala Co-operative Societies Act, 1969 (Act 21 of 1969), as amended — India Code",
+  "source_url": "https://indiacode.gov.in/handle/123456789/565177",
+  "registry": "Registrar of Co-operative Societies, Kerala (Co-operation Department)",
+  "scope_note": "Co-operative societies registered in the State of Kerala (s. 1(2)). Where all applicants are individuals, at least twenty-five are required, each from a different family (s. 6(2)(b)). Co-operatives operating in more than one State are registered under the Multi-State Co-operative Societies Act, 2002 (central law).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 25,
+    "article": "s. 6(2)(b)"
+   }
+  },
+  "parts": [
+   {
+    "key": "in-kl-act",
+    "kind": "pdf",
+    "parser": "bold_head_pdf",
+    "fetch": "https://indiacode.gov.in/server/api/core/bitstreams/8ba6fcb1-1772-4180-9c70-4881d3cad768/content",
+    "source_url": "https://indiacode.gov.in/handle/123456789/565177",
+    "main": true,
+    "title": "The Kerala Co-operative Societies Act, 1969 (as amended)",
+    "citation": "The Kerala Co-operative Societies Act, 1969 (Act 21 of 1969), as amended — India Code",
+    "note": "Footnotes (amendment history), footnote call numbers and the India Code watermark are not reproduced; square brackets mark amended text in the official version. The schedules are not archived. The official text prevails.",
+    "opts": {
+     "body_start": "^THE KERALA CO-OPERATIVE SOCIETIES ACT",
+     "stop": "^SCHEDULE"
     }
    }
   ]
