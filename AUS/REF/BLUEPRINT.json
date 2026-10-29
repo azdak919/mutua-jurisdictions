@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "AUS",
+  "name": "Australia",
+  "name_en": "Australia",
+  "name_fr": "Australie",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "tier": "national_router",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operatives National Law (State and Territory laws)",
+      "citation": "No federal co-operatives law. Co-operatives National Law (Appendix to the Co-operatives (Adoption of National Law) Act 2012 (NSW)), applied by each State and Territory; Co-operatives Act 2009 (WA)",
+      "source_url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Australia has no Commonwealth co-operatives law: co-operatives are registered under the law of a State or Territory. Code `AUS` / `aus` is Australia (ISO 3166 AU, AUS, 036); `AU` in this repository is the African Union.",
+  "routes_to": [
+    "aus-act",
+    "aus-nsw",
+    "aus-nt",
+    "aus-qld",
+    "aus-sa",
+    "aus-tas",
+    "aus-vic",
+    "aus-wa"
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Routing — Australia",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

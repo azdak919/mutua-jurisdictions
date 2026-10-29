@@ -552,62 +552,62 @@
   {
    "country": "Australie",
    "model": "subnational",
-   "national": "Aucune loi fédérale ; Co-operatives National Law adoptée par chaque État/territoire, sauf WA",
+   "national": "Aucune loi fédérale : Co-operatives National Law (annexe de la loi NSW de 2012) appliquée par chaque État et territoire ; l'Australie-Occidentale a sa propre loi cohérente (Co-operatives Act 2009)",
    "units": [
     {
      "name": "Territoire de la capitale australienne",
-     "law": "Co-operatives National Law (ACT) Act 2017",
-     "url": "https://www.legislation.act.gov.au/",
-     "leaf": "au-act"
+     "law": "Co-operatives National Law (ACT) — appliquée par Co-operatives National Law (ACT) Act 2017",
+     "url": "https://www.legislation.act.gov.au/a/2017-8/",
+     "leaf": "aus-act"
     },
     {
      "name": "Nouvelle-Galles du Sud",
-     "law": "Co-operatives National Law (NSW) / Co-operatives Act (as applied)",
-     "url": "https://legislation.nsw.gov.au/",
-     "leaf": "au-nsw"
+     "law": "Co-operatives National Law (NSW) — appliquée par Co-operatives (Adoption of National Law) Act 2012 No 29 (NSW)",
+     "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029",
+     "leaf": "aus-nsw"
     },
     {
      "name": "Territoire du Nord",
-     "law": "Co-operatives (National Uniform Legislation) Act 2015 (NT)",
-     "url": "https://legislation.nt.gov.au/",
-     "leaf": "au-nt"
+     "law": "Co-operatives National Law (NT) — appliquée par Co-operatives (National Uniform Legislation) Act 2015 (NT)",
+     "url": "https://legislation.nt.gov.au/en/Legislation/COOPERATIVES-NATIONAL-UNIFORM-LEGISLATION-ACT-2015",
+     "leaf": "aus-nt"
     },
     {
      "name": "Queensland",
-     "law": "Co-operatives National Law Act 2020 (Qld) / CNL application",
-     "url": "https://www.legislation.qld.gov.au/",
-     "leaf": "au-qld"
+     "law": "Co-operatives National Law (Queensland) — appliquée par Co-operatives National Law Act 2020 (Qld)",
+     "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-018",
+     "leaf": "aus-qld"
     },
     {
      "name": "Australie-Méridionale",
-     "law": "Co-operatives National Law (South Australia) Act 2013",
-     "url": "https://www.legislation.sa.gov.au/",
-     "leaf": "au-sa"
+     "law": "Co-operatives National Law (South Australia) — appliquée par Co-operatives National Law (South Australia) Act 2013",
+     "url": "https://www.legislation.sa.gov.au/lz?path=/c/a/co-operatives%20national%20law%20(south%20australia)%20act%202013",
+     "leaf": "aus-sa"
     },
     {
      "name": "Tasmanie",
-     "law": "Co-operatives National Law (Tasmania) Act 2015",
-     "url": "https://www.legislation.tas.gov.au/",
-     "leaf": "au-tas"
+     "law": "Co-operatives National Law (Tasmania) — appliquée par Co-operatives National Law (Tasmania) Act 2015",
+     "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2015-006",
+     "leaf": "aus-tas"
     },
     {
      "name": "Victoria",
-     "law": "Co-operatives National Law Application Act 2013 (Vic)",
-     "url": "https://www.legislation.vic.gov.au/",
-     "leaf": "au-vic"
+     "law": "Co-operatives National Law (Victoria) — appliquée par Co-operatives National Law Application Act 2013 (Vic)",
+     "url": "https://www.legislation.vic.gov.au/in-force/acts/co-operatives-national-law-application-act-2013",
+     "leaf": "aus-vic"
     },
     {
      "name": "Australie-Occidentale",
-     "law": "Co-operatives Act 2009 (WA) / CNL transition — verify",
-     "url": "https://www.legislation.wa.gov.au/",
-     "leaf": "au-wa"
+     "law": "Co-operatives Act 2009 (WA) — législation cohérente, hors loi nationale",
+     "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146722.html",
+     "leaf": "aus-wa"
     }
    ],
    "source": [
-    "Co-operatives National Law",
-    "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029a"
+    "Co-operatives (Adoption of National Law) Act 2012 (NSW), Appendix",
+    "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029"
    ],
-   "note": "Attention : la fiche parente `AU` désigne l'Union africaine, pas l'Australie (à corriger dans le registre)."
+   "note": "Fiches sous `AUS/` (code `aus-*`) : `AU` reste l'Union africaine. Textes : loi nationale (réimpression officielle du Queensland ; texte NT pour le Territoire du Nord) + loi locale. Loi locale non archivée pour l'Australie-Méridionale (site officiel fermé aux robots) ; NSW : texte de 2012 reproduit en annexe de la version autorisée victorienne."
   },
   {
    "country": "Royaume-Uni",

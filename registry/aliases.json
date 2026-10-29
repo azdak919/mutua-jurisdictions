@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "notes": "Codes that do not map to a sheet by the usual rule (sheet id = path in lower case, « / » → « - »). `AU/` is the African Union (country XAU, not ISO); Australia lives under `AUS/`.",
+  "iso3166": {
+    "AU": "aus",
+    "AUS": "aus",
+    "036": "aus"
+  },
+  "leaf_aliases": {
+    "au-act": "aus-act",
+    "au-nsw": "aus-nsw",
+    "au-nt": "aus-nt",
+    "au-qld": "aus-qld",
+    "au-sa": "aus-sa",
+    "au-tas": "aus-tas",
+    "au-vic": "aus-vic",
+    "au-wa": "aus-wa"
+  },
+  "non_iso": {
+    "AU": {
+      "leaf": "au",
+      "country": "XAU",
+      "name_en": "African Union",
+      "name_fr": "Union africaine"
+    }
+  }
+}
