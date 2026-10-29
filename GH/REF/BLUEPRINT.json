@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "GH",
+  "name": "Ghana",
+  "name_en": "Ghana",
+  "name_fr": "Ghana",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "GH",
+  "country_name": "Ghana",
+  "country_name_en": "Ghana",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "registered co-operative society",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Societies Act, 1968 (N.L.C.D. 252)",
+      "citation": "N.L.C.D. 252, as amended by P.N.D.C.L. 158 (1986)",
+      "source_url": "https://www.brr.gov.gh/acc/registry/docs/CO-OPERATIVE%20SOCIETIES%20ACT,%201968%20N.L.C.D.%20252.pdf",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative Societies Act, 1968 (N.L.C.D. 252)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative Societies Act, 1968 (N.L.C.D. 252)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Ghana)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Ghana)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.brr.gov.gh/acc/registry/docs/CO-OPERATIVE%20SOCIETIES%20ACT,%201968%20N.L.C.D.%20252.pdf",
+  "examples": []
+}

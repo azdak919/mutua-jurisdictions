@@ -433,6 +433,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "gh": {
+      "name": "Ghana Co-operatives Council (GCC)",
+      "name_en": "Ghana Co-operatives Council (GCC)",
+      "url": "https://ghanaco-operativescouncil.org/",
+      "level": "national",
+      "leaf_path": "GH",
+      "reserve_min_pct": 25,
+      "reserve_law": "Co-operative Societies Act, 1968 (N.L.C.D. 252), s. 29",
+      "reserve_cap": "none"
+    },
     "gr": {
       "name": "International Cooperative Alliance",
       "name_en": "International Cooperative Alliance",
@@ -572,6 +582,16 @@
       "reserve_min_pct": 10,
       "reserve_law": null,
       "reserve_cap": "half"
+    },
+    "ma": {
+      "name": "Office du Développement de la Coopération (ODCO)",
+      "name_en": "Cooperative Development Office (ODCO)",
+      "url": "https://www.odco.gov.ma/",
+      "level": "national",
+      "leaf_path": "MA",
+      "reserve_min_pct": 10,
+      "reserve_law": "Loi n° 112-12, art. 69",
+      "reserve_cap": "capital"
     },
     "mt": {
       "name": "Koperattivi Malta",
@@ -722,6 +742,16 @@
       "reserve_min_pct": 10,
       "reserve_law": "Obchodný zákonník, § 235(1)",
       "reserve_cap": "half"
+    },
+    "sn": {
+      "name": "ICA-Afrique",
+      "name_en": "ICA-Africa",
+      "url": "https://icaafrica.coop/",
+      "level": "ica",
+      "leaf_path": "SN",
+      "reserve_min_pct": 20,
+      "reserve_law": "Acte uniforme OHADA relatif au droit des sociétés coopératives, art. 114",
+      "reserve_cap": "capital"
     },
     "tr": {
       "name": "Alliance coopérative internationale (ICA)",
