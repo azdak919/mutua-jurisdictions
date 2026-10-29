@@ -52,3 +52,7 @@ python3 ../mutua-ops/scripts/test_registry_packs.py
 ```
 
 Ce dépôt possède les sources locales et le Registry canonique; il ne possède ni l’interface Atlas ni les projections distribuées. Responsabilité et contact : owner `azdak919`, revue dans [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+## Auteur
+
+Mutua est une œuvre de **Charles Tison** (© 2026). Le dépôt est hébergé par le compte GitHub `azdak919`. Coordonnées : voir `AUTHORS`.
