@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Oklahoma co-operative / association statute (verify)",
+      "name": "18 O.S. ch. 10 (§§ 421-437) — Cooperative Corporations",
       "citation": "[TODO official citation]",
       "source_url": "http://www.oklegislature.gov/",
       "bot_config": "CONCORDANCE_BOT.md",
