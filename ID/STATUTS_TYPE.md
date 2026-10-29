@@ -1,6 +1,6 @@
 # Articles / statutes template — Indonesia (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** id
 
 > Replace with locally compliant articles. Structure only — not legal advice.

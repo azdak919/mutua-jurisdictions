@@ -1,6 +1,6 @@
 # Articles / statutes template — Italy (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** it
 
 > Replace with locally compliant articles. Structure only — not legal advice.

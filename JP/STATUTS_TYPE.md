@@ -1,6 +1,6 @@
 # Articles / statutes template — Japan (national / multi-act)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** ja
 
 > Replace with locally compliant articles. Structure only — not legal advice.

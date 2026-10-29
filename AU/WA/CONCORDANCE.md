@@ -1,6 +1,6 @@
 # Concordance — Western Australia
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Jurisdiction:** AU/WA
 
 > Map Mutua Core concepts to **local** co-operative law. Do not copy foreign statute text.

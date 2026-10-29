@@ -1,6 +1,6 @@
 # Articles / statutes template — Türkiye (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** tr
 
 > Replace with locally compliant articles. Structure only — not legal advice.

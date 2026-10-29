@@ -1,6 +1,6 @@
 # Concordance — Korea (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Jurisdiction:** KR
 
 > Map Mutua Core concepts to **local** co-operative law. Do not copy foreign statute text.

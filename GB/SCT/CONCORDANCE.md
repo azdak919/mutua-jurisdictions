@@ -1,6 +1,6 @@
 # Concordance — Scotland
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Jurisdiction:** GB/SCT
 
 > Map Mutua Core concepts to **local** co-operative law. Do not copy foreign statute text.

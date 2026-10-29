@@ -1,6 +1,6 @@
 # Articles / statutes template — Mexico (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** es
 
 > Replace with locally compliant articles. Structure only — not legal advice.

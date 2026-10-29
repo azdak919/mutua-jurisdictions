@@ -1,6 +1,6 @@
 # Concordance — African Union (coordination only)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Jurisdiction:** AU
 
 > Map Mutua Core concepts to **local** co-operative law. Do not copy foreign statute text.
