@@ -363,6 +363,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "hr": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "HR",
+      "reserve_min_pct": 10,
+      "reserve_law": "Zakon o zadrugama, čl. 37. st. 2.",
+      "reserve_cap": "capital"
+    },
     "id": {
       "name": "Alliance coopérative internationale (ICA)",
       "name_en": "International Cooperative Alliance (ICA)",
