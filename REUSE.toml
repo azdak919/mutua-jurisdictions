@@ -18,7 +18,7 @@ SPDX-License-Identifier = "CC-BY-4.0"
 path = ["**/STATUTS_TYPE.md", "**/REGLEMENT_REGIE_INTERNE.md", "**/form_options.json", "TEMPLATE/**"]
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Charles Tison"
-SPDX-License-Identifier = "CC0-1.0"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 [[annotations]]
 path = ["LICENSE", "LICENSES/**"]
