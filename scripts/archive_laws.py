@@ -442,7 +442,25 @@ def nv81():
         arts.append((f'NRS {n}', head.rstrip('.'), f'{url}#NRS081Sec{parts[k]}', body))
     return arts
 
+def nc54():
+    url = 'https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_54.html'
+    t = clean_html(wayback(url, '20260522201535'))
+    t = t[t.index('§ 54-111.'):]
+    ms = list(re.finditer(r'(?m)^\s*§ (54-1(?:[1-6]\d)(?:\.\d+)?)\.\s+([^\n]*?)(?=\n|$)', t))
+    arts = []
+    for i, m in enumerate(ms):
+        body = t[m.end():ms[i + 1].start() if i + 1 < len(ms) else len(t)]
+        body = re.sub(r'\n\s*(?:Article \d+[A-Z]?\.|SUBCHAPTER [IVX]+\.).*$', '', body, flags=re.S).strip()
+        head, _, rest = m.group(2).partition('.')
+        if re.match(r'(Repealed|Recodified|Reserved|Expired)', m.group(2)):
+            head, rest = m.group(2).rstrip('.'), ''
+        arts.append((f'G.S. {m.group(1)}', head.strip(), url, (rest.strip() + '\n\n' + body).strip()))
+    return arts
+
+
 US_CRAWL = {
+    'NC': ('North Carolina — Mutual and Marketing Associations (N.C. Gen. Stat. ch. 54, subch. III-IV)', 'N.C.G.S. §§ 54-111 to 54-166',
+           'https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_54.html', 'North Carolina General Statutes (General Assembly), Wayback snapshot 2026-05-22 of the official page', nc54),
     'NV': ('Nevada — Cooperative Corporations and Associations (NRS ch. 81)', 'NRS 81.010-81.540, 81.901 et seq.',
            'https://www.leg.state.nv.us/NRS/NRS-081.html', 'Nevada Revised Statutes (Legislative Counsel Bureau), Wayback snapshot 2026-08-04 of the official page', nv81),
     'VA': ('Virginia — Cooperative Associations (Code of Virginia tit. 13.1 ch. 3)', 'Va. Code §§ 13.1-312 et seq.',
