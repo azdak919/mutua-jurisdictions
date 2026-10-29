@@ -24,5 +24,13 @@
   "name_en": "European Cooperative Society (SCE)",
   "country_name": "Union européenne",
   "country_name_en": "European Union",
-  "tier": "supranational_optional"
+  "tier": "supranational_optional",
+  "governance_documents": [
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — European Union — Council Regulation (EC) No 1435/2003 on the Statute for a European Cooperative Society (SCE)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
 }
