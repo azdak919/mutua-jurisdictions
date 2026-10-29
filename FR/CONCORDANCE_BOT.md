@@ -3,7 +3,7 @@
 **jurisdiction:** FR
 **law:** Loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération (et Code de commerce)
 **source_url:** https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684004
-**last_verified:** 2026-07-13
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

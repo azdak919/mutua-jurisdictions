@@ -3,7 +3,7 @@
 **jurisdiction:** SA
 **law:** Cooperative Societies Law / related regulations (verify official title)
 **source_url:** https://www.my.gov.sa/
-**last_verified:** 2026-07-13
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

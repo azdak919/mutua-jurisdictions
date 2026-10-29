@@ -3,7 +3,7 @@
 **jurisdiction:** KR
 **law:** Framework Act on Cooperatives / related sectoral acts
 **source_url:** https://www.law.go.kr/
-**last_verified:** 2026-07-13
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

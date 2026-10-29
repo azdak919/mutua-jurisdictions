@@ -3,7 +3,7 @@
 **jurisdiction:** US/NY
 **law:** New York Cooperative Corporations Law
 **source_url:** https://www.nysenate.gov/legislation/laws/CCO
-**last_verified:** 2026-07-13
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE
