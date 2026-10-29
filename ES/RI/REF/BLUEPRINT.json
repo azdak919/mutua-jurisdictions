@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ES/RI",
+  "name": "La Rioja",
+  "name_en": "La Rioja",
+  "name_fr": "La Rioja",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "ES",
+  "country_name": "España",
+  "country_name_en": "Spain",
+  "tier": "subnational",
+  "legal_system": "civil_law",
+  "cooperative_type": "sociedad cooperativa",
+  "maintained_by": "Unassigned — official source verified 2025-12-18",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley 4/2001, de 2 de julio, de Cooperativas de La Rioja",
+      "citation": "Boletín Oficial del Estado núm. 172, 19/07/2001 (BOE-A-2001-13944)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13944",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Autonomous community law. Official text: https://www.boe.es/buscar/act.php?id=BOE-A-2001-13944. Applies to co-operatives whose co-operative activity takes place mainly in La Rioja.",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley 4/2001, de 2 de julio, de Cooperativas de La Rioja",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley 4/2001, de 2 de julio, de Cooperativas de La Rioja",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (La Rioja)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (La Rioja)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

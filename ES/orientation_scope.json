@@ -1,0 +1,217 @@
+{
+  "source": {
+    "title": "Ley 27/1999, de 16 de julio, de Cooperativas, art. 2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681"
+  },
+  "stay": [
+    "several",
+    "ceuta_melilla"
+  ],
+  "redirects": [
+    {
+      "option": "an",
+      "jur": "es-an"
+    },
+    {
+      "option": "ar",
+      "jur": "es-ar"
+    },
+    {
+      "option": "cn",
+      "jur": "es-cn"
+    },
+    {
+      "option": "cb",
+      "jur": "es-cb"
+    },
+    {
+      "option": "cl",
+      "jur": "es-cl"
+    },
+    {
+      "option": "cm",
+      "jur": "es-cm"
+    },
+    {
+      "option": "ct",
+      "jur": "es-ct"
+    },
+    {
+      "option": "nc",
+      "jur": "es-nc"
+    },
+    {
+      "option": "md",
+      "jur": "es-md"
+    },
+    {
+      "option": "vc",
+      "jur": "es-vc"
+    },
+    {
+      "option": "ex",
+      "jur": "es-ex"
+    },
+    {
+      "option": "ga",
+      "jur": "es-ga"
+    },
+    {
+      "option": "ib",
+      "jur": "es-ib"
+    },
+    {
+      "option": "ri",
+      "jur": "es-ri"
+    },
+    {
+      "option": "pv",
+      "jur": "es-pv"
+    },
+    {
+      "option": "as",
+      "jur": "es-as"
+    },
+    {
+      "option": "mc",
+      "jur": "es-mc"
+    }
+  ],
+  "text": {
+    "es": {
+      "label": "¿Dónde se desarrollará sobre todo la actividad de la cooperativa con sus socios?",
+      "redirect": "Esta cooperativa se rige por la ley de cooperativas de {name}.",
+      "go": "Abrir la ficha de {name}",
+      "options": {
+        "several": "En varias comunidades autónomas, sin que ninguna sea la principal",
+        "ceuta_melilla": "Sobre todo en Ceuta o Melilla",
+        "an": "Sobre todo en Andalucía",
+        "ar": "Sobre todo en Aragón",
+        "cn": "Sobre todo en Canarias",
+        "cb": "Sobre todo en Cantabria",
+        "cl": "Sobre todo en Castilla y León",
+        "cm": "Sobre todo en Castilla-La Mancha",
+        "ct": "Sobre todo en Cataluña",
+        "nc": "Sobre todo en Comunidad Foral de Navarra",
+        "md": "Sobre todo en Comunidad de Madrid",
+        "vc": "Sobre todo en Comunitat Valenciana",
+        "ex": "Sobre todo en Extremadura",
+        "ga": "Sobre todo en Galicia",
+        "ib": "Sobre todo en Illes Balears",
+        "ri": "Sobre todo en La Rioja",
+        "pv": "Sobre todo en País Vasco / Euskadi",
+        "as": "Sobre todo en Principado de Asturias",
+        "mc": "Sobre todo en Región de Murcia"
+      },
+      "names": {
+        "an": "Andalucía",
+        "ar": "Aragón",
+        "cn": "Canarias",
+        "cb": "Cantabria",
+        "cl": "Castilla y León",
+        "cm": "Castilla-La Mancha",
+        "ct": "Cataluña",
+        "nc": "Comunidad Foral de Navarra",
+        "md": "Comunidad de Madrid",
+        "vc": "Comunitat Valenciana",
+        "ex": "Extremadura",
+        "ga": "Galicia",
+        "ib": "Illes Balears",
+        "ri": "La Rioja",
+        "pv": "País Vasco / Euskadi",
+        "as": "Principado de Asturias",
+        "mc": "Región de Murcia"
+      }
+    },
+    "en": {
+      "label": "Where will the co-operative mainly work with its members?",
+      "redirect": "This co-operative falls under the co-operatives law of {name}.",
+      "go": "Open the {name} sheet",
+      "options": {
+        "several": "In several autonomous communities, none of them the main one",
+        "ceuta_melilla": "Mainly in Ceuta or Melilla",
+        "an": "Mainly in Andalusia",
+        "ar": "Mainly in Aragon",
+        "cn": "Mainly in Canary Islands",
+        "cb": "Mainly in Cantabria",
+        "cl": "Mainly in Castile and León",
+        "cm": "Mainly in Castile-La Mancha",
+        "ct": "Mainly in Catalonia",
+        "nc": "Mainly in Navarre",
+        "md": "Mainly in Community of Madrid",
+        "vc": "Mainly in Valencian Community",
+        "ex": "Mainly in Extremadura",
+        "ga": "Mainly in Galicia",
+        "ib": "Mainly in Balearic Islands",
+        "ri": "Mainly in La Rioja",
+        "pv": "Mainly in Basque Country",
+        "as": "Mainly in Asturias",
+        "mc": "Mainly in Region of Murcia"
+      },
+      "names": {
+        "an": "Andalusia",
+        "ar": "Aragon",
+        "cn": "Canary Islands",
+        "cb": "Cantabria",
+        "cl": "Castile and León",
+        "cm": "Castile-La Mancha",
+        "ct": "Catalonia",
+        "nc": "Navarre",
+        "md": "Community of Madrid",
+        "vc": "Valencian Community",
+        "ex": "Extremadura",
+        "ga": "Galicia",
+        "ib": "Balearic Islands",
+        "ri": "La Rioja",
+        "pv": "Basque Country",
+        "as": "Asturias",
+        "mc": "Region of Murcia"
+      }
+    },
+    "fr": {
+      "label": "Où la coopérative exercera-t-elle surtout son activité avec ses membres ?",
+      "redirect": "Cette coopérative relève de la loi sur les coopératives de {name}.",
+      "go": "Ouvrir la fiche {name}",
+      "options": {
+        "several": "Dans plusieurs communautés autonomes, sans qu'aucune soit la principale",
+        "ceuta_melilla": "Surtout à Ceuta ou Melilla",
+        "an": "Surtout en Andalousie",
+        "ar": "Surtout en Aragon",
+        "cn": "Surtout en Canaries",
+        "cb": "Surtout en Cantabrie",
+        "cl": "Surtout en Castille-et-León",
+        "cm": "Surtout en Castille-La Manche",
+        "ct": "Surtout en Catalogne",
+        "nc": "Surtout en Navarre",
+        "md": "Surtout en Communauté de Madrid",
+        "vc": "Surtout en Communauté valencienne",
+        "ex": "Surtout en Estrémadure",
+        "ga": "Surtout en Galice",
+        "ib": "Surtout en Îles Baléares",
+        "ri": "Surtout en La Rioja",
+        "pv": "Surtout en Pays basque (Euskadi)",
+        "as": "Surtout en Asturies",
+        "mc": "Surtout en Région de Murcie"
+      },
+      "names": {
+        "an": "Andalousie",
+        "ar": "Aragon",
+        "cn": "Canaries",
+        "cb": "Cantabrie",
+        "cl": "Castille-et-León",
+        "cm": "Castille-La Manche",
+        "ct": "Catalogne",
+        "nc": "Navarre",
+        "md": "Communauté de Madrid",
+        "vc": "Communauté valencienne",
+        "ex": "Estrémadure",
+        "ga": "Galice",
+        "ib": "Îles Baléares",
+        "ri": "La Rioja",
+        "pv": "Pays basque (Euskadi)",
+        "as": "Asturies",
+        "mc": "Région de Murcie"
+      }
+    }
+  }
+}

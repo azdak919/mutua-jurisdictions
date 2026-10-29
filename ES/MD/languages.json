@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "es-md",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley 2/2023, de 24 de febrero, de Cooperativas de la Comunidad de Madrid",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13672"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

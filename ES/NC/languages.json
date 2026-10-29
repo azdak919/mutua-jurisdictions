@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "es-nc",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley Foral 14/2006, de 11 de diciembre, de Cooperativas de Navarra",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-191"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

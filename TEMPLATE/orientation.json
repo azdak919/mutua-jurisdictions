@@ -720,6 +720,94 @@
         "multi_stakeholder": "Vários grupos com interesses diferentes partilham o projeto e as decisões. A forma «{type}» permite reuni-los numa mesma cooperativa.",
         "worker_shareholder": "Os trabalhadores querem deter em conjunto uma parte da empresa que os emprega. A forma «{type}» foi concebida para isso."
       }
+    },
+    "ca": {
+      "ui": {
+        "title": "No sé quin tipus triar",
+        "intro": "Responeu unes preguntes senzilles. Sempre podreu canviar de tipus.",
+        "submit": "Veure la recomanació",
+        "recommended": "Tipus recomanat",
+        "alternative": "Una altra possibilitat",
+        "choose": "Triar aquest tipus",
+        "incomplete": "Responeu totes les preguntes.",
+        "restart": "Tornar a començar",
+        "hubTitle": "Quin tipus de cooperativa?",
+        "hubGo": "Redactar la carta amb aquest tipus"
+      },
+      "questions": {
+        "members": {
+          "label": "Qui seran els socis de la cooperativa?",
+          "options": {
+            "workers": "Les persones que hi treballen",
+            "users": "Les persones que compren o fan servir els seus béns o serveis per a elles mateixes",
+            "producers": "Productors, artesans o empreses que posen en comú les seves activitats",
+            "mixed": "Diversos d'aquests grups alhora"
+          }
+        },
+        "work": {
+          "label": "Els socis treballaran a la cooperativa?",
+          "options": {
+            "most": "Sí, serà la seva feina principal",
+            "some": "Només alguns",
+            "no": "No"
+          }
+        },
+        "purpose": {
+          "label": "Quin és l'objectiu principal del projecte?",
+          "options": {
+            "jobs": "Crear o mantenir llocs de treball de qualitat",
+            "access": "Donar accés a béns o serveis a un preu just",
+            "market": "Comprar, transformar o vendre junts per a les nostres empreses",
+            "community": "Respondre a una necessitat de la comunitat"
+          }
+        },
+        "groups": {
+          "label": "Quants grups amb interessos diferents participaran en les decisions?",
+          "options": {
+            "one": "Un sol grup",
+            "several": "Dos o més (per exemple, treballadors i usuaris)"
+          }
+        },
+        "surplus": {
+          "label": "Si l'exercici acaba amb excedents, com es repartiran sobretot?",
+          "options": {
+            "work": "Segons la feina aportada per cada soci",
+            "purchases": "Segons les compres de cada soci",
+            "volume": "Segons els volums lliurats o venuts per cada soci",
+            "mission": "Reinvertir-los sobretot en la missió"
+          }
+        },
+        "capital": {
+          "label": "Qui aportarà sobretot el capital inicial?",
+          "options": {
+            "workers": "Els treballadors",
+            "users": "Els usuaris",
+            "businesses": "Les empreses sòcies",
+            "mixed": "Diverses fonts, inclosos socis col·laboradors"
+          }
+        },
+        "supporters": {
+          "label": "Volen fer-se socis alguns col·laboradors (ajuntament, entitats, inversors solidaris)?",
+          "options": {
+            "yes": "Sí",
+            "no": "No"
+          }
+        },
+        "existing": {
+          "label": "Els treballadors volen, sobretot, comprar junts una part de l'empresa que els dona feina?",
+          "options": {
+            "yes": "Sí",
+            "no": "No"
+          }
+        }
+      },
+      "why": {
+        "worker": "Les vostres respostes situen la feina dels socis al centre: ells decideixen i es reparteixen els excedents segons la feina aportada. La forma «{type}» està prevista per a aquest cas.",
+        "consumer": "Els vostres socis són sobretot les persones que fan servir els béns o serveis, i els excedents els tornen segons les seves compres. La forma «{type}» correspon a aquest model.",
+        "producer": "Els vostres socis són productors o empreses que posen en comú les seves activitats, i els excedents segueixen els volums de cadascun. La forma «{type}» respon a aquesta necessitat.",
+        "multi_stakeholder": "Diversos grups amb interessos diferents comparteixen el projecte i les decisions. La forma «{type}» permet reunir-los en una mateixa cooperativa.",
+        "worker_shareholder": "Els treballadors volen posseir junts una part de l'empresa que els dona feina. La forma «{type}» està pensada per a això."
+      }
     }
   }
 }
