@@ -11,7 +11,7 @@ Under the Co-operative Societies Act, 1968 (N.L.C.D. 252) (N.L.C.D. 252, as amen
 7. **Surplus and reserves** (s. 28–29).
 8. **Dissolution** (s. 54–63).
 
-Official source: <https://www.brr.gov.gh/acc/registry/docs/CO-OPERATIVE%20SOCIETIES%20ACT,%20%31%39%36%38%20N.L.C.D.%20%32%35%32.pdf>
+Official source: <https://www.brr.gov.gh/acc/registry/docs/CO-OPERATIVE%20SOCIETIES%20ACT,%201968%20N.L.C.D.%20252.pdf>
 
 ## Survival rules (Mutua defaults)
 
