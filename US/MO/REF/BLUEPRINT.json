@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Missouri co-operative / association statute (verify)",
+      "name": "RSMo ch. 357 — Cooperative Companies",
       "citation": "[TODO official citation]",
       "source_url": "https://www.mo.gov/government/legislative-branch/",
       "bot_config": "CONCORDANCE_BOT.md",
