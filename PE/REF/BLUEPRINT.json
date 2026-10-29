@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "PE",
+  "name": "Peru",
+  "name_en": "Peru",
+  "name_fr": "Pérou",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "PE",
+  "country_name": "Peru",
+  "country_name_en": "Peru",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "cooperativa",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Texto Único Ordenado de la Ley General de Cooperativas (D.S. N° 001-2026-PRODUCE) — General Law on Cooperatives",
+      "citation": "D.S. N° 001-2026-PRODUCE (TUO of Decreto Legislativo N° 85)",
+      "source_url": "https://www.gob.pe/institucion/produce/normas-legales/7658941-001-2026-produce",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Texto Único Ordenado de la Ley General de Cooperativas (D.S. N° 001-2026-PRODUCE) — General Law on Cooperatives",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Texto Único Ordenado de la Ley General de Cooperativas (D.S. N° 001-2026-PRODUCE) — General Law on Cooperatives",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Peru)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Peru)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.gob.pe/institucion/produce/normas-legales/7658941-001-2026-produce",
+  "examples": []
+}

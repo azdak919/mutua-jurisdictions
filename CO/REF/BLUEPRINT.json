@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CO",
+  "name": "Colombia",
+  "name_en": "Colombia",
+  "name_fr": "Colombie",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "CO",
+  "country_name": "Colombia",
+  "country_name_en": "Colombia",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "cooperativa",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley 79 de 1988 — Cooperative Law",
+      "citation": "Ley 79 de 1988",
+      "source_url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=9211",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley 79 de 1988 — Cooperative Law",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley 79 de 1988 — Cooperative Law",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Colombia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Colombia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=9211",
+  "examples": []
+}
