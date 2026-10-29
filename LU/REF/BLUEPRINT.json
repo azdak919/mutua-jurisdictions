@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "LU",
+  "name": "Luxembourg",
+  "name_en": "Luxembourg",
+  "name_fr": "Luxembourg",
+  "status": "scaffold",
+  "primary_language": "fr",
+  "country": "LU",
+  "country_name": "Luxembourg",
+  "country_name_en": "Luxembourg",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "société coopérative",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Loi du 10 août 1915 concernant les sociétés commerciales — Titre VIII, Des sociétés coopératives",
+      "citation": "Loi modifiée du 10 août 1915, art. 811-1 à 839-1",
+      "source_url": "https://legilux.public.lu/eli/etat/leg/loi/1915/08/10/n1/jo",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Loi du 10 août 1915 concernant les sociétés commerciales — Titre VIII, Des sociétés coopératives",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Loi du 10 août 1915 concernant les sociétés commerciales — Titre VIII, Des sociétés coopératives",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Luxembourg)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Luxembourg)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://legilux.public.lu/eli/etat/leg/loi/1915/08/10/n1/jo",
+  "examples": []
+}
