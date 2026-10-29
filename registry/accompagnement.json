@@ -113,6 +113,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "be": {
+      "name": "Febecoop",
+      "name_en": "Febecoop",
+      "url": "https://febecoop.be/",
+      "level": "national",
+      "leaf_path": "BE",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
     "br": {
       "name": "Alliance coopérative internationale (ICA)",
       "name_en": "International Cooperative Alliance (ICA)",
