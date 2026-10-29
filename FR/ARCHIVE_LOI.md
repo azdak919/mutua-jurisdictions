@@ -2,7 +2,7 @@
 
 - **Citation:** JORF du 11 septembre 1947 (JORFTEXT000000684004)
 - **Official source:** <https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684004>
-- **Archived version:** DILA, base LEGI open data (export global du 2025-07-13), versions en vigueur
+- **Archived version:** DILA, base LEGI open data (export global du 2025-07-13 et exports incrémentaux jusqu’au 2026-10-28), versions en vigueur ; art. 5-1 modifié par la loi n° 2026-403 du 26 mai 2026, art. 1 (en vigueur le 2026-05-28)
 
 > Article-by-article archive prepared by Mutua from the official text linked above, for navigation. The official text prevails.
 
@@ -54,7 +54,7 @@ Sauf en ce qui concerne les sociétés coopératives agricoles ou leurs unions, 
 ```text
 Il est institué un Conseil supérieur de la coopération, qui inscrit son action en cohérence avec le Conseil supérieur de l'économie sociale et solidaire.
 Le Conseil supérieur de la coopération peut être saisi pour avis, par le ministre chargé du secteur coopératif, de tout projet de texte législatif ou réglementaire relatif au fonctionnement des coopératives ou de leurs unions et fédérations, ainsi que de tout projet de règlement ou de directive communautaire ayant le même objet avant son examen par le Conseil de l'Union européenne.
-Un décret en Conseil d'Etat fixe les modalités de fonctionnement du conseil et de désignation de ses membres, la durée des mandats, ainsi que les conditions dans lesquelles est assurée la parité entre les femmes et les hommes au conseil et dans son bureau. A cette fin, il précise le nombre et la répartition par sexe, éventuellement dans le temps, des désignations prévues au présent article.
+Un décret fixe les modalités de fonctionnement du conseil et de désignation de ses membres, la durée des mandats, ainsi que les conditions dans lesquelles est assurée la parité entre les femmes et les hommes au conseil et dans son bureau. A cette fin, il précise le nombre et la répartition par sexe, éventuellement dans le temps, des désignations prévues au présent article.
 Le Conseil supérieur de la coopération présente au ministre chargé du secteur coopératif toute suggestion concernant la coopération, notamment sur son fonctionnement et ses relations avec ses membres. Il peut être saisi par le ministre de toute question et peut proposer au Gouvernement toute modification de nature législative ou réglementaire relative à la coopération.
 Il définit les principes et élabore les normes de la révision coopérative, sous réserve de l'article L. 528-1 du code rural et de la pêche maritime.
 ```
