@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "TN",
+  "name": "Tunisia",
+  "name_en": "Tunisia",
+  "name_fr": "Tunisie",
+  "status": "scaffold",
+  "primary_language": "ar",
+  "country": "TN",
+  "country_name": "Tunisia",
+  "country_name_en": "Tunisia",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "coopérative",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Loi n° 67-4 du 19 janvier 1967 portant statut général de la coopération",
+      "citation": "Loi n° 67-4 du 19 janvier 1967, modifiée notamment par la loi n° 2001-28",
+      "source_url": "https://www.iort.gov.tn/",
+      "bot_config": null,
+      "governance_doc": null,
+      "monitored": false
+    }
+  ],
+  "governance_documents": [],
+  "notes": "National. Official text: https://www.iort.gov.tn/",
+  "examples": []
+}

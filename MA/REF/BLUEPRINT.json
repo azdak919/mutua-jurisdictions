@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "MA",
+  "name": "Morocco",
+  "name_en": "Morocco",
+  "name_fr": "Maroc",
+  "status": "scaffold",
+  "primary_language": "fr",
+  "country": "MA",
+  "country_name": "Morocco",
+  "country_name_en": "Morocco",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "coopérative",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Loi n° 112-12 relative aux coopératives",
+      "citation": "Dahir n° 1-14-189 du 21 novembre 2014 ; loi n° 112-12 modifiée par la loi n° 74-16",
+      "source_url": "https://www.odco.gov.ma/download/loi-n-112-12-relative-aux-cooperatives/",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Loi n° 112-12 relative aux coopératives",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Loi n° 112-12 relative aux coopératives",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Morocco)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Morocco)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.odco.gov.ma/download/loi-n-112-12-relative-aux-cooperatives/",
+  "examples": []
+}
