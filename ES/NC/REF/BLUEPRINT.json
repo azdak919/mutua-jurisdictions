@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ES/NC",
+  "name": "Comunidad Foral de Navarra",
+  "name_en": "Navarre",
+  "name_fr": "Navarre",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "ES",
+  "country_name": "España",
+  "country_name_en": "Spain",
+  "tier": "subnational",
+  "legal_system": "civil_law",
+  "cooperative_type": "sociedad cooperativa",
+  "maintained_by": "Unassigned — official source verified 2025-12-19",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley Foral 14/2006, de 11 de diciembre, de Cooperativas de Navarra",
+      "citation": "Boletín Oficial del Estado núm. 4, 04/01/2007 (BOE-A-2007-191)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-191",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Autonomous community law. Official text: https://www.boe.es/buscar/act.php?id=BOE-A-2007-191. Applies to co-operatives whose co-operative activity takes place mainly in Navarre.",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley Foral 14/2006, de 11 de diciembre, de Cooperativas de Navarra",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley Foral 14/2006, de 11 de diciembre, de Cooperativas de Navarra",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Navarre)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Navarre)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

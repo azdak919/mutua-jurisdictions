@@ -1,0 +1,546 @@
+[
+ {
+  "code": "CT",
+  "boe": "BOE-A-2015-9140",
+  "name_es": "Cataluña",
+  "name_ca": "Catalunya",
+  "name_en": "Catalonia",
+  "name_fr": "Catalogne",
+  "law": "Llei 12/2015, del 9 de juliol, de cooperatives",
+  "law_es": "Ley 12/2015, de 9 de julio, de cooperativas",
+  "official": [
+   "ca",
+   "es"
+  ],
+  "default": "ca",
+  "lang_source": [
+   "Estatut d'autonomia de Catalunya, art. 6",
+   "https://portaljuridic.gencat.cat/eli/es-ct/lo/2006/07/19/6"
+  ],
+  "diary": "DOGC núm. 6914, de 16.7.2015",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 44.1"
+   },
+   "founding_members_min": {
+    "value": 2,
+    "article": "Art. 12.1"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 55.2.b"
+   },
+   "single_administrator_max_members": null,
+   "small_coop_board": {
+    "members_max": 2,
+    "seats": 2,
+    "article": "Art. 55.2.b"
+   }
+  },
+  "source_url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2015/07/09/12",
+  "citation": "DOGC núm. 6914, de 16.7.2015; BOE núm. 194, de 14.8.2015 (BOE-A-2015-9140)",
+  "registry": "Registre General de Cooperatives de Catalunya",
+  "default_reason": "Le catalan est la langue propre de la Catalogne (Estatut, art. 6) ; texte consolidé de la loi publié en catalan au Portal Jurídic."
+ },
+ {
+  "code": "PV",
+  "boe": "BOE-A-2020-615",
+  "name_es": "País Vasco / Euskadi",
+  "name_en": "Basque Country",
+  "name_fr": "Pays basque (Euskadi)",
+  "law": "Ley 11/2019, de 20 de diciembre, de Cooperativas de Euskadi",
+  "official": [
+   "es",
+   "eu"
+  ],
+  "default": "es",
+  "lang_source": [
+   "Estatuto de Autonomía del País Vasco, art. 6",
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1979-30177"
+  ],
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 10,
+    "article": "Art. 35.6"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 19"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 47"
+   },
+   "single_administrator_max_members": {
+    "value": 10,
+    "article": "Art. 43"
+   },
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "AN",
+  "boe": "BOE-A-2012-877",
+  "name_es": "Andalucía",
+  "name_en": "Andalusia",
+  "name_fr": "Andalousie",
+  "law": "Ley 14/2011, de 23 de diciembre, de Sociedades Cooperativas Andaluzas",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": null,
+   "founding_members_min": {
+    "value": 2,
+    "article": "Art. 10"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 39"
+   },
+   "single_administrator_max_members": {
+    "value": 10,
+    "article": "Art. 36"
+   },
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "VC",
+  "boe": "DOGV-r-2015-90416",
+  "name_es": "Comunitat Valenciana",
+  "name_en": "Valencian Community",
+  "name_fr": "Communauté valencienne",
+  "law": "Decreto Legislativo 2/2015, de 15 de mayo, texto refundido de la Ley de Cooperativas de la Comunitat Valenciana",
+  "official": [
+   "es",
+   "ca"
+  ],
+  "default": "es",
+  "lang_source": [
+   "Estatuto de Autonomía de la Comunitat Valenciana, art. 6",
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1982-17235"
+  ],
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 34"
+   },
+   "founding_members_min": null,
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 42"
+   },
+   "single_administrator_max_members": {
+    "value": 10,
+    "article": "Art. 41.2"
+   },
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "GA",
+  "boe": "BOE-A-1999-6940",
+  "name_es": "Galicia",
+  "name_en": "Galicia",
+  "name_fr": "Galice",
+  "law": "Ley 5/1998, de 18 de diciembre, de Cooperativas de Galicia",
+  "official": [
+   "es",
+   "gl"
+  ],
+  "default": "es",
+  "lang_source": [
+   "Estatuto de Autonomía de Galicia, art. 5",
+   "https://www.boe.es/buscar/act.php?id=BOE-A-1981-9564"
+  ],
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 34"
+   },
+   "founding_members_min": {
+    "value": 2,
+    "article": "Art. 7"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 43"
+   },
+   "single_administrator_max_members": {
+    "value": 9,
+    "article": "Art. 41"
+   },
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "AR",
+  "boe": "BOA-d-2014-90375",
+  "name_es": "Aragón",
+  "name_en": "Aragon",
+  "name_fr": "Aragon",
+  "law": "Decreto Legislativo 2/2014, de 29 de agosto, texto refundido de la Ley de Cooperativas de Aragón",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 10,
+    "article": "Art. 30"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 16"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 38"
+   },
+   "single_administrator_max_members": null,
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "MD",
+  "boe": "BOE-A-2023-13672",
+  "name_es": "Comunidad de Madrid",
+  "name_en": "Community of Madrid",
+  "name_fr": "Communauté de Madrid",
+  "law": "Ley 2/2023, de 24 de febrero, de Cooperativas de la Comunidad de Madrid",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 30"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 8"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 39"
+   },
+   "single_administrator_max_members": {
+    "value": 10,
+    "article": "Art. 37"
+   },
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "AS",
+  "boe": "BOE-A-2026-13298",
+  "name_es": "Principado de Asturias",
+  "name_en": "Asturias",
+  "name_fr": "Asturies",
+  "law": "Ley del Principado de Asturias 4/2026, de 28 de mayo, de Cooperativas",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 40.2"
+   },
+   "founding_members_min": {
+    "value": 2,
+    "article": "Art. 8"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 60"
+   },
+   "single_administrator_max_members": null,
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "CN",
+  "boe": "BOE-A-2022-19625",
+  "name_es": "Canarias",
+  "name_en": "Canary Islands",
+  "name_fr": "Canaries",
+  "law": "Ley 4/2022, de 31 de octubre, de Sociedades Cooperativas de Canarias",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 37.3"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 12"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 48"
+   },
+   "single_administrator_max_members": {
+    "value": 9,
+    "article": "Art. 46"
+   },
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "IB",
+  "boe": "BOE-A-2023-13762",
+  "name_es": "Illes Balears",
+  "name_en": "Balearic Islands",
+  "name_fr": "Îles Baléares",
+  "law": "Ley 5/2023, de 8 de marzo, de sociedades cooperativas de las Illes Balears",
+  "official": [
+   "es",
+   "ca"
+  ],
+  "default": "es",
+  "lang_source": [
+   "Estatuto de Autonomía de las Illes Balears, art. 4",
+   "https://www.boe.es/buscar/act.php?id=BOE-A-2007-4233"
+  ],
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 53.3"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 13"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 62"
+   },
+   "single_administrator_max_members": null,
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "EX",
+  "boe": "BOE-A-2018-16345",
+  "name_es": "Extremadura",
+  "name_en": "Extremadura",
+  "name_fr": "Estrémadure",
+  "law": "Ley 9/2018, de 30 de octubre, de sociedades cooperativas de Extremadura",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 10,
+    "article": "Art. 42"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 6"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 50"
+   },
+   "single_administrator_max_members": {
+    "value": 10,
+    "article": "Art. 62.1"
+   },
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "CM",
+  "boe": "BOE-A-2011-2707",
+  "name_es": "Castilla-La Mancha",
+  "name_en": "Castile-La Mancha",
+  "name_fr": "Castille-La Manche",
+  "law": "Ley 11/2010, de 4 de noviembre, de Cooperativas de Castilla-La Mancha",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 10,
+    "article": "Art. 46"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 11"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 66"
+   },
+   "single_administrator_max_members": null,
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "CB",
+  "boe": "BOE-A-2013-12424",
+  "name_es": "Cantabria",
+  "name_en": "Cantabria",
+  "name_fr": "Cantabrie",
+  "law": "Ley 6/2013, de 6 de noviembre, de Cooperativas de Cantabria",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 35"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 5"
+   },
+   "board_min_seats": null,
+   "single_administrator_max_members": {
+    "value": 9,
+    "article": "Art. 36"
+   },
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "MC",
+  "boe": "BOE-A-2007-9417",
+  "name_es": "Región de Murcia",
+  "name_en": "Region of Murcia",
+  "name_fr": "Région de Murcie",
+  "law": "Ley 8/2006, de 16 de noviembre, de Sociedades Cooperativas de la Región de Murcia",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 41"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 10"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 51"
+   },
+   "single_administrator_max_members": {
+    "value": 4,
+    "article": "Art. 48"
+   },
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "NC",
+  "boe": "BOE-A-2007-191",
+  "name_es": "Comunidad Foral de Navarra",
+  "name_en": "Navarre",
+  "name_fr": "Navarre",
+  "law": "Ley Foral 14/2006, de 11 de diciembre, de Cooperativas de Navarra",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": null,
+   "founding_members_min": {
+    "value": 5,
+    "article": "Art. 20"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 37.2"
+   },
+   "single_administrator_max_members": {
+    "value": 9,
+    "article": "Art. 37.2"
+   },
+   "small_coop_board": null
+  }
+ },
+ {
+  "code": "CL",
+  "boe": "BOE-A-2002-9331",
+  "name_es": "Castilla y León",
+  "name_en": "Castile and León",
+  "name_fr": "Castille-et-León",
+  "law": "Ley 4/2002, de 11 de abril, de Cooperativas de la Comunidad de Castilla y León",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 32"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 5"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 41.1"
+   },
+   "single_administrator_max_members": {
+    "value": 9,
+    "article": "Art. 54.1"
+   },
+   "small_coop_board": {
+    "members_max": 3,
+    "seats": 2,
+    "article": "Art. 41.1"
+   }
+  }
+ },
+ {
+  "code": "RI",
+  "boe": "BOE-A-2001-13944",
+  "name_es": "La Rioja",
+  "name_en": "La Rioja",
+  "name_fr": "La Rioja",
+  "law": "Ley 4/2001, de 2 de julio, de Cooperativas de La Rioja",
+  "official": [
+   "es"
+  ],
+  "default": "es",
+  "minimums": {
+   "general_meeting_notice_days": {
+    "value": 15,
+    "article": "Art. 38"
+   },
+   "founding_members_min": {
+    "value": 3,
+    "article": "Art. 5"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "Art. 47.1"
+   },
+   "single_administrator_max_members": {
+    "value": 9,
+    "article": "Art. 47.1"
+   },
+   "small_coop_board": {
+    "members_max": 3,
+    "seats": 2,
+    "article": "Art. 47.1"
+   }
+  }
+ }
+]

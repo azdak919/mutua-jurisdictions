@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ES/MD",
+  "name": "Comunidad de Madrid",
+  "name_en": "Community of Madrid",
+  "name_fr": "Communauté de Madrid",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "ES",
+  "country_name": "España",
+  "country_name_en": "Spain",
+  "tier": "subnational",
+  "legal_system": "civil_law",
+  "cooperative_type": "sociedad cooperativa",
+  "maintained_by": "Unassigned — official source verified 2025-12-20",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley 2/2023, de 24 de febrero, de Cooperativas de la Comunidad de Madrid",
+      "citation": "Boletín Oficial del Estado núm. 137, 09/06/2023 (BOE-A-2023-13672)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-13672",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Autonomous community law. Official text: https://www.boe.es/buscar/act.php?id=BOE-A-2023-13672. Applies to co-operatives whose co-operative activity takes place mainly in Community of Madrid.",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley 2/2023, de 24 de febrero, de Cooperativas de la Comunidad de Madrid",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley 2/2023, de 24 de febrero, de Cooperativas de la Comunidad de Madrid",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Community of Madrid)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Community of Madrid)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}
