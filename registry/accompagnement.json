@@ -543,6 +543,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "lv": {
+      "name": "Latvijas Lauksaimniecības kooperatīvu asociācija",
+      "name_en": "Latvian Agricultural Cooperatives Association",
+      "url": "https://llka.lv/",
+      "level": "national",
+      "leaf_path": "LV",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
     "mt": {
       "name": "Koperattivi Malta",
       "name_en": "Koperattivi Malta",
