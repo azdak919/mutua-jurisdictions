@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "aus-sa",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Co-operatives National Law (South Australia) Act 2013 (enacted in English)",
+    "url": "https://www.legislation.sa.gov.au/lz?path=/c/a/co-operatives%20national%20law%20(south%20australia)%20act%202013"
+  },
+  "default_reason": "Loi adoptée et publiée en anglais."
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "AUS/SA",
+  "name": "South Australia",
+  "name_en": "South Australia",
+  "name_fr": "Australie-Méridionale",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operatives National Law (South Australia)",
+      "citation": "Co-operatives National Law, applied in South Australia by the Co-operatives National Law (South Australia) Act 2013",
+      "source_url": "https://www.legislation.sa.gov.au/lz?path=/c/a/co-operatives%20national%20law%20(south%20australia)%20act%202013",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Co-operatives registered in South Australia. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operatives National Law (South Australia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operatives National Law (South Australia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (South Australia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (South Australia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

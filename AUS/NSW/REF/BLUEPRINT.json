@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "AUS/NSW",
+  "name": "New South Wales",
+  "name_en": "New South Wales",
+  "name_fr": "Nouvelle-Galles du Sud",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operatives National Law (NSW)",
+      "citation": "Co-operatives National Law, applied in New South Wales by the Co-operatives (Adoption of National Law) Act 2012 No 29 (NSW)",
+      "source_url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Co-operatives registered in New South Wales. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operatives National Law (NSW)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operatives National Law (NSW)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (New South Wales)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (New South Wales)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

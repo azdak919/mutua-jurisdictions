@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "aus-qld",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Co-operatives National Law Act 2020 (Qld) (enacted in English)",
+    "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-018"
+  },
+  "default_reason": "Loi adoptée et publiée en anglais."
+}

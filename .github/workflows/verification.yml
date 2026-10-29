@@ -6,6 +6,8 @@ on:
     paths:
       - "**/form_options.json"
       - "registry/registry.json"
+      - "registry/aliases.json"
+      - "**/REF/BLUEPRINT.json"
       - "scripts/**"
       - "tests/**"
       - "TEMPLATE/**"
@@ -38,6 +40,9 @@ jobs:
 
       - name: Tests du questionnaire (chaque type permis recommandable)
         run: python3 tests/test_orientation.py
+
+      - name: Codes ISO et alias (AU = Union africaine, AUS = Australie)
+        run: python3 tests/test_iso_codes.py
 
       - name: Archives de lois (forme, lien officiel par article)
         run: python3 scripts/check_archives.py

@@ -125,5 +125,590 @@
     "article": "s. 5(1)"
    }
   }
+ },
+ {
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_reason": "Loi adoptée et publiée en anglais.",
+  "support": [
+   "Business Council of Co-operatives and Mutuals (BCCM)",
+   "https://bccm.coop/"
+  ],
+  "id": "aus-nsw",
+  "path": "AUS/NSW",
+  "name": "New South Wales",
+  "name_en": "New South Wales",
+  "name_fr": "Nouvelle-Galles du Sud",
+  "law": "Co-operatives National Law (NSW)",
+  "citation": "Co-operatives National Law, applied in New South Wales by the Co-operatives (Adoption of National Law) Act 2012 No 29 (NSW)",
+  "source_url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029",
+  "registry": "Registrar of Co-operatives (New South Wales)",
+  "lang_source": {
+   "title": "Co-operatives (Adoption of National Law) Act 2012 No 29 (NSW) (enacted in English)",
+   "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029"
+  },
+  "scope_note": "Co-operatives registered in New South Wales. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 5,
+    "article": "s. 22(2)(b)"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "s. 172(2)"
+   },
+   "general_meeting_notice_days": {
+    "value": 14,
+    "article": "s. 254"
+   }
+  },
+  "parts": [
+   {
+    "key": "au-cnl-qld",
+    "kind": "html",
+    "parser": "pco_html",
+    "fetch": "https://www.legislation.qld.gov.au/view/whole/html/current/act-2020-cnl",
+    "source_url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-cnl",
+    "main": true,
+    "title": "Part A — Co-operatives National Law",
+    "citation": "Co-operatives National Law (uniform text; Queensland reprint)",
+    "note": "The Co-operatives National Law is set out in the Appendix to the Co-operatives (Adoption of National Law) Act 2012 (NSW) and applied in New South Wales by the local Act archived in Part B. The NSW consolidation cannot be fetched (legislation.nsw.gov.au refuses automated access), so the text archived here is the official Queensland reprint of the same uniform law (Office of the Queensland Parliamentary Counsel). Queensland-only changes are limited to ss 220 and 225 and Schedule 4 (Co-operatives National Law Act 2020 (Qld) ss 13–15); local modifications for New South Wales are those in Part B. The official text prevails."
+   },
+   {
+    "title": "Part B — Co-operatives (Adoption of National Law) Act 2012 No 29 (NSW) (local application Act)",
+    "source_url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029",
+    "key": "au-vic",
+    "kind": "pdf",
+    "parser": "au_pdf",
+    "fetch": "https://content.legislation.vic.gov.au/sites/default/files/63a0812e-44ea-3479-a0b7-1e74a189357f_13-9aa004%20authorised.pdf",
+    "opts": {
+     "lines": [
+      1966,
+      4407
+     ],
+     "stop": "^Schedule 1 Savings"
+    },
+    "citation": "Act No 29 of 2012 (NSW), as amended by Acts No 42 and No 95 of 2012 — text reproduced in the Annexure to the Co-operatives National Law Application Act 2013 (Vic), Authorised Version No. 004 (30 August 2017)",
+    "note": "legislation.nsw.gov.au refuses automated access, so the current NSW consolidation is not archived. This Part reproduces the NSW Act as annexed to the Victorian authorised version (text as amended in 2012); later NSW amendments, if any, are not included. Check the official NSW link above.",
+    "short": "Local Act s"
+   }
+  ]
+ },
+ {
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_reason": "Loi adoptée et publiée en anglais.",
+  "support": [
+   "Business Council of Co-operatives and Mutuals (BCCM)",
+   "https://bccm.coop/"
+  ],
+  "id": "aus-vic",
+  "path": "AUS/VIC",
+  "name": "Victoria",
+  "name_en": "Victoria",
+  "name_fr": "Victoria",
+  "law": "Co-operatives National Law (Victoria)",
+  "citation": "Co-operatives National Law, applied in Victoria by the Co-operatives National Law Application Act 2013 (Vic)",
+  "source_url": "https://www.legislation.vic.gov.au/in-force/acts/co-operatives-national-law-application-act-2013",
+  "registry": "Registrar of Co-operatives (Victoria)",
+  "lang_source": {
+   "title": "Co-operatives National Law Application Act 2013 (Vic) (enacted in English)",
+   "url": "https://www.legislation.vic.gov.au/in-force/acts/co-operatives-national-law-application-act-2013"
+  },
+  "scope_note": "Co-operatives registered in Victoria. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 5,
+    "article": "s. 22(2)(b)"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "s. 172(2)"
+   },
+   "general_meeting_notice_days": {
+    "value": 14,
+    "article": "s. 254"
+   }
+  },
+  "parts": [
+   {
+    "key": "au-cnl-qld",
+    "kind": "html",
+    "parser": "pco_html",
+    "fetch": "https://www.legislation.qld.gov.au/view/whole/html/current/act-2020-cnl",
+    "source_url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-cnl",
+    "main": true,
+    "title": "Part A — Co-operatives National Law",
+    "citation": "Co-operatives National Law (uniform text; Queensland reprint)",
+    "note": "The Co-operatives National Law is set out in the Appendix to the Co-operatives (Adoption of National Law) Act 2012 (NSW) and applied in Victoria by the local Act archived in Part B. The NSW consolidation cannot be fetched (legislation.nsw.gov.au refuses automated access), so the text archived here is the official Queensland reprint of the same uniform law (Office of the Queensland Parliamentary Counsel). Queensland-only changes are limited to ss 220 and 225 and Schedule 4 (Co-operatives National Law Act 2020 (Qld) ss 13–15); local modifications for Victoria are those in Part B. The official text prevails."
+   },
+   {
+    "title": "Part B — Co-operatives National Law Application Act 2013 (Vic) (local application Act)",
+    "source_url": "https://www.legislation.vic.gov.au/in-force/acts/co-operatives-national-law-application-act-2013",
+    "key": "au-vic",
+    "kind": "pdf",
+    "parser": "au_pdf",
+    "fetch": "https://content.legislation.vic.gov.au/sites/default/files/63a0812e-44ea-3479-a0b7-1e74a189357f_13-9aa004%20authorised.pdf",
+    "opts": {
+     "stop": "^Endnotes$",
+     "drop_segments": [
+      1
+     ]
+    },
+    "citation": "Act No. 9 of 2013 (Vic), Authorised Version No. 004 incorporating amendments as at 30 August 2017",
+    "short": "Local Act s"
+   }
+  ]
+ },
+ {
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_reason": "Loi adoptée et publiée en anglais.",
+  "support": [
+   "Business Council of Co-operatives and Mutuals (BCCM)",
+   "https://bccm.coop/"
+  ],
+  "id": "aus-nt",
+  "path": "AUS/NT",
+  "name": "Northern Territory",
+  "name_en": "Northern Territory",
+  "name_fr": "Territoire du Nord",
+  "law": "Co-operatives National Law (NT)",
+  "citation": "Co-operatives National Law (NT), Appendix to the Co-operatives (National Uniform Legislation) Act 2015 (NT)",
+  "source_url": "https://legislation.nt.gov.au/en/Legislation/COOPERATIVES-NATIONAL-UNIFORM-LEGISLATION-ACT-2015",
+  "registry": "Registrar of Co-operatives (Northern Territory)",
+  "lang_source": {
+   "title": "Co-operatives (National Uniform Legislation) Act 2015 (NT) (enacted in English)",
+   "url": "https://legislation.nt.gov.au/en/Legislation/COOPERATIVES-NATIONAL-UNIFORM-LEGISLATION-ACT-2015"
+  },
+  "scope_note": "Co-operatives registered in Northern Territory. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 5,
+    "article": "s. 22(2)(b)"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "s. 172(2)"
+   },
+   "general_meeting_notice_days": {
+    "value": 14,
+    "article": "s. 254"
+   }
+  },
+  "parts": [
+   {
+    "title": "Part A — Co-operatives National Law (NT) (Appendix to the NT Act)",
+    "source_url": "https://legislation.nt.gov.au/en/Legislation/COOPERATIVES-NATIONAL-UNIFORM-LEGISLATION-ACT-2015",
+    "key": "au-nt",
+    "kind": "pdf",
+    "parser": "au_pdf",
+    "fetch": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11686",
+    "opts": {
+     "stop": "^ENDNOTES$",
+     "keep_segments": [
+      1
+     ],
+     "segments": [
+      "",
+      ""
+     ]
+    },
+    "citation": "Co-operatives National Law as set out in the Appendix to the Co-operatives (National Uniform Legislation) Act 2015 (NT), as in force at 21 April 2023",
+    "short": null,
+    "main": true,
+    "note": "Text of the National Law as enacted in the Appendix to the NT Act (official NT version). The official text prevails."
+   },
+   {
+    "title": "Part B — Co-operatives (National Uniform Legislation) Act 2015 (NT) (local application Act)",
+    "source_url": "https://legislation.nt.gov.au/en/Legislation/COOPERATIVES-NATIONAL-UNIFORM-LEGISLATION-ACT-2015",
+    "key": "au-nt",
+    "kind": "pdf",
+    "parser": "au_pdf",
+    "fetch": "https://legislation.nt.gov.au/api/sitecore/Act/PDF?id=11686",
+    "opts": {
+     "stop": "^ENDNOTES$",
+     "keep_segments": [
+      0
+     ]
+    },
+    "citation": "Act No. 13 of 2015 (NT), as in force at 21 April 2023",
+    "short": "Local Act s"
+   }
+  ]
+ },
+ {
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_reason": "Loi adoptée et publiée en anglais.",
+  "support": [
+   "Business Council of Co-operatives and Mutuals (BCCM)",
+   "https://bccm.coop/"
+  ],
+  "id": "aus-qld",
+  "path": "AUS/QLD",
+  "name": "Queensland",
+  "name_en": "Queensland",
+  "name_fr": "Queensland",
+  "law": "Co-operatives National Law (Queensland)",
+  "citation": "Co-operatives National Law, applied in Queensland by the Co-operatives National Law Act 2020 (Qld)",
+  "source_url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-018",
+  "registry": "Registrar of Co-operatives (Queensland)",
+  "lang_source": {
+   "title": "Co-operatives National Law Act 2020 (Qld) (enacted in English)",
+   "url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-018"
+  },
+  "scope_note": "Co-operatives registered in Queensland. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 5,
+    "article": "s. 22(2)(b)"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "s. 172(2)"
+   },
+   "general_meeting_notice_days": {
+    "value": 14,
+    "article": "s. 254"
+   }
+  },
+  "parts": [
+   {
+    "key": "au-cnl-qld",
+    "kind": "html",
+    "parser": "pco_html",
+    "fetch": "https://www.legislation.qld.gov.au/view/whole/html/current/act-2020-cnl",
+    "source_url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-cnl",
+    "main": true,
+    "title": "Part A — Co-operatives National Law",
+    "citation": "Co-operatives National Law (uniform text; Queensland reprint)",
+    "note": "The Co-operatives National Law is set out in the Appendix to the Co-operatives (Adoption of National Law) Act 2012 (NSW) and applied in Queensland by the local Act archived in Part B. The NSW consolidation cannot be fetched (legislation.nsw.gov.au refuses automated access), so the text archived here is the official Queensland reprint of the same uniform law (Office of the Queensland Parliamentary Counsel). Queensland-only changes are limited to ss 220 and 225 and Schedule 4 (Co-operatives National Law Act 2020 (Qld) ss 13–15); local modifications for Queensland are those in Part B. The official text prevails."
+   },
+   {
+    "title": "Part B — Co-operatives National Law Act 2020 (Qld) (local application Act)",
+    "source_url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-018",
+    "key": "au-qld-act",
+    "kind": "html",
+    "parser": "pco_html",
+    "fetch": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2020-018",
+    "citation": "Act No. 18 of 2020 (Qld), current reprint (5 December 2024)",
+    "short": "Local Act s"
+   }
+  ]
+ },
+ {
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_reason": "Loi adoptée et publiée en anglais.",
+  "support": [
+   "Business Council of Co-operatives and Mutuals (BCCM)",
+   "https://bccm.coop/"
+  ],
+  "id": "aus-sa",
+  "path": "AUS/SA",
+  "name": "South Australia",
+  "name_en": "South Australia",
+  "name_fr": "Australie-Méridionale",
+  "law": "Co-operatives National Law (South Australia)",
+  "citation": "Co-operatives National Law, applied in South Australia by the Co-operatives National Law (South Australia) Act 2013",
+  "source_url": "https://www.legislation.sa.gov.au/lz?path=/c/a/co-operatives%20national%20law%20(south%20australia)%20act%202013",
+  "registry": "Registrar of Co-operatives (South Australia)",
+  "lang_source": {
+   "title": "Co-operatives National Law (South Australia) Act 2013 (enacted in English)",
+   "url": "https://www.legislation.sa.gov.au/lz?path=/c/a/co-operatives%20national%20law%20(south%20australia)%20act%202013"
+  },
+  "scope_note": "Co-operatives registered in South Australia. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 5,
+    "article": "s. 22(2)(b)"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "s. 172(2)"
+   },
+   "general_meeting_notice_days": {
+    "value": 14,
+    "article": "s. 254"
+   }
+  },
+  "parts": [
+   {
+    "key": "au-cnl-qld",
+    "kind": "html",
+    "parser": "pco_html",
+    "fetch": "https://www.legislation.qld.gov.au/view/whole/html/current/act-2020-cnl",
+    "source_url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-cnl",
+    "main": true,
+    "title": "Part A — Co-operatives National Law",
+    "citation": "Co-operatives National Law (uniform text; Queensland reprint)",
+    "note": "The Co-operatives National Law is set out in the Appendix to the Co-operatives (Adoption of National Law) Act 2012 (NSW) and applied in South Australia by the local Act archived in Part B. The NSW consolidation cannot be fetched (legislation.nsw.gov.au refuses automated access), so the text archived here is the official Queensland reprint of the same uniform law (Office of the Queensland Parliamentary Counsel). Queensland-only changes are limited to ss 220 and 225 and Schedule 4 (Co-operatives National Law Act 2020 (Qld) ss 13–15); local modifications for South Australia are those in Part B. The official text prevails."
+   },
+   {
+    "title": "Part B — Co-operatives National Law (South Australia) Act 2013 (local application Act)",
+    "source_url": "https://www.legislation.sa.gov.au/lz?path=/c/a/co-operatives%20national%20law%20(south%20australia)%20act%202013",
+    "missing": "Local text not archived: legislation.sa.gov.au refuses automated access (HTTP 403) and no archived copy was retrievable. Read the Act at the official link above.",
+    "short": "Local Act s",
+    "citation": "Co-operatives National Law (South Australia) Act 2013 (SA)"
+   }
+  ]
+ },
+ {
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_reason": "Loi adoptée et publiée en anglais.",
+  "support": [
+   "Business Council of Co-operatives and Mutuals (BCCM)",
+   "https://bccm.coop/"
+  ],
+  "id": "aus-tas",
+  "path": "AUS/TAS",
+  "name": "Tasmania",
+  "name_en": "Tasmania",
+  "name_fr": "Tasmanie",
+  "law": "Co-operatives National Law (Tasmania)",
+  "citation": "Co-operatives National Law, applied in Tasmania by the Co-operatives National Law (Tasmania) Act 2015",
+  "source_url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2015-006",
+  "registry": "Registrar of Co-operatives (Tasmania)",
+  "lang_source": {
+   "title": "Co-operatives National Law (Tasmania) Act 2015 (enacted in English)",
+   "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2015-006"
+  },
+  "scope_note": "Co-operatives registered in Tasmania. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 5,
+    "article": "s. 22(2)(b)"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "s. 172(2)"
+   },
+   "general_meeting_notice_days": {
+    "value": 14,
+    "article": "s. 254"
+   }
+  },
+  "parts": [
+   {
+    "key": "au-cnl-qld",
+    "kind": "html",
+    "parser": "pco_html",
+    "fetch": "https://www.legislation.qld.gov.au/view/whole/html/current/act-2020-cnl",
+    "source_url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-cnl",
+    "main": true,
+    "title": "Part A — Co-operatives National Law",
+    "citation": "Co-operatives National Law (uniform text; Queensland reprint)",
+    "note": "The Co-operatives National Law is set out in the Appendix to the Co-operatives (Adoption of National Law) Act 2012 (NSW) and applied in Tasmania by the local Act archived in Part B. The NSW consolidation cannot be fetched (legislation.nsw.gov.au refuses automated access), so the text archived here is the official Queensland reprint of the same uniform law (Office of the Queensland Parliamentary Counsel). Queensland-only changes are limited to ss 220 and 225 and Schedule 4 (Co-operatives National Law Act 2020 (Qld) ss 13–15); local modifications for Tasmania are those in Part B. The official text prevails."
+   },
+   {
+    "title": "Part B — Co-operatives National Law (Tasmania) Act 2015 (local application Act)",
+    "source_url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2015-006",
+    "key": "au-tas-act",
+    "kind": "html",
+    "parser": "pco_html",
+    "fetch": "https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-2015-006",
+    "citation": "Act No. 6 of 2015 (Tas), current reprint (22 July 2024)",
+    "short": "Local Act s"
+   }
+  ]
+ },
+ {
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_reason": "Loi adoptée et publiée en anglais.",
+  "support": [
+   "Business Council of Co-operatives and Mutuals (BCCM)",
+   "https://bccm.coop/"
+  ],
+  "id": "aus-act",
+  "path": "AUS/ACT",
+  "name": "Australian Capital Territory",
+  "name_en": "Australian Capital Territory",
+  "name_fr": "Territoire de la capitale australienne",
+  "law": "Co-operatives National Law (ACT)",
+  "citation": "Co-operatives National Law, applied in Australian Capital Territory by the Co-operatives National Law (ACT) Act 2017",
+  "source_url": "https://www.legislation.act.gov.au/a/2017-8/",
+  "registry": "Registrar of Co-operatives (Australian Capital Territory)",
+  "lang_source": {
+   "title": "Co-operatives National Law (ACT) Act 2017 (enacted in English)",
+   "url": "https://www.legislation.act.gov.au/a/2017-8/"
+  },
+  "scope_note": "Co-operatives registered in Australian Capital Territory. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 5,
+    "article": "s. 22(2)(b)"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "s. 172(2)"
+   },
+   "general_meeting_notice_days": {
+    "value": 14,
+    "article": "s. 254"
+   }
+  },
+  "parts": [
+   {
+    "key": "au-cnl-qld",
+    "kind": "html",
+    "parser": "pco_html",
+    "fetch": "https://www.legislation.qld.gov.au/view/whole/html/current/act-2020-cnl",
+    "source_url": "https://www.legislation.qld.gov.au/view/html/inforce/current/act-2020-cnl",
+    "main": true,
+    "title": "Part A — Co-operatives National Law",
+    "citation": "Co-operatives National Law (uniform text; Queensland reprint)",
+    "note": "The Co-operatives National Law is set out in the Appendix to the Co-operatives (Adoption of National Law) Act 2012 (NSW) and applied in Australian Capital Territory by the local Act archived in Part B. The NSW consolidation cannot be fetched (legislation.nsw.gov.au refuses automated access), so the text archived here is the official Queensland reprint of the same uniform law (Office of the Queensland Parliamentary Counsel). Queensland-only changes are limited to ss 220 and 225 and Schedule 4 (Co-operatives National Law Act 2020 (Qld) ss 13–15); local modifications for Australian Capital Territory are those in Part B. The official text prevails."
+   },
+   {
+    "title": "Part B — Co-operatives National Law (ACT) Act 2017 (local application Act)",
+    "source_url": "https://www.legislation.act.gov.au/a/2017-8/",
+    "key": "au-act",
+    "kind": "pdf",
+    "parser": "au_pdf",
+    "fetch": "https://www.legislation.act.gov.au/DownloadFile/a/2017-8/current/PDF/2017-8.PDF",
+    "opts": {
+     "stop": "^(Endnotes|1\\s+About the endnotes)$",
+     "drop_segments": [
+      1
+     ],
+     "blocks": [
+      {
+       "at": "^Schedule 1\\s+Modifications",
+       "num": "Sch 1",
+       "head": "Modifications—Co-operatives National Law (see s 7)"
+      }
+     ]
+    },
+    "citation": "A2017-8, Republication No 5, effective 6 December 2025",
+    "short": "Local Act s"
+   }
+  ]
+ },
+ {
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_reason": "Loi adoptée et publiée en anglais.",
+  "support": [
+   "Business Council of Co-operatives and Mutuals (BCCM)",
+   "https://bccm.coop/"
+  ],
+  "id": "aus-wa",
+  "path": "AUS/WA",
+  "name": "Western Australia",
+  "name_en": "Western Australia",
+  "name_fr": "Australie-Occidentale",
+  "law": "Co-operatives Act 2009 (WA)",
+  "citation": "Act No. 24 of 2009 (WA), official version as at 23 August 2025 [PCO 01-d0-00]",
+  "source_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146722.html",
+  "registry": "Registrar of Co-operatives (Western Australia)",
+  "lang_source": {
+   "title": "Co-operatives Act 2009 (WA) (enacted in English)",
+   "url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146722.html"
+  },
+  "scope_note": "Co-operatives registered in Western Australia. Western Australia did not adopt the Co-operatives National Law; its Co-operatives Act 2009 is consistent legislation under the Australian Uniform Co-operative Laws Agreement.",
+  "minimums": {
+   "founding_members_min": {
+    "value": 5,
+    "article": "s. 15(3)(b)"
+   },
+   "board_min_seats": {
+    "value": 3,
+    "article": "s. 197(2A)"
+   },
+   "general_meeting_notice_days": {
+    "value": 14,
+    "article": "s. 192"
+   }
+  },
+  "parts": [
+   {
+    "title": "Co-operatives Act 2009 (WA)",
+    "key": "au-wa",
+    "kind": "pdf",
+    "parser": "au_pdf",
+    "main": true,
+    "fetch": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_48778.pdf",
+    "source_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146722.html",
+    "citation": "Act No. 24 of 2009 (WA), as at 23 August 2025",
+    "opts": {
+     "stop": "^Notes$"
+    }
+   }
+  ]
  }
 ]
