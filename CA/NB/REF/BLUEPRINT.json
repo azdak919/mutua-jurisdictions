@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CA/NB",
+  "name": "New Brunswick",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "CA",
+  "province": "NB",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Cooperatives Act",
+      "citation": "SNB 2019, c 24",
+      "source_url": "https://laws.gnb.ca/en/document/cs/2019-C.24",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Cooperatives Act (New Brunswick)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Cooperatives Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (New Brunswick)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (New Brunswick)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "Provincial. Official text: https://laws.gnb.ca/en/document/cs/2019-C.24",
+  "name_en": "New Brunswick",
+  "name_fr": "Nouveau-Brunswick",
+  "country_name": "Canada",
+  "country_name_en": "Canada",
+  "tier": "subnational",
+  "examples": {
+    "cities": "Moncton, Fredericton, Saint John…",
+    "regions": [
+      "Southeast New Brunswick",
+      "Acadian Peninsula",
+      "Saint John region"
+    ],
+    "name": "Moncton Workers Co-op",
+    "activity": "local services"
+  }
+}
