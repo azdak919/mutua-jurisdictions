@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "North Dakota co-operative / association statute (verify)",
+      "name": "N.D. Cent. Code ch. 10-15 — Cooperative Associations",
       "citation": "[TODO official citation]",
       "source_url": "https://www.ndlegis.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

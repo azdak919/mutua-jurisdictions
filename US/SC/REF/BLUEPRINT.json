@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "South Carolina co-operative / association statute (verify)",
+      "name": "S.C. Code tit. 33 ch. 45 — Cooperative Associations Generally",
       "citation": "[TODO official citation]",
       "source_url": "https://www.scstatehouse.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

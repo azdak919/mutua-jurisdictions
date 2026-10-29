@@ -4,7 +4,7 @@ Scaffold leaf for United States — North Dakota.
 
 - Primary language: English
 - Legal system: common law
-- Statute pointer: North Dakota co-operative / association statute (verify)
+- Statute pointer: N.D. Cent. Code ch. 10-15 — Cooperative Associations
 - Source: https://www.ndlegis.gov/
 
 Status: **scaffold / peer**. Domain maintainers enrich concordance and form options.
