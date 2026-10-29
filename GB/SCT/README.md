@@ -8,7 +8,7 @@
 
 ## Co-operative law (draft pointer)
 
-- **Working title:** UK societies framework as applied in Scotland — verify
+- **Working title:** Co-operative and Community Benefit Societies Act 2014
 - **Source URL (verify):** https://www.legislation.gov.uk/
 - **Notes:** May share 2014 Act with local practice differences.
 

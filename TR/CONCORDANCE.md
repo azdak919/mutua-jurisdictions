@@ -7,7 +7,7 @@
 
 ## Law pointer
 
-- Kooperatifler Kanunu (Cooperatives Law — verify number)
+- Kooperatifler Kanunu (Kanun No. 1163)
 - URL (verify): https://www.mevzuat.gov.tr/
 
 ## TODO
