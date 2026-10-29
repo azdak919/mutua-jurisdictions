@@ -51,7 +51,7 @@ Minimum required files (use CA/QC as reference):
 | File | Description | Language |
 |---|---|---|
 | `CONCORDANCE.md` | Human-readable Mutua ↔ local law mapping | jurisdiction language |
-| `CONCORDANCE_BOT.md` | Machine-readable bot config + law registries | **English title**, jurisdiction language for values |
+| `REF/BLUEPRINT.json` | Machine-readable bot config + law registries | **English title**, jurisdiction language for values |
 | `CONFORMITE_[TOPIC].md` | Any compliance document (language, accessibility, etc.) | jurisdiction language |
 | `LANGUAGE_COMPLIANCE_BOT.md` | Machine-readable language law obligations (if applicable) | **English title** |
 | `REFERENCE_LEGALE.md` | Key legal articles for quick reference | jurisdiction language |
@@ -66,9 +66,8 @@ Minimum required files (use CA/QC as reference):
 and each `_BOT.md` must reference its human-readable governance doc.
 
 Pattern (governance doc):
-> **Automated monitoring:** This document is coupled to `CONCORDANCE_BOT.md`.
+> **Automated monitoring:** This document is coupled to `REF/BLUEPRINT.json`.
 > That file contains the machine-readable registries and bot configuration.
-> (Example actual link in a real jurisdiction: [`CONCORDANCE_BOT.md`](../CA/QC/CONCORDANCE_BOT.md))
 
 Pattern (_BOT.md footer):
 > **Human-readable counterpart:** `CONCORDANCE.md` contains the
@@ -93,7 +92,7 @@ mkdir REF/
 
 ### Step 7 — Configure bot files
 
-Fill in `CONCORDANCE_BOT.md` with:
+Fill in the concordance section of `REF/BLUEPRINT.json` with:
 - `jurisdiction:` — your jurisdiction path (e.g. `CA/QC`)
 - `law:` — the main cooperative law name
 - `source_url:` — the official law source URL to monitor
