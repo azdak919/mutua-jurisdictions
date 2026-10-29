@@ -1,25 +1,20 @@
-# España (ámbito estatal)
+# Spain — Ley 27/1999, de 16 de julio, de Cooperativas
 
-**Path:** `ES`  
-**Country:** España  
-**Status:** `scaffold` (scaffold)  
-**Primary language:** `es`  
-**Legal system tag:** `civil_law`
+- **Citation:** BOE núm. 170, de 17 de julio de 1999 (BOE-A-1999-15681)
+- **Official source:** <https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681>
+- **Registry:** Registro de Sociedades Cooperativas (Ministerio de Trabajo y Economía Social)
+- **Path:** `ES` · **Language of the Act:** Spanish (Mutua UI in French and English)
 
-## Co-operative law (draft pointer)
+## Files
 
-- **Working title:** Ley 27/1999, de 16 de julio, de Cooperativas
-- **Source URL (verify):** https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681
-- **Notes:** S0 source pointer only. The national Act has a limited territorial scope; autonomous-community cooperative laws require separate leaves before local guidance can be offered. No filing guidance or form options have been validated.
+- [`CONCORDANCE.md`](./CONCORDANCE.md) — Mutua intents mapped to the articles of the Act.
+- [`ARCHIVE_LOI.md`](./ARCHIVE_LOI.md) — article-by-article archive of the Act, with the official link.
+- [`STATUTS_TYPE.md`](./STATUTS_TYPE.md) / [`REGLEMENT_REGIE_INTERNE.md`](./REGLEMENT_REGIE_INTERNE.md) — templates under local law.
+- [`INTENT_MAP.md`](./INTENT_MAP.md), [`form_options.json`](./form_options.json), [`REF/BLUEPRINT.json`](./REF/BLUEPRINT.json).
 
-## Fill order
+Local law always wins. Never paste another jurisdiction’s statute text.
 
-1. Confirm official statute name + citation in `REF/BLUEPRINT.json`.
-2. Map Core intents in `INTENT_MAP.md`.
-3. Draft `CONCORDANCE.md` / `STATUTS_TYPE.md` / `REGLEMENT_REGIE_INTERNE.md` under **local law only**.
-4. When ready for deeper review: raise grade via the Registry build (S0→S1→S2) after human review.
-
-**Never** paste another country’s statute text. Local law always wins.
+> Scope: the State Act applies to co-operatives active in several autonomous communities when none of them is their main one, and to those working mainly in Ceuta and Melilla (Art. 2). Other co-operatives fall under their autonomous community’s law.
 
 ## Get support
 
