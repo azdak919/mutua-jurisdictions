@@ -11,3 +11,11 @@ Under the Co-operative Associations Act (RSPEI 1988, c C-23), s. 6–9, 11–14.
 7. **First directors:** [NAMES AND ADDRESSES].
 
 Official source: <https://www.princeedwardisland.ca/sites/default/files/legislation/c-23-co-operative_associations_act.pdf>
+
+## Survival clauses (Mutua defaults)
+
+> Local law prevails when it is stricter or forbids a clause. See CONCORDANCE.md.
+
+1. **Indivisible reserve.** Each year, at least 10% of the surplus goes to a reserve that is never shared among members, until it reaches 50% of the share capital.
+2. **Asset lock.** On dissolution or conversion, net assets left after paying debts and repaying shares go to another co-operative, a federation or a non-profit with the same mission, never to members. Conversion into another type of company requires three quarters of votes cast, like dissolution.
+3. **Share redemption.** Shares are repaid at par value within at most 3 years. At most 10% of the share capital is redeemed per financial year. The board suspends redemptions if the co-operative's solvency is at risk.
