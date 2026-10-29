@@ -15,14 +15,14 @@
 | Articles / memorandum | 6–9, 11–14 |
 | By-laws | 19 |
 | Membership and admission | 22–23 |
-| Withdrawal / termination | see archive |
+| Withdrawal / termination | 27 |
 | Members’ meetings | 28 |
 | One member, one vote | 29 |
 | Board of directors | 8, 31 |
-| Audit and financial statements | 39–42 |
+| Audit and financial statements | 39–41 |
 | Surplus / patronage / reserves | 34–37 |
 | Amendments | 17–18 |
-| Dissolution and remaining assets | 44–60 |
+| Dissolution and remaining assets | 43–59 |
 
 **Minimum to incorporate:** three or more persons of the age of majority, or two or more associations (s. 5).
 

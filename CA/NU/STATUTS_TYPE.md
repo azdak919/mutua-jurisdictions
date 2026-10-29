@@ -1,6 +1,6 @@
 # Articles template — co-operative (Nunavut)
 
-Under the Co-operative Associations Act (RSNWT (Nu) 1988, c C-19), s. 3.
+Under the Co-operative Associations Act (RSNWT (Nu) 1988, c C-19), s. 3, 5–6.
 
 1. **Name:** [NAME] Co-operative (include the words required by the Act).
 2. **Registered office:** [ADDRESS], Nunavut.
