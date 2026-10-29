@@ -510,7 +510,8 @@
    "mh": "in-mh",
    "gj": "in-gj",
    "hr": "in-hr",
-   "tg": "in-tg"
+   "tg": "in-tg",
+   "kl": "in-kl"
   },
   "names": {
    "mh": {
@@ -528,6 +529,10 @@
    "tg": {
     "en": "Telangana",
     "fr": "Telangana"
+   },
+   "kl": {
+    "en": "Kerala",
+    "fr": "Kerala"
    }
   },
   "text": {

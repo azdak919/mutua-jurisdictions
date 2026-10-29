@@ -309,6 +309,37 @@ def ab():
           'Text extracted from the King’s Printer PDF consolidation; marginal notes may appear inside a section.')
 
 
+def sk():
+    """Saskatchewan : refonte PDF du Publications Centre (titre de section en marge, numéro indenté)."""
+    url = 'https://publications.saskatchewan.ca/api/v1/products/434/formats/509/download'
+    page = 'https://publications.saskatchewan.ca/#/products/434'
+    t = pdf_text(url, layout=True)
+    t = t[t.find('\nShort title\n    1 '):]
+    lines = [x for x in t.split('\n') if x.strip() and not re.fullmatch(
+        r'\s*(\d{1,3}|c C-37\.3\s+CO-OPERATIVES, 1996|CO-OPERATIVES, 1996\s+c C-37\.3)\s*', x)]
+    arts, cur, last = [], None, 0
+    for k, x in enumerate(lines):
+        m = re.match(r'^ {2,10}(\d{1,3}(?:\.\d{1,2})?)(?=\(1\)|\s{2,}|\s+[A-Z“(]|$)', x)
+        if m and last <= float(m.group(1)) <= last + 6 and k:
+            prev = lines[k - 1].strip()
+            head = prev if len(prev) < 80 and (prev.endswith('etc.') or not prev.endswith(('.', ';', ',', ':', 'or', 'and'))) and not prev.startswith('(') else ''
+            if head and cur and cur[3] and cur[3][-1] == prev:
+                cur[3].pop()
+            last = float(m.group(1))
+            cur = [f'Section {m.group(1)}', head, page, [x.strip()]]
+            arts.append(cur)
+            continue
+        if re.fullmatch(r'\s*(PART [IVXL]+|[A-Z][A-Z ‑\-,’]+)\s*', x):
+            continue
+        if cur:
+            cur[3].append(x.strip())
+    out = [(n, h, u, re.sub(r'[ \t]+', ' ', '\n'.join(b))) for n, h, u, b in arts]
+    write('CA/SK', ('Saskatchewan — The Co-operatives Act, 1996', 'SS 1996, c C-37.3', url,
+                    'consolidation current to SS 2023, c 28 (Publications Saskatchewan, King’s Printer; unofficial consolidation)'), out,
+          'Text extracted from the Publications Saskatchewan PDF consolidation (amended to 2023). The Co-operatives Act, 2026 (assented 14 May 2026) '
+          'repeals this Act once proclaimed in force; until then the 1996 Act applies. Marginal notes are shown as section titles.')
+
+
 def tr():
     url = 'https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1163.pdf'
     t = pdf_text(url)
@@ -578,7 +609,7 @@ def us2(states=None):
         write('US/' + st, (title, cit, url, version), arts, None)
 
 
-HANDLERS = {'us2': us2, 'us': us, 'mb': mb, 'de': de, 'ch': ch, 'jp': jp, 'gb': gb, 'ar': ar, 'mx': mx, 'ab': ab, 'tr': tr}
+HANDLERS = {'us2': us2, 'us': us, 'mb': mb, 'de': de, 'ch': ch, 'jp': jp, 'gb': gb, 'ar': ar, 'mx': mx, 'ab': ab, 'sk': sk, 'tr': tr}
 
 if __name__ == '__main__':
     for k in sys.argv[1:] or HANDLERS:

@@ -356,6 +356,127 @@ def margin_pdf(S):
     return out
 
 
+# --- Pakistan (Sindh) : PDF de l'Assemblée provinciale sans table des matières ; notes marginales en colonne droite ---
+def column_pdf(S):
+    import pymupdf  # lecture locale du PDF officiel
+    o = S.get("opts", {})
+    split, foot = o.get("margin_x", 465), o.get("foot_y", 720)
+    d = pymupdf.open(CACHE / f"{S['key']}.pdf")
+    body, notes = [], []  # (page, y, x, texte)
+    for pi, p in enumerate(d):
+        rows, marg = collections.defaultdict(list), []
+        for b in p.get_text("dict")["blocks"]:
+            for l in b.get("lines", []):
+                for sp in l["spans"]:
+                    t = sp["text"]
+                    if not t.strip() or sp["bbox"][1] > foot:
+                        continue
+                    if sp["bbox"][0] >= split:
+                        marg.append((sp["bbox"][1], t.strip()))
+                    else:
+                        rows[round(sp["bbox"][1] / 3)].append((sp["bbox"][0], t))
+        for y in sorted(rows):
+            sp = sorted(rows[y])
+            body.append((pi, y * 3, sp[0][0], " ".join(" ".join(t for _, t in sp).split())))
+        grp = []
+        for y, t in sorted(marg):
+            if grp and y - grp[-1][0] < 15:
+                grp[-1] = (y, grp[-1][1] + " " + t, grp[-1][2])
+            else:
+                grp.append((y, t, y))
+        notes += [(pi, y0, t) for _, t, y0 in grp]
+    at = next(k for k, b in enumerate(body) if re.match(o["body_start"], b[3]))
+    out, cur, nxt = [], None, 1
+    for pi, y, x, t in body[at:]:
+        if o.get("stop") and re.match(o["stop"], t):
+            break
+        m = re.match(r"^\[?(\d{1,3})(?:-?([A-Z]))?\s?\.\s*(?=\(|\S|$)", t)
+        if m and int(m.group(1)) in (nxt, nxt - 1) and (int(m.group(1)) == nxt or m.group(2)) and x < 125:
+            num = m.group(1) + (m.group(2) or "")
+            head = next((n for npi, ny, n in notes if npi == pi and abs(ny - y) < 6), "")
+            cur = {"num": num, "head": " ".join(head.split()).rstrip(".").rstrip(" -"), "text": []}
+            out.append(cur)
+            nxt = int(m.group(1)) + 1
+            t = t[m.end():].strip()
+            if not t:
+                continue
+        if not cur or re.fullmatch(r"_+", t) or re.fullmatch(r"CHAPTER[- ]?[IVXL]+|[A-Z][A-Za-z ,’'-]{2,60}", t) and t.istitle() and not t.endswith("."):
+            continue
+        tt = cur["text"]
+        if tt and not re.match(r"^(\(\w{1,5}\)|\[\(|Provided|Explanation)", t) and not tt[-1].endswith((".", ":", ";", "]", "—", "–", ":-")):
+            tt[-1] += " " + t
+        else:
+            tt.append(t)
+    for a in out:
+        a["text"] = a["text"] or ["[No text.]"]
+    return out
+
+
+# --- Inde (Kerala) : PDF sans table des matières ni corps dominant ; titres de section en gras dans le texte ---
+def bold_head_pdf(S):
+    import pymupdf  # lecture locale du PDF officiel
+    o = S.get("opts", {})
+    minsz = o.get("min_size", 11)
+    d = pymupdf.open(CACHE / f"{S['key']}.pdf")
+    rows = []  # (texte, gras en tête)
+    for p in d:
+        sp = []
+        for b in p.get_text("dict")["blocks"]:
+            for l in b.get("lines", []):
+                if abs(l["dir"][1]) > 0.1:
+                    continue  # filigrane
+                ym = (l["bbox"][1] + l["bbox"][3]) / 2
+                sp += [(ym, s_["bbox"][0], s_["text"], bool(s_["flags"] & 16)) for s_ in l["spans"] if s_["text"].strip() and s_["size"] >= minsz]
+        sp.sort()
+        grp = []
+        for it in sp:
+            if grp and it[0] - grp[-1][-1][0] < 5:
+                grp[-1].append(it)
+            else:
+                grp.append([it])
+        for g in grp:
+            g.sort(key=lambda z: z[1])
+            rows.append((" ".join(" ".join(z[2] for z in g).split()), g[0][3] or (g[0][2].strip() == "[" and len(g) > 1 and g[1][3])))
+    at = [k for k, (x, _) in enumerate(rows) if re.match(o["body_start"], x)][o.get("body_nth", 0)]
+    out, cur, last = [], None, 0
+    for k0, (x, bold) in enumerate(rows[at:], at):
+        if o.get("stop") and re.match(o["stop"], x):
+            break
+        m = re.match(r"^\[?\s?(\d{1,3})(?:\s?\.?\s?([A-Z]{1,2})\s?\.|\.([A-Z])(?= [A-Z])|\s?\.)\s*(?!\d)", x) if bold else None
+        if m and last <= int(m.group(1)) <= last + o.get("window", 4):
+            last = int(m.group(1))
+            rest = x[m.end():]
+            used = 0
+            for y_, b_ in rows[k0 + 1:k0 + 5]:
+                if re.search(r"(?:\.\s?[-–—]|\s[-–—]\s|:-)", rest) or not b_:
+                    break
+                rest = rest + ("" if rest.endswith("-") else " ") + y_
+                used += 1
+            h = re.match(r"^(.{2,220}?)(?:\s?\.\s?[-–—]|\s[-–—]\s|\s?:-)\s*", rest)
+            cur = {"num": m.group(1) + (m.group(2) or m.group(3) or ""), "head": (h.group(1).strip(" .[]") if h else rest.strip(" .-[]")), "text": [], "skip": used}
+            out.append(cur)
+            x = rest[h.end():] if h else ""
+            if x.strip():
+                cur["text"].append(x.strip())
+            continue
+        if cur and cur.get("skip"):
+            cur["skip"] -= 1
+            continue
+        if not cur or re.fullmatch(r"CHAPTER [IVXL]+[A-Z]?|[A-Z][A-Za-z ,’'-]{2,60}", x) and bold:
+            continue
+        t = cur["text"]
+        if t and t[-1].endswith("-") and x[:1].islower():
+            t[-1] += x
+        elif t and not re.match(r"^\[?\s?(\(\w{1,5}\)|Provided|Explanation)", x) and not t[-1].endswith((".", ":", ";", "]", "—", "–", ":-")):
+            t[-1] += " " + x
+        else:
+            t.append(x)
+    for a in out:
+        a.pop("skip", None)
+        a["text"] = a["text"] or ["[No text.]"]
+    return out
+
+
 # --- Inde : PDF consolidés d'India Code (notes marginales et notes de bas de page en plus petit corps) ---
 def fontsize_lines(pdf, toc=False):
     """Lignes du corps du texte : seuls les fragments au corps dominant sont gardés (sans notes marginales,

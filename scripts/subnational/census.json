@@ -74,8 +74,8 @@
     },
     {
      "name": "Saskatchewan",
-     "law": "The Co-operatives Act, 1996 (Saskatchewan)",
-     "url": "https://www.saskatchewan.ca/",
+     "law": "The Co-operatives Act, 1996 (SS 1996, c C-37.3)",
+     "url": "https://publications.saskatchewan.ca/#/products/434",
      "leaf": "ca-sk"
     },
     {
@@ -690,8 +690,9 @@
     },
     {
      "name": "Kerala",
-     "law": "Kerala Co-operative Societies Act",
-     "url": "https://www.indiacode.nic.in/"
+     "law": "Kerala Co-operative Societies Act, 1969",
+     "url": "https://indiacode.gov.in/handle/123456789/565177",
+     "leaf": "in-kl"
     },
     {
      "name": "Madhya Pradesh",
@@ -749,7 +750,7 @@
     "India Code",
     "https://indiacode.gov.in/"
    ],
-   "note": "Les coopératives relèvent des États (Constitution, 7e annexe, liste II, entrée 32) ; chaque État a sa loi (liste partielle, 28 États et 8 territoires). Liste officielle des lois d'État : Ministry of Cooperation (cooperation.gov.in/en/state-act). India Code a migré vers indiacode.gov.in (accessible le 2026-10-29) : Telangana, Haryana (à jour mai 2013) et Gujarat (à jour mai 2012) intégrés depuis les textes consolidés officiels ; les autres États (scans non consolidés, ou absents d'India Code) restent à intégrer. egazette.gov.in, cooperation.gov.in et les sites des départements d'État ne répondaient pas (délais) : réessai lundi (routine « réessai des juridictions masquées »)."
+   "note": "Les coopératives relèvent des États (Constitution, 7e annexe, liste II, entrée 32) ; chaque État a sa loi (liste partielle, 28 États et 8 territoires). Liste officielle des lois d'État : Ministry of Cooperation (cooperation.gov.in/en/state-act). India Code a migré vers indiacode.gov.in (accessible le 2026-10-29) : Telangana, Haryana (à jour mai 2013), Gujarat (à jour mai 2012) et Kerala (modifié jusqu'en 2019) intégrés depuis les textes consolidés officiels ; les autres États (scans non consolidés, ou absents d'India Code) restent à intégrer. egazette.gov.in, cooperation.gov.in et les sites des départements d'État ne répondaient pas (délais) : réessai lundi (routine « réessai des juridictions masquées »)."
   },
   {
    "country": "Pakistan",
@@ -758,13 +759,14 @@
    "units": [
     {
      "name": "Pendjab",
-     "law": "Punjab Cooperative Societies Act 1925",
-     "url": "https://punjabcode.punjab.gov.pk/"
+     "law": "Co-operative Societies Act, 1925 (Act VII of 1925), as in force in Punjab",
+     "url": "https://punjablaws.gov.pk/laws/32.html"
     },
     {
      "name": "Sindh",
-     "law": "Sindh Cooperative Societies Act 2020",
-     "url": "http://www.sindhlaws.gov.pk/"
+     "law": "Sindh Co-operative Societies Act, 2020 (Sindh Act No. XXVIII of 2020)",
+     "url": "https://www.sindhlaws.gov.pk/GazetteDetail.aspx?X=ACT&Year=2020",
+     "leaf": "pk-sd"
     },
     {
      "name": "Khyber Pakhtunkhwa",
@@ -779,15 +781,15 @@
     },
     {
      "name": "Territoire de la capitale Islamabad",
-     "law": "Cooperative Societies Act 1925 (ICT)",
-     "url": "https://pakistancode.gov.pk/"
+     "law": "Co-operative Societies Act, 1925 (Act VII of 1925), applied in the Islamabad Capital Territory",
+     "url": "https://ictadministration.gov.pk/cooperative-societies-department/"
     }
    ],
    "source": [
     "Pakistan Code",
     "https://pakistancode.gov.pk/"
    ],
-   "note": "Pas de fiche nationale Mutua. Khyber Pakhtunkhwa : texte consolidé du Khyber Pakhtunkhwa Code archivé (fiche pk-kp). Baloutchistan : le Balochistan Code publie le règlement d'application de 1968 et les modifications (1985, 2020), sans texte consolidé de la loi de 1925 : intégration en attente d'un texte consolidé officiel. Pendjab (punjabcode.punjab.gov.pk) et Sindh (sindhlaws.gov.pk) injoignables depuis le robot le 2026-10-29 ; Islamabad : texte ICT non trouvé sur pakistancode.gov.pk."
+   "note": "Pas de fiche nationale Mutua. Khyber Pakhtunkhwa (pk-kp) : texte consolidé du Khyber Pakhtunkhwa Code. Sindh (pk-sd) : Sindh Co-operative Societies Act, 2020, texte publié par l'Assemblée provinciale (la copie de la Gazette sur sindhlaws.gov.pk est un scan) ; il abroge la loi de 1925 au Sindh. Baloutchistan : le Balochistan Code publie le règlement d'application de 1968 et la modification de 2020, sans texte consolidé de la loi de 1925 (en attente d'un texte consolidé officiel). Pendjab : punjablaws.gov.pk publie la loi de 1925 mais refuse la connexion TLS depuis le robot le 2026-10-29 ; selon le Co-operatives Department (FAQ), aucune nouvelle société n'est enregistrée depuis une interdiction de 1997. Islamabad (ICT) : le Cooperative Societies Department applique la loi de 1925, sans texte consolidé ICT officiel en ligne. Réessai : routine du lundi."
   },
   {
    "country": "Malaisie",
@@ -1036,8 +1038,8 @@
     },
     {
      "name": "Republika Srpska",
-     "law": "Zakon o zadrugama RS",
-     "status": "source_missing"
+     "law": "Zakon o poljoprivrednim zadrugama (Službeni glasnik RS 73/08, 106/09, 78/11, 1/24)",
+     "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-poljoprivrednim-zadrugama"
     },
     {
      "name": "District de Brčko",
@@ -1069,7 +1071,7 @@
    "units": [
     {
      "name": "Zanzibar",
-     "law": "Cooperative Societies Act de Zanzibar (à confirmer)",
+     "law": "Zanzibar Cooperative Societies Act No. 15 of 2018 (site de la Chambre des représentants inaccessible ; réessai : routine du lundi)",
      "status": "source_missing"
     }
    ],
@@ -1114,8 +1116,9 @@
    "units": [
     {
      "name": "BARMM",
-     "law": "Code coopératif du Bangsamoro (loi BTA, à confirmer)",
-     "status": "source_missing"
+     "law": "Philippine Cooperative Code (RA 9520) applicable ; Bangsamoro Cooperative and Social Enterprise Code encore à l'état de projet (BTA Bills 124 et 210)",
+     "status": "national_rules",
+     "url": "https://parliament.bangsamoro.gov.ph/bta-bills-22/an-act-providing-for-the-bangsamoro-cooperative-and-social-enterprise-code/"
     }
    ],
    "source": [
@@ -1137,7 +1140,7 @@
     },
     {
      "name": "Macao (RAS)",
-     "law": "Régime juridique des coopératives (à confirmer)",
+     "law": "Aucun régime coopératif spécifique trouvé au Boletim Oficial (io.gov.mo inaccessible ; réessai : routine du lundi)",
      "status": "source_missing"
     }
    ],
