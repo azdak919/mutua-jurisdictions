@@ -24,5 +24,13 @@
   "name_en": "Canada (federal multi-provincial)",
   "country_name": "Canada",
   "country_name_en": "Canada",
-  "tier": "subnational"
+  "tier": "subnational",
+  "governance_documents": [
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Canada — Canada Cooperatives Act",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
 }
