@@ -783,7 +783,7 @@
     "Pakistan Code",
     "https://pakistancode.gov.pk/"
    ],
-   "note": "Pas de fiche nationale Mutua pour le Pakistan."
+   "note": "Pas de fiche nationale Mutua. Portails officiels (punjabcode.punjab.gov.pk, sindhlaws.gov.pk) injoignables depuis le robot le 2026-10-29 : à reprendre."
   },
   {
    "country": "Malaisie",
@@ -824,7 +824,8 @@
     {
      "name": "Ciudad de México et autres États",
      "law": "Lois de promotion (fomento) coopérative, sans règles de constitution",
-     "url": "https://www.congresocdmx.gob.mx/"
+     "url": "https://www.congresocdmx.gob.mx/",
+     "status": "national_rules"
     }
    ],
    "source": [
@@ -863,7 +864,8 @@
     {
      "name": "20 régions",
      "law": "Lois régionales sur les coopératives sociales (albo regionale, conventions)",
-     "url": "https://www.normattiva.it/"
+     "url": "https://www.normattiva.it/",
+     "status": "national_rules"
     }
    ],
    "source": [
@@ -924,7 +926,8 @@
     {
      "name": "Açores, Madère",
      "law": "Décrets législatifs régionaux d'aide, pas de code propre",
-     "url": "https://dre.pt/"
+     "url": "https://dre.pt/",
+     "status": "national_rules"
     }
    ],
    "source": [
@@ -1007,7 +1010,8 @@
     {
      "name": "Åland",
      "law": "Loi finlandaise applicable (droit des sociétés de la compétence de l'État) — à confirmer",
-     "url": "https://www.finlex.fi/"
+     "url": "https://www.finlex.fi/",
+     "status": "national_rules"
     }
    ],
    "source": [

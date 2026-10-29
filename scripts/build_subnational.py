@@ -265,7 +265,7 @@ def census_md():
         units = c.get("units", [])
         cells = []
         for u in units:
-            st = "fiche" if u.get("leaf") and u["leaf"] in have else ("source manquante" if u.get("status") == "source_missing" else "à intégrer")
+            st = "fiche" if u.get("leaf") and u["leaf"] in have else {"source_missing": "source manquante", "national_rules": "sans fiche (règles de constitution nationales)"}.get(u.get("status"), "à intégrer")
             if st == "source manquante":
                 miss += 1
             cells.append(f"{u['name']} — {u['law']}" + (f" ([source]({u['url']}))" if u.get("url") else "") + f" · **{st}**" + (f" `{u['leaf']}`" if st == "fiche" else ""))
