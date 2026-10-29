@@ -317,7 +317,33 @@ def tr():
                  'güncel metin, Mevzuat Bilgi Sistemi (Cumhurbaşkanlığı)'), arts, None)
 
 
-HANDLERS = {'de': de, 'ch': ch, 'jp': jp, 'gb': gb, 'ar': ar, 'mx': mx, 'ab': ab, 'tr': tr}
+def mb():
+    url = 'https://web2.gov.mb.ca/laws/statutes/ccsm/c223.php'
+    s = get(url).decode('utf-8', 'replace')
+    rows = re.split(r'<div class="regrow" id="', s)[1:]
+    arts = []
+    for r in rows:
+        sid = r[:r.find('"')]
+        if not re.fullmatch(r'\d+(?:\.\d+)?', sid):
+            continue
+        e = re.search(r'<div class="regcol-e">(.*?)</div>\s*<div class="regcol-f">', r, re.S)
+        if not e:
+            continue
+        blk = e.group(1)
+        head = re.search(r'<h6 class="secheading">(.*?)</h6>', blk, re.S)
+        head = html.unescape(re.sub(r'<[^>]+>', '', head.group(1))).strip() if head else ''
+        blk = re.sub(r'<h6 class="secheading">.*?</h6>', '', blk, flags=re.S)
+        blk = re.sub(r'(?i)</p>|<br\s*/?>', '\n', blk)
+        body = html.unescape(re.sub(r'<[^>]+>', '', blk)).replace('\u00a0', ' ').replace('\r', '')
+        body = re.sub(r'[ \t]+', ' ', body)
+        body = re.sub(r' *\n[ \n]*', '\n', body).strip()
+        if body:
+            arts.append((f'Section {sid}', head, f'{url}#{sid}', body))
+    write('CA/MB', ('Manitoba — The Cooperatives Act', 'C.C.S.M. c. C223', url,
+                    'current consolidation, Manitoba Laws (bilingual; English column archived)'), arts, None)
+
+
+HANDLERS = {'mb': mb, 'de': de, 'ch': ch, 'jp': jp, 'gb': gb, 'ar': ar, 'mx': mx, 'ab': ab, 'tr': tr}
 
 if __name__ == '__main__':
     for k in sys.argv[1:] or HANDLERS:
