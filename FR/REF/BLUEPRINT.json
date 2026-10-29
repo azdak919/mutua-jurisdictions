@@ -24,5 +24,13 @@
   "name_en": "France (national)",
   "country_name": "France",
   "country_name_en": "France",
-  "tier": "national"
+  "tier": "national",
+  "governance_documents": [
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — France — Loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération",
+      "language": "fr",
+      "bot_counterpart": null
+    }
+  ]
 }

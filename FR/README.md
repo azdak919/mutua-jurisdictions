@@ -21,6 +21,10 @@
 
 **Never** paste another country’s statute text. Local law always wins.
 
+## Archive
+
+- [`ARCHIVE_LOI.md`](./ARCHIVE_LOI.md) — article-by-article archive of the Act, with the official link.
+
 ## Get support
 
 [Confédération générale des Scop et des Scic](https://www.les-scop.coop/)
