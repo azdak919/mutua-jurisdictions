@@ -1,6 +1,6 @@
 # Articles / statutes template — African Union (coordination only)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** en
 
 > Replace with locally compliant articles. Structure only — not legal advice.

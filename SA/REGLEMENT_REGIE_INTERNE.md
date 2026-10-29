@@ -1,6 +1,6 @@
 # Internal rules / bylaws template — Saudi Arabia (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** ar
 
 > Operational rules under local law. Include Core safeguards (72h, neutrality, anti-capture) only where compatible.

@@ -1,6 +1,6 @@
 # Articles / statutes template — Germany (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** de
 
 > Replace with locally compliant articles. Structure only — not legal advice.

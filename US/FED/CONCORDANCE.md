@@ -1,6 +1,6 @@
 # Concordance — United States (federal limited)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Jurisdiction:** US/FED
 
 > Map Mutua Core concepts to **local** co-operative law. Do not copy foreign statute text.

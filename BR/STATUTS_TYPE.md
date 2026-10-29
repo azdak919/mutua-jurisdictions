@@ -1,6 +1,6 @@
 # Articles / statutes template — Brazil (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** pt
 
 > Replace with locally compliant articles. Structure only — not legal advice.

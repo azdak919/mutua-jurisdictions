@@ -1,6 +1,6 @@
 # Articles / statutes template — Russia (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** ru
 
 > Replace with locally compliant articles. Structure only — not legal advice.

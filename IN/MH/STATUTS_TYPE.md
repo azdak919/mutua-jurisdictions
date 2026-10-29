@@ -1,6 +1,6 @@
 # Articles / statutes template — Maharashtra (example state)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** en
 
 > Replace with locally compliant articles. Structure only — not legal advice.

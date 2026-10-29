@@ -1,6 +1,6 @@
 # Concordance — European Cooperative Society (SCE)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Jurisdiction:** EU/SCE
 
 > Map Mutua Core concepts to **local** co-operative law. Do not copy foreign statute text.
