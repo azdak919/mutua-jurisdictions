@@ -203,6 +203,12 @@ In the case of an association limited by membership,
  9 repealed 2001, c. 41, s. 3.
 ```
 
+### s. 9 — [Repealed]
+
+```text
+repealed 2001, c. 41, s. 3.
+```
+
 ### s. 10 — Signing of articles of association
 
 ```text
@@ -410,6 +416,12 @@ The articles of incorporation of an association incorporated on or
 after the thirteenth day of November, 2001, shall state whether or not the association
 is a non-profit association within the meaning of Section 61A. 2001, c. 41, s. 4.
  17 repealed 2011, c. 5, s. 363.
+```
+
+### s. 17 — [Repealed]
+
+```text
+repealed 2011, c. 5, s. 363.
 ```
 
 ### s. 18 — Amendment of articles of incorporation
@@ -1706,3 +1718,87 @@ by regulation. R.S., c. 98, s. 63.
  (2) Regulations made pursuant to subsection (1) shall be regulations within the meaning of the Regulations Act. R.S., c. 98, s. 64; 2001, c. 41, s. 21.
 ```
 
+### Schedule — Articles of incorporation of an association limited by membership (form)
+
+```text
+SCHEDULE
+
+                                    ARTICLES OF INCORPORATION OF AN
+                                   ASSOCIATION LIMITED BY MEMBERSHIP
+
+                                              PROVINCE OF NOVA SCOTIA
+
+                                   THE CO-OPERATIVE ASSOCIATIONS ACT
+
+                                            ARTICLES OF INCORPORATION
+
+of the . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Limited
+
+1.          The name of the association is . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Limited
+
+2.        The objects for which the association is established are to carry on on a co-operative
+basis. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+..........................................................................
+..........................................................................
+..........................................................................
+including the acts and things set forth under Section 16 of the Co-operative Associations Act.
+
+3.          The liability of the members is limited to . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+4.          The membership fee is . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Names                                                                                        Addresses
+
+Dated the . . . . . . . . . . day of . . . . . . . . . . . . . . . . . . . . . . , 19. . . . .
+
+Witness the above signatures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Address . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Note: Add or attach list of first directors.
+
+                                      ARTICLES OF INCORPORATION OF AN
+                                       ASSOCIATION LIMITED BY SHARES
+
+                                              PROVINCE OF NOVA SCOTIA
+
+                                   THE CO-OPERATIVE ASSOCIATIONS ACT
+
+                                            ARTICLES OF INCORPORATION
+
+of the . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Limited
+
+1.           The name of the association is . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Limited
+
+2.        The objects for which the association is established are to carry on on a co-operative
+basis. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+..........................................................................
+..........................................................................
+..........................................................................
+including the acts and things set forth under Section 16 of the Co-operative Associations Act.
+
+3.          The liability of the members is limited.
+
+4.           The par value of the shares is . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . dollars each.
+
+Names                         Addresses                               Occupation                          No. shares taken by each
+
+Dated the . . . . . . . . . . day of . . . . . . . . . . . . . . . . . . . . . . . ., 19. . . . .
+
+Witness the above signatures. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Address . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Occupation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+Note: Add or attach list of first directors.
+
+R.S., c. 98, Sch.; 2001, c. 41, s. 22.
+
+                                                            __________
+```
