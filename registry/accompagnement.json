@@ -333,6 +333,26 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "dk": {
+      "name": "Kooperationen",
+      "name_en": "Kooperationen (Danish co-operative federation)",
+      "url": "https://www.kooperationen.dk/",
+      "level": "national",
+      "leaf_path": "DK",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ee": {
+      "name": "Ühistegevuse infoveeb (Eesti Maaülikool)",
+      "name_en": "Co-operative information portal (Estonian University of Life Sciences)",
+      "url": "https://yhistegevus.emu.ee/",
+      "level": "national",
+      "leaf_path": "EE",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
     "es": {
       "name": "CEPES",
       "name_en": "CEPES",
@@ -393,6 +413,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "gr": {
+      "name": "International Cooperative Alliance",
+      "name_en": "International Cooperative Alliance",
+      "url": "https://ica.coop/",
+      "level": "national",
+      "leaf_path": "GR",
+      "reserve_min_pct": 10,
+      "reserve_law": "Ν. 1667/1986, άρθρο 9",
+      "reserve_cap": "capital"
+    },
     "hr": {
       "name": "Alliance coopérative internationale (ICA)",
       "name_en": "International Cooperative Alliance (ICA)",
@@ -409,6 +439,16 @@
       "url": "https://ica.coop/",
       "level": "ica",
       "leaf_path": "ID",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ie": {
+      "name": "Co-operatives Ireland",
+      "name_en": "Co-operatives Ireland",
+      "url": "https://cooperatives.ie/",
+      "level": "national",
+      "leaf_path": "IE",
       "reserve_min_pct": 10,
       "reserve_law": null,
       "reserve_cap": "half"
