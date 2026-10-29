@@ -30,11 +30,17 @@ def write(p, s):
 def fetch():
     CACHE.mkdir(parents=True, exist_ok=True)
     for L in LAWS:
-        ext = {"legislation_gov_uk": "xml"}.get(L["parser"], "pdf")
+        ext = {"legislation_gov_uk": "xml", "hklm_zip": "zip"}.get(L["parser"], "pdf")
         dest = CACHE / f"{L['id']}.{ext}"
         req = urllib.request.Request(L["fetch"], headers={"User-Agent": "mutua-jurisdictions"})
         with urllib.request.urlopen(req, timeout=120) as r:
             dest.write_bytes(r.read())
+        if ext == "zip":
+            import zipfile
+            z = zipfile.ZipFile(dest)
+            name = next(n for n in z.namelist() if re.search(L["member"], n))
+            (CACHE / f"{L['id']}.xml").write_bytes(z.read(name))
+            dest.unlink()
         if ext == "pdf":
             subprocess.run(["pdftotext", "-layout", str(dest), str(CACHE / f"{L['id']}.txt")], check=True)
 
@@ -68,6 +74,27 @@ def legislation_gov_uk(L):
             if not paras:
                 paras = ["[No text in the revised version: repealed or not in force.]"]
             out.append({"num": n, "title": f"Section {n}. {title}".strip(), "head": title, "text": paras})
+    return out
+
+
+HKLM = "{http://www.xml.gov.hk/schemas/hklm/1.0}"
+
+
+def hklm_zip(L):
+    r = ET.parse(CACHE / f"{L['id']}.xml").getroot()
+    out = []
+    for sec in r.iter(HKLM + "section"):
+        n = (sec.get("name") or "").lstrip("s")
+        h = sec.find(HKLM + "heading")
+        head = flat(h) if h is not None else ""
+        paras = []
+        for k in sec:
+            if k.tag in (HKLM + "num", HKLM + "heading", HKLM + "sourceNote"):
+                continue
+            t = flat(k)
+            if t:
+                paras.append(t)
+        out.append({"num": n, "title": f"Section {n}. {head}", "head": head, "text": paras or ["[No text.]"]})
     return out
 
 
@@ -143,7 +170,7 @@ def mins_text(L):
 def build_leaf(L):
     leaf = ROOT / L["path"]
     arts = globals()[L["parser"]](L)
-    prefix = "s. " if L["parser"] == "legislation_gov_uk" else "Art. "
+    prefix = "s. " if L["parser"] in ("legislation_gov_uk", "hklm_zip") else "Art. "
     rows = concord(arts, prefix)
     ref = dict(rows)
     body = [header(L), "> Article-by-article archive prepared by Mutua from the official text linked below, for navigation. The official text prevails.", "",
