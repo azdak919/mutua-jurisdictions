@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "BE",
+  "name": "Belgium",
+  "name_en": "Belgium",
+  "name_fr": "Belgique",
+  "status": "scaffold",
+  "primary_language": "fr",
+  "country": "BE",
+  "country_name": "Belgium",
+  "country_name_en": "Belgium",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "société coopérative (SC) / coöperatieve vennootschap (CV)",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Code des sociétés et des associations (CSA), Book 6 and Book 8",
+      "citation": "Law of 23 March 2019, Moniteur belge 4 April 2019 (2019A40586), as amended",
+      "source_url": "https://www.ejustice.just.fgov.be/eli/loi/2019/03/23/2019A40586/justel",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Code des sociétés et des associations (CSA), Book 6 and Book 8",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Code des sociétés et des associations (CSA), Book 6 and Book 8",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Belgium)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Belgium)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.ejustice.just.fgov.be/eli/loi/2019/03/23/2019A40586/justel",
+  "examples": []
+}
