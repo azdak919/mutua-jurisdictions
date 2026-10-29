@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "IE",
+  "name": "Ireland",
+  "name_en": "Ireland",
+  "name_fr": "Irlande",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "IE",
+  "country_name": "Ireland",
+  "country_name_en": "Ireland",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "co-operative society (industrial and provident society)",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Industrial and Provident Societies Act 1893",
+      "citation": "56 & 57 Vict. c. 39 (as enacted; amended by the Industrial and Provident Societies (Amendment) Acts 1913–2021)",
+      "source_url": "https://www.irishstatutebook.ie/eli/1893/act/39/enacted/en/print.html",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Industrial and Provident Societies Act 1893",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Industrial and Provident Societies Act 1893",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Ireland)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Ireland)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.irishstatutebook.ie/eli/1893/act/39/enacted/en/print.html",
+  "examples": []
+}

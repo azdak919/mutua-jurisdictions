@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "GR",
+  "name": "Greece",
+  "name_en": "Greece",
+  "name_fr": "Grèce",
+  "status": "scaffold",
+  "primary_language": "el",
+  "country": "GR",
+  "country_name": "Greece",
+  "country_name_en": "Greece",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "αστικός συνεταιρισμός",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Νόμος 1667/1986 — Αστικοί συνεταιρισμοί (Law 1667/1986 on civil co-operatives)",
+      "citation": "Ν. 1667/1986 (ΦΕΚ Α' 196), as amended incl. Ν. 5042/2023",
+      "source_url": "https://www.et.gr/",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Νόμος 1667/1986 — Αστικοί συνεταιρισμοί (Law 1667/1986 on civil co-operatives)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Νόμος 1667/1986 — Αστικοί συνεταιρισμοί (Law 1667/1986 on civil co-operatives)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Greece)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Greece)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.et.gr/",
+  "examples": []
+}
