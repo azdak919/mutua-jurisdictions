@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Rhode Island co-operative / association statute (verify)",
+      "name": "R.I. Gen. Laws chs. 7-6.2 and 7-8 — Workers’ and Consumers’ Cooperatives",
       "citation": "[TODO official citation]",
       "source_url": "https://www.rilegislature.gov/",
       "bot_config": "CONCORDANCE_BOT.md",
