@@ -293,6 +293,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "cl": {
+      "name": "Confederación General de Cooperativas de Chile (Confecoop)",
+      "name_en": "General Confederation of Cooperatives of Chile",
+      "url": "https://confecoop.cl/",
+      "level": "national",
+      "leaf_path": "CL",
+      "reserve_min_pct": 18,
+      "reserve_law": "DFL N° 5 de 2003, art. 38",
+      "reserve_cap": "none"
+    },
     "cn": {
       "name": "Alliance coopérative internationale (ICA)",
       "name_en": "International Cooperative Alliance (ICA)",
@@ -302,6 +312,16 @@
       "reserve_min_pct": 10,
       "reserve_law": null,
       "reserve_cap": "half"
+    },
+    "co": {
+      "name": "Confederación de Cooperativas de Colombia (Confecoop)",
+      "name_en": "Confederation of Cooperatives of Colombia",
+      "url": "https://confecoop.coop/",
+      "level": "national",
+      "leaf_path": "CO",
+      "reserve_min_pct": 20,
+      "reserve_law": "Ley 79 de 1988, art. 54",
+      "reserve_cap": "none"
     },
     "cy": {
       "name": "Υπηρεσία Εποπτείας και Ανάπτυξης Συνεργατικών Εταιρειών",
@@ -602,6 +622,16 @@
       "reserve_min_pct": 10,
       "reserve_law": null,
       "reserve_cap": "half"
+    },
+    "pe": {
+      "name": "Confederación Nacional de Cooperativas del Perú (Confenacoop)",
+      "name_en": "National Confederation of Cooperatives of Peru",
+      "url": "https://confenacoope.com/",
+      "level": "national",
+      "leaf_path": "PE",
+      "reserve_min_pct": 20,
+      "reserve_law": "D.S. N° 001-2026-PRODUCE, art. 42",
+      "reserve_cap": "none"
     },
     "ph": {
       "name": "Cooperative Development Authority",
@@ -1222,6 +1252,16 @@
       "reserve_min_pct": 10,
       "reserve_law": null,
       "reserve_cap": "half"
+    },
+    "uy": {
+      "name": "Confederación Uruguaya de Entidades Cooperativas (CUDECOOP)",
+      "name_en": "Uruguayan Confederation of Cooperative Entities",
+      "url": "https://www.cudecoop.coop/",
+      "level": "national",
+      "leaf_path": "UY",
+      "reserve_min_pct": 15,
+      "reserve_law": "Ley 18.407, art. 70",
+      "reserve_cap": "law"
     },
     "za": {
       "name": "Alliance coopérative internationale (ICA)",

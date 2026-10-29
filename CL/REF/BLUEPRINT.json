@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CL",
+  "name": "Chile",
+  "name_en": "Chile",
+  "name_fr": "Chili",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "CL",
+  "country_name": "Chile",
+  "country_name_en": "Chile",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "cooperativa",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley General de Cooperativas (DFL N° 5 de 2003) — General Law on Cooperatives",
+      "citation": "DFL N° 5, Ministerio de Economía, 2003",
+      "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=221322",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley General de Cooperativas (DFL N° 5 de 2003) — General Law on Cooperatives",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley General de Cooperativas (DFL N° 5 de 2003) — General Law on Cooperatives",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Chile)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Chile)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.bcn.cl/leychile/navegar?idNorma=221322",
+  "examples": []
+}
