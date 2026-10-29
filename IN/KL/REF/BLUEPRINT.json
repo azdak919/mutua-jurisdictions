@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "IN/KL",
+  "name": "Kerala",
+  "name_en": "Kerala",
+  "name_fr": "Kerala",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "IN",
+  "country_name": "India",
+  "country_name_en": "India",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative society",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Kerala Co-operative Societies Act, 1969",
+      "citation": "The Kerala Co-operative Societies Act, 1969 (Act 21 of 1969), as amended — India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/565177",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Co-operative societies registered in the State of Kerala (s. 1(2)). Where all applicants are individuals, at least twenty-five are required, each from a different family (s. 6(2)(b)). Co-operatives operating in more than one State are registered under the Multi-State Co-operative Societies Act, 2002 (central law).",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Kerala Co-operative Societies Act, 1969",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Kerala Co-operative Societies Act, 1969",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Kerala)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Kerala)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

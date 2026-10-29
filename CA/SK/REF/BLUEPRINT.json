@@ -12,15 +12,15 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "The Co-operatives Act, 1996 (Saskatchewan)",
-      "citation": "[TODO official citation]",
-      "source_url": "https://www.saskatchewan.ca/",
+      "name": "The Co-operatives Act, 1996",
+      "citation": "SS 1996, c C-37.3 (consolidated to SS 2023, c 28)",
+      "source_url": "https://publications.saskatchewan.ca/#/products/434",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
     }
   ],
-  "notes": "Provincial.",
+  "notes": "Provincial. Minimum of six incorporators (s. 6(1)). The Co-operatives Act, 2026 (assented 14 May 2026) will repeal this Act when proclaimed in force.",
   "name_en": "Saskatchewan",
   "country_name": "Canada",
   "country_name_en": "Canada",

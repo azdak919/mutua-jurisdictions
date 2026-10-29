@@ -9,8 +9,11 @@
 ## Co-operative law (draft pointer)
 
 - **Working title:** The Co-operatives Act, 1996 (Saskatchewan)
-- **Source URL (verify):** https://www.saskatchewan.ca/
-- **Notes:** Provincial.
+- **Citation:** SS 1996, c C-37.3 (consolidated to SS 2023, c 28)
+- **Official source:** https://publications.saskatchewan.ca/#/products/434
+- **Archive:** `ARCHIVE_LOI.md` (294 sections)
+- **Minimum founders:** 6 persons (s. 6(1))
+- **Notes:** Provincial. The Co-operatives Act, 2026 (SS 2026, assented 14 May 2026) repeals this Act once proclaimed in force; re-archive then.
 
 ## Fill order
 
