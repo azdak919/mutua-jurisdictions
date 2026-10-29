@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "aus-nt",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Co-operatives (National Uniform Legislation) Act 2015 (NT) (enacted in English)",
+    "url": "https://legislation.nt.gov.au/en/Legislation/COOPERATIVES-NATIONAL-UNIFORM-LEGISLATION-ACT-2015"
+  },
+  "default_reason": "Loi adoptée et publiée en anglais."
+}

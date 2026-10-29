@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "AUS/TAS",
+  "name": "Tasmania",
+  "name_en": "Tasmania",
+  "name_fr": "Tasmanie",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operatives National Law (Tasmania)",
+      "citation": "Co-operatives National Law, applied in Tasmania by the Co-operatives National Law (Tasmania) Act 2015",
+      "source_url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2015-006",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Co-operatives registered in Tasmania. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operatives National Law (Tasmania)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operatives National Law (Tasmania)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Tasmania)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Tasmania)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

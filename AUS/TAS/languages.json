@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "aus-tas",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Co-operatives National Law (Tasmania) Act 2015 (enacted in English)",
+    "url": "https://www.legislation.tas.gov.au/view/html/inforce/current/act-2015-006"
+  },
+  "default_reason": "Loi adoptée et publiée en anglais."
+}

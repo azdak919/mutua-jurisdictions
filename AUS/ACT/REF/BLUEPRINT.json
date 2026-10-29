@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "AUS/ACT",
+  "name": "Australian Capital Territory",
+  "name_en": "Australian Capital Territory",
+  "name_fr": "Territoire de la capitale australienne",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operatives National Law (ACT)",
+      "citation": "Co-operatives National Law, applied in Australian Capital Territory by the Co-operatives National Law (ACT) Act 2017",
+      "source_url": "https://www.legislation.act.gov.au/a/2017-8/",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Co-operatives registered in Australian Capital Territory. The Co-operatives National Law is uniform across New South Wales, Victoria, Queensland, South Australia, Tasmania, the Australian Capital Territory and the Northern Territory; Western Australia has consistent legislation (Co-operatives Act 2009). A co-operative registered in one participating jurisdiction may operate in the others as a participating co-operative (Chapter 5).",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operatives National Law (ACT)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operatives National Law (ACT)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Australian Capital Territory)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Australian Capital Territory)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

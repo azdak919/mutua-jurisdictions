@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "aus-act",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Co-operatives National Law (ACT) Act 2017 (enacted in English)",
+    "url": "https://www.legislation.act.gov.au/a/2017-8/"
+  },
+  "default_reason": "Loi adoptée et publiée en anglais."
+}

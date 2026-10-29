@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "AUS/WA",
+  "name": "Western Australia",
+  "name_en": "Western Australia",
+  "name_fr": "Australie-Occidentale",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "AU",
+  "country_name": "Australia",
+  "country_name_en": "Australia",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative (distributing or non-distributing)",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operatives Act 2009 (WA)",
+      "citation": "Act No. 24 of 2009 (WA), official version as at 23 August 2025 [PCO 01-d0-00]",
+      "source_url": "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a146722.html",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Co-operatives registered in Western Australia. Western Australia did not adopt the Co-operatives National Law; its Co-operatives Act 2009 is consistent legislation under the Australian Uniform Co-operative Laws Agreement.",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operatives Act 2009 (WA)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operatives Act 2009 (WA)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Western Australia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Western Australia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}
