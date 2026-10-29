@@ -1,7 +1,7 @@
 {
   "source": {
     "title": "Multi-State Co-operative Societies Act, 2002; other co-operatives: State Co-operative Societies Acts (Constitution of India, Seventh Schedule, List II, entry 32)",
-    "url": "https://www.indiacode.nic.in/"
+    "url": "https://indiacode.gov.in/"
   },
   "stay": [
     "multi"
@@ -10,6 +10,18 @@
     {
       "option": "mh",
       "jur": "in-mh"
+    },
+    {
+      "option": "gj",
+      "jur": "in-gj"
+    },
+    {
+      "option": "hr",
+      "jur": "in-hr"
+    },
+    {
+      "option": "tg",
+      "jur": "in-tg"
     }
   ],
   "text": {
@@ -19,10 +31,16 @@
       "go": "Open the {name} sheet",
       "options": {
         "multi": "In more than one State (Multi-State Act)",
-        "mh": "In Maharashtra"
+        "mh": "In Maharashtra",
+        "gj": "In Gujarat",
+        "hr": "In Haryana",
+        "tg": "In Telangana"
       },
       "names": {
-        "mh": "Maharashtra"
+        "mh": "Maharashtra",
+        "gj": "Gujarat",
+        "hr": "Haryana",
+        "tg": "Telangana"
       }
     },
     "fr": {
@@ -31,10 +49,16 @@
       "go": "Ouvrir la fiche {name}",
       "options": {
         "multi": "Dans plus d'un État (loi multi-États)",
-        "mh": "Maharashtra"
+        "mh": "Maharashtra",
+        "gj": "Gujarat",
+        "hr": "Haryana",
+        "tg": "Telangana"
       },
       "names": {
-        "mh": "Maharashtra"
+        "mh": "Maharashtra",
+        "gj": "Gujarat",
+        "hr": "Haryana",
+        "tg": "Telangana"
       }
     }
   }

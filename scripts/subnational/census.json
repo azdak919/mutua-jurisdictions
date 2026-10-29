@@ -673,13 +673,15 @@
     },
     {
      "name": "Gujarat",
-     "law": "Gujarat Co-operative Societies Act",
-     "url": "https://www.indiacode.nic.in/"
+     "law": "Gujarat Co-operative Societies Act, 1961",
+     "url": "https://indiacode.gov.in/handle/123456789/553995",
+     "leaf": "in-gj"
     },
     {
      "name": "Haryana",
-     "law": "Haryana Co-operative Societies Act",
-     "url": "https://www.indiacode.nic.in/"
+     "law": "Haryana Co-operative Societies Act, 1984",
+     "url": "https://indiacode.gov.in/handle/123456789/554572",
+     "leaf": "in-hr"
     },
     {
      "name": "Karnataka",
@@ -718,8 +720,9 @@
     },
     {
      "name": "Telangana",
-     "law": "Telangana Co-operative Societies Act",
-     "url": "https://www.indiacode.nic.in/"
+     "law": "Telangana Co-operative Societies Act, 1964",
+     "url": "https://indiacode.gov.in/handle/123456789/598803",
+     "leaf": "in-tg"
     },
     {
      "name": "Uttar Pradesh",
@@ -744,9 +747,9 @@
    ],
    "source": [
     "India Code",
-    "https://www.indiacode.nic.in/"
+    "https://indiacode.gov.in/"
    ],
-   "note": "Les coopératives relèvent des États (Constitution, 7e annexe, liste II, entrée 32) ; chaque État a sa loi (liste partielle, 28 États et 8 territoires). Liste officielle des lois d'État : Ministry of Cooperation (cooperation.gov.in/en/state-act). Le 2026-10-29, India Code (pages des lois), cooperation.gov.in et les sites des États (Karnataka, Tamil Nadu, Telangana, Odisha, Assam, Chandigarh) ne répondent pas depuis le robot (délai dépassé, réseau) ; la copie officielle du Kerala est une numérisation à l'OCR illisible. Intégration en attente d'un texte officiel accessible."
+   "note": "Les coopératives relèvent des États (Constitution, 7e annexe, liste II, entrée 32) ; chaque État a sa loi (liste partielle, 28 États et 8 territoires). Liste officielle des lois d'État : Ministry of Cooperation (cooperation.gov.in/en/state-act). India Code a migré vers indiacode.gov.in (accessible le 2026-10-29) : Telangana, Haryana (à jour mai 2013) et Gujarat (à jour mai 2012) intégrés depuis les textes consolidés officiels ; les autres États (scans non consolidés, ou absents d'India Code) restent à intégrer. egazette.gov.in, cooperation.gov.in et les sites des départements d'État ne répondaient pas (délais) : réessai lundi (routine « réessai des juridictions masquées »)."
   },
   {
    "country": "Pakistan",
