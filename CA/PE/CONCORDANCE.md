@@ -33,7 +33,7 @@ Section numbers refer to the official text linked above; see [`ARCHIVE_LOI.md`](
 | Clause | Mutua default | Law | Rule applied |
 |---|---|---|---|
 | Indivisible reserve | 10% of surplus, up to 50% of capital | No higher minimum found in the archived act | 10% minimum (Mutua default) |
-| Asset lock, conversion at 3/4 | yes | where the law forbids it or sets another destination, the law applies | Mutua default unless the law says otherwise |
+| Asset lock, conversion at 3/4 | yes | allowed: the dissolution resolution (s. 43) must apply it | Lock carried into the resolution |
 | Share redemption | par value, 3 years, 10%/year, suspension | the law may set other deadlines or limits | the stricter rule |
 | Annual meeting, training, disputes, conflicts of interest | see REGLEMENT_REGIE_INTERNE.md | legal deadlines if shorter | the stricter rule |
 
