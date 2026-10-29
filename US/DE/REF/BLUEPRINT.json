@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Delaware co-operative / association statute (verify)",
+      "name": "6 Del. C. ch. 14 — Delaware Workers Cooperative Act",
       "citation": "[TODO official citation]",
       "source_url": "https://legis.delaware.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

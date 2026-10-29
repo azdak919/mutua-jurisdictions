@@ -230,7 +230,7 @@
     },
     {
      "name": "Arizona",
-     "law": "Arizona co-operative / association statute (verify)",
+     "law": "A.R.S. tit. 10 ch. 19 art. 1 — Cooperative Marketing Associations",
      "url": "https://www.azleg.gov/",
      "leaf": "us-az"
     },
@@ -260,7 +260,7 @@
     },
     {
      "name": "Delaware",
-     "law": "Delaware co-operative / association statute (verify)",
+     "law": "6 Del. C. ch. 14 — Delaware Workers Cooperative Act",
      "url": "https://legis.delaware.gov/",
      "leaf": "us-de"
     },
@@ -308,7 +308,7 @@
     },
     {
      "name": "Kansas",
-     "law": "Kansas co-operative / association statute (verify)",
+     "law": "K.S.A. ch. 17 art. 15 — Cooperative Societies",
      "url": "http://www.kslegislature.org/",
      "leaf": "us-ks"
     },
@@ -386,7 +386,7 @@
     },
     {
      "name": "Nebraska",
-     "law": "Nebraska co-operative / association statute (verify)",
+     "law": "Neb. Rev. Stat. ch. 21 art. 13 — Cooperative Companies",
      "url": "https://nebraskalegislature.gov/",
      "leaf": "us-ne"
     },
@@ -458,7 +458,7 @@
     },
     {
      "name": "Dakota du Sud",
-     "law": "South Dakota co-operative / association statute (verify)",
+     "law": "SDCL chs. 47-15 to 47-20 — Cooperatives",
      "url": "https://sdlegislature.gov/",
      "leaf": "us-sd"
     },
@@ -482,7 +482,7 @@
     },
     {
      "name": "Virginie",
-     "law": "Virginia co-operative / association statute (verify)",
+     "law": "Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
      "url": "https://lis.virginia.gov/",
      "leaf": "us-va"
     },
@@ -506,7 +506,7 @@
     },
     {
      "name": "Virginie-Occidentale",
-     "law": "West Virginia co-operative / association statute (verify)",
+     "law": "West Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
      "url": "https://www.wvlegislature.gov/",
      "leaf": "us-wv"
     },

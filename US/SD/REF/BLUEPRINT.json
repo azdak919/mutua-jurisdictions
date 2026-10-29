@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "South Dakota co-operative / association statute (verify)",
+      "name": "SDCL chs. 47-15 to 47-20 — Cooperatives",
       "citation": "[TODO official citation]",
       "source_url": "https://sdlegislature.gov/",
       "bot_config": "CONCORDANCE_BOT.md",
