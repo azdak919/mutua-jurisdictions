@@ -1,0 +1,1027 @@
+{
+  "schema_version": "1.0",
+  "verified_at": "2026-10-29",
+  "note": "Se faire accompagner : fédération ou réseau local, sinon organisation nationale ou ICA. Liens vérifiés le 2026-10-29.",
+  "entries": {
+    "ar": {
+      "name": "COOPERAR",
+      "name_en": "COOPERAR",
+      "url": "https://cooperar.coop/",
+      "level": "national",
+      "leaf_path": "AR",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "au": {
+      "name": "Business Council of Co-operatives and Mutuals",
+      "name_en": "Business Council of Co-operatives and Mutuals",
+      "url": "https://bccm.coop/",
+      "level": "national",
+      "leaf_path": "AU",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "au-act": {
+      "name": "Business Council of Co-operatives and Mutuals",
+      "name_en": "Business Council of Co-operatives and Mutuals",
+      "url": "https://bccm.coop/",
+      "level": "national",
+      "leaf_path": "AU/ACT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "au-nsw": {
+      "name": "Business Council of Co-operatives and Mutuals",
+      "name_en": "Business Council of Co-operatives and Mutuals",
+      "url": "https://bccm.coop/",
+      "level": "national",
+      "leaf_path": "AU/NSW",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "au-nt": {
+      "name": "Business Council of Co-operatives and Mutuals",
+      "name_en": "Business Council of Co-operatives and Mutuals",
+      "url": "https://bccm.coop/",
+      "level": "national",
+      "leaf_path": "AU/NT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "au-qld": {
+      "name": "Business Council of Co-operatives and Mutuals",
+      "name_en": "Business Council of Co-operatives and Mutuals",
+      "url": "https://bccm.coop/",
+      "level": "national",
+      "leaf_path": "AU/QLD",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "au-sa": {
+      "name": "Business Council of Co-operatives and Mutuals",
+      "name_en": "Business Council of Co-operatives and Mutuals",
+      "url": "https://bccm.coop/",
+      "level": "national",
+      "leaf_path": "AU/SA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "au-tas": {
+      "name": "Business Council of Co-operatives and Mutuals",
+      "name_en": "Business Council of Co-operatives and Mutuals",
+      "url": "https://bccm.coop/",
+      "level": "national",
+      "leaf_path": "AU/TAS",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "au-vic": {
+      "name": "Business Council of Co-operatives and Mutuals",
+      "name_en": "Business Council of Co-operatives and Mutuals",
+      "url": "https://bccm.coop/",
+      "level": "national",
+      "leaf_path": "AU/VIC",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "au-wa": {
+      "name": "Business Council of Co-operatives and Mutuals",
+      "name_en": "Business Council of Co-operatives and Mutuals",
+      "url": "https://bccm.coop/",
+      "level": "national",
+      "leaf_path": "AU/WA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "br": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "BR",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-ab": {
+      "name": "Alberta Community and Co-operative Association",
+      "name_en": "Alberta Community and Co-operative Association",
+      "url": "https://www.acca.coop/",
+      "level": "local",
+      "leaf_path": "CA/AB",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-bc": {
+      "name": "BC Co-operative Association",
+      "name_en": "BC Co-operative Association",
+      "url": "https://bcca.coop/",
+      "level": "local",
+      "leaf_path": "CA/BC",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-fed": {
+      "name": "Coopératives et mutuelles Canada",
+      "name_en": "Co-operatives and Mutuals Canada",
+      "url": "https://canada.coop/",
+      "level": "national",
+      "leaf_path": "CA/FED",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-mb": {
+      "name": "Coopératives et mutuelles Canada",
+      "name_en": "Co-operatives and Mutuals Canada",
+      "url": "https://canada.coop/",
+      "level": "national",
+      "leaf_path": "CA/MB",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-nb": {
+      "name": "Coopératives et mutuelles Canada",
+      "name_en": "Co-operatives and Mutuals Canada",
+      "url": "https://canada.coop/",
+      "level": "national",
+      "leaf_path": "CA/NB",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-nl": {
+      "name": "Newfoundland-Labrador Federation of Co-operatives",
+      "name_en": "Newfoundland-Labrador Federation of Co-operatives",
+      "url": "https://nlfc.coop/",
+      "level": "local",
+      "leaf_path": "CA/NL",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-ns": {
+      "name": "Coopératives et mutuelles Canada",
+      "name_en": "Co-operatives and Mutuals Canada",
+      "url": "https://canada.coop/",
+      "level": "national",
+      "leaf_path": "CA/NS",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-nt": {
+      "name": "Coopératives et mutuelles Canada",
+      "name_en": "Co-operatives and Mutuals Canada",
+      "url": "https://canada.coop/",
+      "level": "national",
+      "leaf_path": "CA/NT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-nu": {
+      "name": "Coopératives et mutuelles Canada",
+      "name_en": "Co-operatives and Mutuals Canada",
+      "url": "https://canada.coop/",
+      "level": "national",
+      "leaf_path": "CA/NU",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-on": {
+      "name": "Ontario Co-operative Association",
+      "name_en": "Ontario Co-operative Association",
+      "url": "https://www.ontario.coop/",
+      "level": "local",
+      "leaf_path": "CA/ON",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-pe": {
+      "name": "Coopératives et mutuelles Canada",
+      "name_en": "Co-operatives and Mutuals Canada",
+      "url": "https://canada.coop/",
+      "level": "national",
+      "leaf_path": "CA/PE",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-qc": {
+      "name": "Conseil québécois de la coopération et de la mutualité (CQCM)",
+      "name_en": "Conseil québécois de la coopération et de la mutualité (CQCM)",
+      "url": "https://cqcm.coop/",
+      "level": "local",
+      "leaf_path": "CA/QC",
+      "reserve_min_pct": 10,
+      "reserve_law": "Loi sur les coopératives (RLRQ, c. C-67.2)",
+      "reserve_cap": "law"
+    },
+    "ca-sk": {
+      "name": "Coopératives et mutuelles Canada",
+      "name_en": "Co-operatives and Mutuals Canada",
+      "url": "https://canada.coop/",
+      "level": "national",
+      "leaf_path": "CA/SK",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ca-yt": {
+      "name": "Coopératives et mutuelles Canada",
+      "name_en": "Co-operatives and Mutuals Canada",
+      "url": "https://canada.coop/",
+      "level": "national",
+      "leaf_path": "CA/YT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ch": {
+      "name": "Idée Coopérative",
+      "name_en": "Idée Coopérative",
+      "url": "https://www.ideecooperative.ch/",
+      "level": "national",
+      "leaf_path": "CH",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "cn": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "CN",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "de": {
+      "name": "DGRV",
+      "name_en": "DGRV",
+      "url": "https://www.dgrv.de/",
+      "level": "national",
+      "leaf_path": "DE",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "es": {
+      "name": "CEPES",
+      "name_en": "CEPES",
+      "url": "https://www.cepes.es/",
+      "level": "national",
+      "leaf_path": "ES",
+      "reserve_min_pct": 20,
+      "reserve_law": "Ley 27/1999, art. 58.1",
+      "reserve_cap": "none"
+    },
+    "eu-sce": {
+      "name": "Cooperatives Europe",
+      "name_en": "Cooperatives Europe",
+      "url": "https://coopseurope.coop/",
+      "level": "national",
+      "leaf_path": "EU/SCE",
+      "reserve_min_pct": 15,
+      "reserve_law": "Règlement (CE) n° 1435/2003, art. 65",
+      "reserve_cap": "capital"
+    },
+    "fi": {
+      "name": "Pellervo",
+      "name_en": "Pellervo",
+      "url": "https://pellervo.fi/",
+      "level": "national",
+      "leaf_path": "FI",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "fr": {
+      "name": "Confédération générale des Scop et des Scic",
+      "name_en": "Confédération générale des Scop et des Scic",
+      "url": "https://www.les-scop.coop/",
+      "level": "national",
+      "leaf_path": "FR",
+      "reserve_min_pct": 15,
+      "reserve_law": "Loi n° 47-1775, art. 16",
+      "reserve_cap": "capital"
+    },
+    "gb-ews": {
+      "name": "Co-operatives UK",
+      "name_en": "Co-operatives UK",
+      "url": "https://www.uk.coop/",
+      "level": "national",
+      "leaf_path": "GB/EWS",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "gb-sct": {
+      "name": "Co-operatives UK",
+      "name_en": "Co-operatives UK",
+      "url": "https://www.uk.coop/",
+      "level": "national",
+      "leaf_path": "GB/SCT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "id": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "ID",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "in-mh": {
+      "name": "National Cooperative Union of India",
+      "name_en": "National Cooperative Union of India",
+      "url": "https://ncui.coop/",
+      "level": "national",
+      "leaf_path": "IN/MH",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "in-multi": {
+      "name": "National Cooperative Union of India",
+      "name_en": "National Cooperative Union of India",
+      "url": "https://ncui.coop/",
+      "level": "national",
+      "leaf_path": "IN/MULTI",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "it": {
+      "name": "Legacoop",
+      "name_en": "Legacoop",
+      "url": "https://www.legacoop.coop/",
+      "level": "national",
+      "leaf_path": "IT",
+      "reserve_min_pct": 30,
+      "reserve_law": "Codice civile, art. 2545-quater",
+      "reserve_cap": "none"
+    },
+    "jp": {
+      "name": "Japan Co-operative Alliance",
+      "name_en": "Japan Co-operative Alliance",
+      "url": "https://www.japan.coop/",
+      "level": "national",
+      "leaf_path": "JP",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ke": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "KE",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "kr": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "KR",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "mx": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "MX",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "nz": {
+      "name": "Cooperative Business New Zealand",
+      "name_en": "Cooperative Business New Zealand",
+      "url": "https://nz.coop/",
+      "level": "national",
+      "leaf_path": "NZ",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ph": {
+      "name": "Cooperative Development Authority",
+      "name_en": "Cooperative Development Authority",
+      "url": "https://cda.gov.ph/",
+      "level": "national",
+      "leaf_path": "PH",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "pt": {
+      "name": "CASES",
+      "name_en": "CASES",
+      "url": "https://cases.pt/",
+      "level": "national",
+      "leaf_path": "PT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "ru": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "RU",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "sa": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "SA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "sg": {
+      "name": "Singapore National Co-operative Federation",
+      "name_en": "Singapore National Co-operative Federation",
+      "url": "https://www.sncf.coop/",
+      "level": "national",
+      "leaf_path": "SG",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "tr": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "TR",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ak": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/AK",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-al": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/AL",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ar": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/AR",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-az": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/AZ",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ca": {
+      "name": "California Center for Cooperative Development",
+      "name_en": "California Center for Cooperative Development",
+      "url": "https://cccd.coop/",
+      "level": "local",
+      "leaf_path": "US/CA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-co": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/CO",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ct": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/CT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-dc": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/DC",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-de": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/DE",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-fed": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/FED",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-fl": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/FL",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ga": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/GA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-hi": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/HI",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ia": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/IA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-id": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/ID",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-il": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/IL",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-in": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/IN",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ks": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/KS",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ky": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/KY",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-la": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/LA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ma": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/MA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-md": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/MD",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-me": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/ME",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-mi": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/MI",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-mn": {
+      "name": "Cooperative Network",
+      "name_en": "Cooperative Network",
+      "url": "https://cooperativenetwork.coop/",
+      "level": "local",
+      "leaf_path": "US/MN",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-mo": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/MO",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ms": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/MS",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-mt": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/MT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-nc": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/NC",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-nd": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/ND",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ne": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/NE",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-nh": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/NH",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-nj": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/NJ",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-nm": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/NM",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-nv": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/NV",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ny": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/NY",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-oh": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/OH",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ok": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/OK",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-or": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/OR",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-pa": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/PA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ri": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/RI",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-sc": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/SC",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-sd": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/SD",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-tn": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/TN",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-tx": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/TX",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-ut": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/UT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-va": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/VA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-vt": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/VT",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-wa": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/WA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-wi": {
+      "name": "UW Center for Cooperatives",
+      "name_en": "UW Center for Cooperatives",
+      "url": "https://uwcc.wisc.edu/",
+      "level": "local",
+      "leaf_path": "US/WI",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-wv": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/WV",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "us-wy": {
+      "name": "NCBA CLUSA",
+      "name_en": "NCBA CLUSA",
+      "url": "https://us.coop/",
+      "level": "national",
+      "leaf_path": "US/WY",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "za": {
+      "name": "Alliance coopérative internationale (ICA)",
+      "name_en": "International Cooperative Alliance (ICA)",
+      "url": "https://ica.coop/",
+      "level": "ica",
+      "leaf_path": "ZA",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    }
+  }
+}
