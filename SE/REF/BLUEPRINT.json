@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "SE",
+  "name": "Sweden",
+  "name_en": "Sweden",
+  "name_fr": "Suède",
+  "status": "scaffold",
+  "primary_language": "sv",
+  "country": "SE",
+  "country_name": "Sweden",
+  "country_name_en": "Sweden",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "ekonomisk förening",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Lag (2018:672) om ekonomiska föreningar — Economic Associations Act",
+      "citation": "SFS 2018:672",
+      "source_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2018672-om-ekonomiska-foreningar_sfs-2018-672/",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Lag (2018:672) om ekonomiska föreningar — Economic Associations Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Lag (2018:672) om ekonomiska föreningar — Economic Associations Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Sweden)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Sweden)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2018672-om-ekonomiska-foreningar_sfs-2018-672/",
+  "examples": []
+}
