@@ -1,0 +1,539 @@
+[
+ {
+  "leaf": "US/FED",
+  "source": {
+   "title": "General co-operatives are incorporated under state or territorial law; federal law is sectoral (e.g. 12 U.S.C. 1751 et seq., Federal Credit Union Act)",
+   "url": "https://uscode.house.gov/view.xhtml?path=/prelim@title12/chapter14&edition=prelim"
+  },
+  "stay": [
+   "federal"
+  ],
+  "redirects": {
+   "ak": "us-ak",
+   "al": "us-al",
+   "ar": "us-ar",
+   "az": "us-az",
+   "ca": "us-ca",
+   "co": "us-co",
+   "ct": "us-ct",
+   "dc": "us-dc",
+   "de": "us-de",
+   "fl": "us-fl",
+   "ga": "us-ga",
+   "hi": "us-hi",
+   "ia": "us-ia",
+   "id": "us-id",
+   "il": "us-il",
+   "in": "us-in",
+   "ks": "us-ks",
+   "ky": "us-ky",
+   "la": "us-la",
+   "ma": "us-ma",
+   "md": "us-md",
+   "me": "us-me",
+   "mi": "us-mi",
+   "mn": "us-mn",
+   "mo": "us-mo",
+   "ms": "us-ms",
+   "mt": "us-mt",
+   "nc": "us-nc",
+   "nd": "us-nd",
+   "ne": "us-ne",
+   "nh": "us-nh",
+   "nj": "us-nj",
+   "nm": "us-nm",
+   "nv": "us-nv",
+   "ny": "us-ny",
+   "oh": "us-oh",
+   "ok": "us-ok",
+   "or": "us-or",
+   "pa": "us-pa",
+   "ri": "us-ri",
+   "sc": "us-sc",
+   "sd": "us-sd",
+   "tn": "us-tn",
+   "tx": "us-tx",
+   "ut": "us-ut",
+   "va": "us-va",
+   "vt": "us-vt",
+   "wa": "us-wa",
+   "wi": "us-wi",
+   "wv": "us-wv",
+   "wy": "us-wy",
+   "pr": "us-pr"
+  },
+  "names": {
+   "ak": {
+    "en": "Alaska",
+    "fr": "Alaska",
+    "es": "Alaska"
+   },
+   "al": {
+    "en": "Alabama",
+    "fr": "Alabama",
+    "es": "Alabama"
+   },
+   "ar": {
+    "en": "Arkansas",
+    "fr": "Arkansas",
+    "es": "Arkansas"
+   },
+   "az": {
+    "en": "Arizona",
+    "fr": "Arizona",
+    "es": "Arizona"
+   },
+   "ca": {
+    "en": "California",
+    "fr": "Californie",
+    "es": "California"
+   },
+   "co": {
+    "en": "Colorado",
+    "fr": "Colorado",
+    "es": "Colorado"
+   },
+   "ct": {
+    "en": "Connecticut",
+    "fr": "Connecticut",
+    "es": "Connecticut"
+   },
+   "dc": {
+    "en": "District of Columbia",
+    "fr": "District de Columbia",
+    "es": "District of Columbia"
+   },
+   "de": {
+    "en": "Delaware",
+    "fr": "Delaware",
+    "es": "Delaware"
+   },
+   "fl": {
+    "en": "Florida",
+    "fr": "Floride",
+    "es": "Florida"
+   },
+   "ga": {
+    "en": "Georgia",
+    "fr": "Géorgie (États-Unis)",
+    "es": "Georgia"
+   },
+   "hi": {
+    "en": "Hawaii",
+    "fr": "Hawaï",
+    "es": "Hawaii"
+   },
+   "ia": {
+    "en": "Iowa",
+    "fr": "Iowa",
+    "es": "Iowa"
+   },
+   "id": {
+    "en": "Idaho",
+    "fr": "Idaho",
+    "es": "Idaho"
+   },
+   "il": {
+    "en": "Illinois",
+    "fr": "Illinois",
+    "es": "Illinois"
+   },
+   "in": {
+    "en": "Indiana",
+    "fr": "Indiana",
+    "es": "Indiana"
+   },
+   "ks": {
+    "en": "Kansas",
+    "fr": "Kansas",
+    "es": "Kansas"
+   },
+   "ky": {
+    "en": "Kentucky",
+    "fr": "Kentucky",
+    "es": "Kentucky"
+   },
+   "la": {
+    "en": "Louisiana",
+    "fr": "Louisiane",
+    "es": "Louisiana"
+   },
+   "ma": {
+    "en": "Massachusetts",
+    "fr": "Massachusetts",
+    "es": "Massachusetts"
+   },
+   "md": {
+    "en": "Maryland",
+    "fr": "Maryland",
+    "es": "Maryland"
+   },
+   "me": {
+    "en": "Maine",
+    "fr": "Maine",
+    "es": "Maine"
+   },
+   "mi": {
+    "en": "Michigan",
+    "fr": "Michigan",
+    "es": "Michigan"
+   },
+   "mn": {
+    "en": "Minnesota",
+    "fr": "Minnesota",
+    "es": "Minnesota"
+   },
+   "mo": {
+    "en": "Missouri",
+    "fr": "Missouri",
+    "es": "Missouri"
+   },
+   "ms": {
+    "en": "Mississippi",
+    "fr": "Mississippi",
+    "es": "Mississippi"
+   },
+   "mt": {
+    "en": "Montana",
+    "fr": "Montana",
+    "es": "Montana"
+   },
+   "nc": {
+    "en": "North Carolina",
+    "fr": "Caroline du Nord",
+    "es": "North Carolina"
+   },
+   "nd": {
+    "en": "North Dakota",
+    "fr": "Dakota du Nord",
+    "es": "North Dakota"
+   },
+   "ne": {
+    "en": "Nebraska",
+    "fr": "Nebraska",
+    "es": "Nebraska"
+   },
+   "nh": {
+    "en": "New Hampshire",
+    "fr": "New Hampshire",
+    "es": "New Hampshire"
+   },
+   "nj": {
+    "en": "New Jersey",
+    "fr": "New Jersey",
+    "es": "New Jersey"
+   },
+   "nm": {
+    "en": "New Mexico",
+    "fr": "Nouveau-Mexique",
+    "es": "New Mexico"
+   },
+   "nv": {
+    "en": "Nevada",
+    "fr": "Nevada",
+    "es": "Nevada"
+   },
+   "ny": {
+    "en": "New York",
+    "fr": "New York",
+    "es": "New York"
+   },
+   "oh": {
+    "en": "Ohio",
+    "fr": "Ohio",
+    "es": "Ohio"
+   },
+   "ok": {
+    "en": "Oklahoma",
+    "fr": "Oklahoma",
+    "es": "Oklahoma"
+   },
+   "or": {
+    "en": "Oregon",
+    "fr": "Oregon",
+    "es": "Oregon"
+   },
+   "pa": {
+    "en": "Pennsylvania",
+    "fr": "Pennsylvanie",
+    "es": "Pennsylvania"
+   },
+   "ri": {
+    "en": "Rhode Island",
+    "fr": "Rhode Island",
+    "es": "Rhode Island"
+   },
+   "sc": {
+    "en": "South Carolina",
+    "fr": "Caroline du Sud",
+    "es": "South Carolina"
+   },
+   "sd": {
+    "en": "South Dakota",
+    "fr": "Dakota du Sud",
+    "es": "South Dakota"
+   },
+   "tn": {
+    "en": "Tennessee",
+    "fr": "Tennessee",
+    "es": "Tennessee"
+   },
+   "tx": {
+    "en": "Texas",
+    "fr": "Texas",
+    "es": "Texas"
+   },
+   "ut": {
+    "en": "Utah",
+    "fr": "Utah",
+    "es": "Utah"
+   },
+   "va": {
+    "en": "Virginia",
+    "fr": "Virginie",
+    "es": "Virginia"
+   },
+   "vt": {
+    "en": "Vermont",
+    "fr": "Vermont",
+    "es": "Vermont"
+   },
+   "wa": {
+    "en": "Washington",
+    "fr": "Washington (État)",
+    "es": "Washington"
+   },
+   "wi": {
+    "en": "Wisconsin",
+    "fr": "Wisconsin",
+    "es": "Wisconsin"
+   },
+   "wv": {
+    "en": "West Virginia",
+    "fr": "Virginie-Occidentale",
+    "es": "West Virginia"
+   },
+   "wy": {
+    "en": "Wyoming",
+    "fr": "Wyoming",
+    "es": "Wyoming"
+   },
+   "pr": {
+    "en": "Puerto Rico",
+    "fr": "Porto Rico",
+    "es": "Puerto Rico"
+   }
+  },
+  "text": {
+   "en": {
+    "label": "Where will the co-operative be registered and mainly operate?",
+    "region": "In {name}",
+    "redirect": "This co-operative falls under the co-operatives law of {name}.",
+    "go": "Open the {name} sheet",
+    "stay": {
+     "federal": "Federal charter only (credit union or farm credit system)"
+    }
+   },
+   "fr": {
+    "label": "Où la coopérative sera-t-elle constituée et exercera-t-elle surtout ses activités ?",
+    "region": "{name}",
+    "redirect": "Cette coopérative relève de la loi sur les coopératives de : {name}.",
+    "go": "Ouvrir la fiche {name}",
+    "stay": {
+     "federal": "Charte fédérale seulement (caisse de crédit ou Farm Credit System)"
+    }
+   },
+   "es": {
+    "label": "¿Dónde se constituirá la cooperativa y dónde operará principalmente?",
+    "region": "En {name}",
+    "redirect": "Esta cooperativa se rige por la ley de cooperativas de {name}.",
+    "go": "Abrir la ficha de {name}",
+    "stay": {
+     "federal": "Solo carta federal (cooperativa de crédito o Farm Credit System)"
+    }
+   }
+  }
+ },
+ {
+  "leaf": "CA/FED",
+  "source": {
+   "title": "Loi canadienne sur les coopératives (L.C. 1998, ch. 1) : coopératives exerçant leurs activités dans plus d'une province ; ailleurs, loi provinciale ou territoriale",
+   "url": "https://laws-lois.justice.gc.ca/eng/acts/C-1.7/"
+  },
+  "stay": [
+   "several"
+  ],
+  "redirects": {
+   "ab": "ca-ab",
+   "bc": "ca-bc",
+   "mb": "ca-mb",
+   "nb": "ca-nb",
+   "nl": "ca-nl",
+   "ns": "ca-ns",
+   "nt": "ca-nt",
+   "nu": "ca-nu",
+   "on": "ca-on",
+   "pe": "ca-pe",
+   "qc": "ca-qc",
+   "sk": "ca-sk",
+   "yt": "ca-yt"
+  },
+  "names": {
+   "ab": {
+    "en": "Alberta",
+    "fr": "Alberta"
+   },
+   "bc": {
+    "en": "British Columbia",
+    "fr": "Colombie-Britannique"
+   },
+   "mb": {
+    "en": "Manitoba",
+    "fr": "Manitoba"
+   },
+   "nb": {
+    "en": "New Brunswick",
+    "fr": "Nouveau-Brunswick"
+   },
+   "nl": {
+    "en": "Newfoundland and Labrador",
+    "fr": "Terre-Neuve-et-Labrador"
+   },
+   "ns": {
+    "en": "Nova Scotia",
+    "fr": "Nouvelle-Écosse"
+   },
+   "nt": {
+    "en": "Northwest Territories",
+    "fr": "Territoires du Nord-Ouest"
+   },
+   "nu": {
+    "en": "Nunavut",
+    "fr": "Nunavut"
+   },
+   "on": {
+    "en": "Ontario",
+    "fr": "Ontario"
+   },
+   "pe": {
+    "en": "Prince Edward Island",
+    "fr": "Île-du-Prince-Édouard"
+   },
+   "qc": {
+    "en": "Québec",
+    "fr": "Québec"
+   },
+   "sk": {
+    "en": "Saskatchewan",
+    "fr": "Saskatchewan"
+   },
+   "yt": {
+    "en": "Yukon",
+    "fr": "Yukon"
+   }
+  },
+  "text": {
+   "fr": {
+    "label": "Où la coopérative sera-t-elle constituée et exercera-t-elle surtout ses activités ?",
+    "region": "{name}",
+    "redirect": "Cette coopérative relève de la loi sur les coopératives de : {name}.",
+    "go": "Ouvrir la fiche {name}",
+    "stay": {
+     "several": "Dans plusieurs provinces ou territoires (loi fédérale)"
+    }
+   },
+   "en": {
+    "label": "Where will the co-operative be registered and mainly operate?",
+    "region": "In {name}",
+    "redirect": "This co-operative falls under the co-operatives law of {name}.",
+    "go": "Open the {name} sheet",
+    "stay": {
+     "several": "In more than one province or territory (federal Act)"
+    }
+   }
+  }
+ },
+ {
+  "leaf": "GB/EWS",
+  "source": {
+   "title": "Co-operative and Community Benefit Societies Act 2014 (extent: Great Britain); Northern Ireland: Co-operative and Community Benefit Societies Act (Northern Ireland) 1969",
+   "url": "https://www.legislation.gov.uk/ukpga/2014/14/contents"
+  },
+  "stay": [
+   "ew"
+  ],
+  "redirects": {
+   "sct": "gb-sct",
+   "nir": "gb-nir"
+  },
+  "names": {
+   "sct": {
+    "en": "Scotland",
+    "fr": "Écosse"
+   },
+   "nir": {
+    "en": "Northern Ireland",
+    "fr": "Irlande du Nord"
+   }
+  },
+  "text": {
+   "en": {
+    "label": "Where will the co-operative be registered and mainly operate?",
+    "region": "In {name}",
+    "redirect": "This co-operative falls under the co-operatives law of {name}.",
+    "go": "Open the {name} sheet",
+    "stay": {
+     "ew": "In England or Wales"
+    }
+   },
+   "fr": {
+    "label": "Où la coopérative sera-t-elle constituée et exercera-t-elle surtout ses activités ?",
+    "region": "{name}",
+    "redirect": "Cette coopérative relève de la loi sur les coopératives de : {name}.",
+    "go": "Ouvrir la fiche {name}",
+    "stay": {
+     "ew": "En Angleterre ou au pays de Galles"
+    }
+   }
+  }
+ },
+ {
+  "leaf": "IN/MULTI",
+  "source": {
+   "title": "Multi-State Co-operative Societies Act, 2002; other co-operatives: State Co-operative Societies Acts (Constitution of India, Seventh Schedule, List II, entry 32)",
+   "url": "https://www.indiacode.nic.in/"
+  },
+  "stay": [
+   "multi"
+  ],
+  "redirects": {
+   "mh": "in-mh"
+  },
+  "names": {
+   "mh": {
+    "en": "Maharashtra",
+    "fr": "Maharashtra"
+   }
+  },
+  "text": {
+   "en": {
+    "label": "Where will the co-operative be registered and mainly operate?",
+    "region": "In {name}",
+    "redirect": "This co-operative falls under the co-operatives law of {name}.",
+    "go": "Open the {name} sheet",
+    "stay": {
+     "multi": "In more than one State (Multi-State Act)"
+    }
+   },
+   "fr": {
+    "label": "Où la coopérative sera-t-elle constituée et exercera-t-elle surtout ses activités ?",
+    "region": "{name}",
+    "redirect": "Cette coopérative relève de la loi sur les coopératives de : {name}.",
+    "go": "Ouvrir la fiche {name}",
+    "stay": {
+     "multi": "Dans plus d'un État (loi multi-États)"
+    }
+   }
+  }
+ }
+]

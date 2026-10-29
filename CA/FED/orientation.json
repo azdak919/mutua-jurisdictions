@@ -331,5 +331,142 @@
         "multi_stakeholder": "Several groups with different interests share the project and its decisions. The “{type}” form brings them together in a single co-operative."
       }
     }
+  },
+  "scope": {
+    "source": {
+      "title": "Loi canadienne sur les coopératives (L.C. 1998, ch. 1) : coopératives exerçant leurs activités dans plus d'une province ; ailleurs, loi provinciale ou territoriale",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-1.7/"
+    },
+    "stay": [
+      "several"
+    ],
+    "redirects": [
+      {
+        "option": "ab",
+        "jur": "ca-ab"
+      },
+      {
+        "option": "bc",
+        "jur": "ca-bc"
+      },
+      {
+        "option": "mb",
+        "jur": "ca-mb"
+      },
+      {
+        "option": "nb",
+        "jur": "ca-nb"
+      },
+      {
+        "option": "nl",
+        "jur": "ca-nl"
+      },
+      {
+        "option": "ns",
+        "jur": "ca-ns"
+      },
+      {
+        "option": "nt",
+        "jur": "ca-nt"
+      },
+      {
+        "option": "nu",
+        "jur": "ca-nu"
+      },
+      {
+        "option": "on",
+        "jur": "ca-on"
+      },
+      {
+        "option": "pe",
+        "jur": "ca-pe"
+      },
+      {
+        "option": "qc",
+        "jur": "ca-qc"
+      },
+      {
+        "option": "sk",
+        "jur": "ca-sk"
+      },
+      {
+        "option": "yt",
+        "jur": "ca-yt"
+      }
+    ],
+    "text": {
+      "fr": {
+        "label": "Où la coopérative sera-t-elle constituée et exercera-t-elle surtout ses activités ?",
+        "redirect": "Cette coopérative relève de la loi sur les coopératives de : {name}.",
+        "go": "Ouvrir la fiche {name}",
+        "options": {
+          "several": "Dans plusieurs provinces ou territoires (loi fédérale)",
+          "ab": "Alberta",
+          "bc": "Colombie-Britannique",
+          "mb": "Manitoba",
+          "nb": "Nouveau-Brunswick",
+          "nl": "Terre-Neuve-et-Labrador",
+          "ns": "Nouvelle-Écosse",
+          "nt": "Territoires du Nord-Ouest",
+          "nu": "Nunavut",
+          "on": "Ontario",
+          "pe": "Île-du-Prince-Édouard",
+          "qc": "Québec",
+          "sk": "Saskatchewan",
+          "yt": "Yukon"
+        },
+        "names": {
+          "ab": "Alberta",
+          "bc": "Colombie-Britannique",
+          "mb": "Manitoba",
+          "nb": "Nouveau-Brunswick",
+          "nl": "Terre-Neuve-et-Labrador",
+          "ns": "Nouvelle-Écosse",
+          "nt": "Territoires du Nord-Ouest",
+          "nu": "Nunavut",
+          "on": "Ontario",
+          "pe": "Île-du-Prince-Édouard",
+          "qc": "Québec",
+          "sk": "Saskatchewan",
+          "yt": "Yukon"
+        }
+      },
+      "en": {
+        "label": "Where will the co-operative be registered and mainly operate?",
+        "redirect": "This co-operative falls under the co-operatives law of {name}.",
+        "go": "Open the {name} sheet",
+        "options": {
+          "several": "In more than one province or territory (federal Act)",
+          "ab": "In Alberta",
+          "bc": "In British Columbia",
+          "mb": "In Manitoba",
+          "nb": "In New Brunswick",
+          "nl": "In Newfoundland and Labrador",
+          "ns": "In Nova Scotia",
+          "nt": "In Northwest Territories",
+          "nu": "In Nunavut",
+          "on": "In Ontario",
+          "pe": "In Prince Edward Island",
+          "qc": "In Québec",
+          "sk": "In Saskatchewan",
+          "yt": "In Yukon"
+        },
+        "names": {
+          "ab": "Alberta",
+          "bc": "British Columbia",
+          "mb": "Manitoba",
+          "nb": "New Brunswick",
+          "nl": "Newfoundland and Labrador",
+          "ns": "Nova Scotia",
+          "nt": "Northwest Territories",
+          "nu": "Nunavut",
+          "on": "Ontario",
+          "pe": "Prince Edward Island",
+          "qc": "Québec",
+          "sk": "Saskatchewan",
+          "yt": "Yukon"
+        }
+      }
+    }
   }
 }

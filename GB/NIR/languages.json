@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "gb-nir",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Co-operative and Community Benefit Societies Act (Northern Ireland) 1969 (enacted in English)",
+    "url": "https://www.legislation.gov.uk/apni/1969/24"
+  },
+  "default_reason": "Loi adoptée et publiée en anglais."
+}

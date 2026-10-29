@@ -1,0 +1,41 @@
+[
+ {
+  "id": "gb-nir", "path": "GB/NIR", "parser": "legislation_gov_uk",
+  "fetch": "https://www.legislation.gov.uk/apni/1969/24/data.xml",
+  "source_url": "https://www.legislation.gov.uk/apni/1969/24",
+  "law": "Co-operative and Community Benefit Societies Act (Northern Ireland) 1969",
+  "citation": "1969 c. 24 (N.I.), revised text on legislation.gov.uk",
+  "registry": "Financial Conduct Authority — Mutuals Public Register (Northern Ireland societies)",
+  "name": "Northern Ireland", "name_en": "Northern Ireland", "name_fr": "Irlande du Nord",
+  "country": "GB", "country_name": "United Kingdom", "country_name_en": "United Kingdom",
+  "base": "GB/EWS", "legal_system": "common_law", "cooperative_type": "registered society (co-operative)",
+  "official": ["en"], "default": "en", "doc_lang": "en",
+  "lang_source": {"title": "Co-operative and Community Benefit Societies Act (Northern Ireland) 1969 (enacted in English)", "url": "https://www.legislation.gov.uk/apni/1969/24"},
+  "lang_reason": "Loi adoptée et publiée en anglais.",
+  "scope_note": "Societies registered in Northern Ireland. Great Britain (England, Wales and Scotland) is governed by the Co-operative and Community Benefit Societies Act 2014 (leaves GB/EWS and GB/SCT).",
+  "support": ["Co-operative Alliance NI", "https://www.coopalliance.ni/"],
+  "minimums": {
+   "founding_members_min": {"value": 3, "article": "s. 2(1)"}
+  }
+ },
+ {
+  "id": "us-pr", "path": "US/PR", "parser": "pr_ogp_pdf",
+  "fetch": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cooperativas/239-2004/239-2004.pdf",
+  "source_url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cooperativas/239-2004/239-2004.pdf",
+  "law": "Ley General de Sociedades Cooperativas de Puerto Rico de 2004 (Ley Núm. 239 de 1 de septiembre de 2004, según enmendada)",
+  "citation": "Ley Núm. 239-2004, 5 L.P.R.A. §§ 4381 et seq.; texto con enmiendas hasta la Ley Núm. 49-2026 (Oficina de Gerencia y Presupuesto)",
+  "registry": "Departamento de Estado de Puerto Rico (Registro de Corporaciones) y Corporación Pública para la Supervisión y Seguro de Cooperativas (COSSEC)",
+  "name": "Puerto Rico", "name_en": "Puerto Rico", "name_fr": "Porto Rico",
+  "country": "US", "country_name": "United States", "country_name_en": "United States",
+  "base": "US/NY", "legal_system": "civil_law", "cooperative_type": "sociedad cooperativa",
+  "official": ["es", "en"], "default": "es", "doc_lang": "es",
+  "lang_source": {"title": "Ley Núm. 1-1993 (idiomas oficiales: español e inglés); ley de cooperativas publicada en español", "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cooperativas/239-2004/239-2004.pdf"},
+  "lang_reason": "Espagnol et anglais officiels ; la loi sur les coopératives est publiée en espagnol.",
+  "scope_note": "Co-operatives incorporated in Puerto Rico. Specialised laws apply to savings and credit co-operatives (Ley 255-2002) and youth co-operatives (Ley 220-2002).",
+  "support": ["Liga de Cooperativas de Puerto Rico", "https://www.liga.coop/"],
+  "minimums": {
+   "founding_members_min": {"value": 8, "article": "Art. 4.0"},
+   "board_min_seats": {"value": 3, "article": "Art. 15.0"}
+  }
+ }
+]
