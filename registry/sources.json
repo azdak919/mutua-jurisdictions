@@ -214,6 +214,41 @@
       "law_version": "Current"
     },
     {
+      "jurisdiction": "CA/NB",
+      "kind": "cooperatives",
+      "law": "Cooperatives Act (SNB 2019, c 24)",
+      "source_url": "https://laws.gnb.ca/en/document/cs/2019-C.24",
+      "law_version": "official consolidation"
+    },
+    {
+      "jurisdiction": "CA/NL",
+      "kind": "cooperatives",
+      "law": "Co-operatives Act (SNL 1998, c C-35.1)",
+      "source_url": "https://www.assembly.nl.ca/legislation/sr/statutes/c35-1.htm",
+      "law_version": "official consolidation"
+    },
+    {
+      "jurisdiction": "CA/NS",
+      "kind": "cooperatives",
+      "law": "Co-operative Associations Act (RSNS 1989, c 98)",
+      "source_url": "https://nslegislature.ca/sites/default/files/legc/statutes/co-operative%20associations.pdf",
+      "law_version": "official consolidation"
+    },
+    {
+      "jurisdiction": "CA/NT",
+      "kind": "cooperatives",
+      "law": "Co-operative Associations Act (RSNWT 1988, c C-19)",
+      "source_url": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/cooperative-associations/cooperative-associations.a.pdf",
+      "law_version": "official consolidation"
+    },
+    {
+      "jurisdiction": "CA/NU",
+      "kind": "cooperatives",
+      "law": "Co-operative Associations Act (RSNWT (Nu) 1988, c C-19)",
+      "source_url": "https://www.nunavutlegislation.ca/en/consolidated-law/co-operative-associations-act-consolidation",
+      "law_version": "official consolidation"
+    },
+    {
       "jurisdiction": "CA/ON",
       "kind": "cooperatives",
       "law": "Co-operative Corporations Act",
@@ -227,6 +262,13 @@
       "authority": "Ontario government",
       "source_url": "https://www.ontario.ca/laws/statute/90f32",
       "law_version": "Current"
+    },
+    {
+      "jurisdiction": "CA/PE",
+      "kind": "cooperatives",
+      "law": "Co-operative Associations Act (RSPEI 1988, c C-23)",
+      "source_url": "https://www.princeedwardisland.ca/sites/default/files/legislation/c-23-co-operative_associations_act.pdf",
+      "law_version": "official consolidation"
     },
     {
       "jurisdiction": "CA/QC",
@@ -256,6 +298,13 @@
       "law": "[TODO language / official languages rules if any]",
       "authority": "[TODO]",
       "law_version": "draft-scaffold"
+    },
+    {
+      "jurisdiction": "CA/YT",
+      "kind": "cooperatives",
+      "law": "Cooperative Associations Act (RSY 2002, c 43)",
+      "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0043/2002-0043_1.pdf",
+      "law_version": "official consolidation"
     },
     {
       "jurisdiction": "CN",
