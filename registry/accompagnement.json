@@ -123,6 +123,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "bg": {
+      "name": "Централен кооперативен съюз (ЦКС)",
+      "name_en": "Central Cooperative Union (CCU)",
+      "url": "https://cks.bg/",
+      "level": "national",
+      "leaf_path": "BG",
+      "reserve_min_pct": 10,
+      "reserve_law": "Закон за кооперациите, чл. 34, ал. 2",
+      "reserve_cap": "half"
+    },
     "br": {
       "name": "Alliance coopérative internationale (ICA)",
       "name_en": "International Cooperative Alliance (ICA)",
