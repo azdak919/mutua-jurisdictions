@@ -746,7 +746,7 @@
     "India Code",
     "https://www.indiacode.nic.in/"
    ],
-   "note": "Les coopératives relèvent des États (Constitution, 7e annexe, liste II, entrée 32) ; chaque État a sa loi (liste partielle, 28 États et 8 territoires)."
+   "note": "Les coopératives relèvent des États (Constitution, 7e annexe, liste II, entrée 32) ; chaque État a sa loi (liste partielle, 28 États et 8 territoires). Textes d'État : India Code injoignable depuis le robot (délai dépassé) et copies d'État numérisées (OCR illisible, ex. Kerala) — intégration en attente d'un texte exploitable."
   },
   {
    "country": "Pakistan",
@@ -1124,7 +1124,8 @@
     {
      "name": "Hong Kong (RAS)",
      "law": "Co-operative Societies Ordinance (Cap. 33)",
-     "url": "https://www.elegislation.gov.hk/hk/cap33"
+     "url": "https://www.elegislation.gov.hk/hk/cap33",
+     "leaf": "cn-hk"
     },
     {
      "name": "Macao (RAS)",
@@ -1133,7 +1134,7 @@
     }
    ],
    "source": null,
-   "note": "Hong Kong : texte officiel en ligne, intégration au prochain lot."
+   "note": ""
   },
   {
    "country": "Russie",
