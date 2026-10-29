@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CN/HK",
+  "name": "Hong Kong",
+  "name_en": "Hong Kong (SAR)",
+  "name_fr": "Hong Kong (RAS)",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "CN",
+  "country_name": "中国",
+  "country_name_en": "China",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative society",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Societies Ordinance (Cap. 33)",
+      "citation": "Cap. 33, Laws of Hong Kong, current version of 7 April 2022 (Hong Kong e-Legislation, Department of Justice)",
+      "source_url": "https://www.elegislation.gov.hk/hk/cap33",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Co-operative societies registered in the Hong Kong Special Administrative Region. Mainland China is governed by national law (leaf CN).",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative Societies Ordinance (Cap. 33)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative Societies Ordinance (Cap. 33)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Hong Kong (SAR))",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Hong Kong (SAR))",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}
