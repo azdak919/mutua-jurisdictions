@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CA/PE",
+  "name": "Prince Edward Island",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "CA",
+  "province": "PE",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Associations Act",
+      "citation": "RSPEI 1988, c C-23",
+      "source_url": "https://www.princeedwardisland.ca/sites/default/files/legislation/c-23-co-operative_associations_act.pdf",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative Associations Act (Prince Edward Island)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative Associations Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Prince Edward Island)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Prince Edward Island)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "Provincial. Official text: https://www.princeedwardisland.ca/sites/default/files/legislation/c-23-co-operative_associations_act.pdf",
+  "name_en": "Prince Edward Island",
+  "name_fr": "Île-du-Prince-Édouard",
+  "country_name": "Canada",
+  "country_name_en": "Canada",
+  "tier": "subnational",
+  "examples": {
+    "cities": "Charlottetown, Summerside, Montague…",
+    "regions": [
+      "Queens County",
+      "Prince County",
+      "Kings County"
+    ],
+    "name": "Charlottetown Workers Co-op",
+    "activity": "local services"
+  }
+}
