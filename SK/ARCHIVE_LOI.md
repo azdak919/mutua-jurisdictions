@@ -1,4 +1,4 @@
-# Slovakia — Obchodný zákonník (Commercial Code), Part Two, Title II — Družstvo
+# Slovakia — Obchodný zákonník (zákon č. 513/1991 Zb.), druhá časť, druhá hlava — Družstvo
 
 - **Citation:** Act No. 513/1991 Zb., § 221–260
 - **Official source:** <https://www.slov-lex.sk/ezbierka/pravne-predpisy/SK/ZZ/1991/513/>
