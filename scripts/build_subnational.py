@@ -10,7 +10,7 @@ Usage :
   python3 scripts/build_subnational.py           # (ré)écrit les feuilles et docs/SUBNATIONAL.md
   python3 scripts/build_subnational.py --census  # docs/SUBNATIONAL.md seulement (sans cache)
 """
-import json, os, re, subprocess, sys, urllib.request
+import collections, html as htmllib, json, os, re, subprocess, sys, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -30,6 +30,17 @@ def write(p, s):
 def fetch():
     CACHE.mkdir(parents=True, exist_ok=True)
     for L in LAWS:
+        for S in L.get("parts", []):
+            if not S.get("fetch"):
+                continue
+            dest = CACHE / f"{S['key']}.{S['kind']}"
+            req = urllib.request.Request(S["fetch"], headers={"User-Agent": "mutua-jurisdictions"})
+            with urllib.request.urlopen(req, timeout=180) as r:
+                dest.write_bytes(r.read())
+            if S["kind"] == "pdf":
+                subprocess.run(["pdftotext", "-layout", str(dest), str(CACHE / f"{S['key']}.txt")], check=True)
+        if "parts" in L:
+            continue
         ext = {"legislation_gov_uk": "xml", "hklm_zip": "zip"}.get(L["parser"], "pdf")
         dest = CACHE / f"{L['id']}.{ext}"
         req = urllib.request.Request(L["fetch"], headers={"User-Agent": "mutua-jurisdictions"})
@@ -124,6 +135,155 @@ def pr_ogp_pdf(L):
     return out
 
 
+HEAD = re.compile(r"^\s{0,14}(\d{1,3}[A-Z]{0,3})\.?\s{1,14}(\S.*?)\s*$")
+def toc_entries(lines):
+    ents, k = [], 0
+    while k < len(lines):
+        m = HEAD.match(lines[k])
+        if m:
+            title = m.group(2); j = k
+            pg = re.search(r"(?:\s*\.{2,}\s*|\s{2,})(\d{1,4})$", title)
+            while not pg and j + 1 < len(lines) and j - k < 2:
+                nx = lines[j + 1]
+                ind = lambda x: len(x) - len(x.lstrip())
+                if not nx.strip() or (HEAD.match(nx) and ind(nx) <= ind(lines[k]) + 4): break
+                j += 1; title += " " + nx.strip()
+                pg = re.search(r"(?:\s*\.{2,}\s*|\s{2,})(\d{1,4})$", title)
+            if pg:
+                t = title[:pg.start()].strip().rstrip(".").strip()
+                if t and t[0].isupper():
+                    ents.append((m.group(1), " ".join(t.split()), j)); k = j + 1; continue
+        k += 1
+    return ents
+def toc_nopage(lines):
+    """Table sans numéros de page (annexe NSW de la loi victorienne) : « N  Titre » + suites indentées."""
+    ents, k = [], 0
+    while k < len(lines):
+        m = re.match(r"^\s+(\d{1,3}[A-Z]?)\s{2,}(\S.*)$", lines[k])
+        if m:
+            t, j = m.group(2).strip(), k
+            while j + 1 < len(lines) and re.match(r"^\s{12,}[a-zA-Z(]", lines[j + 1]) and not re.match(r"^\s+\d", lines[j + 1]):
+                j += 1
+                t += " " + lines[j].strip()
+            if ents and int(re.match(r"\d+", m.group(1)).group()) < int(re.match(r"\d+", ents[-1][0]).group()):
+                break  # fin de la table de la loi locale
+            ents.append((m.group(1), " ".join(t.split()), j))
+            k = j + 1
+            continue
+        k += 1
+    return ents
+
+
+def au_pdf_text(path, start_after=None, stop_pat=None, seg_labels=None, lines_range=None, blk=None):
+    done = set()
+    raw = open(path, errors="ignore").read().split("\n")
+    if lines_range:
+        raw = raw[lines_range[0] - 1:lines_range[1]]
+    # En-têtes et pieds de page : lignes répétées situées près d'un saut de page (\f), jamais dans le corps.
+    zone, nonblank = set(), [k for k, x in enumerate(raw) if x.strip()]
+    starts = [i for i, k in enumerate(nonblank) if raw[k].startswith("\f")]
+    for i in starts:
+        zone.update(nonblank[max(0, i - 4):i] + nonblank[i:i + 4])
+    lines = [x.lstrip("\f") for x in raw]
+    ents = toc_entries(lines) or toc_nopage(lines)
+    pos = ents[-1][2] + 1
+    if start_after:
+        pos = max(pos, next(k for k, s in enumerate(lines) if re.match(start_after, s)))
+    cnt = collections.Counter(" ".join(lines[k].split()) for k in zone)
+    rep = {k for k, v in cnt.items() if v >= 5}
+    hdr = lambda k, st: k in zone and (" ".join(st.split()) in rep or re.search(r"(Act|Law|Regulations?)( \([A-Za-z ]+\))? (Act )?\d{4}\s+\d{1,4}$|^\d{1,4}\s+\S.*(Act|Law) \d{4}", " ".join(st.split())))
+    found = []
+    for num, title, _ in ents:
+        w = re.escape(" ".join(title.split()[:3]))
+        w = w.replace(r"\ ", r"\s+")
+        pat = re.compile(r"^(?:S\. ?[\w()]+\s+)?\s{0,26}" + re.escape(num) + r"\.?\s+" + w)
+        for k in range(pos, len(lines)):
+            if pat.match(lines[k]):
+                found.append((num, title, k)); pos = k + 1; break
+    end = len(lines)
+    if stop_pat:
+        end = next((k for k in range(found[-1][2] if found else 0, len(lines)) if re.match(stop_pat, lines[k].strip())), len(lines))
+    out, seg, prevn = [], 0, 0
+    for i, (num, title, k) in enumerate(found):
+        n = int(re.match(r"\d+", num).group())
+        if n < prevn:
+            seg += 1
+        prevn = n
+        lab = (seg_labels[seg] if seg_labels and seg < len(seg_labels) else (f"Sch {seg} cl " if seg else ""))
+        stop = found[i + 1][2] if i + 1 < len(found) else end
+        # sauter les lignes de titre (titre sur 1-3 lignes)
+        body, consumed, tl = [], 0, len(title)
+        acc = re.match(r"^(?:S\. ?[\w()]+\s+)?\s*\d+[A-Z]*\.?\s+(.*)$", lines[k]).group(1)
+        k2 = k + 1
+        while len(" ".join(acc.split())) < tl and k2 < stop and lines[k2].strip() and not re.match(r"^\s*\(", lines[k2]):
+            acc += " " + lines[k2].strip(); k2 += 1
+        tail = False  # titre de partie/division entre deux sections : tout le reste jusqu'à la section suivante
+        for kk in range(k2, stop):
+            s = lines[kk]
+            st = re.sub(r"\s{3,}S\. ?\d+[A-Z]*\s*$", "", s).strip()
+            if tail or (st and hdr(kk, st)):
+                continue
+            if re.match(r"^(PART|DIVISION|SUBDIVISION|CHAPTER|Part|Division|Subdivision|Chapter)\s+\d+[A-Z.\d]*\b", st) and (not body or body[-1].endswith((".", ";", ":", "]", "—"))):
+                if kk not in zone:
+                    tail = True
+                continue
+            if blk and any(re.match(b["at"], st) for b in blk if b["num"] not in done):
+                b = next(b for b in blk if b["num"] not in done and re.match(b["at"], st))
+                done.add(b["num"])
+                out.append({"seg": seg, "num": lab + num, "head": title, "text": body or ["[No text.]"]})
+                num, title, lab, body = b["num"], b["head"], "", []
+                continue
+            if not st or re.fullmatch(r"(page )?\d{1,4}", st, re.I) or re.match(r"^(Authorised|Page \d|\[PCO|As at \d|Published on|Effective:|Republication|R\d+\s*$|Official Version|Compilation No|s{1,2}\. ?\d+[A-Z]*(-\d+[A-Z]*)?$|S\. ?\d+[A-Z]*$|page \d+\b|.*Official Version|.*\s{3,}(Part|Division|Subdivision|Schedule|Chapter)\s+\d+[A-Z]?$|Endnotes$|Annexure$|R\d+\s{3,}|\d\d/\d\d/\d\d\s|Section \d+[A-Z]*$|Modification \[[\w.]+\]$|.*Effective: \d\d/)", st):
+                continue
+            st = " ".join(st.split())
+            if re.fullmatch(r"(cl|r|s)\. ?\d+[A-Z]*", st):
+                continue
+            if body and not re.match(r"^(\(\w{1,5}\)|Note|Penalty|Example|\[)", st) and not body[-1].endswith((".", ":", ";", "—", "]")):
+                body[-1] += ("" if re.search(r"\w-$", body[-1]) and not body[-1].endswith(("co-", "Co-")) else " ") + st
+            else:
+                body.append(st)
+        out.append({"seg": seg, "num": lab + num, "head": title, "text": body or ["[No text.]"]})
+    return out
+
+
+# --- Australie : textes des offices de rédaction des États (HTML « PCO » et PDF autorisés) ---
+HEADING_LINE = re.compile(r"^(CHAPTER|PART|DIVISION|SUBDIVISION|Chapter|Part|Division|Subdivision)\s+\d+[A-Z]*\b")
+
+
+def pco_text(frag):
+    frag = re.sub(r"(?is)<script.*?</script>|<style.*?</style>", "", frag)
+    frag = re.sub(r'(?i)<span class="ListNumber">([^<]*)</span>', r"\1 ", frag)
+    frag = re.sub(r"(?i)<(blockquote|p|div|tr|li|br)[^>]*>", "\n", frag)
+    t = htmllib.unescape(re.sub(r"<[^>]+>", "", frag))
+    out = [" ".join(x.split()) for x in t.split("\n") if x.strip() and not HEADING_LINE.match(x.strip())]
+    return [x for x in out if not x.startswith("<")]
+
+
+def pco_html(S):
+    s = (CACHE / f"{S['key']}.html").read_text(errors="ignore")
+    pa = re.compile(r'<P class="HeadingParagraph"><a name="(?:sch\.(\d+)-)?sec\.([\w.]+)"></a><B class="HeadingStyle">[^<]*</B><span class="HeadingName">(.*?)</span></P>', re.I | re.S)
+    pb = re.compile(r'<a name="GS([\w.]+)@EN"></a><B class="HeadingStyle">[^<]*</B>(?:&nbsp;|\s)*<B class="HeadingStyle">(.*?)</B>', re.I | re.S)
+    ms = [(m, m.group(1), m.group(2), m.group(3)) for m in pa.finditer(s)] or [(m, None, m.group(1), m.group(2)) for m in pb.finditer(s)]
+    out = []
+    for k, (m, sch, num, head) in enumerate(ms):
+        body = s[m.end():ms[k + 1][0].start() if k + 1 < len(ms) else len(s)]
+        body = re.split(r'<div class="(?:Chapter|Part|Division|Schedule)HeadingParagraph"|<div class="footer|id="footer|<footer|<a name="(?:Gs|Sc|JS)|class="PartHeadingParagraph"', body)[0]
+        body = re.sub(r"<[^>]*$", "", body)
+        head = " ".join(htmllib.unescape(re.sub("<[^>]+>", "", head)).split())
+        out.append({"num": f"Sch {sch} cl {num}" if sch else num, "head": head, "text": pco_text(body) or ["[No text.]"]})
+    js = s.find('<a name="JS1@EN">')
+    if js > 0:  # annexes (variante Tasmanie) : un seul bloc, en texte
+        out.append({"num": "Schedules", "head": "Schedules 1–4", "text": pco_text(re.split(r"<footer|id=\"footer", s[js:])[0])})
+    return out
+
+
+def au_pdf(S):
+    o = S.get("opts", {})
+    arts = au_pdf_text(CACHE / f"{S['key']}.txt", o.get("start_after"), o.get("stop"), o.get("segments"), o.get("lines"), o.get("blocks"))
+    keep = o.get("keep_segments")
+    return [a for a in arts if a["seg"] not in o.get("drop_segments", []) and (keep is None or a["seg"] in keep)]
+
+
 INTENTS = [
     ("Co-operative basis / principles", r"principle|objet|objetivo|autonom|societies which may|meaning of|principio"),
     ("Name", r"\bname\b|nombre|razón social"),
@@ -167,16 +327,43 @@ def mins_text(L):
     return out
 
 
+def sec_title(a, short=None):
+    n = a["num"]
+    if not n[0].isdigit():
+        n = n.replace("Sch ", "Schedule ").replace(" cl ", ", clause ")
+        return f"{short} {n}. {a['head']}" if short else f"{n}. {a['head']}"
+    return f"{short} {n}. {a['head']}" if short else f"Section {n}. {a['head']}"
+
+
 def build_leaf(L):
     leaf = ROOT / L["path"]
-    arts = globals()[L["parser"]](L)
-    prefix = "s. " if L["parser"] in ("legislation_gov_uk", "hklm_zip") else "Art. "
-    rows = concord(arts, prefix)
+    if "parts" in L:  # loi en plusieurs textes (Australie : loi nationale + loi locale d'application)
+        parts = [(P, globals()[P["parser"]](P) if P.get("parser") else None) for P in L["parts"]]
+        arts = next(a for P, a in parts if P.get("main"))
+        prefix = "s. "
+        body = [header(L), "> Section-by-section archive prepared by Mutua from the official texts linked below, for navigation. The official text prevails.", ""]
+        for P, pa in parts:
+            body += [f"## {P['title']}", "", f"- **Citation:** {P['citation']}", f"- **Official source:** <{P['source_url']}>"]
+            body += [f"- **Text source:** <{P['fetch']}>"] if P.get("fetch") else []
+            body.append("")
+            if P.get("note"):
+                body += [f"> {P['note']}", ""]
+            if pa is None:
+                body += [f"> **Not archived.** {P['missing']}", ""]
+                continue
+            for a in pa:
+                body += [f"### {sec_title(a, None if P.get('main') else P.get('short'))}", "", "```text"] + a["text"] + ["```", ""]
+        n_arch = sum(len(pa) for _, pa in parts if pa)
+    else:
+        arts = globals()[L["parser"]](L)
+        prefix = "s. " if L["parser"] in ("legislation_gov_uk", "hklm_zip") else "Art. "
+        body = [header(L), "> Article-by-article archive prepared by Mutua from the official text linked below, for navigation. The official text prevails.", "",
+                f"Text source: <{L['fetch']}>.", ""]
+        for a in arts:
+            body += [f"### {a['title']}", "", "```text"] + a["text"] + ["```", ""]
+        n_arch = len(arts)
+    rows = concord([a for a in arts if a["num"][0].isdigit()], prefix)
     ref = dict(rows)
-    body = [header(L), "> Article-by-article archive prepared by Mutua from the official text linked below, for navigation. The official text prevails.", "",
-            f"Text source: <{L['fetch']}>.", ""]
-    for a in arts:
-        body += [f"### {a['title']}", "", "```text"] + a["text"] + ["```", ""]
     write(leaf / "ARCHIVE_LOI.md", "\n".join(body))
     mins = mins_text(L)
     write(leaf / "CONCORDANCE.md", "\n".join([header(L), "## Mutua intent → provision of the law", "", "| Mutua intent | Provision(s) |", "|---|---|"]
@@ -236,7 +423,7 @@ def build_leaf(L):
               {"file": "STATUTS_TYPE.md", "title": f"Articles template ({L['name_en']})", "language": "en", "bot_counterpart": None},
               {"file": "REGLEMENT_REGIE_INTERNE.md", "title": f"By-laws template ({L['name_en']})", "language": "en", "bot_counterpart": None}]}
     write(leaf / "REF" / "BLUEPRINT.json", json.dumps(bp, ensure_ascii=False, indent=2))
-    print(L["id"], len(arts), "provisions,", len(rows), "intents")
+    print(L["id"], n_arch, "provisions,", len(rows), "intents")
 
 
 # Question de portée sur la fiche parente : où la coop est-elle enregistrée ?
@@ -253,10 +440,48 @@ def build_scopes():
         write(ROOT / S["leaf"] / "orientation_scope.json", json.dumps(scope, ensure_ascii=False, indent=2))
 
 
+# Fiches parentes « aiguillage » (pays sans loi coopérative fédérale : Australie).
+PARENTS = json.loads((DATA / "parents.json").read_text()) if (DATA / "parents.json").exists() else []
+
+
+def build_parents():
+    by_id = {L["id"]: L for L in LAWS}
+    for P in PARENTS:
+        leaf = ROOT / P["path"]
+        kids = [by_id[k] for k in P["children"]]
+        hd = "\n".join([f"# {P['name_en']} — {P['law']}", "", f"- **Citation:** {P['citation']}", f"- **Official source:** <{P['source_url']}>", ""])
+        rows = [f"| {k['name_en']} | [{k['law']}]({k['source_url']}) | `{k['id']}` |" for k in kids]
+        write(leaf / "CONCORDANCE.md", "\n".join([hd, P["note"], "", "## Where is the co-operative registered?", "",
+              "| State / Territory | Law | Mutua sheet |", "|---|---|---|"] + rows))
+        write(leaf / "README.md", "\n".join([hd.rstrip(), f"- **Path:** `{P['path']}`", "", P["note"], "",
+              "This sheet only routes to the State and Territory sheets: the Studio asks where the co-operative will be registered.", "",
+              "## Sheets", ""] + [f"- [`{k['path']}`](../{k['path'].split('/', 1)[1]}/README.md) — {k['name_en']}: {k['law']}" for k in kids]))
+        fo = json.loads((ROOT / kids[0]["path"] / "form_options.json").read_text())
+        fo.pop("legal_minimums", None)
+        fo["jurisdiction"] = P["path"]
+        write(leaf / "form_options.json", json.dumps(fo, ensure_ascii=False, indent=2))
+        lj = {"schema_version": "1.0", "jurisdiction": P["id"], "official": ["en"], "default": "en", "choice": "fixed", "basis": "statute",
+              "source": {"title": P["law"], "url": P["source_url"]}, "default_reason": "Lois adoptées et publiées en anglais."}
+        write(leaf / "languages.json", json.dumps(lj, ensure_ascii=False, indent=2))
+        bp = {"schema_version": "1.0", "jurisdiction": P["path"], "name": P["name_en"], "name_en": P["name_en"], "name_fr": P["name_fr"],
+              "status": "scaffold", "primary_language": "en", "country": P["country"], "country_name": P["name_en"], "country_name_en": P["name_en"],
+              "tier": "national_router", "legal_system": "common_law", "cooperative_type": "co-operative",
+              "maintained_by": "Unassigned — official source verified 2026-10-29", "latest_release": None,
+              "monitored_laws": [{"id": "cooperative_law", "name": P["law"], "citation": P["citation"], "source_url": P["source_url"],
+                                  "bot_config": None, "governance_doc": "CONCORDANCE.md", "monitored": False}],
+              "notes": P["note"], "routes_to": P["children"],
+              "governance_documents": [{"file": "CONCORDANCE.md", "title": f"Routing — {P['name_en']}", "language": "en", "bot_counterpart": None}]}
+        write(leaf / "REF" / "BLUEPRINT.json", json.dumps(bp, ensure_ascii=False, indent=2))
+        print(P["id"], "→", len(kids), "sheets")
+
+
 def census_md():
     C = json.loads((DATA / "census.json").read_text())
-    have = {p.parent.parent.relative_to(ROOT).as_posix().lower().replace("/", "-") for p in ROOT.glob("*/*/REF/BLUEPRINT.json")}
-    have |= {p.parent.parent.relative_to(ROOT).as_posix().lower() for p in ROOT.glob("*/REF/BLUEPRINT.json")}
+    # Une « fiche » = feuille dont la loi est archivée (ARCHIVE_LOI.md). Une ébauche (BLUEPRINT seul) n'est pas une fiche.
+    leaf_id = lambda p: p.parent.relative_to(ROOT).as_posix().lower().replace("/", "-")
+    scaf = {leaf_id(p.parent) for p in ROOT.glob("*/*/REF/BLUEPRINT.json")} | {leaf_id(p.parent) for p in ROOT.glob("*/REF/BLUEPRINT.json")}
+    have = {leaf_id(p) for p in ROOT.glob("*/*/ARCHIVE_LOI.md")} | {leaf_id(p) for p in ROOT.glob("*/ARCHIVE_LOI.md")}
+    scaf -= have
     lab = {"national": "National", "subnational": "Infranational", "mixed": "Mixte", "unexamined": "Non examiné"}
     rows, n = [], {"subnational": 0, "mixed": 0, "national": 0, "unexamined": 0}
     miss, added = 0, 0
@@ -265,10 +490,11 @@ def census_md():
         units = c.get("units", [])
         cells = []
         for u in units:
-            st = "fiche" if u.get("leaf") and u["leaf"] in have else {"source_missing": "source manquante", "national_rules": "sans fiche (règles de constitution nationales)"}.get(u.get("status"), "à intégrer")
+            st = "fiche" if u.get("leaf") in have else {"source_missing": "source manquante", "national_rules": "sans fiche (règles de constitution nationales)"}.get(
+                u.get("status"), "ébauche sans loi archivée" if u.get("leaf") in scaf else "à intégrer")
             if st == "source manquante":
                 miss += 1
-            cells.append(f"{u['name']} — {u['law']}" + (f" ([source]({u['url']}))" if u.get("url") else "") + f" · **{st}**" + (f" `{u['leaf']}`" if st == "fiche" else ""))
+            cells.append(f"{u['name']} — {u['law']}" + (f" ([source]({u['url']}))" if u.get("url") else "") + f" · **{st}**" + (f" `{u['leaf']}`" if u.get("leaf") in have | scaf else ""))
         src = f"[{c['source'][0]}]({c['source'][1]})" if c.get("source") else "—"
         rows.append(f"| {c['country']} | {lab[c['model']]} | {c['national']} | {'<br>'.join(cells) or '—'} | {src} | {c.get('note', '')} |")
     head = ["# Sous-juridictions coopératives — recensement", "",
@@ -277,7 +503,8 @@ def census_md():
             "Aucune donnée inventée : une unité sans texte officiel accessible en ligne est marquée **source manquante**.", "",
             f"- Pays examinés : {len(C['countries']) - n['unexamined']} — loi infranationale : {n['subnational']}, mixte : {n['mixed']}, nationale : {n['national']}.",
             f"- Unités infranationales recensées : {sum(len(c.get('units', [])) for c in C['countries'])} ; avec fiche Mutua : "
-            f"{sum(1 for c in C['countries'] for u in c.get('units', []) if u.get('leaf') in have)} ; source manquante : {miss}.", "",
+            f"{sum(1 for c in C['countries'] for u in c.get('units', []) if u.get('leaf') in have)} (loi archivée) ; ébauches sans loi archivée : "
+            f"{sum(1 for c in C['countries'] for u in c.get('units', []) if u.get('leaf') in scaf and u.get('leaf') not in have and u.get('status') not in ('source_missing', 'national_rules'))} ; source manquante : {miss}.", "",
             "Généré par `python3 scripts/build_subnational.py --census` depuis `scripts/subnational/census.json`.", "",
             "| Pays | Modèle | Loi nationale | Unités infranationales (loi · état) | Source | Note |", "|---|---|---|---|---|---|"]
     write(ROOT / "docs" / "SUBNATIONAL.md", "\n".join(head + rows))
@@ -289,5 +516,6 @@ if __name__ == "__main__":
             fetch()
         for L in LAWS:
             build_leaf(L)
+        build_parents()
         build_scopes()
     census_md()

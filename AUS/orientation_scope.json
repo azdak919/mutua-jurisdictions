@@ -1,0 +1,93 @@
+{
+  "source": {
+    "title": "Co-operatives (Adoption of National Law) Act 2012 (NSW), Appendix — Co-operatives National Law, applied by each State and Territory; Co-operatives Act 2009 (WA)",
+    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029"
+  },
+  "stay": [],
+  "redirects": [
+    {
+      "option": "act",
+      "jur": "aus-act"
+    },
+    {
+      "option": "nsw",
+      "jur": "aus-nsw"
+    },
+    {
+      "option": "nt",
+      "jur": "aus-nt"
+    },
+    {
+      "option": "qld",
+      "jur": "aus-qld"
+    },
+    {
+      "option": "sa",
+      "jur": "aus-sa"
+    },
+    {
+      "option": "tas",
+      "jur": "aus-tas"
+    },
+    {
+      "option": "vic",
+      "jur": "aus-vic"
+    },
+    {
+      "option": "wa",
+      "jur": "aus-wa"
+    }
+  ],
+  "text": {
+    "en": {
+      "label": "In which State or Territory will the co-operative be registered?",
+      "redirect": "Australia has no federal co-operatives law: this co-operative falls under the law of {name}.",
+      "go": "Open the {name} sheet",
+      "options": {
+        "act": "Australian Capital Territory",
+        "nsw": "New South Wales",
+        "nt": "Northern Territory",
+        "qld": "Queensland",
+        "sa": "South Australia",
+        "tas": "Tasmania",
+        "vic": "Victoria",
+        "wa": "Western Australia"
+      },
+      "names": {
+        "act": "Australian Capital Territory",
+        "nsw": "New South Wales",
+        "nt": "Northern Territory",
+        "qld": "Queensland",
+        "sa": "South Australia",
+        "tas": "Tasmania",
+        "vic": "Victoria",
+        "wa": "Western Australia"
+      }
+    },
+    "fr": {
+      "label": "Dans quel État ou territoire la coopérative sera-t-elle enregistrée ?",
+      "redirect": "L’Australie n’a pas de loi fédérale sur les coopératives : cette coopérative relève de la loi de : {name}.",
+      "go": "Ouvrir la fiche {name}",
+      "options": {
+        "act": "Territoire de la capitale australienne",
+        "nsw": "Nouvelle-Galles du Sud",
+        "nt": "Territoire du Nord",
+        "qld": "Queensland",
+        "sa": "Australie-Méridionale",
+        "tas": "Tasmanie",
+        "vic": "Victoria",
+        "wa": "Australie-Occidentale"
+      },
+      "names": {
+        "act": "Territoire de la capitale australienne",
+        "nsw": "Nouvelle-Galles du Sud",
+        "nt": "Territoire du Nord",
+        "qld": "Queensland",
+        "sa": "Australie-Méridionale",
+        "tas": "Tasmanie",
+        "vic": "Victoria",
+        "wa": "Australie-Occidentale"
+      }
+    }
+  }
+}

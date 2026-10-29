@@ -4,7 +4,7 @@
   "name": "Union africaine (coordination)",
   "status": "scaffold",
   "primary_language": "en",
-  "country": "AU",
+  "country": "XAU",
   "legal_system": "mixed",
   "cooperative_type": "co-operative",
   "maintained_by": "Mutua scaffold — needs Domain Maintainer",
@@ -20,7 +20,7 @@
       "monitored": true
     }
   ],
-  "notes": "jurisdiction as regional body; do not invent an AU co-op code. Point adopters to national leaves.",
+  "notes": "jurisdiction as regional body; do not invent an AU co-op code. Point adopters to national leaves. Country code XAU (not ISO): ISO 3166 AU is Australia, whose sheets live under AUS/.",
   "name_en": "African Union (coordination only)",
   "country_name": "Union africaine",
   "country_name_en": "African Union",

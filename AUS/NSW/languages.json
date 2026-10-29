@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "aus-nsw",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Co-operatives (Adoption of National Law) Act 2012 No 29 (NSW) (enacted in English)",
+    "url": "https://legislation.nsw.gov.au/view/html/inforce/current/act-2012-029"
+  },
+  "default_reason": "Loi adoptée et publiée en anglais."
+}

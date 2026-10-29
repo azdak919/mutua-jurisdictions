@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "aus-vic",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Co-operatives National Law Application Act 2013 (Vic) (enacted in English)",
+    "url": "https://www.legislation.vic.gov.au/in-force/acts/co-operatives-national-law-application-act-2013"
+  },
+  "default_reason": "Loi adoptée et publiée en anglais."
+}
