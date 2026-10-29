@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "SK",
+  "name": "Slovakia",
+  "name_en": "Slovakia",
+  "name_fr": "Slovaquie",
+  "status": "scaffold",
+  "primary_language": "sk",
+  "country": "SK",
+  "country_name": "Slovakia",
+  "country_name_en": "Slovakia",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "družstvo",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Obchodný zákonník (Commercial Code), Part Two, Title II — Družstvo",
+      "citation": "Act No. 513/1991 Zb., § 221–260",
+      "source_url": "https://www.slov-lex.sk/ezbierka/pravne-predpisy/SK/ZZ/1991/513/",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Obchodný zákonník (Commercial Code), Part Two, Title II — Družstvo",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Obchodný zákonník (Commercial Code), Part Two, Title II — Družstvo",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Slovakia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Slovakia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.slov-lex.sk/ezbierka/pravne-predpisy/SK/ZZ/1991/513/",
+  "examples": []
+}

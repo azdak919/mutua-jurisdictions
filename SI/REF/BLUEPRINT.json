@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "SI",
+  "name": "Slovenia",
+  "name_en": "Slovenia",
+  "name_fr": "Slovénie",
+  "status": "scaffold",
+  "primary_language": "sl",
+  "country": "SI",
+  "country_name": "Slovenia",
+  "country_name_en": "Slovenia",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "zadruga",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Zakon o zadrugah (ZZad) — Cooperatives Act",
+      "citation": "Uradni list RS, št. 97/09 – UPB2 and 121/21",
+      "source_url": "https://pisrs.si/pregledPredpisa?id=ZAKO217",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Zakon o zadrugah (ZZad) — Cooperatives Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Zakon o zadrugah (ZZad) — Cooperatives Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Slovenia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Slovenia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://pisrs.si/pregledPredpisa?id=ZAKO217",
+  "examples": []
+}
