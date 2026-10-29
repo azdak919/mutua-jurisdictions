@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "NO",
+  "name": "Norway",
+  "name_en": "Norway",
+  "name_fr": "Norvège",
+  "status": "scaffold",
+  "primary_language": "nn",
+  "country": "NO",
+  "country_name": "Norway",
+  "country_name_en": "Norway",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "samvirkeforetak (SA)",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Lov om samvirkeforetak (samvirkelova) — Co-operatives Act",
+      "citation": "LOV-2007-06-29-81",
+      "source_url": "https://lovdata.no/dokument/NL/lov/2007-06-29-81",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Lov om samvirkeforetak (samvirkelova) — Co-operatives Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Lov om samvirkeforetak (samvirkelova) — Co-operatives Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Norway)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Norway)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://lovdata.no/dokument/NL/lov/2007-06-29-81",
+  "examples": []
+}

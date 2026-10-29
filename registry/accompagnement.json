@@ -483,6 +483,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "is": {
+      "name": "Samband íslenskra samvinnufélaga",
+      "name_en": "Federation of Icelandic Cooperative Societies",
+      "url": "https://www.samvinna.is/",
+      "level": "national",
+      "leaf_path": "IS",
+      "reserve_min_pct": 10,
+      "reserve_law": "Lög um samvinnufélög nr. 22/1991, art. 54",
+      "reserve_cap": "law"
+    },
     "it": {
       "name": "Legacoop",
       "name_en": "Legacoop",
@@ -559,6 +569,16 @@
       "url": "https://www.cooperatie.nl/",
       "level": "national",
       "leaf_path": "NL",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "no": {
+      "name": "Samvirkene",
+      "name_en": "Samvirkene",
+      "url": "https://www.samvirkene.no/",
+      "level": "national",
+      "leaf_path": "NO",
       "reserve_min_pct": 10,
       "reserve_law": null,
       "reserve_cap": "half"
