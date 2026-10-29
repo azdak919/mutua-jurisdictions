@@ -8805,7 +8805,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Missouri co-operative / association statute (verify)",
+          "title": "RSMo ch. 357 — Cooperative Companies",
           "url": "https://www.mo.gov/government/legislative-branch/"
         },
         "ui_ready": true,
@@ -8824,7 +8824,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Missouri co-operative / association statute (verify)",
+      "law_name": "RSMo ch. 357 — Cooperative Companies",
       "source_url": "https://www.mo.gov/government/legislative-branch/",
       "legal_system": "common_law",
       "publication": {
@@ -8937,7 +8937,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Montana co-operative / association statute (verify)",
+          "title": "Mont. Code Ann. tit. 35 ch. 15 — Cooperative Associations",
           "url": "https://leg.mt.gov/"
         },
         "ui_ready": true,
@@ -8956,7 +8956,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Montana co-operative / association statute (verify)",
+      "law_name": "Mont. Code Ann. tit. 35 ch. 15 — Cooperative Associations",
       "source_url": "https://leg.mt.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -10525,7 +10525,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "West Virginia co-operative / association statute (verify)",
+          "title": "W. Va. Code ch. 19 art. 4 — Cooperative Associations",
           "url": "https://www.wvlegislature.gov/"
         },
         "ui_ready": true,
@@ -10544,7 +10544,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "West Virginia co-operative / association statute (verify)",
+      "law_name": "W. Va. Code ch. 19 art. 4 — Cooperative Associations",
       "source_url": "https://www.wvlegislature.gov/",
       "legal_system": "common_law",
       "publication": {
