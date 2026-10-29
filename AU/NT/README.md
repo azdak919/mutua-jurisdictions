@@ -20,3 +20,7 @@
 4. When ready for handbook UI: add compiler pack + set status to `live` in `registry/registry.json (catalogue) + leaf REF/BLUEPRINT.json`.
 
 **Never** paste another country’s statute text. Local law always wins.
+
+## Get support
+
+[Business Council of Co-operatives and Mutuals](https://bccm.coop/)
