@@ -501,18 +501,33 @@
   "leaf": "IN/MULTI",
   "source": {
    "title": "Multi-State Co-operative Societies Act, 2002; other co-operatives: State Co-operative Societies Acts (Constitution of India, Seventh Schedule, List II, entry 32)",
-   "url": "https://www.indiacode.nic.in/"
+   "url": "https://indiacode.gov.in/"
   },
   "stay": [
    "multi"
   ],
   "redirects": {
-   "mh": "in-mh"
+   "mh": "in-mh",
+   "gj": "in-gj",
+   "hr": "in-hr",
+   "tg": "in-tg"
   },
   "names": {
    "mh": {
     "en": "Maharashtra",
     "fr": "Maharashtra"
+   },
+   "gj": {
+    "en": "Gujarat",
+    "fr": "Gujarat"
+   },
+   "hr": {
+    "en": "Haryana",
+    "fr": "Haryana"
+   },
+   "tg": {
+    "en": "Telangana",
+    "fr": "Telangana"
    }
   },
   "text": {

@@ -34,6 +34,8 @@ def fetch():
             if not S.get("fetch"):
                 continue
             dest = CACHE / f"{S['key']}.{S['kind']}"
+            if dest.exists():
+                continue
             req = urllib.request.Request(S["fetch"], headers={"User-Agent": "mutua-jurisdictions"})
             with urllib.request.urlopen(req, timeout=180) as r:
                 dest.write_bytes(r.read())
@@ -351,6 +353,80 @@ def margin_pdf(S):
             t.append(st)
     for a in out:
         a["text"] = a["text"] or ["[No text.]"]
+    return out
+
+
+# --- Inde : PDF consolidés d'India Code (notes marginales et notes de bas de page en plus petit corps) ---
+def fontsize_lines(pdf, toc=False):
+    """Lignes du corps du texte : seuls les fragments au corps dominant sont gardés (sans notes marginales,
+    notes de bas de page, appels de note en exposant, en-têtes ni filigrane)."""
+    import pymupdf  # lecture locale du PDF officiel
+    d = pymupdf.open(pdf)
+    sz = collections.Counter()
+    for p in d:
+        for b in p.get_text("dict")["blocks"]:
+            for l in b.get("lines", []):
+                for s in l["spans"]:
+                    if s["text"].strip():
+                        sz[round(s["size"])] += len(s["text"])
+    body = sz.most_common(1)[0][0]
+    out = []
+    for p in d:
+        rows = collections.defaultdict(list)
+        for b in p.get_text("dict")["blocks"]:
+            for l in b.get("lines", []):
+                if abs(l["dir"][1]) > 0.1:
+                    continue
+                for s in l["spans"]:
+                    if s["text"].strip() and (body - 1 if not toc else 8) <= round(s["size"]) <= body + 2:
+                        rows[round(s["bbox"][3] / 3)].append((s["bbox"][0], s["text"]))
+        out += [" ".join(" ".join(t for _, t in sorted(rows[y])).split()) for y in sorted(rows)]
+    return out
+
+
+def fontsize_pdf(S):
+    o = S.get("opts", {})
+    lines = fontsize_lines(CACHE / f"{S['key']}.pdf")
+    at = [k for k, x in enumerate(lines) if re.match(o["body_start"], x)][o.get("body_nth", 1)] - o.get("body_back", 0)
+    alll = fontsize_lines(CACHE / f"{S['key']}.pdf", toc=True)  # table des matières : parfois en plus petit corps
+    at2 = [k for k, x in enumerate(alll) if re.match(o["body_start"], x)][o.get("body_nth", 1)]
+    toc = []
+    for x in alll[:at2]:
+        m = re.match(r"^(\d{1,3})(?:[-.]?([A-Z]{1,2}))?\.\s?(?:([A-Z]{1,2})\s+(?=[A-Z]))?\s*(\S.*?)(?:\s+\d{1,4})?\s*$", x)
+        if m:
+            n = m.group(1) + (m.group(2) or m.group(3) or "")
+            if not toc or n != toc[-1][0]:
+                toc.append([n, m.group(4).rstrip(".")])
+        elif toc and x[:1].islower() and not toc[-1][1].endswith("."):
+            toc[-1][1] += " " + x.rstrip(".")
+    out, cur, ti = [], None, 0
+    for x in lines[at + 1:]:
+        x = re.sub(r"^\*+\s*(?=\[?\d)", "", x)  # astérisques d'amendement devant le numéro
+        m = re.match(r"^\[?(\d{1,3})(?:[-.]?\s?([A-Z]{1,2}))?\.\s*(?=\S)", x)
+        n = m and m.group(1) + (m.group(2) or "")
+        hit = next((j for j in range(ti, min(ti + o.get("window", 5), len(toc))) if toc[j][0] == n), None) if m else None
+        if m and hit is None and x.startswith("[") and ti < len(toc) and re.fullmatch(re.escape(n) + r"[A-Z]{1,2}", toc[ti][0]):
+            hit = ti  # section insérée : la lettre est en exposant dans le PDF
+        if hit is not None:
+            ti = hit + 1
+            cur = {"num": toc[hit][0], "head": toc[hit][1], "text": []}
+            out.append(cur)
+            x = ("[" if x.startswith("[") else "") + x[m.end():]
+        if not cur:
+            continue
+        st = x.strip()
+        if not st or re.fullmatch(o.get("skip", r"\d{1,4}|\[Act No\..*\]|\d+\s*\[Act No\..*|\[Act No\..*\]\s*\d+"), st):
+            continue
+        t = cur["text"]
+        if t and (st[0].islower() or not t[-1].endswith((".", ":", ";", "]", "—", "–", ":-"))) and not re.match(r"^(\(\w{1,5}\)|\[\(|Provided|Explanation)", st):
+            t[-1] += " " + st
+        else:
+            t.append(st)
+    for a in out:
+        if a["text"]:  # titre de section en tête du texte (« 2. Definitions :- … »)
+            h = re.escape(a["head"].split()[0]) if a["head"] else ""
+            a["text"][0] = re.sub(r"^\[?" + h + r"[^:—.]{0,120}?(?:\s?[:.]\s?[-–—]|—|:-|\.-)\s*", lambda mm: "[" if mm.group(0).startswith("[") else "", a["text"][0], count=1) if h else a["text"][0]
+        a["text"] = [t for t in a["text"] if t.strip()] or ["[No text.]"]
     return out
 
 

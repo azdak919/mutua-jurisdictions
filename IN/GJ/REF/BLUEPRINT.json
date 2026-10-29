@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "IN/GJ",
+  "name": "Gujarat",
+  "name_en": "Gujarat",
+  "name_fr": "Gujarat",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "IN",
+  "country_name": "India",
+  "country_name_en": "India",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative society",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Gujarat Co-operative Societies Act, 1961",
+      "citation": "The Gujarat Co-operative Societies Act, 1961 (Gujarat Act No. X of 1962), as modified up to 31 May 2012 — Legislative and Parliamentary Affairs Department, published on India Code",
+      "source_url": "https://indiacode.gov.in/handle/123456789/553995",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Co-operative societies registered in the State of Gujarat. The official consolidated text is modified up to 31 May 2012; later amendments are not included. Co-operatives operating in more than one State are registered under the Multi-State Co-operative Societies Act, 2002 (central law).",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Gujarat Co-operative Societies Act, 1961",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Gujarat Co-operative Societies Act, 1961",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Gujarat)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Gujarat)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

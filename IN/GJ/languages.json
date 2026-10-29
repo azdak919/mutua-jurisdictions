@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "in-gj",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Gujarat Co-operative Societies Act, 1961 — English text published on India Code",
+    "url": "https://indiacode.gov.in/handle/123456789/553995"
+  },
+  "default_reason": "Texte anglais officiel publié sur India Code (Legislative Department, Government of India)."
+}
