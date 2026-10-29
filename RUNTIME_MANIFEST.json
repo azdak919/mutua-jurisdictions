@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-29T09:16:59.763948+00:00",
+  "generated_at": "2026-10-29T09:41:42.265764+00:00",
   "pack_keys": [
     "ar",
     "at",
@@ -30,7 +30,9 @@
     "ca-sk",
     "ca-yt",
     "ch",
+    "cl",
     "cn",
+    "co",
     "cy",
     "cz",
     "de",
@@ -62,6 +64,7 @@
     "nl",
     "no",
     "nz",
+    "pe",
     "ph",
     "pl",
     "pt",
@@ -125,12 +128,13 @@
     "us-wi",
     "us-wv",
     "us-wy",
+    "uy",
     "za"
   ],
   "counts": {
-    "total": 125,
-    "packs": 125,
-    "live": 125,
+    "total": 129,
+    "packs": 129,
+    "live": 129,
     "draft": 0,
     "planned": 0
   },
