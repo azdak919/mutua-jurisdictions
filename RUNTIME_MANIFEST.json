@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-29T16:17:52.214380+00:00",
+  "generated_at": "2026-10-29T16:32:36.146022+00:00",
   "pack_keys": [
     "ar",
     "at",
@@ -32,6 +32,7 @@
     "ch",
     "cl",
     "cn",
+    "cn-hk",
     "co",
     "cy",
     "cz",
@@ -61,6 +62,7 @@
     "fi",
     "fr",
     "gb-ews",
+    "gb-nir",
     "gb-sct",
     "gh",
     "gr",
@@ -141,6 +143,7 @@
     "us-ok",
     "us-or",
     "us-pa",
+    "us-pr",
     "us-ri",
     "us-sc",
     "us-sd",
@@ -158,9 +161,9 @@
     "za"
   ],
   "counts": {
-    "total": 155,
-    "packs": 155,
-    "live": 155,
+    "total": 158,
+    "packs": 158,
+    "live": 158,
     "draft": 0,
     "planned": 0
   },
