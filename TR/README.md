@@ -8,7 +8,7 @@
 
 ## Co-operative law (draft pointer)
 
-- **Working title:** Kooperatifler Kanunu (Cooperatives Law — verify number)
+- **Working title:** Kooperatifler Kanunu (Kanun No. 1163)
 - **Source URL (verify):** https://www.mevzuat.gov.tr/
 - **Notes:** National cooperatives law.
 

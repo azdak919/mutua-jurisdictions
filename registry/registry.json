@@ -4348,7 +4348,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "UK societies framework as applied in Scotland — verify",
+      "law_name": "Co-operative and Community Benefit Societies Act 2014",
       "source_url": "https://www.legislation.gov.uk/",
       "legal_system": "common_law",
       "publication": {
@@ -7019,7 +7019,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Kooperatifler Kanunu (Cooperatives Law — verify number)",
+          "title": "Kooperatifler Kanunu (Kanun No. 1163)",
           "url": "https://www.mevzuat.gov.tr/"
         },
         "ui_ready": true,
@@ -7039,7 +7039,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Kooperatifler Kanunu (Cooperatives Law — verify number)",
+      "law_name": "Kooperatifler Kanunu (Kanun No. 1163)",
       "source_url": "https://www.mevzuat.gov.tr/",
       "legal_system": "civil_law",
       "publication": {
