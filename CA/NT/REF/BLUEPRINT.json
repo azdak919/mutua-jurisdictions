@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CA/NT",
+  "name": "Northwest Territories",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "CA",
+  "province": "NT",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Associations Act",
+      "citation": "RSNWT 1988, c C-19",
+      "source_url": "https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/cooperative-associations/cooperative-associations.a.pdf",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative Associations Act (Northwest Territories)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative Associations Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Northwest Territories)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Northwest Territories)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "Territorial. Official text: https://gnwt.ca/sites/default/files/legacy_justice/files/legislation/cooperative-associations/cooperative-associations.a.pdf",
+  "name_en": "Northwest Territories",
+  "name_fr": "Territoires du Nord-Ouest",
+  "country_name": "Canada",
+  "country_name_en": "Canada",
+  "tier": "subnational",
+  "examples": {
+    "cities": "Yellowknife, Hay River, Inuvik…",
+    "regions": [
+      "North Slave",
+      "South Slave",
+      "Beaufort Delta"
+    ],
+    "name": "Yellowknife Workers Co-op",
+    "activity": "local services"
+  }
+}
