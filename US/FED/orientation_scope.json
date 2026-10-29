@@ -1,0 +1,563 @@
+{
+  "source": {
+    "title": "General co-operatives are incorporated under state or territorial law; federal law is sectoral (e.g. 12 U.S.C. 1751 et seq., Federal Credit Union Act)",
+    "url": "https://uscode.house.gov/view.xhtml?path=/prelim@title12/chapter14&edition=prelim"
+  },
+  "stay": [
+    "federal"
+  ],
+  "redirects": [
+    {
+      "option": "ak",
+      "jur": "us-ak"
+    },
+    {
+      "option": "al",
+      "jur": "us-al"
+    },
+    {
+      "option": "ar",
+      "jur": "us-ar"
+    },
+    {
+      "option": "az",
+      "jur": "us-az"
+    },
+    {
+      "option": "ca",
+      "jur": "us-ca"
+    },
+    {
+      "option": "co",
+      "jur": "us-co"
+    },
+    {
+      "option": "ct",
+      "jur": "us-ct"
+    },
+    {
+      "option": "dc",
+      "jur": "us-dc"
+    },
+    {
+      "option": "de",
+      "jur": "us-de"
+    },
+    {
+      "option": "fl",
+      "jur": "us-fl"
+    },
+    {
+      "option": "ga",
+      "jur": "us-ga"
+    },
+    {
+      "option": "hi",
+      "jur": "us-hi"
+    },
+    {
+      "option": "ia",
+      "jur": "us-ia"
+    },
+    {
+      "option": "id",
+      "jur": "us-id"
+    },
+    {
+      "option": "il",
+      "jur": "us-il"
+    },
+    {
+      "option": "in",
+      "jur": "us-in"
+    },
+    {
+      "option": "ks",
+      "jur": "us-ks"
+    },
+    {
+      "option": "ky",
+      "jur": "us-ky"
+    },
+    {
+      "option": "la",
+      "jur": "us-la"
+    },
+    {
+      "option": "ma",
+      "jur": "us-ma"
+    },
+    {
+      "option": "md",
+      "jur": "us-md"
+    },
+    {
+      "option": "me",
+      "jur": "us-me"
+    },
+    {
+      "option": "mi",
+      "jur": "us-mi"
+    },
+    {
+      "option": "mn",
+      "jur": "us-mn"
+    },
+    {
+      "option": "mo",
+      "jur": "us-mo"
+    },
+    {
+      "option": "ms",
+      "jur": "us-ms"
+    },
+    {
+      "option": "mt",
+      "jur": "us-mt"
+    },
+    {
+      "option": "nc",
+      "jur": "us-nc"
+    },
+    {
+      "option": "nd",
+      "jur": "us-nd"
+    },
+    {
+      "option": "ne",
+      "jur": "us-ne"
+    },
+    {
+      "option": "nh",
+      "jur": "us-nh"
+    },
+    {
+      "option": "nj",
+      "jur": "us-nj"
+    },
+    {
+      "option": "nm",
+      "jur": "us-nm"
+    },
+    {
+      "option": "nv",
+      "jur": "us-nv"
+    },
+    {
+      "option": "ny",
+      "jur": "us-ny"
+    },
+    {
+      "option": "oh",
+      "jur": "us-oh"
+    },
+    {
+      "option": "ok",
+      "jur": "us-ok"
+    },
+    {
+      "option": "or",
+      "jur": "us-or"
+    },
+    {
+      "option": "pa",
+      "jur": "us-pa"
+    },
+    {
+      "option": "ri",
+      "jur": "us-ri"
+    },
+    {
+      "option": "sc",
+      "jur": "us-sc"
+    },
+    {
+      "option": "sd",
+      "jur": "us-sd"
+    },
+    {
+      "option": "tn",
+      "jur": "us-tn"
+    },
+    {
+      "option": "tx",
+      "jur": "us-tx"
+    },
+    {
+      "option": "ut",
+      "jur": "us-ut"
+    },
+    {
+      "option": "va",
+      "jur": "us-va"
+    },
+    {
+      "option": "vt",
+      "jur": "us-vt"
+    },
+    {
+      "option": "wa",
+      "jur": "us-wa"
+    },
+    {
+      "option": "wi",
+      "jur": "us-wi"
+    },
+    {
+      "option": "wv",
+      "jur": "us-wv"
+    },
+    {
+      "option": "wy",
+      "jur": "us-wy"
+    },
+    {
+      "option": "pr",
+      "jur": "us-pr"
+    }
+  ],
+  "text": {
+    "en": {
+      "label": "Where will the co-operative be registered and mainly operate?",
+      "redirect": "This co-operative falls under the co-operatives law of {name}.",
+      "go": "Open the {name} sheet",
+      "options": {
+        "federal": "Federal charter only (credit union or farm credit system)",
+        "ak": "In Alaska",
+        "al": "In Alabama",
+        "ar": "In Arkansas",
+        "az": "In Arizona",
+        "ca": "In California",
+        "co": "In Colorado",
+        "ct": "In Connecticut",
+        "dc": "In District of Columbia",
+        "de": "In Delaware",
+        "fl": "In Florida",
+        "ga": "In Georgia",
+        "hi": "In Hawaii",
+        "ia": "In Iowa",
+        "id": "In Idaho",
+        "il": "In Illinois",
+        "in": "In Indiana",
+        "ks": "In Kansas",
+        "ky": "In Kentucky",
+        "la": "In Louisiana",
+        "ma": "In Massachusetts",
+        "md": "In Maryland",
+        "me": "In Maine",
+        "mi": "In Michigan",
+        "mn": "In Minnesota",
+        "mo": "In Missouri",
+        "ms": "In Mississippi",
+        "mt": "In Montana",
+        "nc": "In North Carolina",
+        "nd": "In North Dakota",
+        "ne": "In Nebraska",
+        "nh": "In New Hampshire",
+        "nj": "In New Jersey",
+        "nm": "In New Mexico",
+        "nv": "In Nevada",
+        "ny": "In New York",
+        "oh": "In Ohio",
+        "ok": "In Oklahoma",
+        "or": "In Oregon",
+        "pa": "In Pennsylvania",
+        "ri": "In Rhode Island",
+        "sc": "In South Carolina",
+        "sd": "In South Dakota",
+        "tn": "In Tennessee",
+        "tx": "In Texas",
+        "ut": "In Utah",
+        "va": "In Virginia",
+        "vt": "In Vermont",
+        "wa": "In Washington",
+        "wi": "In Wisconsin",
+        "wv": "In West Virginia",
+        "wy": "In Wyoming",
+        "pr": "In Puerto Rico"
+      },
+      "names": {
+        "ak": "Alaska",
+        "al": "Alabama",
+        "ar": "Arkansas",
+        "az": "Arizona",
+        "ca": "California",
+        "co": "Colorado",
+        "ct": "Connecticut",
+        "dc": "District of Columbia",
+        "de": "Delaware",
+        "fl": "Florida",
+        "ga": "Georgia",
+        "hi": "Hawaii",
+        "ia": "Iowa",
+        "id": "Idaho",
+        "il": "Illinois",
+        "in": "Indiana",
+        "ks": "Kansas",
+        "ky": "Kentucky",
+        "la": "Louisiana",
+        "ma": "Massachusetts",
+        "md": "Maryland",
+        "me": "Maine",
+        "mi": "Michigan",
+        "mn": "Minnesota",
+        "mo": "Missouri",
+        "ms": "Mississippi",
+        "mt": "Montana",
+        "nc": "North Carolina",
+        "nd": "North Dakota",
+        "ne": "Nebraska",
+        "nh": "New Hampshire",
+        "nj": "New Jersey",
+        "nm": "New Mexico",
+        "nv": "Nevada",
+        "ny": "New York",
+        "oh": "Ohio",
+        "ok": "Oklahoma",
+        "or": "Oregon",
+        "pa": "Pennsylvania",
+        "ri": "Rhode Island",
+        "sc": "South Carolina",
+        "sd": "South Dakota",
+        "tn": "Tennessee",
+        "tx": "Texas",
+        "ut": "Utah",
+        "va": "Virginia",
+        "vt": "Vermont",
+        "wa": "Washington",
+        "wi": "Wisconsin",
+        "wv": "West Virginia",
+        "wy": "Wyoming",
+        "pr": "Puerto Rico"
+      }
+    },
+    "fr": {
+      "label": "Où la coopérative sera-t-elle constituée et exercera-t-elle surtout ses activités ?",
+      "redirect": "Cette coopérative relève de la loi sur les coopératives de : {name}.",
+      "go": "Ouvrir la fiche {name}",
+      "options": {
+        "federal": "Charte fédérale seulement (caisse de crédit ou Farm Credit System)",
+        "ak": "Alaska",
+        "al": "Alabama",
+        "ar": "Arkansas",
+        "az": "Arizona",
+        "ca": "Californie",
+        "co": "Colorado",
+        "ct": "Connecticut",
+        "dc": "District de Columbia",
+        "de": "Delaware",
+        "fl": "Floride",
+        "ga": "Géorgie (États-Unis)",
+        "hi": "Hawaï",
+        "ia": "Iowa",
+        "id": "Idaho",
+        "il": "Illinois",
+        "in": "Indiana",
+        "ks": "Kansas",
+        "ky": "Kentucky",
+        "la": "Louisiane",
+        "ma": "Massachusetts",
+        "md": "Maryland",
+        "me": "Maine",
+        "mi": "Michigan",
+        "mn": "Minnesota",
+        "mo": "Missouri",
+        "ms": "Mississippi",
+        "mt": "Montana",
+        "nc": "Caroline du Nord",
+        "nd": "Dakota du Nord",
+        "ne": "Nebraska",
+        "nh": "New Hampshire",
+        "nj": "New Jersey",
+        "nm": "Nouveau-Mexique",
+        "nv": "Nevada",
+        "ny": "New York",
+        "oh": "Ohio",
+        "ok": "Oklahoma",
+        "or": "Oregon",
+        "pa": "Pennsylvanie",
+        "ri": "Rhode Island",
+        "sc": "Caroline du Sud",
+        "sd": "Dakota du Sud",
+        "tn": "Tennessee",
+        "tx": "Texas",
+        "ut": "Utah",
+        "va": "Virginie",
+        "vt": "Vermont",
+        "wa": "Washington (État)",
+        "wi": "Wisconsin",
+        "wv": "Virginie-Occidentale",
+        "wy": "Wyoming",
+        "pr": "Porto Rico"
+      },
+      "names": {
+        "ak": "Alaska",
+        "al": "Alabama",
+        "ar": "Arkansas",
+        "az": "Arizona",
+        "ca": "Californie",
+        "co": "Colorado",
+        "ct": "Connecticut",
+        "dc": "District de Columbia",
+        "de": "Delaware",
+        "fl": "Floride",
+        "ga": "Géorgie (États-Unis)",
+        "hi": "Hawaï",
+        "ia": "Iowa",
+        "id": "Idaho",
+        "il": "Illinois",
+        "in": "Indiana",
+        "ks": "Kansas",
+        "ky": "Kentucky",
+        "la": "Louisiane",
+        "ma": "Massachusetts",
+        "md": "Maryland",
+        "me": "Maine",
+        "mi": "Michigan",
+        "mn": "Minnesota",
+        "mo": "Missouri",
+        "ms": "Mississippi",
+        "mt": "Montana",
+        "nc": "Caroline du Nord",
+        "nd": "Dakota du Nord",
+        "ne": "Nebraska",
+        "nh": "New Hampshire",
+        "nj": "New Jersey",
+        "nm": "Nouveau-Mexique",
+        "nv": "Nevada",
+        "ny": "New York",
+        "oh": "Ohio",
+        "ok": "Oklahoma",
+        "or": "Oregon",
+        "pa": "Pennsylvanie",
+        "ri": "Rhode Island",
+        "sc": "Caroline du Sud",
+        "sd": "Dakota du Sud",
+        "tn": "Tennessee",
+        "tx": "Texas",
+        "ut": "Utah",
+        "va": "Virginie",
+        "vt": "Vermont",
+        "wa": "Washington (État)",
+        "wi": "Wisconsin",
+        "wv": "Virginie-Occidentale",
+        "wy": "Wyoming",
+        "pr": "Porto Rico"
+      }
+    },
+    "es": {
+      "label": "¿Dónde se constituirá la cooperativa y dónde operará principalmente?",
+      "redirect": "Esta cooperativa se rige por la ley de cooperativas de {name}.",
+      "go": "Abrir la ficha de {name}",
+      "options": {
+        "federal": "Solo carta federal (cooperativa de crédito o Farm Credit System)",
+        "ak": "En Alaska",
+        "al": "En Alabama",
+        "ar": "En Arkansas",
+        "az": "En Arizona",
+        "ca": "En California",
+        "co": "En Colorado",
+        "ct": "En Connecticut",
+        "dc": "En District of Columbia",
+        "de": "En Delaware",
+        "fl": "En Florida",
+        "ga": "En Georgia",
+        "hi": "En Hawaii",
+        "ia": "En Iowa",
+        "id": "En Idaho",
+        "il": "En Illinois",
+        "in": "En Indiana",
+        "ks": "En Kansas",
+        "ky": "En Kentucky",
+        "la": "En Louisiana",
+        "ma": "En Massachusetts",
+        "md": "En Maryland",
+        "me": "En Maine",
+        "mi": "En Michigan",
+        "mn": "En Minnesota",
+        "mo": "En Missouri",
+        "ms": "En Mississippi",
+        "mt": "En Montana",
+        "nc": "En North Carolina",
+        "nd": "En North Dakota",
+        "ne": "En Nebraska",
+        "nh": "En New Hampshire",
+        "nj": "En New Jersey",
+        "nm": "En New Mexico",
+        "nv": "En Nevada",
+        "ny": "En New York",
+        "oh": "En Ohio",
+        "ok": "En Oklahoma",
+        "or": "En Oregon",
+        "pa": "En Pennsylvania",
+        "ri": "En Rhode Island",
+        "sc": "En South Carolina",
+        "sd": "En South Dakota",
+        "tn": "En Tennessee",
+        "tx": "En Texas",
+        "ut": "En Utah",
+        "va": "En Virginia",
+        "vt": "En Vermont",
+        "wa": "En Washington",
+        "wi": "En Wisconsin",
+        "wv": "En West Virginia",
+        "wy": "En Wyoming",
+        "pr": "En Puerto Rico"
+      },
+      "names": {
+        "ak": "Alaska",
+        "al": "Alabama",
+        "ar": "Arkansas",
+        "az": "Arizona",
+        "ca": "California",
+        "co": "Colorado",
+        "ct": "Connecticut",
+        "dc": "District of Columbia",
+        "de": "Delaware",
+        "fl": "Florida",
+        "ga": "Georgia",
+        "hi": "Hawaii",
+        "ia": "Iowa",
+        "id": "Idaho",
+        "il": "Illinois",
+        "in": "Indiana",
+        "ks": "Kansas",
+        "ky": "Kentucky",
+        "la": "Louisiana",
+        "ma": "Massachusetts",
+        "md": "Maryland",
+        "me": "Maine",
+        "mi": "Michigan",
+        "mn": "Minnesota",
+        "mo": "Missouri",
+        "ms": "Mississippi",
+        "mt": "Montana",
+        "nc": "North Carolina",
+        "nd": "North Dakota",
+        "ne": "Nebraska",
+        "nh": "New Hampshire",
+        "nj": "New Jersey",
+        "nm": "New Mexico",
+        "nv": "Nevada",
+        "ny": "New York",
+        "oh": "Ohio",
+        "ok": "Oklahoma",
+        "or": "Oregon",
+        "pa": "Pennsylvania",
+        "ri": "Rhode Island",
+        "sc": "South Carolina",
+        "sd": "South Dakota",
+        "tn": "Tennessee",
+        "tx": "Texas",
+        "ut": "Utah",
+        "va": "Virginia",
+        "vt": "Vermont",
+        "wa": "Washington",
+        "wi": "Wisconsin",
+        "wv": "West Virginia",
+        "wy": "Wyoming",
+        "pr": "Puerto Rico"
+      }
+    }
+  }
+}

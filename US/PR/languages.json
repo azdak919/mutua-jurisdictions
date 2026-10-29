@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "us-pr",
+  "official": [
+    "es",
+    "en"
+  ],
+  "default": "es",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Ley Núm. 1-1993 (idiomas oficiales: español e inglés); ley de cooperativas publicada en español",
+    "url": "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/Cooperativas/239-2004/239-2004.pdf"
+  },
+  "default_reason": "Espagnol et anglais officiels ; la loi sur les coopératives est publiée en espagnol."
+}

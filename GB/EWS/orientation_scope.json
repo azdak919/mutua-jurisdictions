@@ -1,0 +1,49 @@
+{
+  "source": {
+    "title": "Co-operative and Community Benefit Societies Act 2014 (extent: Great Britain); Northern Ireland: Co-operative and Community Benefit Societies Act (Northern Ireland) 1969",
+    "url": "https://www.legislation.gov.uk/ukpga/2014/14/contents"
+  },
+  "stay": [
+    "ew"
+  ],
+  "redirects": [
+    {
+      "option": "sct",
+      "jur": "gb-sct"
+    },
+    {
+      "option": "nir",
+      "jur": "gb-nir"
+    }
+  ],
+  "text": {
+    "en": {
+      "label": "Where will the co-operative be registered and mainly operate?",
+      "redirect": "This co-operative falls under the co-operatives law of {name}.",
+      "go": "Open the {name} sheet",
+      "options": {
+        "ew": "In England or Wales",
+        "sct": "In Scotland",
+        "nir": "In Northern Ireland"
+      },
+      "names": {
+        "sct": "Scotland",
+        "nir": "Northern Ireland"
+      }
+    },
+    "fr": {
+      "label": "Où la coopérative sera-t-elle constituée et exercera-t-elle surtout ses activités ?",
+      "redirect": "Cette coopérative relève de la loi sur les coopératives de : {name}.",
+      "go": "Ouvrir la fiche {name}",
+      "options": {
+        "ew": "En Angleterre ou au pays de Galles",
+        "sct": "Écosse",
+        "nir": "Irlande du Nord"
+      },
+      "names": {
+        "sct": "Écosse",
+        "nir": "Irlande du Nord"
+      }
+    }
+  }
+}
