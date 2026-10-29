@@ -177,7 +177,147 @@ def jp():
                 'each heading names its act.')
 
 
-HANDLERS = {'de': de, 'ch': ch, 'jp': jp}
+# ---------- Royaume-Uni : legislation.gov.uk (XML officiel, The National Archives) ----------
+UKNS = '{http://www.legislation.gov.uk/namespaces/legislation}'
+
+
+def uk_text(el):
+    """Texte d'une disposition : (1), (a), (i) en tête de paragraphe ; notes et annotations omises."""
+    out = []
+    def walk(e, depth=0):
+        tag = e.tag.replace(UKNS, '') if isinstance(e.tag, str) else ''
+        if tag in ('CommentaryRef', 'Commentaries', 'Commentary', 'Citation' + 'SubRef'):
+            if e.tail: out.append(e.tail)
+            return
+        if tag == 'Pnumber':
+            if depth > 0:
+                out.append('\n' + '  ' * (depth - 1) + '(' + ''.join(e.itertext()).strip() + ') ')
+            if e.tail: out.append(e.tail)
+            return
+        if tag == 'Text' and out and not out[-1].endswith(' '):
+            out.append('\n' + '  ' * max(0, depth - 1))
+        if e.text: out.append(e.text)
+        for c in e:
+            ctag = c.tag.replace(UKNS, '') if isinstance(c.tag, str) else ''
+            walk(c, depth + (1 if ctag in ('P2', 'P3', 'P4', 'P5') else 0))
+        if e.tail: out.append(e.tail)
+    for c in el:
+        if c.tag != UKNS + 'Pnumber':
+            walk(c, 0)
+    s = ''.join(out)
+    s = re.sub(r'[ \t\u00a0]+', ' ', s)
+    s = re.sub(r' *\n *', lambda m: '\n', s)
+    return re.sub(r'\n{2,}', '\n', s).strip()
+
+
+def uk_act(path):
+    """Sections du corps d'une loi de legislation.gov.uk : [(numéro, titre, url, texte)]."""
+    root = ET.fromstring(get(f'https://www.legislation.gov.uk/{path}/data.xml'))
+    body = root.find(f'.//{UKNS}Body')
+    arts = []
+    for g in body.iter(f'{UKNS}P1group'):
+        t = g.find(f'{UKNS}Title')
+        head = ' '.join(''.join(t.itertext()).split()) if t is not None else ''
+        for p1 in g.findall(f'{UKNS}P1'):
+            num = ''.join(p1.find(f'{UKNS}Pnumber').itertext()).strip()
+            arts.append((f'Section {num}', head, p1.get('DocumentURI').replace('http://', 'https://'), uk_text(p1)))
+    return arts
+
+
+def gb():
+    arts = uk_act('ukpga/2014/14')
+    for leaf, country in (('GB/EWS', 'England and Wales'), ('GB/SCT', 'Scotland')):
+        write(leaf, (f'{country} — Co-operative and Community Benefit Societies Act 2014', '2014 c. 14',
+                     'https://www.legislation.gov.uk/ukpga/2014/14', 'latest consolidated text on legislation.gov.uk'), arts,
+              'The Act extends to England and Wales and to Scotland (section 155). Schedules are not reproduced; see the official source.')
+
+
+# ---------- Textes officiels publiés en PDF ou en HTML simple ----------
+import subprocess, tempfile
+
+
+def pdf_text(url, layout=False):
+    with tempfile.NamedTemporaryFile(suffix='.pdf') as f:
+        f.write(get(url)); f.flush()
+        return subprocess.run(['pdftotext'] + (['-layout'] if layout else []) + [f.name, '-'],
+                              capture_output=True, text=True, check=True).stdout.replace('\f', '\n')
+
+
+def html_text(url, enc='utf-8'):
+    s = get(url).decode(enc, 'replace')
+    s = re.sub(r'(?is)<(script|style)\b.*?</\1>', '', s)
+    s = re.sub(r'\s+', ' ', s)
+    s = re.sub(r'(?i)<br\s*/?>|</(p|div|h[1-6]|li|tr|table)>', '\n', s)
+    s = html.unescape(re.sub(r'<[^>]+>', '', s))
+    s = re.sub(r'[ \t\u00a0]+', ' ', s)
+    return re.sub(r' *\n[ \n]*', '\n', s)
+
+
+def num_key(n):
+    m = re.match(r'(\d+)', n)
+    return int(m.group(1)) if m else -1
+
+
+def split_seq(text, rx, label, url, drop=None, max_jump=4):
+    """Découpe en articles : une ligne qui ouvre un article n'est retenue que si la numérotation
+    progresse (évite les renvois « Artículo 33 de la presente Ley » en début de ligne)."""
+    if drop:
+        text = re.sub(drop, '', text)
+    cands = list(re.finditer(rx, text))
+    keep, last = [], 0
+    for m in cands:
+        k = num_key(m.group('n'))
+        if last <= k <= last + max_jump and not (keep and k == last and m.group('n') == keep[-1].group('n')):
+            keep.append(m); last = k
+    arts = []
+    for i, m in enumerate(keep):
+        end = keep[i + 1].start() if i + 1 < len(keep) else len(text)
+        body = text[m.start():end].strip()
+        body = re.sub(r'[ \t]+', ' ', body)
+        body = re.sub(r'\n{2,}', '\n', body)
+        arts.append((f"{label} {m.group('n')}", '', url, body))
+    return arts
+
+
+def ar():
+    url = 'https://servicios.infoleg.gob.ar/infolegInternet/anexos/15000-19999/18462/texact.htm'
+    t = html_text(url, 'latin-1')
+    arts = split_seq(t, r'(?m)^ ?ART[IÍ]CULO (?P<n>\d+(?: ?bis)?)\s*[º°]?\s*\.\s*-?', 'Artículo', url)
+    write('AR', ('Argentina — Ley de Cooperativas (Ley 20.337 y modificatorias)', 'Ley 20.337 (B.O. 15/05/1973)', url,
+                 'texto actualizado de InfoLEG (Ministerio de Justicia)'), arts, None)
+
+
+def mx():
+    url = 'https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSC.pdf'
+    t = pdf_text(url, layout=True)
+    drop = r'(?m)^.*(\d+ de \d+|LEY GENERAL DE SOCIEDADES COOPERATIVAS|CÁMARA DE DIPUTADOS DEL H\. CONGRESO|Secretaría General|Secretaría de Servicios Parlamentarios).*\n'
+    arts = split_seq(t, r'(?m)^ *Artículo (?P<n>\d+(?: Bis(?: \d)?)?)\.\s*[-–]?', 'Artículo', url, drop)
+    v = (re.search(r'Última [Rr]eforma (?:publicada )?DOF ([\d-]+)', t) or [None, ''])[1]
+    write('MX', ('Mexico — Ley General de Sociedades Cooperativas', 'DOF 03-08-1994', url,
+                 f'texto vigente, última reforma DOF {v} (Cámara de Diputados)'), arts, None)
+
+
+def ab():
+    url = 'https://www.kings-printer.alberta.ca/documents/Acts/C28P1.pdf'
+    t = pdf_text(url)
+    t = t[t.find('\n1(1) In this Act'):]
+    drop = r'(?m)^(RSA \d+|SA 2001|Section \d+.*|COOPERATIVES ACT|Chapter C-28\.1|\d+)\s*\n'
+    arts = split_seq(t, r'(?m)^(?P<n>\d+(?:\.\d+)?)(?=\(1\) |\s+[A-Z])', 'Section', url, drop, max_jump=12)
+    v = (re.search(r'Current as of ([A-Za-z]+ \d+, \d{4})', pdf_text(url)[:2000]) or [None, ''])[1]
+    write('CA/AB', ('Alberta — Cooperatives Act (Alberta)', 'SA 2001, c C-28.1', url,
+                    f'office consolidation current as of {v} (Alberta King’s Printer)'), arts,
+          'Text extracted from the King’s Printer PDF consolidation; marginal notes may appear inside a section.')
+
+
+def tr():
+    url = 'https://www.mevzuat.gov.tr/mevzuatmetin/1.5.1163.pdf'
+    t = pdf_text(url)
+    arts = split_seq(t, r'(?m)^(?:Madde|MADDE) (?P<n>\d+(?:/[A-Z])?)\s*[-–]', 'Madde', url, r'(?m)^\d+\s*\n', max_jump=6)
+    write('TR', ('Türkiye — Kooperatifler Kanunu (Kanun No. 1163)', 'Kanun No. 1163, RG 10/5/1969, sayı 13195', url,
+                 'güncel metin, Mevzuat Bilgi Sistemi (Cumhurbaşkanlığı)'), arts, None)
+
+
+HANDLERS = {'de': de, 'ch': ch, 'jp': jp, 'gb': gb, 'ar': ar, 'mx': mx, 'ab': ab, 'tr': tr}
 
 if __name__ == '__main__':
     for k in sys.argv[1:] or HANDLERS:

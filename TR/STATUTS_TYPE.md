@@ -15,7 +15,7 @@
 ## 8. Dissolution
 ## 9. Amendments
 
-Law reference: Kooperatifler Kanunu (Cooperatives Law — verify number)
+Law reference: Kooperatifler Kanunu (Kanun No. 1163)
 
 ## Survival clauses (Mutua defaults)
 
