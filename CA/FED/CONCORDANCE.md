@@ -24,9 +24,11 @@
 
 | Clause | Mutua default | Law | Rule applied |
 |---|---|---|---|
-| Indivisible reserve | 10% of surplus, up to 50% of capital | No higher minimum found in the archived act | 10% minimum (Mutua default) |
-| Asset lock, conversion at 3/4 | yes | where the law forbids it or sets another destination, the law applies | Mutua default unless the law says otherwise |
+| Indivisible reserve | 10% of surplus, up to 50% of capital | no legal minimum: surplus may go to reserves on a cooperative basis (s. 7(1)) | 10% minimum (Mutua default) |
+| Asset lock, conversion at 3/4 | yes | the articles may direct the remaining property (s. 122); imposed for a non-profit housing cooperative (s. 354(e)) | written into the articles under s. 122 |
 | Share redemption | par value, 3 years, 10%/year, suspension | the law may set other deadlines or limits | the stricter rule |
 | Annual meeting, training, disputes, conflicts of interest | see REGLEMENT_REGIE_INTERNE.md | legal deadlines if shorter | the stricter rule |
 
 Research sources: `mutua-studio/docs/SOURCES-SURVIE.md`.
+
+Article-by-article archive: [`ARCHIVE_LOI.md`](./ARCHIVE_LOI.md).
