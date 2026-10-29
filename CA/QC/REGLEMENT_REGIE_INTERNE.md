@@ -3,12 +3,11 @@
 **Juridiction :** Canada > Québec
 **Loi applicable :** Loi sur les coopératives (RLRQ, c. C-67.2)
 **Version :** 1.0
-**Statut :** Draft
-**Maintainer :** Charles Tison
+**Statut :** Modèle
+**Responsable du modèle :** Charles Tison
 
-> **Objectif :** Ce règlement établit les règles de fonctionnement interne de la coopérative. Il intègre les processus de Mutua comme procédures internes, dans le respect de la loi applicable. Les champs entre crochets `[...]` doivent être complétés par l'organisation adoptante.
+> **Objectif :** Ce règlement établit les règles de fonctionnement interne de la coopérative. Il intègre les bonnes pratiques proposées par Mutua comme procédures internes, dans le respect de la loi applicable. Les champs entre crochets `[...]` doivent être complétés par l'organisation adoptante.
 
-> **Avertissement :** Ce modèle ne constitue pas un avis juridique. Il doit être validé par un conseiller juridique et adopté en assemblée générale conformément à la loi.
 
 > **Hiérarchie :** En cas de conflit entre le présent règlement et la loi, la loi prévaut. Voir [CONCORDANCE.md](./CONCORDANCE.md), Section 5.
 
@@ -27,13 +26,12 @@ Dans le présent règlement, à moins que le contexte n'indique un sens différe
 - **« Membre »** : toute personne ou société admise à titre de membre de la Coopérative, selon les catégories prévues aux statuts et au présent règlement.
 - **« Conseil »** : le conseil d'administration de la Coopérative.
 - **« Assemblée »** : l'assemblée générale des membres de la Coopérative (annuelle ou extraordinaire).
-- **« Mutua »** : Mutua, cadre opérationnel de gouvernance adopté par la Coopérative.
-- **« CORE »** : les principes fondamentaux de Mutua, définis dans le document `00_CORE/MISSION_AND_PRINCIPLES.md`.
-- **« Maintainer »** : rôle opérationnel défini par Mutua. La correspondance avec les fonctions légales est établie dans le document [CONCORDANCE.md](./CONCORDANCE.md).
+- **« Principes »** : les principes de la Coopérative : mission claire, gouvernance démocratique, réserve impartageable, protection contre la prise de contrôle par un individu ou un petit groupe.
+- **« Fondateurs »** : les personnes qui ont constitué la Coopérative.
 
 ### 1.2 Cadre opérationnel
 
-La Coopérative adopte Mutua comme cadre opérationnel de gouvernance. Les processus définis par Mutua s'appliquent en tant que procédures internes, dans le respect de la loi et des présents statuts.
+La Coopérative adopte les pratiques de fonctionnement décrites dans son manuel. Ces pratiques s'appliquent en tant que procédures internes, dans le respect de la loi et des présents statuts.
 
 *(Réf. : Statuts, art. 14)*
 
@@ -62,7 +60,7 @@ Pour être admis comme membre, toute personne ou société doit :
 1. satisfaire aux conditions d'admissibilité de sa catégorie;
 2. présenter une demande d'adhésion écrite au Conseil;
 3. souscrire et payer les parts sociales de qualification prévues à l'article 7;
-4. prendre connaissance et accepter les termes de la Constitutional Charter de Mutua;
+4. prendre connaissance et accepter les principes de la Coopérative;
 5. être admise par résolution du Conseil.
 
 *(Réf. : art. 51, 38.3)*
@@ -73,9 +71,9 @@ Les membres travailleurs sont soumis à une période d'essai de [DURÉE] mois à
 
 *(Réf. : art. 224.2)*
 
-### 3.3 Correspondance Mutua
+### 3.3 Égalité des membres
 
-L'admission comme membre de la Coopérative confère le statut de Contributor au sens de Mutua. La progression vers d'autres rôles (Domain Maintainer, Lead Maintainer) s'effectue selon le processus défini dans le document `01_GOVERNANCE/GOVERNANCE_FRAMEWORK.md` et est formalisée conformément aux dispositions du présent règlement relatives aux administrateurs.
+L'admission comme membre de la Coopérative confère les mêmes droits à chaque membre de sa catégorie. L'accès à un poste d'administrateur ou de responsable de comité se fait uniquement par élection ou nomination selon le présent règlement.
 
 ## Article 4 — Droits des membres
 
@@ -85,7 +83,7 @@ Tout membre a le droit de :
 2. être informé des affaires de la Coopérative;
 3. consulter les livres et registres de la Coopérative conformément à la loi;
 4. proposer des candidatures au Conseil;
-5. soumettre des propositions (RFC) conformément au processus délibératif de la Coopérative;
+5. soumettre des propositions écrites conformément au processus délibératif de la Coopérative;
 6. recevoir sa part de ristournes, le cas échéant (membres utilisateurs et travailleurs seulement).
 
 *(Réf. : art. 4, 38.2, 55–60, 226.1)*
@@ -96,7 +94,7 @@ Tout membre s'engage à :
 
 1. respecter la loi, les statuts, le présent règlement et les résolutions de l'Assemblée et du Conseil;
 2. faire affaire avec la Coopérative conformément aux exigences de sa catégorie;
-3. respecter le code de conduite défini dans la Constitutional Charter de Mutua;
+3. respecter le code de conduite adopté par la Coopérative;
 4. payer les parts de qualification selon les modalités prévues;
 5. participer, dans la mesure du possible, à la vie démocratique de la Coopérative.
 
@@ -115,8 +113,8 @@ Tout membre peut démissionner en transmettant un avis écrit au Conseil. La dé
 Un membre peut être exclu par résolution du Conseil pour motif grave, notamment :
 
 1. manquement répété aux obligations prévues au présent règlement;
-2. violation du code de conduite (Constitutional Charter, §3);
-3. atteinte à la neutralité institutionnelle (CORE, §3);
+2. violation du code de conduite;
+3. utilisation du nom ou des ressources de la Coopérative à des fins étrangères à sa mission;
 4. utilisation de la Coopérative à des fins contraires à sa mission.
 
 Le membre visé doit être avisé par écrit des motifs reprochés et avoir l'occasion de se faire entendre devant le Conseil avant toute décision.
@@ -153,15 +151,14 @@ Le Conseil peut, par résolution, émettre des parts privilégiées dont les car
 
 *(Réf. : art. 46)*
 
-## Article 9 — Responsabilité économique proportionnelle (Mutua)
+## Article 9 — Engagements économiques
 
-En plus des parts de qualification obligatoires, le présent règlement établit des niveaux de responsabilité économique proportionnelle conformément au CORE (§6) :
+En plus des parts de qualification obligatoires, le présent règlement prévoit les niveaux d'engagement économique suivants :
 
-1. **Contributor** — Parts de qualification standard (art. 7).
-2. **Domain Maintainer** — Parts de qualification standard plus un engagement financier additionnel de [MONTANT ou FORMULE] $, sous forme de parts privilégiées ou de contribution au fonds de réserve.
-3. **Lead Maintainer** — Parts de qualification standard plus un engagement financier additionnel de [MONTANT ou FORMULE] $, représentant le niveau maximum de responsabilité économique.
+1. **Membre** — Parts de qualification standard (art. 7).
+2. **Engagement additionnel volontaire** — Tout membre peut souscrire des parts privilégiées ou contribuer au fonds de réserve, selon les modalités fixées par le Conseil.
 
-Ces engagements additionnels sont volontaires et ne constituent pas une condition d'admissibilité comme membre au sens de la loi. Ils constituent une condition de progression dans le cadre opérationnel Mutua.
+Ces engagements additionnels sont volontaires. Ils ne donnent aucun droit de vote supplémentaire et ne sont jamais une condition pour être élu au Conseil.
 
 ---
 
@@ -204,7 +201,7 @@ L'avis indique la date, l'heure, le lieu et l'ordre du jour de l'assemblée.
 
 ## Article 13 — Quorum
 
-Le quorum de l'assemblée est de [NOMBRE ou POURCENTAGE] des membres en règle.
+Le quorum de l'assemblée est de 10 % des membres en règle ou de 10 membres, selon le moindre des deux (valeur recommandée, modifiable par l'Assemblée).
 
 *(Réf. : art. 64)*
 
@@ -232,16 +229,16 @@ Les décisions suivantes requièrent une majorité qualifiée :
 | Emprunt / hypothèque | 2/3 des voix exprimées | art. 89, al. 3 |
 | Vente de la quasi-totalité des actifs | 3/4 des voix exprimées | art. 89, al. 4 |
 
-### 14.4 Processus délibératif Mutua
+### 14.4 Processus délibératif
 
 En complément du vote légal, la Coopérative applique le processus délibératif suivant pour toute décision majeure (telle que définie dans le `DECISION_PROCESS.md`) :
 
-1. **Soumission d'un RFC** — Toute proposition majeure doit être rédigée selon le modèle RFC et déposée au Conseil ou à l'Assemblée.
+1. **Proposition écrite** — Toute proposition majeure est rédigée par écrit et déposée au Conseil ou à l'Assemblée.
 2. **Période de refroidissement de 72 heures** — Aucune décision majeure ne peut être finalisée moins de 72 heures après le dépôt formel de la proposition.
 3. **Consentement éclairé** — La délibération vise l'absence d'objection fondée (objection démontrant une violation de la mission, des principes fondamentaux ou de la neutralité institutionnelle).
-4. **Vote formel** — Si le consentement est atteint, un vote formel conformément à la loi entérine la décision. Si le consentement n'est pas atteint, le Lead Maintainer (président du CA) peut soumettre la proposition au vote formel avec sa recommandation.
+4. **Vote formel** — Si le consentement est atteint, un vote formel conformément à la loi entérine la décision. Si le consentement n'est pas atteint, la proposition ne peut être soumise au vote formel qu'à la demande du Conseil par résolution ou d'au moins 10 % des membres en règle. Le président ne peut pas la soumettre seul.
 
-Le processus délibératif Mutua précède et éclaire le vote légal. Il ne le remplace jamais.
+Ce processus délibératif précède et éclaire le vote légal. Il ne le remplace jamais.
 
 ---
 
@@ -267,13 +264,15 @@ Pour l'élection des administrateurs, les membres sont divisés en groupes corre
 
 *(Réf. : art. 83)*
 
-### 15.2 Correspondance Mutua
+### 15.2 Élection
 
-Les administrateurs du Conseil correspondent aux rôles de Domain Maintainer et Lead Maintainer. Le président du Conseil correspond au Lead Maintainer. La progression Mutua opère comme processus de recommandation; l'Assemblée conserve le pouvoir exclusif d'élection.
+L'Assemblée conserve le pouvoir exclusif d'élire les administrateurs. Aucun membre, fondateur compris, ne dispose d'un siège réservé ou d'un droit de nomination au Conseil.
 
 ## Article 16 — Mandat
 
-Le mandat des administrateurs est de [DURÉE : 1, 2 ou 3] ans. Les administrateurs sont rééligibles. Un système de rotation est mis en place afin d'assurer la continuité du Conseil.
+Le mandat des administrateurs est de 2 ans (valeur recommandée). Un administrateur peut faire au plus 2 mandats consécutifs ; il redevient éligible après une pause d'au moins un an. Les mandats sont échelonnés afin qu'environ la moitié du Conseil soit élue chaque année.
+
+Les pouvoirs particuliers des fondateurs, s'il en est, prennent fin à la première assemblée annuelle.
 
 *(Réf. : art. 78)*
 
@@ -281,7 +280,7 @@ Le mandat des administrateurs est de [DURÉE : 1, 2 ou 3] ans. Les administrateu
 
 Le quorum du Conseil est la majorité du nombre d'administrateurs.
 
-Les décisions sont prises à la majorité des voix exprimées par les administrateurs présents. En cas de partage, le président de la réunion a voix prépondérante.
+Les décisions sont prises à la majorité des voix exprimées par les administrateurs présents. En cas de partage, la proposition est rejetée ; le président n'a pas de voix prépondérante.
 
 *(Réf. : art. 93)*
 
@@ -305,7 +304,7 @@ Les administrateurs peuvent participer aux réunions par moyen technologique per
 
 Le Conseil élit parmi ses membres les dirigeants suivants :
 
-1. **Président** — Préside les réunions du Conseil et de l'Assemblée. Correspond au rôle de Lead Maintainer dans le cadre Mutua.
+1. **Président** — Préside les réunions du Conseil et de l'Assemblée.
 2. **Vice-président** — Remplace le président en cas d'absence ou d'empêchement.
 3. **Secrétaire** — Responsable de la tenue des procès-verbaux, des registres et de la correspondance officielle.
 4. **Trésorier** — Responsable de la garde des fonds, de la tenue des livres comptables et de la présentation des états financiers.
@@ -316,43 +315,38 @@ Le Conseil peut créer tout autre poste de dirigeant qu'il estime nécessaire.
 
 ## Article 20 — Comités
 
-Le Conseil peut constituer des comités pour l'assister dans l'exercice de ses fonctions. Chaque comité correspond à un domaine au sens de Mutua, et son responsable correspond au rôle de Domain Maintainer.
+Le Conseil peut constituer des comités pour l'assister dans l'exercice de ses fonctions. Chaque comité a un responsable nommé par le Conseil.
 
 Les comités rendent compte au Conseil. Ils n'ont pas de pouvoir décisionnel autonome sauf délégation expresse du Conseil.
 
 ---
 
-# TITRE VI — PROCESSUS Mutua
+# TITRE VI — FONCTIONNEMENT
 
 ## Article 21 — Gouvernance opérationnelle
 
-La Coopérative intègre le cadre Mutua comme couche opérationnelle de gouvernance, en complément des structures légales. La correspondance entre les rôles et processus Mutua et les structures légales est définie dans le document [CONCORDANCE.md](./CONCORDANCE.md).
+La Coopérative applique les pratiques de fonctionnement décrites dans son manuel, en complément des structures prévues par la loi. En cas de conflit, la loi et le présent règlement prévalent.
 
 ## Article 22 — Contribution vérifiée
 
-La Coopérative applique le système de contribution vérifiée défini dans le document `01_GOVERNANCE/CONTRIBUTION_GUIDELINES.md`. Le registre des contributions est maintenu par le Conseil et constitue un critère d'évaluation pour la progression et la recommandation de candidatures au Conseil.
+Le Conseil tient un registre des contributions des membres. Ce registre sert à reconnaître l'engagement ; il ne confère aucun droit de vote ni aucun accès réservé au Conseil.
 
-## Article 23 — Progression
+## Article 23 — Candidatures au Conseil
 
-La progression d'un membre vers un rôle de Domain Maintainer ou de Lead Maintainer s'effectue en deux étapes :
+Tout membre en règle peut se porter candidat au Conseil. Un comité de mise en candidature peut présenter des recommandations, mais l'Assemblée décide seule, conformément à la loi.
 
-1. **Étape Mutua** — Le candidat satisfait aux critères de progression définis dans le `GOVERNANCE_FRAMEWORK.md` (Section 4) : historique de contribution, parrainage, revue par les pairs.
-2. **Étape légale** — Le candidat est présenté comme candidat au Conseil et élu en Assemblée générale conformément à la loi.
+## Article 24 — Destitution d'un administrateur
 
-L'étape Mutua informe et recommande. L'Assemblée décide.
+La destitution d'un administrateur suit deux étapes :
 
-## Article 24 — Révocation opérationnelle
-
-La révocation d'un rôle Mutua (Domain Maintainer, Lead Maintainer) s'effectue en deux étapes :
-
-1. **Étape Mutua** — Le processus de révocation défini dans le `GOVERNANCE_FRAMEWORK.md` (Section 5) est enclenché : identification, période de refroidissement de 72 heures, vérification.
-2. **Étape légale** — Si la révocation est confirmée, la destitution de l'administrateur est soumise à l'Assemblée générale par résolution.
+1. **Préparation** — Les motifs sont communiqués par écrit à l'administrateur visé, qui dispose d'au moins 72 heures pour y répondre.
+2. **Décision** — La destitution est soumise à l'Assemblée générale par résolution, conformément à la loi.
 
 *(Réf. : art. 82)*
 
 ## Article 25 — Neutralité institutionnelle
 
-Conformément au CORE (§3), les canaux officiels de la Coopérative sont réservés aux activités liées à la mission. La Coopérative ne prend pas de position officielle, n'alloue pas de ressources et ne prête pas son nom à des causes politiques, sociales ou religieuses extérieures à son objet.
+Conformément aux principes de la Coopérative, les canaux officiels de la Coopérative sont réservés aux activités liées à la mission. La Coopérative ne prend pas de position officielle, n'alloue pas de ressources et ne prête pas son nom à des causes politiques, sociales ou religieuses extérieures à son objet.
 
 ## Article 26 — Résolution des différends
 
@@ -362,7 +356,7 @@ En cas de différend entre membres, ou entre un membre et la Coopérative, les p
 
 1. **Discussion directe** entre les parties concernées.
 2. **Médiation interne** par un administrateur non impliqué dans le différend.
-3. **Arbitrage par le Conseil** conformément au processus de résolution de conflits de Mutua (GOVERNANCE_FRAMEWORK, §6).
+3. **Arbitrage par le Conseil** selon une procédure écrite qui permet à chaque partie d'être entendue.
 
 ### 26.2 Médiation externe
 

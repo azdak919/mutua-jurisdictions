@@ -3,12 +3,11 @@
 **Juridiction :** Canada > Québec
 **Loi applicable :** Loi sur les coopératives (RLRQ, c. C-67.2), Titre II.1 (art. 226.1+)
 **Version :** 1.0
-**Statut :** Draft
-**Maintainer :** Charles Tison
+**Statut :** Modèle
+**Responsable du modèle :** Charles Tison
 
-> **Objectif :** Ce document est un modèle de statuts constitutifs pour une coopérative de solidarité constituée au Québec, aligné sur le cadre Mutua. Les champs entre crochets `[...]` doivent être complétés par l'organisation adoptante.
+> **Objectif :** Ce document est un modèle de statuts constitutifs pour une coopérative de solidarité constituée au Québec, fondé sur les bonnes pratiques proposées par Mutua. Les champs entre crochets `[...]` doivent être complétés par l'organisation adoptante.
 
-> **Avertissement :** Ce modèle ne constitue pas un avis juridique. Il doit être validé par un conseiller juridique avant le dépôt auprès du ministère. Voir [CONCORDANCE.md](./CONCORDANCE.md) pour la correspondance entre les termes Mutua et les exigences légales.
 
 ---
 
@@ -40,7 +39,7 @@ La coopérative a pour objet :
 
 *(Réf. : art. 3, 222, 226.1 — Formulation recommandée par le Ministère)*
 
-**Correspondance Mutua :** L'objet constitue la mission au sens du Core (Section 1). Toute modification à cet article est assujettie au processus de sauvegarde de la mission (Constitutional Charter, §4) en plus des exigences légales.
+**Note :** L'objet est la mission de la coopérative. Toute modification de cet article suit un délai de réflexion d'au moins 30 jours, en plus des exigences de la loi.
 
 ---
 
@@ -76,7 +75,6 @@ Toute autre personne ou société qui a un intérêt économique, social ou cult
 
 *(Réf. : art. 226.1)*
 
-**Correspondance Mutua :** Voir [CONCORDANCE.md](./CONCORDANCE.md), Section 3, pour la correspondance entre les catégories légales de membres et les rôles Mutua (Contributor, Domain Maintainer, Lead Maintainer).
 
 **Note :** Une coopérative de solidarité doit comporter au moins deux des trois catégories ci-dessus. Les membres de soutien n'ont pas droit à la ristourne. Les membres de soutien peuvent être fondateurs, à condition de constituer une minorité des fondateurs signataires.
 
@@ -91,7 +89,7 @@ Pour être admis comme membre, toute personne ou société doit :
 1. satisfaire aux conditions d'admissibilité de sa catégorie (art. 5);
 2. présenter une demande d'adhésion au conseil d'administration;
 3. souscrire et payer le nombre de parts sociales de qualification déterminé par règlement;
-4. accepter les termes de la Constitutional Charter de Mutua.
+4. accepter les principes de la coopérative.
 
 *(Réf. : art. 51, 38.3)*
 
@@ -123,7 +121,6 @@ La coopérative peut émettre des parts privilégiées dont les caractéristique
 
 *(Réf. : art. 46)*
 
-**Correspondance Mutua :** La souscription de parts constitue le niveau de base de la responsabilité économique (Core, §6). Le Mutua peut prévoir, via le règlement de régie interne, des engagements financiers supérieurs pour les Domain Maintainers et le Lead Maintainer, conformément au principe de responsabilité proportionnelle.
 
 ---
 
@@ -145,11 +142,11 @@ Pour l'élection des administrateurs, les membres sont divisés en groupes corre
 
 ### 8.3 Durée du mandat
 
-Le mandat des administrateurs est de [DURÉE : 1, 2 ou 3 ans], renouvelable.
+Le mandat des administrateurs est de 2 ans (valeur recommandée), renouvelable une fois consécutivement.
 
 *(Réf. : art. 78)*
 
-**Correspondance Mutua :** Les administrateurs du CA correspondent aux rôles de Domain Maintainer et Lead Maintainer dans le cadre Mutua. Le président du CA correspond au Lead Maintainer. La progression Mutua (GOVERNANCE_FRAMEWORK, §4) opère comme processus de recommandation; l'assemblée générale conserve le pouvoir d'élection.
+**Note :** Un administrateur peut faire au plus 2 mandats consécutifs, puis redevient éligible après une pause d'au moins un an. Aucun siège n'est réservé aux fondateurs.
 
 ---
 
@@ -164,7 +161,7 @@ La coopérative constitue et maintient une réserve générale conformément à 
 
 *(Réf. : art. 146, 149)*
 
-**Correspondance Mutua :** Cet article donne force légale au principe de réserves indivisibles du Core (§6) et à la clause de nullité de la démutualization (Constitutional Charter, §5).
+**Note :** La réserve est impartageable : elle ne peut jamais être distribuée aux membres, même à la dissolution.
 
 ---
 
@@ -197,21 +194,21 @@ En cas de liquidation, après le paiement des dettes et le remboursement des par
 
 *(Réf. : art. 185, 188, 257+)*
 
-**Correspondance Mutua :** Alignement direct avec la clause de nullité de la démutualization (Constitutional Charter, §5).
+**Note :** Le reliquat ne peut jamais être partagé entre les membres.
 
 ---
 
 ## Article 13 — Règlement de régie interne
 
-Les modalités de fonctionnement de la coopérative, incluant les processus de gouvernance de Mutua (délibération, refroidissement, progression, contribution), sont définies dans le règlement de régie interne adopté par l'assemblée générale.
+Les modalités de fonctionnement de la coopérative, incluant les pratiques de délibération et le délai de réflexion avant les grandes décisions, sont définies dans le règlement de régie interne adopté par l'assemblée générale.
 
 *(Réf. : art. 45, voir [REGLEMENT_REGIE_INTERNE.md](./REGLEMENT_REGIE_INTERNE.md))*
 
 ---
 
-## Article 14 — Cadre opérationnel
+## Article 14 — Pratiques de fonctionnement
 
-La coopérative adopte Mutua (Mutua) comme cadre opérationnel de gouvernance, dans le respect de la loi applicable et des présents statuts. En cas de conflit, la hiérarchie des normes définie dans [CONCORDANCE.md](./CONCORDANCE.md), Section 5, s'applique.
+La coopérative applique les pratiques de fonctionnement décrites dans son manuel, dans le respect de la loi et des présents statuts. En cas de conflit, la loi prévaut, puis les statuts, puis le règlement de régie interne.
 
 ---
 
