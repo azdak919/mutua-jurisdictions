@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CA/YT",
+  "name": "Yukon",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "CA",
+  "province": "YT",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Cooperative Associations Act",
+      "citation": "RSY 2002, c 43",
+      "source_url": "https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0043/2002-0043_1.pdf",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Cooperative Associations Act (Yukon)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Cooperative Associations Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Yukon)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Yukon)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "Territorial. Official text: https://laws.yukon.ca/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0043/2002-0043_1.pdf",
+  "name_en": "Yukon",
+  "name_fr": "Yukon",
+  "country_name": "Canada",
+  "country_name_en": "Canada",
+  "tier": "subnational",
+  "examples": {
+    "cities": "Whitehorse, Dawson City, Watson Lake…",
+    "regions": [
+      "Whitehorse area",
+      "Klondike",
+      "Southeast Yukon"
+    ],
+    "name": "Whitehorse Workers Co-op",
+    "activity": "local services"
+  }
+}

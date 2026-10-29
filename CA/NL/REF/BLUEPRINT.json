@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CA/NL",
+  "name": "Newfoundland and Labrador",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "CA",
+  "province": "NL",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operatives Act",
+      "citation": "SNL 1998, c C-35.1",
+      "source_url": "https://www.assembly.nl.ca/legislation/sr/statutes/c35-1.htm",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operatives Act (Newfoundland and Labrador)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operatives Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Newfoundland and Labrador)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Newfoundland and Labrador)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "Provincial. Official text: https://www.assembly.nl.ca/legislation/sr/statutes/c35-1.htm",
+  "name_en": "Newfoundland and Labrador",
+  "name_fr": "Terre-Neuve-et-Labrador",
+  "country_name": "Canada",
+  "country_name_en": "Canada",
+  "tier": "subnational",
+  "examples": {
+    "cities": "St. John's, Corner Brook, Gander…",
+    "regions": [
+      "Avalon Peninsula",
+      "Western Newfoundland",
+      "Labrador"
+    ],
+    "name": "St. John's Workers Co-op",
+    "activity": "local services"
+  }
+}

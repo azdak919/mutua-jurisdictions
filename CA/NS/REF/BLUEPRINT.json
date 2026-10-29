@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CA/NS",
+  "name": "Nova Scotia",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "CA",
+  "province": "NS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Associations Act",
+      "citation": "RSNS 1989, c 98",
+      "source_url": "https://nslegislature.ca/sites/default/files/legc/statutes/co-operative%20associations.pdf",
+      "bot_config": "CONCORDANCE_BOT.md",
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": true
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative Associations Act (Nova Scotia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative Associations Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Nova Scotia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Nova Scotia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "Provincial. Official text: https://nslegislature.ca/sites/default/files/legc/statutes/co-operative%20associations.pdf",
+  "name_en": "Nova Scotia",
+  "name_fr": "Nouvelle-Écosse",
+  "country_name": "Canada",
+  "country_name_en": "Canada",
+  "tier": "subnational",
+  "examples": {
+    "cities": "Halifax, Sydney, Truro…",
+    "regions": [
+      "Halifax Regional Municipality",
+      "Cape Breton",
+      "Annapolis Valley"
+    ],
+    "name": "Halifax Workers Co-op",
+    "activity": "local services"
+  }
+}
