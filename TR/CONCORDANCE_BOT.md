@@ -3,7 +3,7 @@
 **jurisdiction:** TR
 **law:** Kooperatifler Kanunu (Cooperatives Law — verify number)
 **source_url:** https://www.mevzuat.gov.tr/
-**last_verified:** 2026-07-13
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

@@ -3,7 +3,7 @@
 **jurisdiction:** US/FED
 **law:** Sectoral federal (e.g. farm credit, credit unions) — not general business co-ops
 **source_url:** https://www.congress.gov/
-**last_verified:** 2026-07-13
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE
