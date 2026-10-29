@@ -3,7 +3,7 @@
 **jurisdiction:** GB/SCT
 **law:** UK societies framework as applied in Scotland — verify
 **source_url:** https://www.legislation.gov.uk/
-**last_verified:** 2026-07-15
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

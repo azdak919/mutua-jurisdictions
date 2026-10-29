@@ -4,7 +4,7 @@
 **law:** French Language Services Act (RSO 1990, c F.32)
 **authority:** Ontario government
 **source_url:** https://www.ontario.ca/laws/statute/90f32
-**last_verified:** 2026-10-26
+**last_verified:** non vérifiée
 **law_version:** Current
 **schema_version:** 1.0
 **bot_type:** LANGUAGE_COMPLIANCE

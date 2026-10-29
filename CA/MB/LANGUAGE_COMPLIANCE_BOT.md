@@ -4,7 +4,7 @@
 **law:** French Language Services (Manitoba)
 **authority:** Government of Manitoba
 **source_url:** https://www.gov.mb.ca/fls-slf/
-**last_verified:** 2026-10-26
+**last_verified:** non vérifiée
 **law_version:** Current
 **schema_version:** 1.0
 **bot_type:** LANGUAGE_COMPLIANCE

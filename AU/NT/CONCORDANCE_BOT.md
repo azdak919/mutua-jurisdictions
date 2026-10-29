@@ -3,7 +3,7 @@
 **jurisdiction:** AU/NT
 **law:** Co-operatives (National Uniform Legislation) Act 2015 (NT)
 **source_url:** https://legislation.nt.gov.au/
-**last_verified:** 2026-07-15
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

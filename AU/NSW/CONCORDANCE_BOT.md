@@ -3,7 +3,7 @@
 **jurisdiction:** AU/NSW
 **law:** Co-operatives National Law (NSW) / Co-operatives Act (as applied)
 **source_url:** https://legislation.nsw.gov.au/
-**last_verified:** 2026-07-13
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

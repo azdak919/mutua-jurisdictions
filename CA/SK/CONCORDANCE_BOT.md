@@ -3,7 +3,7 @@
 **jurisdiction:** CA/SK
 **law:** The Co-operatives Act, 1996 (Saskatchewan)
 **source_url:** https://www.saskatchewan.ca/
-**last_verified:** 2026-07-15
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE

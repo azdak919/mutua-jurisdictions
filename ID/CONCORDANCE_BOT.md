@@ -3,7 +3,7 @@
 **jurisdiction:** ID
 **law:** Undang-Undang Perkoperasian (Cooperative Law — verify current number)
 **source_url:** https://www.peraturan.go.id/
-**last_verified:** 2026-07-13
+**last_verified:** non vérifiée
 **law_version:** draft-scaffold
 **schema_version:** 1.0
 **bot_type:** CONCORDANCE
