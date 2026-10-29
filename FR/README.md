@@ -20,3 +20,7 @@
 4. When ready for handbook UI: add compiler pack + set status to `live` in `registry/registry.json (catalogue) + leaf REF/BLUEPRINT.json`.
 
 **Never** paste another country’s statute text. Local law always wins.
+
+## Get support
+
+[Confédération générale des Scop et des Scic](https://www.les-scop.coop/)

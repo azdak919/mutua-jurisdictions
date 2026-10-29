@@ -15,3 +15,7 @@
 Local law always wins. Never paste another jurisdiction’s statute text.
 
 > The official consolidation on nunavutlegislation.ca is flagged as not up to date; later amendments: S.Nu. 2010, c. 4, s. 12; S.Nu. 2011, c. 11, s. 1; S.Nu. 2020, c. 15, s. 142(3); S.Nu. 2025, c. 10, s. 2.
+
+## Get support
+
+[Co-operatives and Mutuals Canada](https://canada.coop/)

@@ -20,3 +20,7 @@
 4. When ready for deeper review: raise grade via the Registry build (S0→S1→S2) after human review.
 
 **Never** paste another country’s statute text. Local law always wins.
+
+## Get support
+
+[Cooperative Development Authority](https://cda.gov.ph/)
