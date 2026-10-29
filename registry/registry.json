@@ -9003,7 +9003,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "North Carolina co-operative / association statute (verify)",
+          "title": "North Carolina — Mutual and Marketing Associations (N.C. Gen. Stat. ch. 54, subch. III-IV)",
           "url": "https://www.ncleg.gov/"
         },
         "ui_ready": true,
@@ -9022,7 +9022,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "North Carolina co-operative / association statute (verify)",
+      "law_name": "North Carolina — Mutual and Marketing Associations (N.C. Gen. Stat. ch. 54, subch. III-IV)",
       "source_url": "https://www.ncleg.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -9399,7 +9399,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Nevada co-operative / association statute (verify)",
+          "title": "Nevada — Cooperative Corporations and Associations (NRS ch. 81)",
           "url": "https://www.leg.state.nv.us/"
         },
         "ui_ready": true,
@@ -9418,7 +9418,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Nevada co-operative / association statute (verify)",
+      "law_name": "Nevada — Cooperative Corporations and Associations (NRS ch. 81)",
       "source_url": "https://www.leg.state.nv.us/",
       "legal_system": "common_law",
       "publication": {
