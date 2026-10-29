@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "GB/NIR",
+  "name": "Northern Ireland",
+  "name_en": "Northern Ireland",
+  "name_fr": "Irlande du Nord",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "GB",
+  "country_name": "United Kingdom",
+  "country_name_en": "United Kingdom",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "registered society (co-operative)",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative and Community Benefit Societies Act (Northern Ireland) 1969",
+      "citation": "1969 c. 24 (N.I.), revised text on legislation.gov.uk",
+      "source_url": "https://www.legislation.gov.uk/apni/1969/24",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Societies registered in Northern Ireland. Great Britain (England, Wales and Scotland) is governed by the Co-operative and Community Benefit Societies Act 2014 (leaves GB/EWS and GB/SCT).",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative and Community Benefit Societies Act (Northern Ireland) 1969",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative and Community Benefit Societies Act (Northern Ireland) 1969",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Northern Ireland)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Northern Ireland)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

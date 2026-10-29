@@ -331,5 +331,46 @@
         "multi_stakeholder": "Plusieurs groupes aux intérêts différents partagent le projet et les décisions. La forme « {type} » permet de les réunir dans une même coopérative."
       }
     }
+  },
+  "scope": {
+    "source": {
+      "title": "Multi-State Co-operative Societies Act, 2002; other co-operatives: State Co-operative Societies Acts (Constitution of India, Seventh Schedule, List II, entry 32)",
+      "url": "https://www.indiacode.nic.in/"
+    },
+    "stay": [
+      "multi"
+    ],
+    "redirects": [
+      {
+        "option": "mh",
+        "jur": "in-mh"
+      }
+    ],
+    "text": {
+      "en": {
+        "label": "Where will the co-operative be registered and mainly operate?",
+        "redirect": "This co-operative falls under the co-operatives law of {name}.",
+        "go": "Open the {name} sheet",
+        "options": {
+          "multi": "In more than one State (Multi-State Act)",
+          "mh": "In Maharashtra"
+        },
+        "names": {
+          "mh": "Maharashtra"
+        }
+      },
+      "fr": {
+        "label": "Où la coopérative sera-t-elle constituée et exercera-t-elle surtout ses activités ?",
+        "redirect": "Cette coopérative relève de la loi sur les coopératives de : {name}.",
+        "go": "Ouvrir la fiche {name}",
+        "options": {
+          "multi": "Dans plus d'un État (loi multi-États)",
+          "mh": "Maharashtra"
+        },
+        "names": {
+          "mh": "Maharashtra"
+        }
+      }
+    }
   }
 }
