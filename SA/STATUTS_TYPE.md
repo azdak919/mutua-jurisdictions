@@ -1,6 +1,6 @@
 # Articles / statutes template — Saudi Arabia (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** ar
 
 > Replace with locally compliant articles. Structure only — not legal advice.

@@ -1,6 +1,6 @@
 # Articles / statutes template — England and Wales (and UK societies)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** en
 
 > Replace with locally compliant articles. Structure only — not legal advice.

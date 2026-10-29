@@ -1,6 +1,6 @@
 # Internal rules / bylaws template — Mexico (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** es
 
 > Operational rules under local law. Include Core safeguards (72h, neutrality, anti-capture) only where compatible.

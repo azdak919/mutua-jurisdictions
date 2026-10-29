@@ -1,6 +1,6 @@
 # Concordance — England and Wales (and UK societies)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Jurisdiction:** GB/EWS
 
 > Map Mutua Core concepts to **local** co-operative law. Do not copy foreign statute text.

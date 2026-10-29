@@ -1,6 +1,6 @@
 # Articles / statutes template — Korea (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** ko
 
 > Replace with locally compliant articles. Structure only — not legal advice.

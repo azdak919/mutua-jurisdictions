@@ -1,6 +1,6 @@
 # Concordance — California
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Jurisdiction:** US/CA
 
 > Map Mutua Core concepts to **local** co-operative law. Do not copy foreign statute text.

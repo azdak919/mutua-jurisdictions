@@ -1,6 +1,6 @@
 # Internal rules / bylaws template — Brazil (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** pt
 
 > Operational rules under local law. Include Core safeguards (72h, neutrality, anti-capture) only where compatible.

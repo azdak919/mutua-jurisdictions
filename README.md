@@ -6,6 +6,19 @@ Local-law modules for Mutua. Each leaf (e.g. `CA/QC`) is an isolated unit for ma
 
 **Dashboard :** [vue Juridictions dans Mutua Forge](https://azdak919.github.io/mutua/forge.html#jurisdictions)
 
+## Fonctionnalités (v1.0.0)
+
+- **155 territoires** dans l'Atlas, dont les 17 communautés autonomes espagnoles et les provinces, États et Länder qui ont leur propre loi ; chacun affiche « Prêt » ou « En test ». Seul `<J>/publication.json` masque un territoire.
+- **Questionnaire d'orientation** : 6 à 10 questions, recommande le type de coop permis par la loi locale.
+- **Interface multilingue** : s'ouvre dans la langue de la juridiction ; 38 langues, droite à gauche pour l'arabe et l'hébreu ; anglais et français en option.
+- **Documents dans la langue de la juridiction** (fr, en, es, de, it, nl, pt ; d'autres suivent), annexes en français et en anglais en option.
+- **Avis juridique unique en page 2**, dans la langue de la juridiction, puis en français, puis en anglais.
+- **Minimums légaux** (convocation, quorum, conseil) et **fondateurs nommés** avec signatures.
+- **Lois archivées article par article**, avec la source et le lien officiel.
+- **Audit PDF automatique** de toutes les juridictions en CI.
+- **Basecoat + Tailwind CSS v4**.
+- Auteur : **Charles Tison** <charles@tison.pro>. Historique : [CHANGELOG.md](./CHANGELOG.md).
+
 ## Layout
 
 Jurisdiction leaves at repository root (`CA/QC`, `FR`, …), plus:

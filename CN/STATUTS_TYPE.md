@@ -1,6 +1,6 @@
 # Articles / statutes template — China (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** zh
 
 > Replace with locally compliant articles. Structure only — not legal advice.

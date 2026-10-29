@@ -1,6 +1,6 @@
 # Articles / statutes template — France (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** fr
 
 > Replace with locally compliant articles. Structure only — not legal advice.
