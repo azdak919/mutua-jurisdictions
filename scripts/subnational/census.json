@@ -524,23 +524,23 @@
     },
     {
      "name": "Guam",
-     "law": "Guam Code Annotated, coopératives (titre à confirmer)",
-     "status": "source_missing"
+     "law": "18 GCA ch. 13 (Nonprofit Cooperative Associations) et ch. 17 (Guam Uniform Limited Cooperative Association Act, P.L. 37-147)",
+     "url": "https://col.guamcourts.gov/guam-code-annotated/guam-code-annotated"
     },
     {
      "name": "Îles Vierges des États-Unis",
-     "law": "Virgin Islands Code, coopératives (titre à confirmer)",
-     "status": "source_missing"
+     "law": "13 V.I.C. ch. 7 (Cooperative Corporations, §§ 551-589) ; code officiel publié par la Législature via LexisNexis",
+     "url": "https://legvi.org/"
     },
     {
      "name": "Samoa américaines",
-     "law": "American Samoa Code Annotated (à confirmer)",
+     "law": "A.S.C.A. titre 30, ch. 5 (Cooperative Corporations) ; seule copie en ligne sur asbar.org (association du barreau, non gouvernementale) ; réessai : routine du lundi",
      "status": "source_missing"
     },
     {
      "name": "Îles Mariannes du Nord",
-     "law": "Commonwealth Code (à confirmer)",
-     "status": "source_missing"
+     "law": "4 CMC div. 4, ch. 1, §§ 4101-4105 (chartes des coopératives et associations à but non lucratif)",
+     "url": "https://cnmilaw.org/pdf/cmc_section/T4/4101.pdf"
     }
    ],
    "source": [
@@ -798,8 +798,9 @@
    "units": [
     {
      "name": "Sabah, Sarawak",
-     "law": "Statut au regard de l'Act 502 à confirmer",
-     "status": "source_missing"
+     "law": "Co-operative Societies Act 1993 (Act 502) applicable ; ordonnances coopératives de Sabah et du Sarawak abrogées (art. 94)",
+     "status": "national_rules",
+     "url": "https://www.skm.gov.my/en/legislation/co-operative-legislation"
     }
    ],
    "source": [
@@ -815,8 +816,9 @@
    "units": [
     {
      "name": "36 États",
-     "law": "Lois coopératives des États (ex. Lagos State Cooperative Societies Law)",
-     "status": "source_missing"
+     "law": "Lois coopératives des États ; ex. Lagos State Cooperative Societies Law 2022 (texte intégral non publié sur un site officiel)",
+     "status": "source_missing",
+     "url": "https://mccti.lagosstate.gov.ng/departments/cooperatives"
     }
    ],
    "source": null,
@@ -949,17 +951,17 @@
    "units": [
     {
      "name": "Alsace-Moselle",
-     "law": "Droit local des coopératives (loi d'Empire de 1889) — statut actuel à confirmer",
+     "law": "Loi locale du 1er mai 1889 (mod. 20 mai 1898) sur les associations coopératives, maintenue par l'art. 32 de la loi n° 83-657 ; Légifrance répond 403 ; réessai : routine du lundi",
      "status": "source_missing"
     },
     {
      "name": "Nouvelle-Calédonie",
-     "law": "Compétence en droit commercial transférée (2013) ; texte coopératif local à confirmer",
-     "status": "source_missing"
+     "law": "Code de commerce applicable en Nouvelle-Calédonie ; loi du pays n° 2025-14 du 18 août 2025 (ESS, SCIC : art. Lp. 261-1 s.)",
+     "url": "https://leginova.gouv.nc/textes-consolides/lois-du-pays-cnc-2025-14-du-18-08-2025"
     },
     {
      "name": "Polynésie française",
-     "law": "Réglementation locale des coopératives à confirmer",
+     "law": "Loi n° 47-1775 (statut de la coopération) en version Polynésie et arrêté n° 1587 CM du 14 novembre 2013 ; Lexpol injoignable ; réessai : routine du lundi",
      "status": "source_missing"
     }
    ],
@@ -976,8 +978,8 @@
    "units": [
     {
      "name": "Pays-Bas caribéens (BES)",
-     "law": "Burgerlijk Wetboek BES",
-     "status": "source_missing"
+     "law": "Burgerlijk Wetboek BES Boek 2, titel 4 (art. 90 s.)",
+     "url": "https://wetten.overheid.nl/BWBR0028744/"
     }
    ],
    "source": [
@@ -993,13 +995,13 @@
    "units": [
     {
      "name": "Groenland",
-     "law": "Droit local à confirmer",
-     "status": "source_missing"
+     "law": "Anordning om ikrafttræden for Grønland af lov om visse erhvervsdrivende virksomheder (bekendtgørelse nr. 1171 af 16. september 2025)",
+     "url": "https://www.retsinformation.dk/eli/lta/2025/1171"
     },
     {
      "name": "Îles Féroé",
-     "law": "Droit local à confirmer",
-     "status": "source_missing"
+     "law": "Anordning nr. 1114 af 20. september 2007 om ikrafttræden for Færøerne af lov om visse erhvervsdrivende virksomheder",
+     "url": "https://logir.fo/Anordning/1114-fra-20-09-2007-om-ikrafttraeden-for-Faeroerne-af-lov-om-visse-erhvervsdrivende-virksomheder-sum"
     }
    ],
    "source": [
@@ -1033,8 +1035,8 @@
    "units": [
     {
      "name": "Fédération de BiH",
-     "law": "Zakon o zadrugama FBiH",
-     "status": "source_missing"
+     "law": "Zakon o zadrugama (Službene novine FBiH 28/97)",
+     "url": "https://www.fbihvlada.gov.ba/bosanski/zakoni/1997/zakoni/o%20zadr%20(bh).html"
     },
     {
      "name": "Republika Srpska",
@@ -1043,7 +1045,7 @@
     },
     {
      "name": "District de Brčko",
-     "law": "Loi du District",
+     "law": "Zakon o zemljoradničkim zadrugama Brčko distrikta BiH (Sl. glasnik BD 19/02, 19/07, 02/08) ; skupstinabd.ba répond 406 ; réessai : routine du lundi",
      "status": "source_missing"
     }
    ],
@@ -1057,8 +1059,8 @@
    "units": [
     {
      "name": "Région du Kurdistan",
-     "law": "Loi régionale à confirmer",
-     "status": "source_missing"
+     "law": "Loi n° 18 de 1993 sur les coopératives dans la Région du Kurdistan – Irak",
+     "url": "https://www.parliament.krd/english/parliament-business/legislation/1993/"
     }
    ],
    "source": null,
@@ -1088,7 +1090,7 @@
    "units": [
     {
      "name": "États régionaux",
-     "law": "Proclamations coopératives régionales",
+     "law": "Proclamations coopératives régionales (ex. Oromia, proclamation n° 218/2011) ; aucune publication officielle en ligne trouvée ; réessai : routine du lundi",
      "status": "source_missing"
     }
    ],
@@ -1102,7 +1104,7 @@
    "units": [
     {
      "name": "États",
-     "law": "Lois d'État",
+     "law": "Lois coopératives des États soudanais ; aucune publication officielle en ligne trouvée ; réessai : routine du lundi",
      "status": "source_missing"
     }
    ],
@@ -1176,8 +1178,8 @@
    "units": [
     {
      "name": "47 comtés",
-     "law": "Lois de comté (fonction coopérative, Constitution, 4e annexe)",
-     "status": "source_missing"
+     "law": "Lois coopératives de comté (ex. Nyandarua County Co-operative Societies Act 2017) ; index officiel Kenya Law",
+     "url": "https://new.kenyalaw.org/legislation/ke-018/"
     }
    ],
    "source": [
