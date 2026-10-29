@@ -31,7 +31,7 @@
 - If a web survey/generator is required:
   - Either describe the minimal JSON config that would drive the existing generator, **or**
   - Provide only a small patch file showing what labels, legal references, and default articles change for the new jurisdiction.
-- Update `CONCORDANCE_BOT.md` with the real section IDs once known.
+- Update `REF/BLUEPRINT.json` with the real section IDs once known.
 - Create a minimal `RFC/` initial scan file.
 
 ## Output Format (token efficient)
