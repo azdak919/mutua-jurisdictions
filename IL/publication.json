@@ -1,0 +1,7 @@
+{
+  "visible_in_studio": false,
+  "soon_reason": {
+    "fr": "Le texte officiel hébreu (btl.gov.il) est accessible, mais l’extraction du PDF inverse la ponctuation et les numéros de paragraphes ; il ne peut pas être reproduit fidèlement article par article pour l’instant. Aucune archive n’est publiée sans texte fidèle. Nouvel essai prévu.",
+    "en": "The official Hebrew text (btl.gov.il) is available, but PDF extraction reverses punctuation and subsection numbers, so it cannot yet be reproduced faithfully section by section. No archive is published without a faithful text. A retry is planned."
+  }
+}

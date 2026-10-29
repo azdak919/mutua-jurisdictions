@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "IL",
+  "name": "Israel",
+  "name_en": "Israel",
+  "name_fr": "Israël",
+  "status": "scaffold",
+  "primary_language": "he",
+  "country": "IL",
+  "country_name": "Israel",
+  "country_name_en": "Israel",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "אגודה שיתופית (co-operative society)",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "פקודת האגודות השיתופיות — Co-operative Societies Ordinance",
+      "citation": "Co-operative Societies Ordinance, 1933, as amended (last amendment No. 12, 2023)",
+      "source_url": "https://www.btl.gov.il/Laws1/00_0016_000000.pdf",
+      "bot_config": null,
+      "governance_doc": null,
+      "monitored": false
+    }
+  ],
+  "governance_documents": [],
+  "notes": "National. Official text: https://www.btl.gov.il/Laws1/00_0016_000000.pdf",
+  "examples": []
+}
