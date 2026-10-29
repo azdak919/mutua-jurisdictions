@@ -7947,7 +7947,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Iowa co-operative / association statute (verify)",
+          "title": "Iowa Code ch. 499 — Cooperative Associations",
           "url": "https://www.legis.iowa.gov/"
         },
         "ui_ready": true,
@@ -7966,7 +7966,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Iowa co-operative / association statute (verify)",
+      "law_name": "Iowa Code ch. 499 — Cooperative Associations",
       "source_url": "https://www.legis.iowa.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -9003,7 +9003,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "North Dakota co-operative / association statute (verify)",
+          "title": "N.D. Cent. Code ch. 10-15 — Cooperative Associations",
           "url": "https://www.ndlegis.gov/"
         },
         "ui_ready": true,
@@ -9022,7 +9022,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "North Dakota co-operative / association statute (verify)",
+      "law_name": "N.D. Cent. Code ch. 10-15 — Cooperative Associations",
       "source_url": "https://www.ndlegis.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -9135,7 +9135,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "New Hampshire co-operative / association statute (verify)",
+          "title": "N.H. RSA ch. 301-A — Consumers' Cooperative Associations",
           "url": "https://www.gencourt.state.nh.us/"
         },
         "ui_ready": true,
@@ -9154,7 +9154,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "New Hampshire co-operative / association statute (verify)",
+      "law_name": "N.H. RSA ch. 301-A — Consumers' Cooperative Associations",
       "source_url": "https://www.gencourt.state.nh.us/",
       "legal_system": "common_law",
       "publication": {
@@ -9865,7 +9865,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "South Carolina co-operative / association statute (verify)",
+          "title": "S.C. Code tit. 33 ch. 45 — Cooperative Associations Generally",
           "url": "https://www.scstatehouse.gov/"
         },
         "ui_ready": true,
@@ -9884,7 +9884,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "South Carolina co-operative / association statute (verify)",
+      "law_name": "S.C. Code tit. 33 ch. 45 — Cooperative Associations Generally",
       "source_url": "https://www.scstatehouse.gov/",
       "legal_system": "common_law",
       "publication": {
