@@ -15,6 +15,7 @@ Paramètres vérifiés à la main, article par article : scripts/es_ccaa/laws.js
 import json, os, re, subprocess, sys, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
+import board_roles
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "scripts" / "es_ccaa"
@@ -267,7 +268,7 @@ def write(p, s):
 
 def build():
     base = json.loads((ROOT / "ES" / "form_options.json").read_text())
-    base.pop("legal_minimums", None); base.pop("sector_classification", None)
+    base.pop("legal_minimums", None); base.pop("sector_classification", None); base.pop("board_roles", None)
     for L in LAWS:
         code, leaf = L["code"], ROOT / "ES" / L["code"]
         m = meta(L["boe"])
@@ -337,7 +338,7 @@ def build():
             "- [`INTENT_MAP.md`](./INTENT_MAP.md), [`form_options.json`](./form_options.json), [`REF/BLUEPRINT.json`](./REF/BLUEPRINT.json).", "",
             f"> Scope: co-operatives whose co-operative activity with their members takes place mainly in {L['name_en']}. Co-operatives active in several autonomous communities with none as their main one, and those in Ceuta and Melilla, fall under the State law (leaf `ES`).", "",
             "## Get support", "", "[CEPES](https://www.cepes.es/)"]))
-        write(leaf / "form_options.json", json.dumps(form_options(L, m, base), ensure_ascii=False, indent=2))
+        write(leaf / "form_options.json", json.dumps(board_roles.apply(form_options(L, m, base), "ES/" + code), ensure_ascii=False, indent=2))
         sys.path.insert(0, str(ROOT / "scripts"))
         from build_languages import OVR
         jid = f"es-{code.lower()}"

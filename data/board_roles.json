@@ -1,0 +1,56 @@
+{
+  "_doc": "Contraintes légales sur les postes du conseil (postes obligatoires, cumuls interdits, procuration). Les feuilles absentes reçoivent le défaut prudent du Studio. Appliqué par scripts/board_roles.py.",
+  "CA/QC": {
+    "confirmed": true,
+    "source": "Loi sur les coopératives (RLRQ, c. C-67.2)",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "Art. 113"
+      },
+      {
+        "role": "vice_chair",
+        "ref": "Art. 113"
+      },
+      {
+        "role": "secretary",
+        "ref": "Art. 116"
+      }
+    ],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "Art. 4 (2°)"
+    }
+  },
+  "CA/YT": {
+    "confirmed": false,
+    "source": "Cooperative Associations Act (RSY 2002, c. 43)",
+    "required": [],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 20(3)(b)"
+    }
+  },
+  "ES/CT": {
+    "confirmed": true,
+    "source": "Llei 12/2015, de cooperatives (Catalunya)",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "Art. 55.2.e"
+      },
+      {
+        "role": "secretary",
+        "ref": "Art. 55.2.e"
+      }
+    ],
+    "incompatible": [],
+    "proxy": {
+      "allowed": true,
+      "max_per_person": 2,
+      "ref": "Art. 49"
+    }
+  }
+}
