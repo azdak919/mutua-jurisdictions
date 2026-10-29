@@ -2,13 +2,13 @@
 
 - **Citation:** BW Boek 2, art. 53–63j (with art. 23b)
 - **Official source:** <https://wetten.overheid.nl/BWBR0003045/>
-- **Registry:** Handelsregister (Kamer van Koophandel)
+- **Archived version:** wetten.overheid.nl, dépôt BWB officiel, version en vigueur au 2026-07-01 (retrieved 2026-10-29)
 
-> Article-by-article archive prepared by Mutua from the text linked below, for navigation. The official text prevails.
-
-Text source: wetten.overheid.nl (official Dutch legislation portal), version in force from 2026-07-01.
+> Article-by-article archive prepared by Mutua from the official text linked above, for navigation. Each article links to its official page. The official text prevails.
 
 ### Artikel 23b
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=1&artikel=23b&z=2026-07-01&g=2026-07-01>
 
 ```text
 1 De vereffenaar draagt hetgeen na de voldoening der schuldeisers van het vermogen van de ontbonden rechtspersoon is overgebleven, in verhouding tot ieders recht over aan hen die krachtens de statuten daartoe zijn gerechtigd, of anders aan de leden of aandeelhouders. Heeft geen ander recht op het overschot, dan keert hij het uit aan de Staat, die het zoveel mogelijk overeenkomstig het doel van de rechtspersoon besteedt. In afwijking van het voorgaande kan de rechter die een rechtspersoon op grond van artikel 20 verboden verklaart, bepalen dat de vereffenaar na ontbinding het overschot uitkeert aan de Staat.
@@ -28,6 +28,8 @@ c. verdeling van de netto-opbrengst na verkoop.
 
 ### Artikel 53
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=53&z=2026-07-01&g=2026-07-01>
+
 ```text
 1 De coöperatie is een bij notariële akte als coöperatie opgerichte vereniging. Zij moet zich blijkens de statuten ten doel stellen in bepaalde stoffelijke behoeften van haar leden te voorzien krachtens overeenkomsten, anders dan van verzekering, met hen gesloten in het bedrijf dat zij te dien einde te hunnen behoeve uitoefent of doet uitoefenen.
 2 De onderlinge waarborgmaatschappij is een bij notariële akte als onderlinge waarborgmaatschappij opgerichte vereniging. Zij moet zich blijkens de statuten ten doel stellen met haar leden verzekeringsovereenkomsten te sluiten, een en ander in het verzekeringsbedrijf dat zij te dien einde ten behoeve van haar leden uitoefent.
@@ -37,12 +39,16 @@ c. verdeling van de netto-opbrengst na verkoop.
 
 ### Artikel 53a
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=53a&z=2026-07-01&g=2026-07-01>
+
 ```text
 1 De bepalingen van de vorige titel zijn, met uitzondering van de artikelen 26 lid 3 en 44 lid 2, op de coöperatie en de onderlinge waarborgmaatschappij van toepassing, voor zover daarvan in deze titel niet wordt afgeweken.
 2 Voor een coöperatie die een bank is in de zin van artikel 415 waarop geen vrijstelling als bedoeld in artikel 3:111 lid 1 van de Wet op het financieel toezicht van toepassing is en een onderlinge waarborgmaatschappij die een verzekeringsmaatschappij is in de zin van artikel 427 is artikel 135 van overeenkomstige toepassing.
 ```
 
 ### Artikel 54
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=54&z=2026-07-01&g=2026-07-01>
 
 ```text
 1 Een coöperatie en een onderlinge waarborgmaatschappij worden opgericht door een meerzijdige rechtshandeling bij notariële akte.
@@ -51,11 +57,15 @@ c. verdeling van de netto-opbrengst na verkoop.
 
 ### Artikel 54a
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=54a&z=2026-07-01&g=2026-07-01>
+
 ```text
-[Vervallen per 25-11-1988]
+Vervallen
 ```
 
 ### Artikel 55
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=55&z=2026-07-01&g=2026-07-01>
 
 ```text
 1 Zij die bij de ontbinding leden waren, of minder dan een jaar te voren hebben opgehouden leden te zijn, zijn tegenover de rechtspersoon naar de in de statuten aangegeven maatstaf voor een tekort aansprakelijk; wordt een coöperatie of onderlinge waarborgmaatschappij ontbonden door haar insolventie nadat zij in staat van faillissement is verklaard, dan wordt de termijn van een jaar niet van de dag der ontbinding, maar van de dag der faillietverklaring gerekend. De statuten kunnen een langere termijn dan een jaar vaststellen.
@@ -67,6 +77,8 @@ c. verdeling van de netto-opbrengst na verkoop.
 
 ### Artikel 56
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=56&z=2026-07-01&g=2026-07-01>
+
 ```text
 1 Een coöperatie of een onderlinge waarborgmaatschappij kan in afwijking van het in het vorige artikel bepaalde in haar statuten iedere verplichting van haar leden of oud-leden om in een tekort bij te dragen, uitsluiten of tot een maximum beperken. De leden kunnen hierop slechts een beroep doen, indien de rechtspersoon aan het slot van zijn naam in het eerste geval de letters U.A. (uitsluiting van aansprakelijkheid), en in het tweede geval de letters B.A. (beperkte aansprakelijkheid) heeft geplaatst. Een rechtspersoon waarop de eerste zin niet is toegepast, plaatst de letters W.A. (wettelijke aansprakelijkheid) aan het slot van zijn naam.
 2 De genoemde rechtspersonen zijn, behoudens in telegrammen en reclames, verplicht haar naam volledig te voeren.
@@ -74,27 +86,35 @@ c. verdeling van de netto-opbrengst na verkoop.
 
 ### Artikel 57
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=57&z=2026-07-01&g=2026-07-01>
+
 ```text
-[Vervallen per 01-07-2021]
+Vervallen
 ```
 
 ### Artikel 57a
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=57a&z=2026-07-01&g=2026-07-01>
+
 ```text
-[Vervallen per 01-07-2021]
+Vervallen
 ```
 
 ### Artikel 58
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=58&z=2026-07-01&g=2026-07-01>
 
 ```text
 1 Jaarlijks binnen zes maanden na afloop van het boekjaar, behoudens verlenging van deze termijn met ten hoogste vier maanden door de algemene vergadering op grond van bijzondere omstandigheden, maakt het bestuur een jaarrekening op en legt het deze voor de leden ter inzage ten kantore van de rechtspersoon. Binnen deze termijn legt het bestuur ook het bestuursverslag ter inzage voor de leden, tenzij de artikelen 396 lid 7, of 403 voor de rechtspersoon gelden. De jaarrekening wordt vastgesteld door de algemene vergadering die het bestuur uiterlijk een maand na afloop van de termijn doet houden. Artikel 48 lid 2 is van overeenkomstige toepassing. Vaststelling van de jaarrekening strekt niet tot kwijting aan een bestuurder onderscheidenlijk commissaris.
 2 De opgemaakte jaarrekening wordt ondertekend door de bestuurders en door de commissarissen; ontbreekt de ondertekening van een of meer hunner, dan wordt daarvan onder opgave van reden melding gemaakt.
 3 De rechtspersoon zorgt dat de opgemaakte jaarrekening, het bestuursverslag en de krachtens artikel 392 lid 1 toe te voegen gegevens vanaf de oproep voor de algemene vergadering, bestemd tot behandeling van de jaarrekening, te zijnen kantore aanwezig zijn. De leden kunnen de stukken aldaar inzien en er kosteloos een afschrift van verkrijgen.
 4 Ten laste van de door de wet voorgeschreven reserves mag een tekort slechts worden gedelgd voor zover de wet dat toestaat.
-5 Onze Minister van Economische Zaken kan desverzocht om gewichtige redenen ontheffing verlenen van de verplichting tot het opmaken, het overleggen en het vaststellen van de jaarrekening.
+5 Onze Minister van Economische Zaken kan desverzocht om gewichtige redenen ontheffing verlenen van de verplichting tot het opmaken, het overleggen en het vaststellen van de jaarrekening. Afdeling 4.1.3.3 van de Algemene wet bestuursrecht is van toepassing op deze verzoeken tot ontheffing.
 ```
 
 ### Artikel 59
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=59&z=2026-07-01&g=2026-07-01>
 
 ```text
 1 Coöperaties en onderlinge waarborgmaatschappijen zijn niet bevoegd door een besluit wijzigingen in de met haar leden in de uitoefening van haar bedrijf aangegane overeenkomsten aan te brengen, tenzij zij zich deze bevoegdheid in de overeenkomst op duidelijke wijze hebben voorbehouden. Een verwijzing naar statuten, reglementen, algemene voorwaarden of dergelijke, is daartoe niet voldoende.
@@ -103,11 +123,15 @@ c. verdeling van de netto-opbrengst na verkoop.
 
 ### Artikel 60
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=60&z=2026-07-01&g=2026-07-01>
+
 ```text
 Voor de coöperatie geldt voorts dat, met behoud der vrijheid van uittreding uit de coöperatie, daaraan bij de statuten voorwaarden, in overeenstemming met haar doel en strekking, kunnen worden verbonden. Een voorwaarde welke verder gaat dan geoorloofd is, wordt in zoverre voor niet geschreven gehouden.
 ```
 
 ### Artikel 61
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=61&z=2026-07-01&g=2026-07-01>
 
 ```text
 Voor een coöperatie, die in haar statuten niet iedere verplichting van haar leden of oud-leden om in een tekort bij te dragen heeft uitgesloten, gelden bovendien de volgende bepalingen:
@@ -119,6 +143,8 @@ d. Een door het bestuur gewaarmerkt afschrift van de ledenlijst wordt ten kantor
 
 ### Artikel 62
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=62&z=2026-07-01&g=2026-07-01>
+
 ```text
 Voor een onderlinge waarborgmaatschappij gelden voorts de volgende bepalingen:
 a. Zij die als verzekeringnemer bij een onderlinge waarborgmaatschappij een overeenkomst van verzekering lopende hebben, zijn van rechtswege lid van de waarborgmaatschappij. Bij de onderlinge waarborgmaatschappij die krachtens haar statuten ook verzekeringnemers die geen lid zijn mag verzekeren, kan van deze bepaling worden afgeweken.
@@ -128,12 +154,16 @@ c. Indien het waarborgkapitaal van een onderlinge waarborgmaatschappij in aandel
 
 ### Artikel 63
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63&z=2026-07-01&g=2026-07-01>
+
 ```text
 1 Het is aan een persoon die geen coöperatie of een onderlinge waarborgmaatschappij is, verboden zaken te doen met gebruik van de aanduiding "coöperatief", "onderling" of "wederkerig".
 2 Ingeval van overtreding van dit verbod kan iedere coöperatie of onderlinge waarborgmaatschappij vorderen, dat de overtreder zich op straffe van een door de rechter te bepalen dwangsom onthoudt het gewraakte woord bij het doen van zaken te gebruiken.
 ```
 
 ### Artikel 63a
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63a&z=2026-07-01&g=2026-07-01>
 
 ```text
 In deze afdeling wordt onder een afhankelijke maatschappij verstaan:
@@ -142,6 +172,8 @@ b. een vennootschap waarvan een onderneming in het handelsregister is ingeschrev
 ```
 
 ### Artikel 63b
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63b&z=2026-07-01&g=2026-07-01>
 
 ```text
 1 Een coöperatie of onderlinge waarborgmaatschappij moet, indien lid 2 op haar van toepassing is, binnen twee maanden na de vaststelling van haar jaarrekening door de algemene vergadering, aan het handelsregister opgeven dat zij voldoet aan de in lid 2 gestelde voorwaarden. Totdat artikel 63c lid 3 toepassing heeft gevonden, vermeldt het bestuur in elk volgend bestuursverslag wanneer de opgave is gedaan; wordt de opgaaf doorgehaald, dan wordt daarvan melding gemaakt in het eerste bestuursverslag dat na de doorhaling wordt uitgebracht.
@@ -155,6 +187,8 @@ c. bij de rechtspersoon en haar afhankelijke maatschappijen te zamen in de regel
 
 ### Artikel 63c
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63c&z=2026-07-01&g=2026-07-01>
+
 ```text
 1 De artikelen 63f tot en met 63j zijn van toepassing op een rechtspersoon waaromtrent een in artikel 63b bedoelde opgaaf gedurende drie jaren onafgebroken is ingeschreven. Deze termijn wordt geacht niet te zijn onderbroken, indien een doorhaling van de opgaaf, welke tijdens die termijn ten onrechte heeft plaatsgevonden, ongedaan is gemaakt.
 2 De doorhaling van de inschrijving op de grond dat de rechtspersoon niet meer voldoet aan de voorwaarden van artikel 63b lid 2 doet de toepasselijkheid van de artikelen 63f tot en met 63j slechts eindigen, indien na de doorhaling drie jaren zijn verstreken waarin de rechtspersoon niet opnieuw tot de opgaaf verplicht is geweest.
@@ -163,6 +197,8 @@ c. bij de rechtspersoon en haar afhankelijke maatschappijen te zamen in de regel
 
 ### Artikel 63d
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63d&z=2026-07-01&g=2026-07-01>
+
 ```text
 1 De artikelen 63f tot en met 63j gelden niet voor een rechtspersoon wier werkzaamheid zich uitsluitend of nagenoeg uitsluitend beperkt tot het beheer en de financiering van afhankelijke maatschappijen en van haar en hun deelnemingen in andere rechtspersonen, mits de werknemers van de Nederlandse afhankelijke maatschappijen vertegenwoordigd zijn in een ondernemingsraad die de bevoegdheden heeft, bedoeld in de artikelen 158 en 268.
 2 Onze Minister van Justitie kan, gehoord de Sociaal-Economische Raad, aan een coöperatie of onderlinge waarborgmaatschappij op haar verzoek ontheffing verlenen van een of meer der artikelen 63f tot en met 63j. De ontheffing kan onder beperkingen worden verleend en daaraan kunnen voorschriften worden verbonden. Zij kan worden gewijzigd en ingetrokken.
@@ -170,11 +206,15 @@ c. bij de rechtspersoon en haar afhankelijke maatschappijen te zamen in de regel
 
 ### Artikel 63e
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63e&z=2026-07-01&g=2026-07-01>
+
 ```text
 Een coöperatie of onderlinge waarborgmaatschappij waarvoor artikel 63c niet geldt, kan bij haar statuten de wijze van benoeming en ontslag van commissarissen en de taak en bevoegdheden van de raad van commissarissen regelen overeenkomstig de artikelen 63f tot en met 63j, indien zij of een afhankelijke maatschappij een ondernemingsraad heeft ingesteld waarop de bepalingen van de Wet op de ondernemingsraden van toepassing zijn. Deze regeling in de statuten verliest haar gelding zodra de ondernemingsraad ophoudt te bestaan of op die raad niet langer de bepalingen van de Wet op de ondernemingsraden van toepassing zijn.
 ```
 
 ### Artikel 63f
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63f&z=2026-07-01&g=2026-07-01>
 
 ```text
 1 De grote coöperatie en de grote onderlinge waarborgmaatschappij hebben een raad van commissarissen.
@@ -195,6 +235,8 @@ c. op grond van de verwachting dat de raad van commissarissen bij benoeming over
 
 ### Artikel 63g
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63g&z=2026-07-01&g=2026-07-01>
+
 ```text
 1 Ontbreken alle commissarissen, dan kunnen de ondernemingsraad en het bestuur personen voor benoeming tot commissaris aanbevelen aan de ledenvergadering. Degene die de algemene vergadering bijeenroept, deelt de ondernemingsraad en het bestuur tijdig mede dat de benoeming van commissarissen onderwerp van behandeling zal zijn.
 2 De benoeming is van kracht, tenzij de ondernemingsraad binnen twee maanden na overeenkomstig artikel 63f lid 5 in kennis te zijn gesteld van de naam van de benoemde persoon, overeenkomstig artikel 63f lid 6 bij de rechtspersoon bezwaar maakt. Niettegenstaande dit bezwaar wordt de benoeming van kracht, indien de ondernemingskamer van het gerechtshof Amsterdam op verzoek van een daartoe door de algemene vergadering aangewezen vertegenwoordiger het bezwaar ongegrond verklaart.
@@ -202,6 +244,8 @@ c. op grond van de verwachting dat de raad van commissarissen bij benoeming over
 ```
 
 ### Artikel 63h
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63h&z=2026-07-01&g=2026-07-01>
 
 ```text
 1 Commissaris kunnen niet zijn:
@@ -213,6 +257,8 @@ c. bestuurders en personen in dienst van een werknemersorganisatie welke pleegt 
 
 ### Artikel 63i
 
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63i&z=2026-07-01&g=2026-07-01>
+
 ```text
 1 Een commissaris treedt uiterlijk af, indien hij na zijn laatste benoeming vier jaren commissaris is geweest. De termijn kan bij de statuten worden verlengd tot de dag van de eerstvolgende algemene vergadering na afloop van de vier jaren of na de dag waarop dit artikel voor de rechtspersoon is gaan gelden.
 2 De ondernemingskamer van het gerechtshof Amsterdam kan op verzoek een commissaris ontslaan wegens verwaarlozing van zijn taak, wegens andere gewichtige redenen of wegens ingrijpende wijziging van de omstandigheden op grond waarvan handhaving van de commissaris redelijkerwijs niet van de rechtspersoon kan worden verlangd. Het verzoek kan worden ingediend door een vertegenwoordiger, daartoe aangewezen door de raad van commissarissen, door de algemene vergadering of door de ondernemingsraad. Artikel 63f lid 11 is van overeenkomstige toepassing.
@@ -220,6 +266,8 @@ c. bestuurders en personen in dienst van een werknemersorganisatie welke pleegt 
 ```
 
 ### Artikel 63j
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63j&z=2026-07-01&g=2026-07-01>
 
 ```text
 1 Aan de goedkeuring van de raad van commissarissen zijn onderworpen de besluiten van het bestuur omtrent:
@@ -238,3 +286,12 @@ k. ingrijpende wijziging in de arbeidsomstandigheden van een aanmerkelijk aantal
 3 Voor besluiten van de rechtspersoon als bedoeld in de onderdelen d, e, f, j en k van lid 1 is enig besluit vereist van het bestuur.
 ```
 
+### Artikel 63k
+
+Source: <https://wetten.overheid.nl/jci1.3:c:BWBR0003045&boek=2&titeldeel=3&artikel=63k&z=2026-07-01&g=2026-07-01>
+
+```text
+1 In afwijking van artikel 63f lid 1 kan toepassing worden gegeven aan artikel 44a. In dat geval is het bepaalde ten aanzien van de raad van commissarissen onderscheidenlijk de commissarissen in artikel 63f leden 2 tot en met 11 en artikelen 63g tot met 63i van overeenkomstige toepassing op de niet uitvoerende bestuurders.
+2 Indien toepassing is gegeven aan artikel 44a, vereisen de besluiten in de zin van artikel 63j lid 1 de goedkeuring van de meerderheid van de niet uitvoerende bestuurders. Het ontbreken van de goedkeuring tast de vertegenwoordigingsbevoegdheid van het bestuur of de bestuurders niet aan.
+3 Van de toepassing van artikel 44a lid 2 zijn uitgesloten de besluiten van het bestuur in de zin van artikel 63j.
+```
