@@ -24,9 +24,11 @@
 
 | Clause | Mutua default | Law | Rule applied |
 |---|---|---|---|
-| Indivisible reserve | 10% of surplus, up to 50% of capital | Civil Code, art. 2545-quater: at least 30% of net profits, whatever the reserve amount | 30% minimum (law) |
-| Asset lock, conversion at 3/4 | yes | where the law forbids it or sets another destination, the law applies | Mutua default unless the law says otherwise |
+| Indivisible reserve | 10% of surplus, up to 50% of capital | Civil Code, art. 2545-quater: at least 30% of annual net profits to the legal reserve, whatever its amount; a share also goes to the mutual funds (art. 2545-quater, para. 2) | 30% minimum (law) |
+| Asset lock, conversion at 3/4 | yes | prevalent-mutuality co-operatives: reserves never shared and the whole net estate goes to the mutual funds (art. 2514(c)–(d)); on conversion the net estate goes to the mutual funds (art. 2545-undecies) | rule of the law (art. 2514, 2545-undecies) |
 | Share redemption | par value, 3 years, 10%/year, suspension | the law may set other deadlines or limits | the stricter rule |
 | Annual meeting, training, disputes, conflicts of interest | see REGLEMENT_REGIE_INTERNE.md | legal deadlines if shorter | the stricter rule |
 
 Research sources: `mutua-studio/docs/SOURCES-SURVIE.md`.
+
+Article-by-article archive: [`ARCHIVE_LOI.md`](./ARCHIVE_LOI.md).

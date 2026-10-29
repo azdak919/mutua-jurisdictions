@@ -24,5 +24,13 @@
   "name_en": "Italy (national)",
   "country_name": "Italia",
   "country_name_en": "Italy",
-  "tier": "national"
+  "tier": "national",
+  "governance_documents": [
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Italia — Codice civile, Libro V, Titolo VI (Delle imprese cooperative), artt. 2511–2548",
+      "language": "it",
+      "bot_counterpart": null
+    }
+  ]
 }
