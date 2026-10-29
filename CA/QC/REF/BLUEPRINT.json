@@ -65,6 +65,12 @@
       "title": "Modèle de statuts constitutifs",
       "language": "fr",
       "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Archive article par article — Québec — Loi sur les coopératives",
+      "language": "fr",
+      "bot_counterpart": null
     }
   ],
   "adoption_templates": [
