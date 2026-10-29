@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Kansas co-operative / association statute (verify)",
+      "name": "K.S.A. ch. 17 art. 15 — Cooperative Societies",
       "citation": "[TODO official citation]",
       "source_url": "http://www.kslegislature.org/",
       "bot_config": "CONCORDANCE_BOT.md",

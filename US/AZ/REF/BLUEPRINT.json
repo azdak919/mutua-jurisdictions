@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Arizona co-operative / association statute (verify)",
+      "name": "A.R.S. tit. 10 ch. 19 art. 1 — Cooperative Marketing Associations",
       "citation": "[TODO official citation]",
       "source_url": "https://www.azleg.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

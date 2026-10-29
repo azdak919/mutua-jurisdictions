@@ -365,7 +365,80 @@ def us(states=None):
         write('US/' + st, (title, cit, url, version), arts, None)
 
 
-HANDLERS = {'us': us, 'mb': mb, 'de': de, 'ch': ch, 'jp': jp, 'gb': gb, 'ar': ar, 'mx': mx, 'ab': ab, 'tr': tr}
+UA = {'User-Agent': 'Mutua law archiver (contact azdak-qc@proton.me)'}
+FOOT = r'(?im)^\s*(?:Disclaimer|Copyright ©|Previous Section|Next Section|Previous \| Next|View Statute|Back to Top|Facebook|Print This Page|Source:? ?Laws).*'
+
+
+def section_body(t, num):
+    """Corps d'une page « une section » : de la dernière ouverture « num. » en début de ligne au pied de page."""
+    ms = list(re.finditer(r'(?:^|\s)(?:§\s*)?' + re.escape(num) + r'\.\s', t, re.M))
+    if not ms:
+        return ''
+    body = t[ms[-1].start():]
+    f = re.search(FOOT, body)
+    body = body[:f.start()] if f else body
+    return re.sub(r'\n{2,}', '\n', re.sub(r'[ \t]+', ' ', body)).strip()[:20000]
+
+
+def crawl(index_urls, link_rx, page_fmt, label='§', num_of=lambda n: n):
+    import time
+    nums = []
+    for u in index_urls:
+        for n in re.findall(link_rx, get(u).decode('utf-8', 'replace')):
+            if n not in nums:
+                nums.append(n)
+    arts = []
+    for n in nums:
+        url = page_fmt(n)
+        try:
+            b = section_body(html_text(url), num_of(n))
+        except Exception as e:
+            print('  !', n, e); continue
+        if b:
+            arts.append((f'{label} {num_of(n)}', '', url, b))
+        time.sleep(0.3)
+    return arts
+
+
+def single(url, rx, label, jump=4):
+    return [(a.replace(label + ' ', label), b, u, c) for a, b, u, c in split_seq(html_text(url), rx, label, url, max_jump=jump)]
+
+
+US_CRAWL = {
+    'VA': ('Virginia — Cooperative Associations (Code of Virginia tit. 13.1 ch. 3)', 'Va. Code §§ 13.1-312 et seq.',
+           'https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/', 'Code of Virginia (Division of Legislative Services)',
+           lambda: single('https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/', r'§ 13\.1-3(?P<n>\d\d(?:\.\d+)?)\. ?(?=[A-Z])', '§ 13.1-3', 6)),
+    'DE': ('Delaware — Delaware Workers Cooperative Act (6 Del. C. ch. 14)', '6 Del. C. §§ 1401-1414',
+           'https://delcode.delaware.gov/title6/c014/index.html', 'Delaware Code Online (Legislative Council)',
+           lambda: single('https://delcode.delaware.gov/title6/c014/index.html', r'(?m)^§ 14(?P<n>\d\d)\. ', '§ 14', 3)),
+    'SD': ('South Dakota — Cooperatives (SDCL ch. 47-15 to 47-20)', 'SDCL chs. 47-15 to 47-20',
+           'https://sdlegislature.gov/Statutes/Codified_Laws/47-15', 'South Dakota Codified Laws (Legislative Research Council)',
+           lambda: crawl([f'https://sdlegislature.gov/api/Statutes/47-{c}.html' for c in range(15, 21)],
+                         r'Statute=(47-(?:1[5-9]|20)-[\dA-Z.]+)"', lambda n: f'https://sdlegislature.gov/api/Statutes/{n}.html')),
+    'AZ': ('Arizona — Cooperative Marketing Associations (A.R.S. tit. 10 ch. 19 art. 1)', 'A.R.S. §§ 10-2001 et seq.',
+           'https://www.azleg.gov/arsDetail/?title=10', 'Arizona Revised Statutes (Arizona Legislature)',
+           lambda: crawl(['https://www.azleg.gov/arsDetail/?title=10'], r'ars/10/(020\d\d(?:-\d+)?)\.htm',
+                         lambda n: f'https://www.azleg.gov/ars/10/{n}.htm', num_of=lambda n: '10-' + n[1:])),
+    'NE': ('Nebraska — Cooperative Companies (Neb. Rev. Stat. ch. 21 art. 13)', 'Neb. Rev. Stat. §§ 21-1301 et seq.',
+           'https://nebraskalegislature.gov/laws/browse-chapters.php?chapter=21', 'Nebraska Revised Statutes (Nebraska Legislature)',
+           lambda: crawl(['https://nebraskalegislature.gov/laws/browse-chapters.php?chapter=21'], r'statute=(21-13\d\d(?:\.\d+)?)"',
+                         lambda n: f'https://nebraskalegislature.gov/laws/statutes.php?statute={n}')),
+    'KS': ('Kansas — Cooperative Societies (K.S.A. ch. 17 art. 15)', 'K.S.A. §§ 17-1501 et seq.',
+           'https://www.ksrevisor.gov/statutes/ksa_ch17.html', 'Kansas Statutes Annotated (Revisor of Statutes)',
+           lambda: [(a, b, u, c) for a, b, u, c in crawl(['https://www.ksrevisor.gov/statutes/ksa_ch17.html'], r'ch17/(017_015_\d{4}[a-z]?)\.html',
+                    lambda n: f'https://www.ksrevisor.gov/statutes/chapters/ch17/{n}.html',
+                    num_of=lambda n: '17-15' + n.split('_')[2][2:])]),
+}
+
+
+def us2(states=None):
+    for st in (states or US_CRAWL):
+        title, cit, url, version, fn = US_CRAWL[st]
+        arts = fn()
+        write('US/' + st, (title, cit, url, version), arts, None)
+
+
+HANDLERS = {'us2': us2, 'us': us, 'mb': mb, 'de': de, 'ch': ch, 'jp': jp, 'gb': gb, 'ar': ar, 'mx': mx, 'ab': ab, 'tr': tr}
 
 if __name__ == '__main__':
     for k in sys.argv[1:] or HANDLERS:
