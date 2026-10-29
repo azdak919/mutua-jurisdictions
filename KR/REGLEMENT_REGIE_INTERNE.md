@@ -1,6 +1,6 @@
 # Internal rules / bylaws template — Korea (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** ko
 
 > Operational rules under local law. Include Core safeguards (72h, neutrality, anti-capture) only where compatible.

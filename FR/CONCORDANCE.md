@@ -1,6 +1,6 @@
 # Concordance — France (national)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Jurisdiction:** FR
 
 > Map Mutua Core concepts to **local** co-operative law. Do not copy foreign statute text.

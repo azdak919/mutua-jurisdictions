@@ -1,6 +1,6 @@
 # Internal rules / bylaws template — Japan (national / multi-act)
 
-**Status:** Draft scaffold  
+**Status:** Generated template  
 **Language:** ja
 
 > Operational rules under local law. Include Core safeguards (72h, neutrality, anti-capture) only where compatible.

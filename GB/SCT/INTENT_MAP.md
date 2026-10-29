@@ -4,7 +4,7 @@
 **schema_version:** 1.0
 **last_reviewed:** 2026-07-13
 **core_intents_ref:** 00_CORE/core_intents.json
-**status:** draft scaffold
+**status:** generated template
 
 > Maps universal Core intent IDs → local expression.  
 > **Local statute always wins.** Fill legal synonyms after verifying the law.
