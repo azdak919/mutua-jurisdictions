@@ -409,7 +409,42 @@ def single(url, rx, label, jump=4):
     return [(a.replace(label + ' ', label), b, u, c) for a, b, u, c in split_seq(html_text(url), rx, label, url, max_jump=jump)]
 
 
+def wayback(url, ts):
+    """HTML brut d'une copie web.archive.org (id_) d'une page officielle inaccessible directement (403) ; jamais de contournement."""
+    import gzip
+    r = urllib.request.urlopen(urllib.request.Request(f'https://web.archive.org/web/{ts}id_/{url}', headers={**UA, 'Accept-Encoding': 'gzip'}), timeout=120)
+    b = r.read()
+    return (gzip.decompress(b) if b[:2] == b'\x1f\x8b' else b).decode('cp1252', 'replace')
+
+
+def clean_html(t):
+    t = re.sub(r'(?is)<(script|style).*?</\1>', '', t)
+    t = re.sub(r'(?i)</p>', '\n\n', t)
+    t = html.unescape(re.sub(r'<[^>]+>', ' ', t)).replace('\xa0', ' ').replace('\u2002', ' ')
+    t = re.sub(r'[ \t]*\r?\n[ \t]*(?!\r?\n)', ' ', t)
+    return re.sub(r'\n{3,}', '\n\n', re.sub(r'[ \t]+', ' ', t)).strip()
+
+
+def nv81():
+    url = 'https://www.leg.state.nv.us/NRS/NRS-081.html'
+    raw = wayback(url, '20260804120326')
+    parts = re.split(r'<a name=NRS081Sec(\d{3,4})></a>', raw)
+    arts = []
+    for k in range(1, len(parts), 2):
+        n = '81.' + parts[k]
+        if not ('81.010' <= n <= '81.540' or n.startswith('81.9')):
+            continue
+        chunk = parts[k + 1]
+        lead = re.search(r'class="Leadline">(.*?)</span>', chunk, re.S)
+        head = clean_html(lead.group(1)) if lead else ''
+        body = clean_html(chunk[lead.end():] if lead else chunk)
+        body = re.sub(r'\n\s*[A-Z][A-Z ,;-]{8,}\s*$', '', body).strip()
+        arts.append((f'NRS {n}', head.rstrip('.'), f'{url}#NRS081Sec{parts[k]}', body))
+    return arts
+
 US_CRAWL = {
+    'NV': ('Nevada — Cooperative Corporations and Associations (NRS ch. 81)', 'NRS 81.010-81.540, 81.901 et seq.',
+           'https://www.leg.state.nv.us/NRS/NRS-081.html', 'Nevada Revised Statutes (Legislative Counsel Bureau), Wayback snapshot 2026-08-04 of the official page', nv81),
     'VA': ('Virginia — Cooperative Associations (Code of Virginia tit. 13.1 ch. 3)', 'Va. Code §§ 13.1-312 et seq.',
            'https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/', 'Code of Virginia (Division of Legislative Services)',
            lambda: single('https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/', r'§ 13\.1-3(?P<n>\d\d(?:\.\d+)?)\. ?(?=[A-Z])', '§ 13.1-3', 6)),

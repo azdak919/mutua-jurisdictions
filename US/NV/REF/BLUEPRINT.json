@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Nevada co-operative / association statute (verify)",
+      "name": "Nevada — Cooperative Corporations and Associations (NRS ch. 81)",
       "citation": "[TODO official citation]",
       "source_url": "https://www.leg.state.nv.us/",
       "bot_config": "CONCORDANCE_BOT.md",
