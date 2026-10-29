@@ -6,14 +6,14 @@ on:
     paths:
       - "**/form_options.json"
       - "registry/registry.json"
-      - "scripts/validate_form_options.py"
+      - "scripts/**"
+      - "tests/**"
+      - "TEMPLATE/**"
+      - "**/orientation.json"
+      - "**/ARCHIVE_LOI.md"
       - ".github/workflows/verification.yml"
+  # Toutes les PR : une PR qui ne touche que des archives ou des scripts doit aussi être vérifiée.
   pull_request:
-    paths:
-      - "**/form_options.json"
-      - "registry/registry.json"
-      - "scripts/validate_form_options.py"
-      - ".github/workflows/verification.yml"
   workflow_dispatch: {}
 
 permissions:
@@ -35,3 +35,9 @@ jobs:
 
       - name: Questionnaire d’orientation à jour
         run: python3 scripts/build_orientation.py --check
+
+      - name: Tests du questionnaire (chaque type permis recommandable)
+        run: python3 tests/test_orientation.py
+
+      - name: Archives de lois (forme, lien officiel par article)
+        run: python3 scripts/check_archives.py
