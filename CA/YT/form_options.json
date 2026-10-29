@@ -174,5 +174,15 @@
   "ui": {
     "language": "en"
   },
-  "registry_label": "Registrar of Cooperative Associations (Corporate Affairs, Yukon)"
+  "registry_label": "Registrar of Cooperative Associations (Corporate Affairs, Yukon)",
+  "board_roles": {
+    "confirmed": false,
+    "source": "Cooperative Associations Act (RSY 2002, c. 43)",
+    "required": [],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 20(3)(b)"
+    }
+  }
 }
