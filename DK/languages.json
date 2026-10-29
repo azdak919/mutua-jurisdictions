@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "dk",
+  "official": [
+    "da"
+  ],
+  "default": "da",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Lov om visse erhvervsdrivende virksomheder (erhvervsvirksomhedsloven)",
+    "url": "https://www.retsinformation.dk/eli/lta/2026/639"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

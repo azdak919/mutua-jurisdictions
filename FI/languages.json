@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "fi",
+  "official": [
+    "fi",
+    "sv"
+  ],
+  "default": "fi",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Perustuslaki 17 §",
+    "url": "https://www.finlex.fi/fi/laki/ajantasa/1999/19990731"
+  },
+  "default_reason": "Finnois et suédois officiels."
+}

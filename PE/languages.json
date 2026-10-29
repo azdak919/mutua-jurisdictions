@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "pe",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Texto Único Ordenado de la Ley General de Cooperativas (D.S. N° 001-2026-PRODUCE) — General Law on Cooperatives",
+    "url": "https://www.gob.pe/institucion/produce/normas-legales/7658941-001-2026-produce"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

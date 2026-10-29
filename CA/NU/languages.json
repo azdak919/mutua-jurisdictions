@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ca-nu",
+  "official": [
+    "en",
+    "fr"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Official Languages Act (Nunavut)",
+    "url": "https://www.nunavutlegislation.ca/"
+  },
+  "default_reason": "Lois publiées en anglais et en français ; inuktut hors champ des documents."
+}

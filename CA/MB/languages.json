@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ca-mb",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "The Cooperatives Act",
+    "url": "https://web2.gov.mb.ca/laws/statutes/ccsm/c223.php"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

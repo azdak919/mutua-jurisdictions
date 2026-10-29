@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "fr",
+  "official": [
+    "fr"
+  ],
+  "default": "fr",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération (et Code de commerce)",
+    "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000684004"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

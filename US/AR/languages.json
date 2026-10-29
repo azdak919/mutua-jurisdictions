@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "us-ar",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Arkansas co-operative / association statute (verify)",
+    "url": "https://www.arkleg.state.ar.us/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

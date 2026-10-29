@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "cy",
+  "official": [
+    "el",
+    "tr"
+  ],
+  "default": "el",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Constitution of Cyprus, art. 3",
+    "url": "https://www.presidency.gov.cy/"
+  },
+  "default_reason": "Lois publiées en grec."
+}

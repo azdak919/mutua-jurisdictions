@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "sg",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operative Societies Act 1979",
+    "url": "https://sso.agc.gov.sg/Act/CSA1979"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

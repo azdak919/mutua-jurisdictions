@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "us-in",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Indiana co-operative / association statute (verify)",
+    "url": "https://iga.in.gov/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

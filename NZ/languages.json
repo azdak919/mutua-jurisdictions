@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "nz",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operative Companies Act 1996",
+    "url": "https://www.legislation.govt.nz/act/public/1996/0024/latest/whole.html"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "au-wa",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operatives Act 2009 (WA) / CNL transition — verify",
+    "url": "https://www.legislation.wa.gov.au/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

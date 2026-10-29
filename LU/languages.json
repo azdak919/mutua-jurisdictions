@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "lu",
+  "official": [
+    "fr",
+    "de",
+    "lb"
+  ],
+  "default": "fr",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Loi du 24 février 1984 sur le régime des langues",
+    "url": "https://legilux.public.lu/eli/etat/leg/loi/1984/02/24/n1/jo"
+  },
+  "default_reason": "Les lois sont rédigées en français."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "pl",
+  "official": [
+    "pl"
+  ],
+  "default": "pl",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Prawo spółdzielcze (Act of 16 September 1982 — Cooperative Law)",
+    "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000521"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

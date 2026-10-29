@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "hr",
+  "official": [
+    "hr"
+  ],
+  "default": "hr",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Zakon o zadrugama",
+    "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2011_03_34_764.html"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

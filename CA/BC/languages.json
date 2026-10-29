@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ca-bc",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Cooperative Association Act",
+    "url": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/99028_01"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

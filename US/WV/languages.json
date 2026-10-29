@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "us-wv",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "West Virginia co-operative / association statute (verify)",
+    "url": "https://www.wvlegislature.gov/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ca-nt",
+  "official": [
+    "en",
+    "fr"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Official Languages Act (NWT)",
+    "url": "https://www.justice.gov.nt.ca/en/files/legislation/official-languages/official-languages.a.pdf"
+  },
+  "default_reason": "Lois publiées en anglais et en français ; langues autochtones officielles hors champ des documents."
+}
