@@ -1,7 +1,7 @@
 {
   "visible_in_studio": false,
   "soon_reason": {
-    "fr": "Source officielle inaccessible pour l’instant : la copie publiée par le Lagos State Cooperative College (lascoco.lagosstate.gov.ng) renvoie une erreur 404 et nass.gov.ng ne publie pas le texte consolidé de la Cap. N98. Aucune archive de la loi n’est publiée sans texte officiel. Nouvel essai prévu.",
-    "en": "Official source unreachable for now: the copy published by the Lagos State Cooperative College (lascoco.lagosstate.gov.ng) returns a 404 error, and nass.gov.ng does not publish the consolidated text of Cap. N98. No archive of the Act is published without an official text. A retry is planned."
+    "fr": "Source officielle inaccessible : la page du Lagos State Cooperative College (lascoco.lagosstate.gov.ng) renvoie une erreur 404, son archive (août 2026) ne donne que le décret n° 90 de 1993 sans fichier téléchargeable, et nass.gov.ng ne publie que des projets de modification, pas le texte consolidé de la Cap. N98. Aucune archive n’est publiée sans texte officiel. Nouvel essai prévu.",
+    "en": "Official source unavailable: the Lagos State Cooperative College page (lascoco.lagosstate.gov.ng) returns a 404 error, its archived copy (August 2026) only lists Decree No. 90 of 1993 with no downloadable file, and nass.gov.ng only publishes amendment bills, not the consolidated text of Cap. N98. No archive of the Act is published without an official text. A retry is planned."
   }
 }
