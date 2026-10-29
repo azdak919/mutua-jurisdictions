@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "HU",
+  "name": "Hungary",
+  "name_en": "Hungary",
+  "name_fr": "Hongrie",
+  "status": "scaffold",
+  "primary_language": "hu",
+  "country": "HU",
+  "country_name": "Hungary",
+  "country_name_en": "Hungary",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "szövetkezet",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Polgári Törvénykönyv (Civil Code), Book Three, Part Four — Szövetkezet",
+      "citation": "Act V of 2013 (2013. évi V. törvény), § 3:325–3:366",
+      "source_url": "https://njt.hu/jogszabaly/2013-5-00-00",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Polgári Törvénykönyv (Civil Code), Book Three, Part Four — Szövetkezet",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Polgári Törvénykönyv (Civil Code), Book Three, Part Four — Szövetkezet",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Hungary)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Hungary)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://njt.hu/jogszabaly/2013-5-00-00",
+  "examples": []
+}
