@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Iowa co-operative / association statute (verify)",
+      "name": "Iowa Code ch. 499 — Cooperative Associations",
       "citation": "[TODO official citation]",
       "source_url": "https://www.legis.iowa.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

@@ -343,7 +343,29 @@ def mb():
                     'current consolidation, Manitoba Laws (bilingual; English column archived)'), arts, None)
 
 
-HANDLERS = {'mb': mb, 'de': de, 'ch': ch, 'jp': jp, 'gb': gb, 'ar': ar, 'mx': mx, 'ab': ab, 'tr': tr}
+# ---------- États-Unis : sites officiels des législatures (un document par chapitre) ----------
+US_LAWS = {
+    'IA': ('Iowa — Cooperative Associations (Iowa Code ch. 499)', 'Iowa Code ch. 499', 'https://www.legis.iowa.gov/docs/code/499.pdf',
+           'pdf', r'(?m)^499\.(?P<n>\d+[A-Z]?)\s+[A-Z]', '§ 499.', 3, 'current Iowa Code (Iowa Legislature)'),
+    'ND': ('North Dakota — Cooperative Associations (N.D.C.C. ch. 10-15)', 'N.D. Cent. Code ch. 10-15', 'https://ndlegis.gov/cencode/t10c15.pdf',
+           'pdf', r'(?m)^10-15-(?P<n>\d+(?:\.\d+)?)\. ', '§ 10-15-', 6, 'North Dakota Century Code (Legislative Council)'),
+    'NH': ("New Hampshire — Consumers' Cooperative Associations (RSA ch. 301-A)", 'N.H. Rev. Stat. ch. 301-A', 'https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-mrg.htm',
+           'html', r'(?m)^301-A:(?P<n>\d+(?:-[a-z])?) ', '§ 301-A:', 4, 'New Hampshire RSA (General Court)'),
+    'SC': ('South Carolina — Cooperative Associations Generally (S.C. Code tit. 33 ch. 45)', 'S.C. Code Ann. §§ 33-45-10 et seq.', 'https://www.scstatehouse.gov/code/t33c045.php',
+           'html', r'(?m)^SECTION 33-45-(?P<n>\d+)\. ', '§ 33-45-', 40, 'South Carolina Code of Laws, unannotated (Legislative Council)'),
+}
+
+
+def us(states=None):
+    for st in (states or US_LAWS):
+        title, cit, url, kind, rx, label, jump, version = US_LAWS[st]
+        t = pdf_text(url) if kind == 'pdf' else html_text(url, 'latin-1')
+        arts = split_seq(t, rx, label.rstrip(), url, r'(?m)^\d+\s*$', max_jump=jump)
+        arts = [(label + a[0][len(label.rstrip()) + 1:], a[1], a[2], a[3]) for a in arts]
+        write('US/' + st, (title, cit, url, version), arts, None)
+
+
+HANDLERS = {'us': us, 'mb': mb, 'de': de, 'ch': ch, 'jp': jp, 'gb': gb, 'ar': ar, 'mx': mx, 'ab': ab, 'tr': tr}
 
 if __name__ == '__main__':
     for k in sys.argv[1:] or HANDLERS:
