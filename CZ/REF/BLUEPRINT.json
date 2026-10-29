@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CZ",
+  "name": "Czechia",
+  "name_en": "Czechia",
+  "name_fr": "Tchéquie",
+  "status": "scaffold",
+  "primary_language": "cs",
+  "country": "CZ",
+  "country_name": "Czechia",
+  "country_name_en": "Czechia",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "družstvo",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Zákon o obchodních korporacích (Business Corporations Act)",
+      "citation": "Act No. 90/2012 Coll., as amended up to Act No. 162/2024 Coll.",
+      "source_url": "https://www.e-sbirka.cz/sb/2012/90",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Zákon o obchodních korporacích (Business Corporations Act)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Zákon o obchodních korporacích (Business Corporations Act)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Czechia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Czechia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.e-sbirka.cz/sb/2012/90",
+  "examples": []
+}
