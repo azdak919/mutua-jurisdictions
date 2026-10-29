@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Virginia co-operative / association statute (verify)",
+      "name": "Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
       "citation": "[TODO official citation]",
       "source_url": "https://lis.virginia.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

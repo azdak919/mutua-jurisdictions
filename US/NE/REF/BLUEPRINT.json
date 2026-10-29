@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Nebraska co-operative / association statute (verify)",
+      "name": "Neb. Rev. Stat. ch. 21 art. 13 — Cooperative Companies",
       "citation": "[TODO official citation]",
       "source_url": "https://nebraskalegislature.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

@@ -7350,7 +7350,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Arizona co-operative / association statute (verify)",
+          "title": "A.R.S. tit. 10 ch. 19 art. 1 — Cooperative Marketing Associations",
           "url": "https://www.azleg.gov/"
         },
         "ui_ready": true,
@@ -7369,7 +7369,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Arizona co-operative / association statute (verify)",
+      "law_name": "A.R.S. tit. 10 ch. 19 art. 1 — Cooperative Marketing Associations",
       "source_url": "https://www.azleg.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -7680,7 +7680,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Delaware co-operative / association statute (verify)",
+          "title": "6 Del. C. ch. 14 — Delaware Workers Cooperative Act",
           "url": "https://legis.delaware.gov/"
         },
         "ui_ready": true,
@@ -7699,7 +7699,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Delaware co-operative / association statute (verify)",
+      "law_name": "6 Del. C. ch. 14 — Delaware Workers Cooperative Act",
       "source_url": "https://legis.delaware.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -8277,7 +8277,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Kansas co-operative / association statute (verify)",
+          "title": "K.S.A. ch. 17 art. 15 — Cooperative Societies",
           "url": "http://www.kslegislature.org/"
         },
         "ui_ready": true,
@@ -8296,7 +8296,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Kansas co-operative / association statute (verify)",
+      "law_name": "K.S.A. ch. 17 art. 15 — Cooperative Societies",
       "source_url": "http://www.kslegislature.org/",
       "legal_system": "common_law",
       "publication": {
@@ -9135,7 +9135,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Nebraska co-operative / association statute (verify)",
+          "title": "Neb. Rev. Stat. ch. 21 art. 13 — Cooperative Companies",
           "url": "https://nebraskalegislature.gov/"
         },
         "ui_ready": true,
@@ -9154,7 +9154,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Nebraska co-operative / association statute (verify)",
+      "law_name": "Neb. Rev. Stat. ch. 21 art. 13 — Cooperative Companies",
       "source_url": "https://nebraskalegislature.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -9997,7 +9997,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "South Dakota co-operative / association statute (verify)",
+          "title": "SDCL chs. 47-15 to 47-20 — Cooperatives",
           "url": "https://sdlegislature.gov/"
         },
         "ui_ready": true,
@@ -10016,7 +10016,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "South Dakota co-operative / association statute (verify)",
+      "law_name": "SDCL chs. 47-15 to 47-20 — Cooperatives",
       "source_url": "https://sdlegislature.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -10261,7 +10261,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Virginia co-operative / association statute (verify)",
+          "title": "Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
           "url": "https://lis.virginia.gov/"
         },
         "ui_ready": true,
@@ -10280,7 +10280,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Virginia co-operative / association statute (verify)",
+      "law_name": "Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
       "source_url": "https://lis.virginia.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -10525,7 +10525,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "West Virginia co-operative / association statute (verify)",
+          "title": "West Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
           "url": "https://www.wvlegislature.gov/"
         },
         "ui_ready": true,
@@ -10544,7 +10544,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "West Virginia co-operative / association statute (verify)",
+      "law_name": "West Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
       "source_url": "https://www.wvlegislature.gov/",
       "legal_system": "common_law",
       "publication": {
