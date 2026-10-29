@@ -1,24 +1,10 @@
-# INTENT_MAP — España (ámbito estatal)
+# Intent map — Spain
 
-**jurisdiction:** ES
-**schema_version:** 1.0
-**last_reviewed:** 2026-07-26
-**core_intents_ref:** 00_CORE/core_intents.json
-**status:** draft scaffold
-
-> Maps universal Core intent IDs → local expression.  
-> **Local statute always wins.** Fill legal synonyms after verifying the law.
-
----
-
-## Registry
-
-| intent_id | local_label | local_refs | binding | notes |
-|---|---|---|---|---|
-| mission.single | [TODO purpose / objects / objet / but] | STATUTS_TYPE.md | mandatory | |
-| decisions.evidence | [TODO] | REGLEMENT_REGIE_INTERNE.md | recommended | |
-| neutrality.institutional | [TODO] | REGLEMENT_REGIE_INTERNE.md | recommended | |
-| governance.rational | [TODO] | CONCORDANCE.md | mandatory | |
-| deliberation.cooling | [TODO e.g. 72h internal] | REGLEMENT_REGIE_INTERNE.md | supplements | |
-| economy.reserves | [TODO] | STATUTS_TYPE.md | mandatory | Floor = local law |
-| anti.capture | [TODO] | REGLEMENT_REGIE_INTERNE.md | recommended | |
+| Core intent | Local anchor (Ley 27/1999, de 16 de julio, de Cooperativas, BOE núm. 170, de 17 de julio de 1999 (BOE-A-1999-15681)) |
+|---|---|
+| Democratic control | Art. 26–28 |
+| Open, voluntary membership | Art. 12–16 |
+| Member economic participation | Art. 55–58 |
+| Autonomy and governance | Art. 32–37 |
+| Transparency | Art. 38–39, 62 |
+| Founding | Art. 7–10 |

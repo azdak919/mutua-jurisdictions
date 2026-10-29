@@ -17,12 +17,38 @@
     {
       "id": "cooperative_law",
       "name": "Ley 27/1999, de 16 de julio, de Cooperativas",
-      "citation": "BOE-A-1999-15681",
+      "citation": "BOE núm. 170, de 17 de julio de 1999 (BOE-A-1999-15681)",
       "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681",
       "bot_config": null,
-      "governance_doc": null,
+      "governance_doc": "CONCORDANCE.md",
       "monitored": false
     }
   ],
-  "notes": "S0 source pointer only. The national Act has a limited territorial scope; autonomous-community cooperative laws require separate leaves before local guidance can be offered. No filing guidance or form options have been validated."
+  "notes": "National. Official text: https://www.boe.es/buscar/act.php?id=BOE-A-1999-15681. The State Act applies to co-operatives active in several autonomous communities when none is their main one, and in Ceuta and Melilla (Art. 2); autonomous-community co-operative laws need their own leaves.",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley 27/1999, de 16 de julio, de Cooperativas",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley 27/1999, de 16 de julio, de Cooperativas",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Spain)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Spain)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
 }
