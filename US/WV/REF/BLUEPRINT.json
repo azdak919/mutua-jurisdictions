@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "West Virginia co-operative / association statute (verify)",
+      "name": "W. Va. Code ch. 19 art. 4 — Cooperative Associations",
       "citation": "[TODO official citation]",
       "source_url": "https://www.wvlegislature.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

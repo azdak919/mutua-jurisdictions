@@ -366,7 +366,7 @@ def us(states=None):
 
 
 UA = {'User-Agent': 'Mutua law archiver (contact azdak-qc@proton.me)'}
-FOOT = r'(?im)^\s*(?:Disclaimer|Copyright ©|Previous Section|Next Section|Previous \| Next|View Statute|Back to Top|Facebook|Print This Page|Source:? ?Laws).*'
+FOOT = r'(?im)^\s*(?:Disclaimer|Copyright ©|Previous ?(?:§|Section|\| Next)|Next ?(?:§|Section)|Loading Articles|View Statute|Back to Top|Facebook|Print This Page|Source:? ?Laws).*'
 
 
 def section_body(t, num):
@@ -374,9 +374,14 @@ def section_body(t, num):
     ms = list(re.finditer(r'(?:^|\s)(?:§\s*)?' + re.escape(num) + r'\.\s', t, re.M))
     if not ms:
         return ''
-    body = t[ms[-1].start():]
-    f = re.search(FOOT, body)
-    body = body[:f.start()] if f else body
+    best = ''
+    for i, m in enumerate(ms):  # le segment le plus long entre deux mentions : le texte, pas la navigation
+        seg = t[m.start():ms[i + 1].start() if i + 1 < len(ms) else len(t)]
+        f = re.search(FOOT, seg)
+        seg = seg[:f.start()] if f else seg
+        if len(seg) > len(best):
+            best = seg
+    body = best
     return re.sub(r'\n{2,}', '\n', re.sub(r'[ \t]+', ' ', body)).strip()[:20000]
 
 
@@ -428,6 +433,20 @@ US_CRAWL = {
            lambda: [(a, b, u, c) for a, b, u, c in crawl(['https://www.ksrevisor.gov/statutes/ksa_ch17.html'], r'ch17/(017_015_\d{4}[a-z]?)\.html',
                     lambda n: f'https://www.ksrevisor.gov/statutes/chapters/ch17/{n}.html',
                     num_of=lambda n: '17-15' + n.split('_')[2][2:])]),
+    'MT': ('Montana — Cooperative Associations (MCA tit. 35 ch. 15)', 'Mont. Code Ann. §§ 35-15-101 et seq.',
+           'https://archive.legmt.gov/bills/mca/title_0350/chapter_0150/parts_index.html', 'Montana Code Annotated (Legislative Services Division)',
+           lambda: crawl([f'https://archive.legmt.gov/bills/mca/title_0350/chapter_0150/part_00{p}0/sections_index.html' for p in range(1, 6)],
+                         r'(0350-0150-00\d0-0\d\d0)\.html',
+                         lambda n: 'https://archive.legmt.gov/bills/mca/title_0350/chapter_0150/part_{0}/section_{1}/{2}.html'.format(n[10:14], n[15:19], n),
+                         num_of=lambda n: '35-15-' + str(int(n[10:14]) // 10) + n[16:18])),
+    'MO': ('Missouri — Cooperative Companies (RSMo ch. 357)', 'Mo. Rev. Stat. ch. 357',
+           'https://revisor.mo.gov/main/OneChapter.aspx?chapter=357', 'Revised Statutes of Missouri (Revisor of Statutes)',
+           lambda: crawl(['https://revisor.mo.gov/main/OneChapter.aspx?chapter=357'], r'section=(357\.\d{3})',
+                         lambda n: f'https://revisor.mo.gov/main/PageSelect.aspx?section={n}')),
+    'WV': ('West Virginia — Cooperative Associations (W. Va. Code ch. 19 art. 4)', 'W. Va. Code §§ 19-4-1 et seq.',
+           'https://code.wvlegislature.gov/19-4/', 'West Virginia Code (West Virginia Legislature)',
+           lambda: crawl(['https://code.wvlegislature.gov/19-4/'], r'§(19-4-\d+[a-z]?)\.',
+                         lambda n: f'https://code.wvlegislature.gov/{n}/')),
 }
 
 
