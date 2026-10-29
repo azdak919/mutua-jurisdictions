@@ -303,6 +303,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "cy": {
+      "name": "Υπηρεσία Εποπτείας και Ανάπτυξης Συνεργατικών Εταιρειών",
+      "name_en": "Cooperative Societies’ Supervision and Development Authority",
+      "url": "https://www.gov.cy/cssda/",
+      "level": "national",
+      "leaf_path": "CY",
+      "reserve_min_pct": 50,
+      "reserve_law": "Νόμος 22/1985, άρθρο 41(1)",
+      "reserve_cap": "none"
+    },
     "de": {
       "name": "DGRV",
       "name_en": "DGRV",
