@@ -348,5 +348,19 @@
     "style": "question_choices",
     "document_role": "founding_assembly_dossier",
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  },
+  "legal_minimums": {
+    "_source": {
+      "title": "Loi sur les coopératives (RLRQ, c. C-67.2)",
+      "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.2"
+    },
+    "founding_members_min": {
+      "value": 5,
+      "article": "Art. 6"
+    },
+    "board_min_seats": {
+      "value": 3,
+      "article": "Art. 80"
+    }
   }
 }
