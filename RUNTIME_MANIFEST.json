@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-10-29T07:14:39.753291+00:00",
+  "generated_at": "2026-10-29T07:29:29.803725+00:00",
   "pack_keys": [
     "ar",
+    "at",
     "au",
     "au-act",
     "au-nsw",
@@ -11,6 +12,8 @@
     "au-tas",
     "au-vic",
     "au-wa",
+    "be",
+    "bg",
     "br",
     "ca-ab",
     "ca-bc",
@@ -28,6 +31,7 @@
     "ca-yt",
     "ch",
     "cn",
+    "cy",
     "de",
     "es",
     "eu-sce",
@@ -35,6 +39,7 @@
     "fr",
     "gb-ews",
     "gb-sct",
+    "hr",
     "id",
     "in-mh",
     "in-multi",
@@ -105,9 +110,9 @@
     "za"
   ],
   "counts": {
-    "total": 102,
-    "packs": 102,
-    "live": 102,
+    "total": 107,
+    "packs": 107,
+    "live": 107,
     "draft": 0,
     "planned": 0
   },
