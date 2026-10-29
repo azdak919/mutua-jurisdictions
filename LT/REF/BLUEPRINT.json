@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "LT",
+  "name": "Lithuania",
+  "name_en": "Lithuania",
+  "name_fr": "Lituanie",
+  "status": "scaffold",
+  "primary_language": "lt",
+  "country": "LT",
+  "country_name": "Lithuania",
+  "country_name_en": "Lithuania",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "kooperatinė bendrovė (kooperatyvas)",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymas — Law on Cooperative Societies",
+      "citation": "Nr. I-164",
+      "source_url": "https://e-seimas.lrs.lt/",
+      "bot_config": null,
+      "governance_doc": null,
+      "monitored": false
+    }
+  ],
+  "governance_documents": [],
+  "notes": "National. Official text: https://e-seimas.lrs.lt/",
+  "examples": []
+}
