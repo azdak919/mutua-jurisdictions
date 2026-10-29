@@ -8,7 +8,7 @@
 
 ## Co-operative law (draft pointer)
 
-- **Working title:** Codice civile (titolo VI società cooperative) e leggi speciali
+- **Working title:** Codice civile, Libro V, Titolo VI (Delle imprese cooperative), artt. 2511–2548
 - **Source URL (verify):** https://www.normattiva.it/
 - **Notes:** Civil Code + special co-op legislation.
 

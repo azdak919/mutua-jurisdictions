@@ -7,7 +7,7 @@
 
 ## Law pointer
 
-- Codice civile (titolo VI società cooperative) e leggi speciali
+- Codice civile, Libro V, Titolo VI (Delle imprese cooperative), artt. 2511–2548
 - URL (verify): https://www.normattiva.it/
 
 ## TODO
