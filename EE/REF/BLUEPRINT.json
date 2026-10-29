@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "EE",
+  "name": "Estonia",
+  "name_en": "Estonia",
+  "name_fr": "Estonie",
+  "status": "scaffold",
+  "primary_language": "et",
+  "country": "EE",
+  "country_name": "Estonia",
+  "country_name_en": "Estonia",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "tulundusühistu",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Tulundusühistuseadus (Commercial Associations Act)",
+      "citation": "RT I 2002, 3, 6, consolidated text RT I, 13.02.2026, 18",
+      "source_url": "https://www.riigiteataja.ee/akt/113022026018",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Tulundusühistuseadus (Commercial Associations Act)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Tulundusühistuseadus (Commercial Associations Act)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Estonia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Estonia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.riigiteataja.ee/akt/113022026018",
+  "examples": []
+}
