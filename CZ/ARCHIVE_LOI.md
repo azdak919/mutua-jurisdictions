@@ -1,4 +1,4 @@
-# Czechia — Zákon o obchodních korporacích (Business Corporations Act)
+# Czechia — Zákon č. 90/2012 Sb., o obchodních společnostech a družstvech (zákon o obchodních korporacích)
 
 - **Citation:** Act No. 90/2012 Coll., as amended up to Act No. 162/2024 Coll.
 - **Official source:** <https://www.e-sbirka.cz/sb/2012/90>
