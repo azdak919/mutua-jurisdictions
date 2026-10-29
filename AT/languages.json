@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "at",
+  "official": [
+    "de"
+  ],
+  "default": "de",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Genossenschaftsgesetz (GenG)",
+    "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001680"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "pt",
+  "official": [
+    "pt"
+  ],
+  "default": "pt",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Código Cooperativo — Lei n.º 119/2015, de 31 de agosto",
+    "url": "https://diariodarepublica.pt/dr/detalhe/lei/119-2015-70139955"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

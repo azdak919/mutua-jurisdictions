@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "se",
+  "official": [
+    "sv"
+  ],
+  "default": "sv",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Lag (2018:672) om ekonomiska föreningar — Economic Associations Act",
+    "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/lag-2018672-om-ekonomiska-foreningar_sfs-2018-672/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "vn",
+  "official": [
+    "vi"
+  ],
+  "default": "vi",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Luật Hợp tác xã số 17/2023/QH15 — Law on Cooperatives No. 17/2023/QH15",
+    "url": "https://congbao.chinhphu.vn/van-ban/luat-so-17-2023-qh15-39829.htm"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

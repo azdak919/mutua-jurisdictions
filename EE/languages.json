@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ee",
+  "official": [
+    "et"
+  ],
+  "default": "et",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Tulundusühistuseadus (Commercial Associations Act)",
+    "url": "https://www.riigiteataja.ee/akt/113022026018"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

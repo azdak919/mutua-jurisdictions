@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "bg",
+  "official": [
+    "bg"
+  ],
+  "default": "bg",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Закон за кооперациите (Co-operatives Act)",
+    "url": "https://dv.parliament.bg/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

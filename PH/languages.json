@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ph",
+  "official": [
+    "fil",
+    "en"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "1987 Constitution, art. XIV s. 7",
+    "url": "https://www.officialgazette.gov.ph/constitutions/1987-constitution/"
+  },
+  "default_reason": "Loi coopérative publiée en anglais."
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "us-hi",
+  "official": [
+    "en",
+    "haw"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Hawaii Constitution, art. XV s. 4",
+    "url": "https://lrb.hawaii.gov/constitution"
+  },
+  "default_reason": "Loi publiée en anglais."
+}

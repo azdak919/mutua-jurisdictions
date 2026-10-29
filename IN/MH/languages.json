@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "in-mh",
+  "official": [
+    "mr",
+    "en"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Constitution of India, art. 348",
+    "url": "https://legislative.gov.in/constitution-of-india/"
+  },
+  "default_reason": "Le texte faisant foi des lois est en anglais."
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ch",
+  "official": [
+    "de",
+    "fr",
+    "it"
+  ],
+  "default": "de",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Constitution fédérale, art. 70",
+    "url": "https://www.fedlex.admin.ch/eli/cc/1999/404/fr"
+  },
+  "default_reason": "Code des obligations publié en allemand, français et italien ; feuille en allemand."
+}

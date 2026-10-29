@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "tn",
+  "official": [
+    "ar"
+  ],
+  "default": "ar",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Loi n° 67-4 du 19 janvier 1967 portant statut général de la coopération",
+    "url": "https://www.iort.gov.tn/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "is",
+  "official": [
+    "is"
+  ],
+  "default": "is",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Lög um samvinnufélög nr. 22/1991 — Cooperative Societies Act",
+    "url": "https://www.althingi.is/lagas/nuna/1991022.html"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

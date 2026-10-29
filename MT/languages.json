@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "mt",
+  "official": [
+    "mt",
+    "en"
+  ],
+  "default": "mt",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Constitution of Malta, art. 5 and 74",
+    "url": "https://legislation.mt/eli/const/eng"
+  },
+  "default_reason": "Le maltais prévaut en cas de conflit."
+}

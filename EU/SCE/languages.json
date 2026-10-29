@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "eu-sce",
+  "official": [
+    "bg",
+    "cs",
+    "da",
+    "de",
+    "el",
+    "en",
+    "es",
+    "et",
+    "fi",
+    "fr",
+    "ga",
+    "hr",
+    "hu",
+    "it",
+    "lt",
+    "lv",
+    "mt",
+    "nl",
+    "pl",
+    "pt",
+    "ro",
+    "sk",
+    "sl",
+    "sv"
+  ],
+  "default": "fr",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Règlement n° 1 (1958), langues de l'Union",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:31958R0001"
+  },
+  "default_reason": "Règlement publié dans les 24 langues de l'Union."
+}

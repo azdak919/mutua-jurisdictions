@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "tr",
+  "official": [
+    "tr"
+  ],
+  "default": "tr",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Kooperatifler Kanunu (Cooperatives Law — verify number)",
+    "url": "https://www.mevzuat.gov.tr/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

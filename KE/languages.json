@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ke",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operative Societies Act",
+    "url": "https://new.kenyalaw.org/akn/ke/act/1997/12/eng@2023-12-11"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "cz",
+  "official": [
+    "cs"
+  ],
+  "default": "cs",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Zákon o obchodních korporacích (Business Corporations Act)",
+    "url": "https://www.e-sbirka.cz/sb/2012/90"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

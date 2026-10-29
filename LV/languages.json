@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "lv",
+  "official": [
+    "lv"
+  ],
+  "default": "lv",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Kooperatīvo sabiedrību likums — Cooperative Societies Law",
+    "url": "https://www.vestnesis.lv/op/2018/84.1"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}
