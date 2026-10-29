@@ -16,6 +16,6 @@ Official source: <https://www.ohada.org/droit-des-societes-cooperatives/>
 
 > Local law prevails when it is stricter or forbids a clause. See CONCORDANCE.md.
 
-1. **Indivisible reserve.** Each year, at least 20% of the surplus goes to a reserve that is never shared among members, until it reaches 50% of the share capital.
+1. **Indivisible reserve.** Each year, at least 20% of the surplus goes to a reserve that is never shared among members, until the general reserve equals the share capital (art. 114).
 2. **Asset lock.** On dissolution or conversion, net assets left after paying debts and repaying shares go to another co-operative, a federation or a non-profit with the same mission, never to members. Conversion into another type of company requires three quarters of votes cast, like dissolution. Conformément aux articles 116, 182 et 196 de l’Acte uniforme, les réserves ne sont pas partagées et le boni de liquidation est dévolu à d’autres sociétés coopératives ou à des organismes œuvrant pour la promotion du mouvement coopératif.
 3. **Share redemption.** Shares are repaid at par value within at most 3 years. At most 10% of the share capital is redeemed per financial year. The board suspends redemptions if the co-operative's solvency is at risk. Le remboursement des parts suit les statuts dans le respect de l’article 116 de l’Acte uniforme.
