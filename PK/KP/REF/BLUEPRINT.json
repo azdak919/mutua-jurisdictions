@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "PK/KP",
+  "name": "Khyber Pakhtunkhwa",
+  "name_en": "Khyber Pakhtunkhwa",
+  "name_fr": "Khyber Pakhtunkhwa",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "PK",
+  "country_name": "Pakistan",
+  "country_name_en": "Pakistan",
+  "tier": "subnational",
+  "legal_system": "common_law",
+  "cooperative_type": "registered co-operative society",
+  "maintained_by": "Unassigned — official source verified 2026-10-29",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Societies Act, 1925 (Khyber Pakhtunkhwa)",
+      "citation": "The Co-operative Societies Act, 1925 (Sind Act VII of 1925), as extended to and amended in Khyber Pakhtunkhwa, including Khyber Pakhtunkhwa Act No. XXXIV of 2020 — text of the Khyber Pakhtunkhwa Code",
+      "source_url": "https://kpcode.kp.gov.pk/homepage/lawDetails/912",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Co-operative societies registered in Khyber Pakhtunkhwa (s. 2: the whole Province except the Tribal Areas). Pakistan has no national co-operatives law for new societies: each Province applies its own Act (Punjab, Sindh, Balochistan) and the Islamabad Capital Territory has its own text. Sections inserted later with a letter (e.g. 4-A, 16-A) are archived inside the preceding section.",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative Societies Act, 1925 (Khyber Pakhtunkhwa)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative Societies Act, 1925 (Khyber Pakhtunkhwa)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Khyber Pakhtunkhwa)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Khyber Pakhtunkhwa)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

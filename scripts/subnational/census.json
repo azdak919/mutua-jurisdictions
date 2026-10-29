@@ -746,7 +746,7 @@
     "India Code",
     "https://www.indiacode.nic.in/"
    ],
-   "note": "Les coopératives relèvent des États (Constitution, 7e annexe, liste II, entrée 32) ; chaque État a sa loi (liste partielle, 28 États et 8 territoires). Textes d'État : India Code injoignable depuis le robot (délai dépassé) et copies d'État numérisées (OCR illisible, ex. Kerala) — intégration en attente d'un texte exploitable."
+   "note": "Les coopératives relèvent des États (Constitution, 7e annexe, liste II, entrée 32) ; chaque État a sa loi (liste partielle, 28 États et 8 territoires). Liste officielle des lois d'État : Ministry of Cooperation (cooperation.gov.in/en/state-act). Le 2026-10-29, India Code (pages des lois), cooperation.gov.in et les sites des États (Karnataka, Tamil Nadu, Telangana, Odisha, Assam, Chandigarh) ne répondent pas depuis le robot (délai dépassé, réseau) ; la copie officielle du Kerala est une numérisation à l'OCR illisible. Intégration en attente d'un texte officiel accessible."
   },
   {
    "country": "Pakistan",
@@ -765,13 +765,14 @@
     },
     {
      "name": "Khyber Pakhtunkhwa",
-     "law": "Cooperative Societies Act 1925 (tel qu'appliqué au KP)",
-     "url": "https://www.pakp.gov.pk/"
+     "law": "Co-operative Societies Act, 1925 (Sind Act VII of 1925), as in force in Khyber Pakhtunkhwa",
+     "url": "https://kpcode.kp.gov.pk/homepage/lawDetails/912",
+     "leaf": "pk-kp"
     },
     {
      "name": "Baloutchistan",
-     "law": "Balochistan Cooperative Societies Act (à confirmer)",
-     "status": "source_missing"
+     "law": "Co-operative Societies Act, 1925 (Sind Act VII of 1925), appliqué au Baloutchistan (W.P. Regulation I of 1968 ; Ord. III of 1985 ; Act V of 2020)",
+     "url": "https://balochistancode.gob.pk/laws_rules.aspx?wise=alphabetical&opento=1"
     },
     {
      "name": "Territoire de la capitale Islamabad",
@@ -783,7 +784,7 @@
     "Pakistan Code",
     "https://pakistancode.gov.pk/"
    ],
-   "note": "Pas de fiche nationale Mutua. Portails officiels (punjabcode.punjab.gov.pk, sindhlaws.gov.pk) injoignables depuis le robot le 2026-10-29 : à reprendre."
+   "note": "Pas de fiche nationale Mutua. Khyber Pakhtunkhwa : texte consolidé du Khyber Pakhtunkhwa Code archivé (fiche pk-kp). Baloutchistan : le Balochistan Code publie le règlement d'application de 1968 et les modifications (1985, 2020), sans texte consolidé de la loi de 1925 : intégration en attente d'un texte consolidé officiel. Pendjab (punjabcode.punjab.gov.pk) et Sindh (sindhlaws.gov.pk) injoignables depuis le robot le 2026-10-29 ; Islamabad : texte ICT non trouvé sur pakistancode.gov.pk."
   },
   {
    "country": "Malaisie",
