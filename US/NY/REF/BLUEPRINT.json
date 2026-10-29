@@ -13,7 +13,7 @@
     {
       "id": "cooperative_law",
       "name": "New York Cooperative Corporations Law",
-      "citation": "[TODO official citation]",
+      "citation": "N.Y. Consol. Laws ch. 77",
       "source_url": "https://www.nysenate.gov/legislation/laws/CCO",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
