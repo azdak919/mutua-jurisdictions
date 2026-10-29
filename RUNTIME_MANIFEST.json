@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-29T05:30:31.019833+00:00",
+  "generated_at": "2026-10-29T05:34:54.199625+00:00",
   "pack_keys": [
     "ar",
     "au",
@@ -16,9 +16,16 @@
     "ca-bc",
     "ca-fed",
     "ca-mb",
+    "ca-nb",
+    "ca-nl",
+    "ca-ns",
+    "ca-nt",
+    "ca-nu",
     "ca-on",
+    "ca-pe",
     "ca-qc",
     "ca-sk",
+    "ca-yt",
     "ch",
     "cn",
     "de",
@@ -98,9 +105,9 @@
     "za"
   ],
   "counts": {
-    "total": 95,
-    "packs": 95,
-    "live": 95,
+    "total": 102,
+    "packs": 102,
+    "live": 102,
     "draft": 0,
     "planned": 0
   },
