@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "es-vc",
+  "official": [
+    "es",
+    "ca"
+  ],
+  "default": "es",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Estatut d'Autonomia de la Comunitat Valenciana, art. 6",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1982-17235"
+  },
+  "default_reason": "Deux langues officielles ; texte de loi archivé en espagnol (BOE)."
+}

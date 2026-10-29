@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "es-ar",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Decreto Legislativo 2/2014, de 29 de agosto, texto refundido de la Ley de Cooperativas de Aragón",
+    "url": "https://www.boe.es/buscar/act.php?id=BOA-d-2014-90375"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

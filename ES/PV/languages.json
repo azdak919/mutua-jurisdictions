@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "es-pv",
+  "official": [
+    "es",
+    "eu"
+  ],
+  "default": "es",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Estatuto de Autonomía del País Vasco, art. 6",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1979-30177"
+  },
+  "default_reason": "Deux langues officielles ; texte de loi archivé en espagnol (BOE)."
+}

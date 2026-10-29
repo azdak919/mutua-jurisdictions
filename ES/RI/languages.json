@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "es-ri",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley 4/2001, de 2 de julio, de Cooperativas de La Rioja",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2001-13944"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

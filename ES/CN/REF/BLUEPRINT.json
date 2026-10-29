@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ES/CN",
+  "name": "Canarias",
+  "name_en": "Canary Islands",
+  "name_fr": "Canaries",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "ES",
+  "country_name": "España",
+  "country_name_en": "Spain",
+  "tier": "subnational",
+  "legal_system": "civil_law",
+  "cooperative_type": "sociedad cooperativa",
+  "maintained_by": "Unassigned — official source verified 2026-08-14",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley 4/2022, de 31 de octubre, de Sociedades Cooperativas de Canarias",
+      "citation": "Boletín Oficial del Estado núm. 284, 26/11/2022 (BOE-A-2022-19625)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-19625",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Autonomous community law. Official text: https://www.boe.es/buscar/act.php?id=BOE-A-2022-19625. Applies to co-operatives whose co-operative activity takes place mainly in Canary Islands.",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley 4/2022, de 31 de octubre, de Sociedades Cooperativas de Canarias",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley 4/2022, de 31 de octubre, de Sociedades Cooperativas de Canarias",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Canary Islands)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Canary Islands)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "jurisdiction": "ES",
-  "name": "España (ámbito estatal)",
-  "name_en": "Spain (national scope)",
+  "name": "España (ley estatal: varias comunidades autónomas, Ceuta y Melilla)",
+  "name_en": "Spain (State law: several autonomous communities, Ceuta and Melilla)",
   "status": "scaffold",
   "primary_language": "es",
   "country": "ES",
@@ -50,5 +50,6 @@
       "language": "en",
       "bot_counterpart": null
     }
-  ]
+  ],
+  "name_fr": "Espagne (loi de l'État : plusieurs communautés autonomes, Ceuta et Melilla)"
 }

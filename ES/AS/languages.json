@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "es-as",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley del Principado de Asturias 4/2026, de 28 de mayo, de Cooperativas",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-13298"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}
