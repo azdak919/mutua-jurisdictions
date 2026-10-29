@@ -55,3 +55,7 @@ multilingues, avec la source officielle : constitution, loi sur les langues,
 langue du texte de loi). Les bots ne modifient cette table qu’à partir d’une
 source officielle citée dans `source`. Vérifié en CI (`--check`). Lu par
 mutua-ops pour le registre, le Studio et le hub.
+
+## Questionnaire d’orientation
+
+`<feuille>/orientation.json` est généré : modifier `TEMPLATE/orientation.json` puis lancer `python3 scripts/build_orientation.py`. Détails et sources : `docs/orientation.md`.
