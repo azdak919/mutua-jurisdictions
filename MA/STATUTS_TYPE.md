@@ -16,6 +16,6 @@ Official source: <https://www.odco.gov.ma/download/loi-n-112-12-relative-aux-coo
 
 > Local law prevails when it is stricter or forbids a clause. See CONCORDANCE.md.
 
-1. **Indivisible reserve.** Each year, at least 10% of the surplus goes to a reserve that is never shared among members, until it reaches 50% of the share capital.
+1. **Indivisible reserve.** Each year, at least 10% of the surplus goes to a reserve that is never shared among members, until it equals the share capital (art. 69).
 2. **Asset lock.** On dissolution or conversion, net assets left after paying debts and repaying shares go to another co-operative, a federation or a non-profit with the same mission, never to members. Conversion into another type of company requires three quarters of votes cast, like dissolution. Conformément à l’article 84 de la loi n° 112-12, le boni de liquidation est dévolu à une ou plusieurs coopératives, à l’union dont relève la coopérative ou, à défaut, à la fédération nationale des coopératives.
 3. **Share redemption.** Shares are repaid at par value within at most 3 years. At most 10% of the share capital is redeemed per financial year. The board suspends redemptions if the co-operative's solvency is at risk. Le remboursement suit l’article 21 de la loi n° 112-12.
