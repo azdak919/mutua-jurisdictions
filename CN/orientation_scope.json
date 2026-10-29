@@ -1,0 +1,53 @@
+{
+  "source": {
+    "title": "Basic Law of the Hong Kong SAR, art. 8 (laws previously in force maintained); Co-operative Societies Ordinance (Cap. 33)",
+    "url": "https://www.elegislation.gov.hk/hk/cap33"
+  },
+  "stay": [
+    "mainland"
+  ],
+  "redirects": [
+    {
+      "option": "hk",
+      "jur": "cn-hk"
+    }
+  ],
+  "text": {
+    "en": {
+      "label": "Where will the co-operative be registered and mainly operate?",
+      "redirect": "This co-operative falls under the co-operatives law of {name}.",
+      "go": "Open the {name} sheet",
+      "options": {
+        "mainland": "In mainland China",
+        "hk": "In Hong Kong"
+      },
+      "names": {
+        "hk": "Hong Kong"
+      }
+    },
+    "fr": {
+      "label": "Où la coopérative sera-t-elle constituée et exercera-t-elle surtout ses activités ?",
+      "redirect": "Cette coopérative relève de la loi sur les coopératives de : {name}.",
+      "go": "Ouvrir la fiche {name}",
+      "options": {
+        "mainland": "En Chine continentale",
+        "hk": "Hong Kong"
+      },
+      "names": {
+        "hk": "Hong Kong"
+      }
+    },
+    "zh": {
+      "label": "合作社将在哪里成立并主要开展业务？",
+      "redirect": "该合作社适用{name}的合作社法律。",
+      "go": "打开{name}页面",
+      "options": {
+        "mainland": "中国内地",
+        "hk": "香港"
+      },
+      "names": {
+        "hk": "香港"
+      }
+    }
+  }
+}

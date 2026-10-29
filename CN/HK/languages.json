@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "cn-hk",
+  "official": [
+    "en",
+    "zh"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Official Languages Ordinance (Cap. 5), s. 3",
+    "url": "https://www.elegislation.gov.hk/hk/cap5"
+  },
+  "default_reason": "Anglais et chinois officiels ; ordonnance adoptée en anglais, texte chinois authentique."
+}
