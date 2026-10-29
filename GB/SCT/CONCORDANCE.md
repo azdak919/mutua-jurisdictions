@@ -7,7 +7,7 @@
 
 ## Law pointer
 
-- UK societies framework as applied in Scotland — verify
+- Co-operative and Community Benefit Societies Act 2014
 - URL (verify): https://www.legislation.gov.uk/
 
 ## TODO

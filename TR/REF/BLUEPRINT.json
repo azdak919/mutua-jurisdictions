@@ -12,7 +12,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Kooperatifler Kanunu (Cooperatives Law — verify number)",
+      "name": "Kooperatifler Kanunu (Kanun No. 1163)",
       "citation": "[TODO official citation]",
       "source_url": "https://www.mevzuat.gov.tr/",
       "bot_config": "CONCORDANCE_BOT.md",

@@ -15,7 +15,7 @@
 ## 8. Dissolution
 ## 9. Amendments
 
-Law reference: UK societies framework as applied in Scotland — verify
+Law reference: Co-operative and Community Benefit Societies Act 2014
 
 ## Survival clauses (Mutua defaults)
 

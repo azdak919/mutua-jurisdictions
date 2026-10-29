@@ -12,7 +12,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "UK societies framework as applied in Scotland — verify",
+      "name": "Co-operative and Community Benefit Societies Act 2014",
       "citation": "[TODO official citation]",
       "source_url": "https://www.legislation.gov.uk/",
       "bot_config": "CONCORDANCE_BOT.md",
