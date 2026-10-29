@@ -13,6 +13,7 @@ Usage :
 import collections, html as htmllib, json, os, re, subprocess, sys, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
+import board_roles
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "scripts" / "subnational"
@@ -673,6 +674,7 @@ def build_leaf(L):
     fo["language_options"] = [{"value": l, "label": LANG_LABEL.get(l, l)} for l in langs]
     fo["defaults"] = {"document_language": L["doc_lang"]}
     fo["legal_minimums"] = dict({"_source": {"title": L["law"], "url": L["source_url"]}}, **L["minimums"])
+    board_roles.apply(fo, L["path"])
     write(leaf / "form_options.json", json.dumps(fo, ensure_ascii=False, indent=2))
     lj = {"schema_version": "1.0", "jurisdiction": L["id"], "official": L["official"], "default": L["default"],
           "choice": "user" if len(L["official"]) > 1 else "fixed", "basis": "statute", "source": L["lang_source"], "default_reason": L["lang_reason"]}
