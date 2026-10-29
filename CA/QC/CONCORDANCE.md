@@ -70,3 +70,14 @@
 ---
 
 *Ce document fait partie du module Québec de Mutua. Licences : [LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md).*
+
+## Clauses de survie : défaut Mutua et loi
+
+| Clause | Défaut Mutua | Loi | Règle retenue |
+|---|---|---|---|
+| Réserve impartageable | 10 % de l'excédent, jusqu'à 50 % du capital | Loi sur les coopératives (RLRQ, c. C-67.2) | 10 % au moins, selon les seuils de la loi |
+| Blocage des actifs, conversion aux 3/4 | oui | à confirmer dans le texte archivé | défaut Mutua, sauf disposition contraire de la loi |
+| Rachat des parts | valeur nominale, 3 ans, 10 %/an, suspension | la loi peut imposer d'autres délais ou limites | la règle la plus exigeante |
+| AGA, formation, conflits, conflits d'intérêts | voir REGLEMENT_REGIE_INTERNE.md | délais légaux s'ils sont plus courts | la règle la plus exigeante |
+
+Sources de la recherche : `mutua-studio/docs/SOURCES-SURVIE.md`.
