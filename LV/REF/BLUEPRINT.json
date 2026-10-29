@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "LV",
+  "name": "Latvia",
+  "name_en": "Latvia",
+  "name_fr": "Lettonie",
+  "status": "scaffold",
+  "primary_language": "lv",
+  "country": "LV",
+  "country_name": "Latvia",
+  "country_name_en": "Latvia",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "kooperatīvā sabiedrība",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Kooperatīvo sabiedrību likums — Cooperative Societies Law",
+      "citation": "Kooperatīvo sabiedrību likums (LV 84 (6172), 27.04.2018)",
+      "source_url": "https://www.vestnesis.lv/op/2018/84.1",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Kooperatīvo sabiedrību likums — Cooperative Societies Law",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Kooperatīvo sabiedrību likums — Cooperative Societies Law",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Latvia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Latvia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.vestnesis.lv/op/2018/84.1",
+  "examples": []
+}
