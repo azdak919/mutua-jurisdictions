@@ -41,6 +41,11 @@ OVR = {
     "ma": (["ar", "zgh"], "ar", "user", "constitution", src("Constitution du Maroc, art. 5", "https://www.sgg.gov.ma/"), "Arabe et amazighe officiels."),
     "eu-sce": (["bg", "cs", "da", "de", "el", "en", "es", "et", "fi", "fr", "ga", "hr", "hu", "it", "lt", "lv", "mt", "nl", "pl", "pt", "ro", "sk", "sl", "sv"], "fr", "user", "statute", src("Règlement n° 1 (1958), langues de l'Union", "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:31958R0001"), "Règlement publié dans les 24 langues de l'Union."),
     "us-hi": (["en", "haw"], "en", "user", "constitution", src("Hawaii Constitution, art. XV s. 4", "https://lrb.hawaii.gov/constitution"), "Loi publiée en anglais."),
+    "es-ct": (["ca", "es"], "ca", "user", "statute", src("Estatut d'autonomia de Catalunya, art. 6", "https://portaljuridic.gencat.cat/eli/es-ct/lo/2006/07/19/6"), "Le catalan est la langue propre de la Catalogne (Estatut, art. 6) ; texte consolidé de la loi publié en catalan au Portal Jurídic."),
+    "es-pv": (["es", "eu"], "es", "user", "statute", src("Estatuto de Autonomía del País Vasco, art. 6", "https://www.boe.es/buscar/act.php?id=BOE-A-1979-30177"), "Deux langues officielles ; texte de loi archivé en espagnol (BOE)."),
+    "es-vc": (["es", "ca"], "es", "user", "statute", src("Estatut d'Autonomia de la Comunitat Valenciana, art. 6", "https://www.boe.es/buscar/act.php?id=BOE-A-1982-17235"), "Deux langues officielles ; texte de loi archivé en espagnol (BOE)."),
+    "es-ga": (["es", "gl"], "es", "user", "statute", src("Estatuto de Autonomía de Galicia, art. 5", "https://www.boe.es/buscar/act.php?id=BOE-A-1981-9564"), "Deux langues officielles ; texte de loi archivé en espagnol (BOE)."),
+    "es-ib": (["es", "ca"], "es", "user", "statute", src("Estatut d'Autonomia de les Illes Balears, art. 4", "https://www.boe.es/buscar/act.php?id=BOE-A-2007-4233"), "Deux langues officielles ; texte de loi archivé en espagnol (BOE)."),
     "us-fed": (["en"], "en", "fixed", "statute", src("Executive Order 14224 (2025)", "https://www.federalregister.gov/documents/2025/03/06/2025-03824/designating-english-as-the-official-language-of-the-united-states"), "Anglais langue officielle."),
 }
 

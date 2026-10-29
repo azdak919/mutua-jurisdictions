@@ -39,9 +39,14 @@ def build(leaf):
         src = TPL["text"][l]
         text[l] = {"ui": src["ui"], "questions": {q: src["questions"][q] for q in qs},
                    "why": {ir: v for ir, v in src["why"].items() if ir in irs}}
-    return {"schema_version": "1.0", "jurisdiction": lang["jurisdiction"],
-            "_comment": "Généré par scripts/build_orientation.py depuis TEMPLATE/orientation.json — ne pas modifier à la main.",
-            "questions": qs, "options": {q: list(TPL["rules"][q]) for q in qs}, "rules": rules, "types": types, "text": text}
+    out = {"schema_version": "1.0", "jurisdiction": lang["jurisdiction"],
+           "_comment": "Généré par scripts/build_orientation.py depuis TEMPLATE/orientation.json — ne pas modifier à la main.",
+           "questions": qs, "options": {q: list(TPL["rules"][q]) for q in qs}, "rules": rules, "types": types, "text": text}
+    # Question préalable de champ d'application (ex. ES : loi de l'État ou loi d'une communauté autonome).
+    scope = leaf / "orientation_scope.json"
+    if scope.exists():
+        out["scope"] = json.loads(scope.read_text())
+    return out
 
 
 def main():

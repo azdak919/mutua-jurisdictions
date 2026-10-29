@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "es-mc",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley 8/2006, de 16 de noviembre, de Sociedades Cooperativas de la Región de Murcia",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-9417"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ES/CT",
+  "name": "Catalunya",
+  "name_en": "Catalonia",
+  "name_fr": "Catalogne",
+  "status": "scaffold",
+  "primary_language": "ca",
+  "country": "ES",
+  "country_name": "España",
+  "country_name_en": "Spain",
+  "tier": "subnational",
+  "legal_system": "civil_law",
+  "cooperative_type": "sociedad cooperativa",
+  "maintained_by": "Unassigned — official source verified 2026-05-14",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Llei 12/2015, del 9 de juliol, de cooperatives",
+      "citation": "DOGC núm. 6914, de 16.7.2015; BOE núm. 194, de 14.8.2015 (BOE-A-2015-9140)",
+      "source_url": "https://portaljuridic.gencat.cat/eli/es-ct/l/2015/07/09/12",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Autonomous community law. Official text: https://portaljuridic.gencat.cat/eli/es-ct/l/2015/07/09/12. Applies to co-operatives whose co-operative activity takes place mainly in Catalonia.",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Llei 12/2015, del 9 de juliol, de cooperatives",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Llei 12/2015, del 9 de juliol, de cooperatives",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Catalonia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Catalonia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

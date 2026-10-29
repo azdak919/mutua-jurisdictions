@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "es-ex",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley 9/2018, de 30 de octubre, de sociedades cooperativas de Extremadura",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16345"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

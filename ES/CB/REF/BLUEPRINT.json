@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ES/CB",
+  "name": "Cantabria",
+  "name_en": "Cantabria",
+  "name_fr": "Cantabrie",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "ES",
+  "country_name": "España",
+  "country_name_en": "Spain",
+  "tier": "subnational",
+  "legal_system": "civil_law",
+  "cooperative_type": "sociedad cooperativa",
+  "maintained_by": "Unassigned — official source verified 2025-12-19",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley 6/2013, de 6 de noviembre, de Cooperativas de Cantabria",
+      "citation": "Boletín Oficial del Estado núm. 284, 27/11/2013 (BOE-A-2013-12424)",
+      "source_url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12424",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "Autonomous community law. Official text: https://www.boe.es/buscar/act.php?id=BOE-A-2013-12424. Applies to co-operatives whose co-operative activity takes place mainly in Cantabria.",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley 6/2013, de 6 de noviembre, de Cooperativas de Cantabria",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley 6/2013, de 6 de noviembre, de Cooperativas de Cantabria",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Cantabria)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Cantabria)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ]
+}

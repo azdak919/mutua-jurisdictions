@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "es-ct",
+  "official": [
+    "ca",
+    "es"
+  ],
+  "default": "ca",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Estatut d'autonomia de Catalunya, art. 6",
+    "url": "https://portaljuridic.gencat.cat/eli/es-ct/lo/2006/07/19/6"
+  },
+  "default_reason": "Le catalan est la langue propre de la Catalogne (Estatut, art. 6) ; texte consolidé de la loi publié en catalan au Portal Jurídic."
+}
