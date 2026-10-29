@@ -433,6 +433,16 @@
       "reserve_law": "Zakon o zadrugama, čl. 37. st. 2.",
       "reserve_cap": "capital"
     },
+    "hu": {
+      "name": "International Cooperative Alliance",
+      "name_en": "International Cooperative Alliance",
+      "url": "https://ica.coop/",
+      "level": "national",
+      "leaf_path": "HU",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
     "id": {
       "name": "Alliance coopérative internationale (ICA)",
       "name_en": "International Cooperative Alliance (ICA)",
@@ -513,12 +523,42 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "lu": {
+      "name": "Union luxembourgeoise de l’économie sociale et solidaire (ULESS)",
+      "name_en": "Luxembourg Union of the Social and Solidarity Economy (ULESS)",
+      "url": "https://www.uless.lu/",
+      "level": "national",
+      "leaf_path": "LU",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "mt": {
+      "name": "Koperattivi Malta",
+      "name_en": "Koperattivi Malta",
+      "url": "https://www.koperattivimalta.org/",
+      "level": "national",
+      "leaf_path": "MT",
+      "reserve_min_pct": 20,
+      "reserve_law": "Co-operative Societies Act (Cap. 442), art. 90(3)",
+      "reserve_cap": "capital"
+    },
     "mx": {
       "name": "Alliance coopérative internationale (ICA)",
       "name_en": "International Cooperative Alliance (ICA)",
       "url": "https://ica.coop/",
       "level": "ica",
       "leaf_path": "MX",
+      "reserve_min_pct": 10,
+      "reserve_law": null,
+      "reserve_cap": "half"
+    },
+    "nl": {
+      "name": "Nationale Coöperatieve Raad (NCR)",
+      "name_en": "Dutch National Co-operative Council (NCR)",
+      "url": "https://www.cooperatie.nl/",
+      "level": "national",
+      "leaf_path": "NL",
       "reserve_min_pct": 10,
       "reserve_law": null,
       "reserve_cap": "half"

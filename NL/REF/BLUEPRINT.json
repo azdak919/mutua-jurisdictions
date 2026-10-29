@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "NL",
+  "name": "Netherlands",
+  "name_en": "Netherlands",
+  "name_fr": "Pays-Bas",
+  "status": "scaffold",
+  "primary_language": "nl",
+  "country": "NL",
+  "country_name": "Netherlands",
+  "country_name_en": "Netherlands",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "coöperatie",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Burgerlijk Wetboek Boek 2, Titel 3 — De coöperatie en de onderlinge waarborgmaatschappij",
+      "citation": "BW Boek 2, art. 53–63j (with art. 23b)",
+      "source_url": "https://wetten.overheid.nl/BWBR0003045/",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Burgerlijk Wetboek Boek 2, Titel 3 — De coöperatie en de onderlinge waarborgmaatschappij",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Burgerlijk Wetboek Boek 2, Titel 3 — De coöperatie en de onderlinge waarborgmaatschappij",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Netherlands)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Netherlands)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://wetten.overheid.nl/BWBR0003045/",
+  "examples": []
+}

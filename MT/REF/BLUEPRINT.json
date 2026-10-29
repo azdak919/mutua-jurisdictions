@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "MT",
+  "name": "Malta",
+  "name_en": "Malta",
+  "name_fr": "Malte",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "MT",
+  "country_name": "Malta",
+  "country_name_en": "Malta",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "co-operative society",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Societies Act",
+      "citation": "Chapter 442 of the Laws of Malta (Act XXX of 2001, as amended up to Act XXI of 2020)",
+      "source_url": "https://legislation.mt/eli/cap/442/eng",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative Societies Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative Societies Act",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Malta)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Malta)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://legislation.mt/eli/cap/442/eng",
+  "examples": []
+}
