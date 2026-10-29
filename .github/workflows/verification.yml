@@ -32,3 +32,6 @@ jobs:
         run: python3 scripts/validate_form_options.py
       - name: Langues des juridictions
         run: python3 scripts/build_languages.py --check
+
+      - name: Questionnaire d’orientation à jour
+        run: python3 scripts/build_orientation.py --check
