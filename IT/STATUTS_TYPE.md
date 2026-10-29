@@ -15,7 +15,7 @@
 ## 8. Dissolution
 ## 9. Amendments
 
-Law reference: Codice civile (titolo VI società cooperative) e leggi speciali
+Law reference: Codice civile, Libro V, Titolo VI (Delle imprese cooperative), artt. 2511–2548
 
 ## Survival clauses (Mutua defaults)
 

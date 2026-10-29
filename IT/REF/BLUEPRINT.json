@@ -12,7 +12,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Codice civile (titolo VI società cooperative) e leggi speciali",
+      "name": "Codice civile, Libro V, Titolo VI (Delle imprese cooperative), artt. 2511–2548",
       "citation": "[TODO official citation]",
       "source_url": "https://www.normattiva.it/",
       "bot_config": "CONCORDANCE_BOT.md",
