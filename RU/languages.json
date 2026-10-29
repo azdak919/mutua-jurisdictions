@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ru",
+  "official": [
+    "ru"
+  ],
+  "default": "ru",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Federal laws on production / consumer cooperatives (verify current titles)",
+    "url": "http://pravo.gov.ru/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

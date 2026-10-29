@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "be",
+  "official": [
+    "fr",
+    "nl",
+    "de"
+  ],
+  "default": "fr",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Constitution belge, art. 4",
+    "url": "https://www.ejustice.just.fgov.be/"
+  },
+  "default_reason": "Trois langues officielles ; la personne choisit."
+}

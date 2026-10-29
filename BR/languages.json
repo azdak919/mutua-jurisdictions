@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "br",
+  "official": [
+    "pt"
+  ],
+  "default": "pt",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Lei nº 5.764/1971 (Política Nacional de Cooperativismo) e alterações",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l5764.htm"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

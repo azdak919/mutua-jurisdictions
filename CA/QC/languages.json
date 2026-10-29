@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ca-qc",
+  "official": [
+    "fr"
+  ],
+  "default": "fr",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Charte de la langue française, art. 1",
+    "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11"
+  },
+  "default_reason": "Le français est la langue officielle du Québec."
+}

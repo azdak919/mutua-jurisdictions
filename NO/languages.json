@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "no",
+  "official": [
+    "nn",
+    "nb"
+  ],
+  "default": "nn",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Lov om samvirkeforetak (Lovdata)",
+    "url": "https://lovdata.no/dokument/NL/lov/2007-06-29-81"
+  },
+  "default_reason": "La loi sur les coopératives est rédigée en nynorsk."
+}

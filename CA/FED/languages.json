@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ca-fed",
+  "official": [
+    "fr",
+    "en"
+  ],
+  "default": "fr",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Charte canadienne des droits et libertés, art. 16",
+    "url": "https://laws-lois.justice.gc.ca/fra/const/page-12.html"
+  },
+  "default_reason": "Fédéral bilingue : la personne choisit le français ou l'anglais."
+}

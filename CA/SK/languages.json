@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ca-sk",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "The Co-operatives Act, 1996 (Saskatchewan)",
+    "url": "https://www.saskatchewan.ca/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "us-mn",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Minnesota Cooperative Associations Act",
+    "url": "https://www.revisor.mn.gov/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "hu",
+  "official": [
+    "hu"
+  ],
+  "default": "hu",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Polgári Törvénykönyv (Civil Code), Book Three, Part Four — Szövetkezet",
+    "url": "https://njt.hu/jogszabaly/2013-5-00-00"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

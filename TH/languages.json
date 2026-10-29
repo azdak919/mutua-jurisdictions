@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "th",
+  "official": [
+    "th"
+  ],
+  "default": "th",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "พระราชบัญญัติสหกรณ์ พ.ศ. 2542 (Cooperatives Act B.E. 2542)",
+    "url": "https://www.moac.go.th/law_agri-files-391991791823"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

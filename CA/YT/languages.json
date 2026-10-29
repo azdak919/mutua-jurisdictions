@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ca-yt",
+  "official": [
+    "en",
+    "fr"
+  ],
+  "default": "en",
+  "choice": "user",
+  "basis": "statute",
+  "source": {
+    "title": "Languages Act (Yukon)",
+    "url": "https://laws.yukon.ca/"
+  },
+  "default_reason": "Lois publiées en anglais et en français."
+}

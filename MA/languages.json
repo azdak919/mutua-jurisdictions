@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ma",
+  "official": [
+    "ar",
+    "zgh"
+  ],
+  "default": "ar",
+  "choice": "user",
+  "basis": "constitution",
+  "source": {
+    "title": "Constitution du Maroc, art. 5",
+    "url": "https://www.sgg.gov.ma/"
+  },
+  "default_reason": "Arabe et amazighe officiels."
+}

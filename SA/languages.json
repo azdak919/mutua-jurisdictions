@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "sa",
+  "official": [
+    "ar"
+  ],
+  "default": "ar",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Cooperative Societies Law / related regulations (verify official title)",
+    "url": "https://www.my.gov.sa/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

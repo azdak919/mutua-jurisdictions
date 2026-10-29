@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "il",
+  "official": [
+    "he"
+  ],
+  "default": "he",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "פקודת האגודות השיתופיות — Co-operative Societies Ordinance",
+    "url": "https://www.btl.gov.il/Laws1/00_0016_000000.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "it",
+  "official": [
+    "it"
+  ],
+  "default": "it",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Codice civile (titolo VI società cooperative) e leggi speciali",
+    "url": "https://www.normattiva.it/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

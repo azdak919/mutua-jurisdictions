@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "us-me",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Maine Cooperative Associations",
+    "url": "https://legislature.maine.gov/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

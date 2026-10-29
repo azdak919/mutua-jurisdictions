@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "us-fed",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Executive Order 14224 (2025)",
+    "url": "https://www.federalregister.gov/documents/2025/03/06/2025-03824/designating-english-as-the-official-language-of-the-united-states"
+  },
+  "default_reason": "Anglais langue officielle."
+}
