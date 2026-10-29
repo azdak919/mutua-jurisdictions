@@ -48,7 +48,7 @@ Dans le cas d'une coopérative, les catégories légales de membres doivent êtr
 
 | Mécanisme Mutua | Équivalent légal (Ontario Act) | Notes d'implémentation |
 |---|---|---|
-| Indivisible reserves (Core, §6) | Réserve requirements in by-laws (s. 25) | La réserve est obligatoire ; Mutua renforce avec verrou permanent. |
+| Indivisible reserves (Core, §6) | Réserve requirements in by-laws (s. 25) | reserve funds are optional, set by by-law (s. 54) | 10% minimum (Mutua default) 
 | Economic accountability (Core, §6) | Parts sociales obligatoires | Chaque membre doit détenir le nombre minimum de parts sociales prévu par règlement. |
 | Nullité de la démutualization (Charter, §5) | Interdiction de continuation en société par actions | La loi a des règles pour dissolution ; alignement avec le CORE. |
 | Surplus allocation | Affectation des trop-perçus/excédents | La loi encadre l'affectation via les règlements. |
@@ -84,9 +84,11 @@ Le Mutua ne peut jamais être invoqué pour contourner une obligation légale. I
 
 | Clause | Mutua default | Law | Rule applied |
 |---|---|---|---|
-| Indivisible reserve | 10% of surplus, up to 50% of capital | No higher minimum found in the archived act | 10% minimum (Mutua default) |
-| Asset lock, conversion at 3/4 | yes | where the law forbids it or sets another destination, the law applies | Mutua default unless the law says otherwise |
+| Indivisible reserve | 10% of surplus, up to 50% of capital | reserve funds are optional, set by by-law (s. 54) | 10% minimum (Mutua default) |
+| Asset lock, conversion at 3/4 | yes | the articles or by-laws may give the remaining property to co-operatives or charities (s. 162(2)(c)); imposed for a non-profit housing co-operative (s. 171.2) | written into the articles under s. 162(2)(c) |
 | Share redemption | par value, 3 years, 10%/year, suspension | the law may set other deadlines or limits | the stricter rule |
 | Annual meeting, training, disputes, conflicts of interest | see REGLEMENT_REGIE_INTERNE.md | legal deadlines if shorter | the stricter rule |
 
 Research sources: `mutua-studio/docs/SOURCES-SURVIE.md`.
+
+Article-by-article archive: [`ARCHIVE_LOI.md`](./ARCHIVE_LOI.md).
