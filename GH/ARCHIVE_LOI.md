@@ -1,7 +1,7 @@
 # Ghana — Co-operative Societies Act, 1968 (N.L.C.D. 252)
 
 - **Citation:** N.L.C.D. 252, as amended by P.N.D.C.L. 158 (1986)
-- **Official source:** <https://www.brr.gov.gh/acc/registry/docs/CO-OPERATIVE%20SOCIETIES%20ACT,%201968%20N.L.C.D.%20252.pdf>
+- **Official source:** <https://www.brr.gov.gh/acc/registry/docs/CO-OPERATIVE%20SOCIETIES%20ACT,%20%31%39%36%38%20N.L.C.D.%20%32%35%32.pdf>
 - **Registry:** Registrar of Co-operative Societies (Department of Co-operatives)
 
 > Article-by-article archive prepared by Mutua from the text linked below, for navigation. The official text prevails.
