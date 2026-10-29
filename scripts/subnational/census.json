@@ -1038,8 +1038,8 @@
     },
     {
      "name": "Republika Srpska",
-     "law": "Zakon o zadrugama RS",
-     "status": "source_missing"
+     "law": "Zakon o poljoprivrednim zadrugama (Službeni glasnik RS 73/08, 106/09, 78/11, 1/24)",
+     "url": "https://www.narodnaskupstinars.net/la/akti/usvojeni-zakoni/zakon-o-poljoprivrednim-zadrugama"
     },
     {
      "name": "District de Brčko",
@@ -1071,7 +1071,7 @@
    "units": [
     {
      "name": "Zanzibar",
-     "law": "Cooperative Societies Act de Zanzibar (à confirmer)",
+     "law": "Zanzibar Cooperative Societies Act No. 15 of 2018 (site de la Chambre des représentants inaccessible ; réessai : routine du lundi)",
      "status": "source_missing"
     }
    ],
@@ -1116,8 +1116,9 @@
    "units": [
     {
      "name": "BARMM",
-     "law": "Code coopératif du Bangsamoro (loi BTA, à confirmer)",
-     "status": "source_missing"
+     "law": "Philippine Cooperative Code (RA 9520) applicable ; Bangsamoro Cooperative and Social Enterprise Code encore à l'état de projet (BTA Bills 124 et 210)",
+     "status": "national_rules",
+     "url": "https://parliament.bangsamoro.gov.ph/bta-bills-22/an-act-providing-for-the-bangsamoro-cooperative-and-social-enterprise-code/"
     }
    ],
    "source": [
@@ -1139,7 +1140,7 @@
     },
     {
      "name": "Macao (RAS)",
-     "law": "Régime juridique des coopératives (à confirmer)",
+     "law": "Aucun régime coopératif spécifique trouvé au Boletim Oficial (io.gov.mo inaccessible ; réessai : routine du lundi)",
      "status": "source_missing"
     }
    ],
