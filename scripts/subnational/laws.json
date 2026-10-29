@@ -764,5 +764,172 @@
     }
    }
   ]
+ },
+ {
+  "id": "in-tg",
+  "path": "IN/TG",
+  "name": "Telangana",
+  "name_en": "Telangana",
+  "name_fr": "Telangana",
+  "country": "IN",
+  "country_name": "India",
+  "country_name_en": "India",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative society",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_source": {
+   "title": "Telangana Co-operative Societies Act, 1964 — English text published on India Code",
+   "url": "https://indiacode.gov.in/handle/123456789/598803"
+  },
+  "lang_reason": "Texte anglais officiel publié sur India Code (Legislative Department, Government of India).",
+  "support": [
+   "Ministry of Cooperation, Government of India — State co-operative Acts",
+   "https://www.cooperation.gov.in/en/state-act"
+  ],
+  "law": "Telangana Co-operative Societies Act, 1964",
+  "citation": "The Telangana Co-operative Societies Act, 1964 (Act No. 7 of 1964), as amended — India Code",
+  "source_url": "https://indiacode.gov.in/handle/123456789/598803",
+  "registry": "Commissioner for Co-operation and Registrar of Co-operative Societies, Telangana",
+  "scope_note": "Co-operative societies registered in the State of Telangana. Mutually aided co-operatives may instead register under the Telangana Mutually Aided Co-operative Societies Act, 1995. Co-operatives operating in more than one State are registered under the Multi-State Co-operative Societies Act, 2002 (central law).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 21,
+    "article": "s. 6(2)(b)"
+   }
+  },
+  "parts": [
+   {
+    "key": "in-tg-act",
+    "kind": "pdf",
+    "parser": "fontsize_pdf",
+    "fetch": "https://indiacode.gov.in/server/api/core/bitstreams/b4d89370-7859-46eb-8fb4-9f6a82d4d6b6/content",
+    "source_url": "https://indiacode.gov.in/handle/123456789/598803",
+    "main": true,
+    "title": "The Telangana Co-operative Societies Act, 1964 (as amended)",
+    "citation": "The Telangana Co-operative Societies Act, 1964 (Act No. 7 of 1964), as amended — India Code",
+    "note": "Marginal notes, footnotes (amendment history) and footnote call numbers of the official PDF are not reproduced; square brackets mark amended text in the official version. The official text prevails.",
+    "opts": {
+     "body_start": "^THE TELANGANA CO-OPERATIVE SOCIETIES ACT, 1964"
+    }
+   }
+  ]
+ },
+ {
+  "id": "in-hr",
+  "path": "IN/HR",
+  "name": "Haryana",
+  "name_en": "Haryana",
+  "name_fr": "Haryana",
+  "country": "IN",
+  "country_name": "India",
+  "country_name_en": "India",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative society",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_source": {
+   "title": "Haryana Co-operative Societies Act, 1984 — English text published on India Code",
+   "url": "https://indiacode.gov.in/handle/123456789/554572"
+  },
+  "lang_reason": "Texte anglais officiel publié sur India Code (Legislative Department, Government of India).",
+  "support": [
+   "Ministry of Cooperation, Government of India — State co-operative Acts",
+   "https://www.cooperation.gov.in/en/state-act"
+  ],
+  "law": "Haryana Co-operative Societies Act, 1984",
+  "citation": "The Haryana Co-operative Societies Act, 1984 (Haryana Act No. 22 of 1984), amended up to May 2013 — India Code",
+  "source_url": "https://indiacode.gov.in/handle/123456789/554572",
+  "registry": "Registrar of Co-operative Societies, Haryana",
+  "scope_note": "Co-operative societies registered in the State of Haryana. The official consolidated text is amended up to May 2013; later amendments are not included. Co-operatives operating in more than one State are registered under the Multi-State Co-operative Societies Act, 2002 (central law).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 10,
+    "article": "s. 7(2)(a)"
+   }
+  },
+  "parts": [
+   {
+    "key": "in-hr-act",
+    "kind": "pdf",
+    "parser": "fontsize_pdf",
+    "fetch": "https://indiacode.gov.in/server/api/core/bitstreams/a83bac99-51ec-49c6-824d-81ce2f8846ee/content",
+    "source_url": "https://indiacode.gov.in/handle/123456789/554572",
+    "main": true,
+    "title": "The Haryana Co-operative Societies Act, 1984 (amended up to May 2013)",
+    "citation": "The Haryana Co-operative Societies Act, 1984 (Haryana Act No. 22 of 1984), amended up to May 2013 — India Code",
+    "note": "Marginal notes, footnotes (amendment history) and footnote call numbers of the official PDF are not reproduced; square brackets mark amended text in the official version. The official text prevails. Asterisks in the official text mark amended provisions.",
+    "opts": {
+     "body_start": "^THE HARYANA CO-OPERATIVE SOCIETIES ACT",
+     "skip": "\\d{1,4}"
+    }
+   }
+  ]
+ },
+ {
+  "id": "in-gj",
+  "path": "IN/GJ",
+  "name": "Gujarat",
+  "name_en": "Gujarat",
+  "name_fr": "Gujarat",
+  "country": "IN",
+  "country_name": "India",
+  "country_name_en": "India",
+  "base": "GB/EWS",
+  "legal_system": "common_law",
+  "cooperative_type": "co-operative society",
+  "official": [
+   "en"
+  ],
+  "default": "en",
+  "doc_lang": "en",
+  "lang_source": {
+   "title": "Gujarat Co-operative Societies Act, 1961 — English text published on India Code",
+   "url": "https://indiacode.gov.in/handle/123456789/553995"
+  },
+  "lang_reason": "Texte anglais officiel publié sur India Code (Legislative Department, Government of India).",
+  "support": [
+   "Ministry of Cooperation, Government of India — State co-operative Acts",
+   "https://www.cooperation.gov.in/en/state-act"
+  ],
+  "law": "Gujarat Co-operative Societies Act, 1961",
+  "citation": "The Gujarat Co-operative Societies Act, 1961 (Gujarat Act No. X of 1962), as modified up to 31 May 2012 — Legislative and Parliamentary Affairs Department, published on India Code",
+  "source_url": "https://indiacode.gov.in/handle/123456789/553995",
+  "registry": "Registrar of Co-operative Societies, Gujarat State",
+  "scope_note": "Co-operative societies registered in the State of Gujarat. The official consolidated text is modified up to 31 May 2012; later amendments are not included. Co-operatives operating in more than one State are registered under the Multi-State Co-operative Societies Act, 2002 (central law).",
+  "minimums": {
+   "founding_members_min": {
+    "value": 10,
+    "article": "s. 6(1)"
+   }
+  },
+  "parts": [
+   {
+    "key": "in-gj-act",
+    "kind": "pdf",
+    "parser": "fontsize_pdf",
+    "fetch": "https://indiacode.gov.in/server/api/core/bitstreams/92cd2234-8ded-428b-ba8a-89512a12930c/content",
+    "source_url": "https://indiacode.gov.in/handle/123456789/553995",
+    "main": true,
+    "title": "The Gujarat Co-operative Societies Act, 1961 (as modified up to 31 May 2012)",
+    "citation": "The Gujarat Co-operative Societies Act, 1961 (Gujarat Act No. X of 1962), as modified up to 31 May 2012 — Legislative and Parliamentary Affairs Department, published on India Code",
+    "note": "Marginal notes, footnotes (amendment history) and footnote call numbers of the official PDF are not reproduced; square brackets mark amended text in the official version. The official text prevails.",
+    "opts": {
+     "body_start": "^1\\. \\(1\\) This Act may be called",
+     "body_nth": 0,
+     "body_back": 1,
+     "window": 14,
+     "skip": "\\[?1962: Guj\\. X\\]?.*|\\d{1,4}"
+    }
+   }
+  ]
  }
 ]
