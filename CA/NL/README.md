@@ -13,3 +13,7 @@
 - [`INTENT_MAP.md`](./INTENT_MAP.md), [`form_options.json`](./form_options.json), [`REF/BLUEPRINT.json`](./REF/BLUEPRINT.json).
 
 Local law always wins. Never paste another jurisdiction’s statute text.
+
+## Get support
+
+[Newfoundland-Labrador Federation of Co-operatives](https://nlfc.coop/)

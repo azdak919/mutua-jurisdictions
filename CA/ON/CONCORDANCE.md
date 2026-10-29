@@ -79,3 +79,14 @@ Le Mutua ne peut jamais être invoqué pour contourner une obligation légale. I
 | `01_GOVERNANCE/CONTRIBUTION_GUIDELINES.md` | By-laws — Rights and obligations of members |
 
 *Ce document est une concordance initiale pour le module juridictionnel Ontario de Mutua. Il est maintenu sous l'autorité du project licensing.*
+
+## Survival clauses: Mutua default vs law
+
+| Clause | Mutua default | Law | Rule applied |
+|---|---|---|---|
+| Indivisible reserve | 10% of surplus, up to 50% of capital | No higher minimum found in the archived act | 10% minimum (Mutua default) |
+| Asset lock, conversion at 3/4 | yes | where the law forbids it or sets another destination, the law applies | Mutua default unless the law says otherwise |
+| Share redemption | par value, 3 years, 10%/year, suspension | the law may set other deadlines or limits | the stricter rule |
+| Annual meeting, training, disputes, conflicts of interest | see REGLEMENT_REGIE_INTERNE.md | legal deadlines if shorter | the stricter rule |
+
+Research sources: `mutua-studio/docs/SOURCES-SURVIE.md`.

@@ -213,3 +213,11 @@ La coopérative applique les pratiques de fonctionnement décrites dans son manu
 ---
 
 *Ce document fait partie du module juridictionnel Québec de Mutua (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous le régime de licences Mutua ([LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md)).*
+
+## Clauses de survie (défauts Mutua)
+
+> La loi l'emporte quand elle est plus exigeante ou qu'elle interdit une clause. Voir CONCORDANCE.md.
+
+1. **Réserve impartageable.** Chaque année, au moins 10 % de l'excédent est versé à une réserve qui n'est jamais partagée entre les membres, selon les seuils fixés par la loi.
+2. **Blocage des actifs.** À la dissolution ou à la conversion, l'actif net restant après le paiement des dettes et le remboursement des parts va à une autre coopérative, à une fédération ou à un organisme sans but lucratif de même mission, jamais aux membres. La conversion en une autre forme de société exige les trois quarts des voix exprimées, comme la dissolution.
+3. **Rachat des parts.** Les parts sont remboursées à leur valeur nominale, dans un délai d'au plus 3 ans. Au plus 10 % du capital social est racheté par exercice. Le conseil suspend les rachats si la solvabilité de la coopérative est menacée.

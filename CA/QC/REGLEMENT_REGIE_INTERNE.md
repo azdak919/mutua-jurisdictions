@@ -425,3 +425,10 @@ Le présent règlement entre en vigueur à la date de son adoption par l'Assembl
 ---
 
 *Ce document fait partie du module juridictionnel Québec de Mutua (`03_JURISDICTIONS/CA/QC/`). Il est maintenu sous le régime de licences Mutua ([LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md)).*
+
+## Règles de survie (défauts Mutua)
+
+1. **Assemblée annuelle.** Dans les 4 mois suivant la fin de l'exercice, ou dans le délai légal s'il est plus court. Le conseil y présente les états financiers. Les membres reçoivent un rapport financier simple au moins deux fois par an.
+2. **Formation des administrateurs.** Chaque nouvel administrateur suit une courte formation dans les 6 mois suivant son élection (rôles, finances, conflits d'intérêts, principes coopératifs) et reçoit les documents clés.
+3. **Conflits, par étapes.** Discussion directe ; puis médiation par une personne neutre ou par la fédération ; puis décision de l'assemblée ou arbitrage. Sanctions graduées : avertissement, suspension, exclusion par l'assemblée, toujours avec le droit d'être entendu.
+4. **Politique sur les conflits d'intérêts.** Déclaration écrite annuelle des intérêts ; la personne en conflit le déclare, quitte la discussion et ne vote pas ; le procès-verbal le note ; un contrat avec un administrateur ou un proche est approuvé sans cette personne, aux conditions du marché.
