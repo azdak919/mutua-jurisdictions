@@ -313,6 +313,16 @@
       "reserve_law": "Νόμος 22/1985, άρθρο 41(1)",
       "reserve_cap": "none"
     },
+    "cz": {
+      "leaf_path": "CZ",
+      "level": "national",
+      "name": "Družstevní Asociace ČR",
+      "name_en": "Cooperative Association of the Czech Republic",
+      "reserve_cap": "half",
+      "reserve_law": null,
+      "reserve_min_pct": 10,
+      "url": "https://www.dacr.cz/"
+    },
     "de": {
       "name": "DGRV",
       "name_en": "DGRV",
