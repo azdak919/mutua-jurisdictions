@@ -1,0 +1,29 @@
+# Newfoundland and Labrador — Co-operatives Act
+
+- **Citation:** SNL 1998, c C-35.1
+- **Official source:** <https://www.assembly.nl.ca/legislation/sr/statutes/c35-1.htm>
+- **Registry:** Registrar of Co-operatives (Service NL)
+
+**Automated monitoring:** configured in [`REF/BLUEPRINT.json`](./REF/BLUEPRINT.json)
+
+## Mutua intent → section of the Act
+
+| Mutua intent | Section(s) |
+|---|---|
+| Co-operative basis / principles | 3 |
+| Who can incorporate | s. 7 |
+| Articles / memorandum | 8–9 |
+| By-laws | 10, 80 |
+| Membership and admission | see archive (membership provisions) |
+| Withdrawal / termination | see archive |
+| Members’ meetings | 68–70 |
+| One member, one vote | 78 |
+| Board of directors | 35–36, 49–50 |
+| Audit and financial statements | see archive (auditor provisions) |
+| Surplus / patronage / reserves | 55–56 |
+| Amendments | see archive |
+| Dissolution and remaining assets | 113–127 |
+
+**Minimum to incorporate:** three or more persons, each at least 19 years old (s. 7).
+
+Section numbers refer to the official text linked above; see [`ARCHIVE_LOI.md`](./ARCHIVE_LOI.md).
