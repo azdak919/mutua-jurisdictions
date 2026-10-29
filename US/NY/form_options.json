@@ -102,5 +102,19 @@
   },
   "ui": {
     "language": "en"
+  },
+  "legal_minimums": {
+    "_source": {
+      "title": "New York Cooperative Corporations Law",
+      "url": "https://www.nysenate.gov/legislation/laws/CCO"
+    },
+    "founding_members_min": {
+      "value": 5,
+      "article": "§ 11"
+    },
+    "board_min_seats": {
+      "value": 5,
+      "article": "§ 11"
+    }
   }
 }
