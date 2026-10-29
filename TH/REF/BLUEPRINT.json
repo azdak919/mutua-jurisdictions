@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "TH",
+  "name": "Thailand",
+  "name_en": "Thailand",
+  "name_fr": "Thaïlande",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "TH",
+  "country_name": "Thailand",
+  "country_name_en": "Thailand",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "registered co-operative society",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "พระราชบัญญัติสหกรณ์ พ.ศ. 2542 (Cooperatives Act B.E. 2542)",
+      "citation": "Royal Gazette, vol. 116, part 47 Kor (1999), as amended B.E. 2553 and B.E. 2562",
+      "source_url": "https://www.moac.go.th/law_agri-files-391991791823",
+      "bot_config": null,
+      "governance_doc": null,
+      "monitored": false
+    }
+  ],
+  "governance_documents": [],
+  "notes": "National. Official text: https://www.moac.go.th/law_agri-files-391991791823",
+  "examples": []
+}

@@ -6,7 +6,7 @@
 
 ## Status: hidden from the Studio
 
-The official Hebrew text (btl.gov.il) is available, but PDF extraction reverses punctuation and subsection numbers, so it cannot yet be reproduced faithfully section by section. No archive is published without a faithful text. A retry is planned.
+The official Hebrew text (btl.gov.il) is available. A second extraction tool (PyMuPDF) restores word order, but parentheses, punctuation and subsection numbers stay reversed and margin notes mix with the text, so it cannot yet be reproduced faithfully section by section. No official HTML version was found (Nevo is not an official source). No archive is published without a faithful text. A retry is planned.
 
 Files: [`form_options.json`](./form_options.json), [`REF/BLUEPRINT.json`](./REF/BLUEPRINT.json), [`publication.json`](./publication.json).
 

@@ -1,7 +1,7 @@
 {
   "visible_in_studio": false,
   "soon_reason": {
-    "fr": "Le texte officiel hébreu (btl.gov.il) est accessible, mais l’extraction du PDF inverse la ponctuation et les numéros de paragraphes ; il ne peut pas être reproduit fidèlement article par article pour l’instant. Aucune archive n’est publiée sans texte fidèle. Nouvel essai prévu.",
-    "en": "The official Hebrew text (btl.gov.il) is available, but PDF extraction reverses punctuation and subsection numbers, so it cannot yet be reproduced faithfully section by section. No archive is published without a faithful text. A retry is planned."
+    "fr": "Le texte officiel hébreu (btl.gov.il) est accessible. Un second outil d’extraction (PyMuPDF) rétablit l’ordre des mots, mais les parenthèses, la ponctuation et les numéros d’alinéas restent inversés, et les notes de marge se mêlent au texte ; il ne peut pas encore être reproduit fidèlement article par article. Aucune version HTML officielle n’a été trouvée (Nevo n’est pas une source officielle). Aucune archive n’est publiée sans texte fidèle. Nouvel essai prévu.",
+    "en": "The official Hebrew text (btl.gov.il) is available. A second extraction tool (PyMuPDF) restores word order, but parentheses, punctuation and subsection numbers stay reversed and margin notes mix with the text, so it cannot yet be reproduced faithfully section by section. No official HTML version was found (Nevo is not an official source). No archive is published without a faithful text. A retry is planned."
   }
 }
