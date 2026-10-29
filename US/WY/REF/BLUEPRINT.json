@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Wyoming co-operative / association statute (verify)",
+      "name": "Wyo. Stat. tit. 17 ch. 10 — Cooperative Marketing Associations and Processing Cooperatives",
       "citation": "[TODO official citation]",
       "source_url": "https://www.wyoleg.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

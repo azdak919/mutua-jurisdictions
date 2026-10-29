@@ -447,13 +447,27 @@ US_CRAWL = {
            'https://code.wvlegislature.gov/19-4/', 'West Virginia Code (West Virginia Legislature)',
            lambda: crawl(['https://code.wvlegislature.gov/19-4/'], r'§(19-4-\d+[a-z]?)\.',
                          lambda n: f'https://code.wvlegislature.gov/{n}/')),
+    'UT': ('Utah — Uniform Limited Cooperative Association Act (Utah Code tit. 16 ch. 16)', 'Utah Code §§ 16-16-101 et seq.',
+           'https://le.utah.gov/xcode/Title16/Chapter16/C16-16_1800010118000101.pdf', 'Utah Code (Office of Legislative Research and General Counsel)',
+           lambda: split_seq(pdf_text('https://le.utah.gov/xcode/Title16/Chapter16/C16-16_1800010118000101.pdf'),
+                             r'(?m)^16-16-(?P<n>\d{3,4}(?:\.\d+)?) [A-Z]', '§ 16-16-', 'https://le.utah.gov/xcode/Title16/Chapter16/C16-16_1800010118000101.pdf', max_jump=200)),
+    'WY': ('Wyoming — Cooperative Marketing Associations and Processing Cooperatives (W.S. tit. 17 ch. 10)', 'Wyo. Stat. §§ 17-10-101 et seq.',
+           'https://wyoleg.gov/statutes/compress/title17.pdf', 'Wyoming Statutes, Title 17 (Legislative Service Office)',
+           lambda: (lambda t: split_seq(t[t.index('CHAPTER 10 - COOPERATIVE MARKETING'):t.index('CHAPTER 11 - INDUSTRIAL')],
+                                        r'(?m)^17-10-(?P<n>\d{3})\.', '§ 17-10-', 'https://wyoleg.gov/statutes/compress/title17.pdf', max_jump=110))(
+                    pdf_text('https://wyoleg.gov/statutes/compress/title17.pdf'))),
+    'RI': ("Rhode Island — Workers' Cooperatives and Consumers' Cooperatives (R.I. Gen. Laws chs. 7-6.2 and 7-8)", 'R.I. Gen. Laws §§ 7-6.2-1 et seq., 7-8-1 et seq.',
+           'https://webserver.rilegislature.gov/Statutes/TITLE7/INDEX.HTM', 'Rhode Island General Laws (State of Rhode Island General Assembly)',
+           lambda: crawl([f'https://webserver.rilegislature.gov/Statutes/TITLE7/{c}/INDEX.htm' for c in ('7-6.2', '7-8')],
+                         r'href="(7-(?:6\.2|8)-\d+(?:\.\d+)?)\.htm"',
+                         lambda n: 'https://webserver.rilegislature.gov/Statutes/TITLE7/{0}/{1}.htm'.format(n.rsplit('-', 1)[0], n))),
 }
 
 
 def us2(states=None):
     for st in (states or US_CRAWL):
         title, cit, url, version, fn = US_CRAWL[st]
-        arts = fn()
+        arts = [(a.replace('- ', '-'), b, u, c) for a, b, u, c in fn()]
         write('US/' + st, (title, cit, url, version), arts, None)
 
 
