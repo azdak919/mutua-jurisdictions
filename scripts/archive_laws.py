@@ -5,7 +5,7 @@ Usage : python3 scripts/archive_laws.py de [ch jp ...]
 Chaque article de <feuille>/ARCHIVE_LOI.md cite sa source officielle (lien par article).
 Le texte officiel prévaut ; l'archive sert à la navigation et à l'audit des PDF.
 """
-import io, json, re, sys, zipfile, urllib.request, html
+import io, json, os, re, sys, zipfile, urllib.request, html
 from datetime import date
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -461,7 +461,45 @@ US_CRAWL = {
            lambda: crawl([f'https://webserver.rilegislature.gov/Statutes/TITLE7/{c}/INDEX.htm' for c in ('7-6.2', '7-8')],
                          r'href="(7-(?:6\.2|8)-\d+(?:\.\d+)?)\.htm"',
                          lambda n: 'https://webserver.rilegislature.gov/Statutes/TITLE7/{0}/{1}.htm'.format(n.rsplit('-', 1)[0], n))),
+    'MD': ('Maryland — Cooperatives (Corps. & Ass\'ns tit. 5 subtit. 5)', 'Md. Code, Corps. & Ass\'ns §§ 5-501 et seq.',
+           'https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section=5-501', 'Annotated Code of Maryland (Department of Legislative Services)',
+           lambda: md_rendered()),
+    'OK': ('Oklahoma — Cooperative Corporations (18 O.S. ch. 10)', '18 O.S. §§ 421-437',
+           'https://www.oscn.net/applications/oscn/index.asp?ftdb=STOKST18&level=1', 'Oklahoma Statutes (Oklahoma State Courts Network)',
+           lambda: ok_oscn()),
 }
+
+
+def md_rendered():
+    d = json.load(open(os.environ['MD_RENDERED']))
+    arts = []
+    for s, v in d.items():
+        t = v['t'].replace('\u00a0', ' ')
+        k = t.find('§' + s.replace('-', '–') + '.')
+        if k < 0:
+            continue
+        body = re.sub(r'\n{2,}', '\n', re.sub(r'[ \t]+', ' ', t[k:])).strip()
+        arts.append(('§ ' + s, '', f'https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section={s}', body))
+    return arts
+
+
+def ok_oscn():
+    import time
+    idx = 'https://www.oscn.net/applications/oscn/index.asp?ftdb=STOKST18&level=1'
+    s = get(idx).decode('cp1252', 'replace')
+    s = s[s.find('Chapter 10 - Cooperative'):]
+    arts, seen = [], set()
+    for cid, n, title in re.findall(r'CiteID=(\d+)[^>]*>\s*(?:<[^>]+>\s*)*§ (\d+)\. ([^<]+)', s):
+        if not 421 <= int(n) <= 450 or n in seen or 'Reserved' in title:
+            continue
+        seen.add(n)
+        url = 'https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=' + cid
+        t = html_text(url, 'cp1252')
+        a, b = t.find('Section ' + n + ' - '), t.find('Citationizer')
+        body = re.sub(r'(?m)^Cite as:.*\n', '', t[a:b if b > a else None]).strip()
+        arts.append(('§ ' + n, '', url, body))
+        time.sleep(0.3)
+    return arts
 
 
 def us2(states=None):

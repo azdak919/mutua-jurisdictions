@@ -8541,7 +8541,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Maryland co-operative / association statute (verify)",
+          "title": "Md. Code, Corps. & Ass’ns tit. 5 subtit. 5 — Cooperatives",
           "url": "https://mgaleg.maryland.gov/"
         },
         "ui_ready": true,
@@ -8560,7 +8560,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Maryland co-operative / association statute (verify)",
+      "law_name": "Md. Code, Corps. & Ass’ns tit. 5 subtit. 5 — Cooperatives",
       "source_url": "https://mgaleg.maryland.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -9597,7 +9597,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Oklahoma co-operative / association statute (verify)",
+          "title": "18 O.S. ch. 10 (§§ 421-437) — Cooperative Corporations",
           "url": "http://www.oklegislature.gov/"
         },
         "ui_ready": true,
@@ -9616,7 +9616,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Oklahoma co-operative / association statute (verify)",
+      "law_name": "18 O.S. ch. 10 (§§ 421-437) — Cooperative Corporations",
       "source_url": "http://www.oklegislature.gov/",
       "legal_system": "common_law",
       "publication": {
