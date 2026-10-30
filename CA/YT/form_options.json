@@ -183,6 +183,10 @@
     "proxy": {
       "allowed": false,
       "ref": "s. 20(3)(b)"
+    },
+    "casting_vote": {
+      "mode": "unknown",
+      "ref": ""
     }
   }
 }

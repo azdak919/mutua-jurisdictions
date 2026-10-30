@@ -98,5 +98,32 @@
     "style": "question_choices",
     "document_role": "founding_assembly_dossier",
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  },
+  "board_roles": {
+    "confirmed": true,
+    "source": "Loi sur les coopératives (RLRQ, c. C-67.2)",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "Art. 113"
+      },
+      {
+        "role": "vice_chair",
+        "ref": "Art. 113"
+      },
+      {
+        "role": "secretary",
+        "ref": "Art. 116"
+      }
+    ],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "Art. 4 (2°)"
+    },
+    "casting_vote": {
+      "mode": "required",
+      "ref": "Art. 72 et 93"
+    }
   }
 }

@@ -40,6 +40,8 @@ jobs:
         run: python3 scripts/validate_form_options.py
       - name: Types de coopératives prévus par la loi (avertit les replis génériques)
         run: python3 scripts/check_legal_types.py
+      - name: Postes du conseil selon la loi
+        run: python3 tests/test_board_roles.py
       - name: Langues des juridictions
         run: python3 scripts/build_languages.py --check
 
