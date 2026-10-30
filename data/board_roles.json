@@ -1,5 +1,5 @@
 {
-  "_doc": "Contraintes légales sur les postes du conseil (postes obligatoires, cumuls interdits, procuration). Les feuilles absentes reçoivent le défaut prudent du Studio. Appliqué par scripts/board_roles.py.",
+  "_doc": "Contraintes légales sur les postes du conseil (postes obligatoires, cumuls interdits, procuration). Les feuilles absentes reçoivent le défaut prudent du Studio. Appliqué par scripts/board_roles.py. casting_vote.mode : required (la loi impose la voix prépondérante de la présidence), default (elle s'applique sauf règlement contraire), optional (permise si le règlement le prévoit), unknown (non encodé : défaut prudent du Studio).",
   "CA/QC": {
     "confirmed": true,
     "source": "Loi sur les coopératives (RLRQ, c. C-67.2)",
@@ -21,6 +21,10 @@
     "proxy": {
       "allowed": false,
       "ref": "Art. 4 (2°)"
+    },
+    "casting_vote": {
+      "mode": "required",
+      "ref": "Art. 72 et 93"
     }
   },
   "CA/YT": {
@@ -31,6 +35,10 @@
     "proxy": {
       "allowed": false,
       "ref": "s. 20(3)(b)"
+    },
+    "casting_vote": {
+      "mode": "unknown",
+      "ref": ""
     }
   },
   "ES/CT": {
@@ -51,6 +59,57 @@
       "allowed": true,
       "max_per_person": 2,
       "ref": "Art. 49"
+    }
+  },
+  "CA/ON": {
+    "confirmed": true,
+    "source": "Co-operative Corporations Act (RSO 1990, c. C.35)",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "s. 105(1)"
+      },
+      {
+        "role": "secretary",
+        "ref": "s. 105(1)"
+      }
+    ],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 76(2)"
+    },
+    "casting_vote": {
+      "mode": "default",
+      "ref": "s. 75(1)(b)"
+    }
+  },
+  "CA/BC": {
+    "confirmed": true,
+    "source": "Cooperative Association Act (SBC 1999, c. 28)",
+    "required": [],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 43(1)"
+    },
+    "casting_vote": {
+      "mode": "optional",
+      "ref": "s. 40(3)"
+    }
+  },
+  "CA/FED": {
+    "confirmed": true,
+    "source": "Canada Cooperatives Act (SC 1998, c. 1)",
+    "required": [],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 7(1)(c)"
+    },
+    "casting_vote": {
+      "mode": "unknown",
+      "ref": ""
     }
   }
 }
