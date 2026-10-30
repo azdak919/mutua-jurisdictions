@@ -194,5 +194,28 @@
   },
   "ui": {
     "language": "en"
+  },
+  "board_roles": {
+    "confirmed": true,
+    "source": "Co-operative Corporations Act (RSO 1990, c. C.35)",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "s. 105(1)"
+      },
+      {
+        "role": "secretary",
+        "ref": "s. 105(1)"
+      }
+    ],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 76(2)"
+    },
+    "casting_vote": {
+      "mode": "default",
+      "ref": "s. 75(1)(b)"
+    }
   }
 }

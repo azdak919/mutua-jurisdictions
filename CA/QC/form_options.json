@@ -384,6 +384,10 @@
     "proxy": {
       "allowed": false,
       "ref": "Art. 4 (2°)"
+    },
+    "casting_vote": {
+      "mode": "required",
+      "ref": "Art. 72 et 93"
     }
   }
 }
