@@ -38,6 +38,8 @@ jobs:
           python-version: "3.12"
       - name: Schema check form_options + registry
         run: python3 scripts/validate_form_options.py
+      - name: Types de coopératives prévus par la loi (avertit les replis génériques)
+        run: python3 scripts/check_legal_types.py
       - name: Langues des juridictions
         run: python3 scripts/build_languages.py --check
 
