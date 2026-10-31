@@ -174,5 +174,28 @@
   "ui": {
     "language": "en"
   },
-  "registry_label": "Registrar of Co-operatives (Service NL)"
+  "registry_label": "Registrar of Co-operatives (Service NL)",
+  "board_roles": {
+    "confirmed": true,
+    "source": "Co-operatives Act (SNL 1998, c. C-35.1)",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "s. 37(1)(a)"
+      },
+      {
+        "role": "secretary",
+        "ref": "s. 37(1)(b)"
+      }
+    ],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 3(b)"
+    },
+    "casting_vote": {
+      "mode": "prohibited",
+      "ref": "s. 82(3)"
+    }
+  }
 }

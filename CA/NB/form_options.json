@@ -174,5 +174,19 @@
   "ui": {
     "language": "en"
   },
-  "registry_label": "Financial and Consumer Services Commission (FCNB) — Director of Cooperatives"
+  "registry_label": "Financial and Consumer Services Commission (FCNB) — Director of Cooperatives",
+  "board_roles": {
+    "confirmed": true,
+    "source": "Cooperatives Act (SNB 2019, c. 24)",
+    "required": [],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 6(c)"
+    },
+    "casting_vote": {
+      "mode": "unknown",
+      "ref": ""
+    }
+  }
 }

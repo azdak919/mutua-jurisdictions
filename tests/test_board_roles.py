@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT / "data" / "board_roles.json").read_text())
 ROLES = {"chair", "vice_chair", "secretary", "treasurer"}
-MODES = {"required", "default", "optional", "unknown"}
+MODES = {"required", "default", "optional", "prohibited", "unknown"}
 err = []
 for path, r in data.items():
     if path.startswith("_"):
@@ -36,6 +36,8 @@ ca = sorted(p.name for p in (ROOT / "CA").iterdir() if (p / "form_options.json")
 fallback = [c for c in ca if "CA/" + c not in data]
 print("postes selon la loi : " + ", ".join(k for k in data if not k.startswith("_")))
 print("repli prudent du Studio (loi non encodée) : " + ", ".join("CA/" + c for c in fallback))
+if fallback:
+    err.append("provinces/territoires canadiens sans postes selon la loi : " + ", ".join(fallback))
 if err:
     print("\n".join("ÉCHEC : " + e for e in err)); sys.exit(1)
 print("OK")

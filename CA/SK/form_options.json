@@ -102,5 +102,28 @@
   },
   "ui": {
     "language": "en"
+  },
+  "board_roles": {
+    "confirmed": true,
+    "source": "The Co-operatives Act, 1996 (SS 1996, c. C-37.3)",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "s. 94(1)"
+      },
+      {
+        "role": "secretary",
+        "ref": "s. 94(1)"
+      }
+    ],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 3(b)"
+    },
+    "casting_vote": {
+      "mode": "prohibited",
+      "ref": "s. 116(3)"
+    }
   }
 }

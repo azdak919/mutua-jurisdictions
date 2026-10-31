@@ -98,5 +98,28 @@
     "style": "question_choices",
     "document_role": "founding_assembly_dossier",
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  },
+  "board_roles": {
+    "confirmed": true,
+    "source": "Co-operatives Act (SNL 1998, c. C-35.1)",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "s. 37(1)(a)"
+      },
+      {
+        "role": "secretary",
+        "ref": "s. 37(1)(b)"
+      }
+    ],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 3(b)"
+    },
+    "casting_vote": {
+      "mode": "prohibited",
+      "ref": "s. 82(3)"
+    }
   }
 }

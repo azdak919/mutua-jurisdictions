@@ -98,5 +98,20 @@
     "style": "question_choices",
     "document_role": "founding_assembly_dossier",
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  },
+  "board_roles": {
+    "confirmed": true,
+    "source": "The Cooperatives Act (CCSM c. C223)",
+    "required": [],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "by_bylaw": true,
+      "ref": "s. 234(1)"
+    },
+    "casting_vote": {
+      "mode": "unknown",
+      "ref": ""
+    }
   }
 }
