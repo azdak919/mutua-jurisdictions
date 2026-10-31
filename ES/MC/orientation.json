@@ -142,31 +142,35 @@
       "id": "worker",
       "label": "Worker co-operative",
       "labels": {
-        "fr": "Coopérative de travailleurs"
+        "fr": "Coopérative de travail associé",
+        "es": "Sociedades cooperativas de trabajo asociado"
       }
     },
     {
       "ir": "consumer",
       "id": "consumer",
-      "label": "Consumer / user co-operative",
+      "label": "Consumer and user co-operative",
       "labels": {
-        "fr": "Coopérative de consommateurs"
-      }
-    },
-    {
-      "ir": "multi_stakeholder",
-      "id": "multi",
-      "label": "Multi-stakeholder co-operative",
-      "labels": {
-        "fr": "Coopérative multi-parties"
+        "fr": "Coopérative de consommateurs et d’usagers",
+        "es": "Sociedades cooperativas de consumidores y usuarios"
       }
     },
     {
       "ir": "producer",
-      "id": "producer",
-      "label": "Producer co-operative",
+      "id": "agrifood",
+      "label": "Agricultural / agri-food co-operative",
       "labels": {
-        "fr": "Coopérative de producteurs"
+        "fr": "Coopérative agricole / agroalimentaire",
+        "es": "Sociedades cooperativas agrarias"
+      }
+    },
+    {
+      "ir": "multi_stakeholder",
+      "id": "integral",
+      "label": "Integral co-operative",
+      "labels": {
+        "fr": "Coopérative intégrale",
+        "es": "Sociedades cooperativas integrales"
       }
     }
   ],
