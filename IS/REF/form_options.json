@@ -32,24 +32,13 @@
   ],
   "cooperative_types": [
     {
-      "id": "worker",
-      "label": "Worker co-operative",
-      "label_fr": "Coopérative de travailleurs",
-      "ir": "worker",
-      "hint": "Members work in the co-operative.",
-      "defaultMembers": {
-        "user": false,
-        "worker": true,
-        "support": false
-      },
-      "memberMode": "worker_only"
-    },
-    {
-      "id": "consumer",
-      "label": "Consumer / user co-operative",
-      "label_fr": "Coopérative de consommateurs",
+      "id": "innkaup",
+      "label": "Purchasing co-operative",
+      "label_fr": "Coopérative d’achat",
+      "label_is": "Samvinnufélag — útvegun vöru og þjónustu",
       "ir": "consumer",
-      "hint": "Members use the co-operative's goods or services.",
+      "hint": "Supplies goods and services for members’ own needs.",
+      "legal_reference": "Lög um samvinnufélög nr. 22/1991, 2. gr. 1. tölul.",
       "defaultMembers": {
         "user": true,
         "worker": false,
@@ -58,24 +47,13 @@
       "memberMode": "user_only"
     },
     {
-      "id": "multi",
-      "label": "Multi-stakeholder co-operative",
-      "label_fr": "Coopérative multi-parties",
-      "ir": "multi_stakeholder",
-      "hint": "Several member classes share governance.",
-      "defaultMembers": {
-        "user": true,
-        "worker": true,
-        "support": false
-      },
-      "memberMode": "multi"
-    },
-    {
-      "id": "producer",
-      "label": "Producer co-operative",
-      "label_fr": "Coopérative de producteurs",
+      "id": "afurdasala",
+      "label": "Producers’ marketing co-operative",
+      "label_fr": "Coopérative de commercialisation",
+      "label_is": "Samvinnufélag — vinnsla og sala afurða",
       "ir": "producer",
-      "hint": "Members are independent producers using shared services.",
+      "hint": "Processes and sells what members produce.",
+      "legal_reference": "Lög um samvinnufélög nr. 22/1991, 2. gr. 2. tölul.",
       "defaultMembers": {
         "user": true,
         "worker": false,
@@ -84,11 +62,13 @@
       "memberMode": "user_only"
     },
     {
-      "id": "other",
-      "label": "Other co-operative form",
-      "label_fr": "Autre forme coopérative",
+      "id": "annad",
+      "label": "Other co-operative activity",
+      "label_fr": "Autre activité coopérative",
+      "label_is": "Samvinnufélag — önnur starfsemi",
       "ir": "other",
-      "hint": "Local statute may define additional forms.",
+      "hint": "Other activity that advances members’ interests.",
+      "legal_reference": "Lög um samvinnufélög nr. 22/1991, 2. gr. 3. tölul.",
       "defaultMembers": {
         "user": true,
         "worker": false,
