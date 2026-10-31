@@ -61,17 +61,13 @@
       "producers": {
         "producer": 3
       },
-      "mixed": {
-        "multi_stakeholder": 3
-      }
+      "mixed": {}
     },
     "work": {
       "most": {
         "worker": 2
       },
-      "some": {
-        "multi_stakeholder": 1
-      },
+      "some": {},
       "no": {
         "consumer": 1,
         "producer": 1
@@ -87,9 +83,7 @@
       "market": {
         "producer": 2
       },
-      "community": {
-        "multi_stakeholder": 2
-      }
+      "community": {}
     },
     "groups": {
       "one": {
@@ -97,9 +91,7 @@
         "consumer": 1,
         "producer": 1
       },
-      "several": {
-        "multi_stakeholder": 3
-      }
+      "several": {}
     },
     "surplus": {
       "work": {
@@ -111,9 +103,7 @@
       "volume": {
         "producer": 2
       },
-      "mission": {
-        "multi_stakeholder": 2
-      }
+      "mission": {}
     },
     "capital": {
       "workers": {
@@ -125,48 +115,39 @@
       "businesses": {
         "producer": 1
       },
-      "mixed": {
-        "multi_stakeholder": 1
-      }
+      "mixed": {}
     },
     "supporters": {
-      "yes": {
-        "multi_stakeholder": 2
-      },
+      "yes": {},
       "no": {}
     }
   },
   "types": [
     {
-      "ir": "worker",
-      "id": "worker",
-      "label": "Worker co-operative",
-      "labels": {
-        "fr": "Coopérative de travailleurs"
-      }
-    },
-    {
       "ir": "consumer",
-      "id": "consumer",
-      "label": "Consumer / user co-operative",
+      "id": "mutualita_consumatori",
+      "label": "Prevalently mutual co-operative — consumers or users",
       "labels": {
-        "fr": "Coopérative de consommateurs"
+        "fr": "Coopérative à mutualité prépondérante — consommateurs ou usagers",
+        "it": "Cooperativa a mutualità prevalente — consumatori o utenti"
       }
     },
     {
-      "ir": "multi_stakeholder",
-      "id": "multi",
-      "label": "Multi-stakeholder co-operative",
+      "ir": "worker",
+      "id": "mutualita_lavoro",
+      "label": "Prevalently mutual co-operative — members’ work",
       "labels": {
-        "fr": "Coopérative multi-parties"
+        "fr": "Coopérative à mutualité prépondérante — travail des membres",
+        "it": "Cooperativa a mutualità prevalente — lavoro dei soci"
       }
     },
     {
       "ir": "producer",
-      "id": "producer",
-      "label": "Producer co-operative",
+      "id": "mutualita_conferimento",
+      "label": "Prevalently mutual co-operative — members’ goods or services",
       "labels": {
-        "fr": "Coopérative de producteurs"
+        "fr": "Coopérative à mutualité prépondérante — apports des membres",
+        "it": "Cooperativa a mutualità prevalente — apporti dei soci"
       }
     }
   ],
@@ -247,8 +228,7 @@
       "why": {
         "worker": "Le vostre risposte mettono al centro il lavoro dei soci: sono loro a decidere e a ripartirsi gli avanzi in base al lavoro prestato. La forma «{type}» è prevista per questo caso.",
         "consumer": "I vostri soci sono soprattutto le persone che usano i beni o i servizi, e gli avanzi tornano a loro in base agli acquisti. La forma «{type}» corrisponde a questo modello.",
-        "producer": "I vostri soci sono produttori o imprese che mettono in comune le proprie attività, e gli avanzi seguono i volumi di ciascuno. La forma «{type}» risponde a questa esigenza.",
-        "multi_stakeholder": "Più gruppi con interessi diversi condividono il progetto e le decisioni. La forma «{type}» permette di riunirli in un’unica cooperativa."
+        "producer": "I vostri soci sono produttori o imprese che mettono in comune le proprie attività, e gli avanzi seguono i volumi di ciascuno. La forma «{type}» risponde a questa esigenza."
       }
     },
     "en": {
@@ -327,8 +307,7 @@
       "why": {
         "worker": "Your answers put the members’ work at the centre: they make the decisions and share any surplus according to the work they contribute. The “{type}” form is designed for this.",
         "consumer": "Your members are mainly the people who use the goods or services, and any surplus returns to them according to their purchases. The “{type}” form fits this model.",
-        "producer": "Your members are producers or businesses pooling their activities, and any surplus follows each one’s volumes. The “{type}” form meets this need.",
-        "multi_stakeholder": "Several groups with different interests share the project and its decisions. The “{type}” form brings them together in a single co-operative."
+        "producer": "Your members are producers or businesses pooling their activities, and any surplus follows each one’s volumes. The “{type}” form meets this need."
       }
     },
     "fr": {
@@ -407,8 +386,7 @@
       "why": {
         "worker": "Vos réponses placent le travail des membres au centre : ce sont eux qui décident et qui se partagent les excédents selon le travail fourni. La forme « {type} » est prévue pour ce cas.",
         "consumer": "Vos membres sont surtout les personnes qui utilisent les biens ou services, et les excédents leur reviennent selon leurs achats. La forme « {type} » correspond à ce modèle.",
-        "producer": "Vos membres sont des producteurs ou des entreprises qui mettent leurs activités en commun, et les excédents suivent les volumes de chacun. La forme « {type} » répond à ce besoin.",
-        "multi_stakeholder": "Plusieurs groupes aux intérêts différents partagent le projet et les décisions. La forme « {type} » permet de les réunir dans une même coopérative."
+        "producer": "Vos membres sont des producteurs ou des entreprises qui mettent leurs activités en commun, et les excédents suivent les volumes de chacun. La forme « {type} » répond à ce besoin."
       }
     }
   }

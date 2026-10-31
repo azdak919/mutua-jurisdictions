@@ -138,35 +138,39 @@
   },
   "types": [
     {
-      "ir": "worker",
-      "id": "worker",
-      "label": "Worker co-operative",
+      "ir": "producer",
+      "id": "agricola",
+      "label": "Agricultural co-operative",
       "labels": {
-        "fr": "Coopérative de travailleurs"
+        "fr": "Coopérative agricole",
+        "pt": "Agrícola"
       }
     },
     {
       "ir": "consumer",
-      "id": "consumer",
-      "label": "Consumer / user co-operative",
+      "id": "consumidores",
+      "label": "Consumer co-operative",
       "labels": {
-        "fr": "Coopérative de consommateurs"
+        "fr": "Coopérative de consommateurs",
+        "pt": "Consumidores"
+      }
+    },
+    {
+      "ir": "worker",
+      "id": "producao_operaria",
+      "label": "Workers’ production co-operative",
+      "labels": {
+        "fr": "Coopérative de production ouvrière",
+        "pt": "Produção operária"
       }
     },
     {
       "ir": "multi_stakeholder",
-      "id": "multi",
-      "label": "Multi-stakeholder co-operative",
+      "id": "multissetorial",
+      "label": "Multi-sector co-operative",
       "labels": {
-        "fr": "Coopérative multi-parties"
-      }
-    },
-    {
-      "ir": "producer",
-      "id": "producer",
-      "label": "Producer co-operative",
-      "labels": {
-        "fr": "Coopérative de producteurs"
+        "fr": "Coopérative multisectorielle",
+        "pt": "Multissetorial"
       }
     }
   ],
