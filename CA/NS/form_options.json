@@ -174,5 +174,19 @@
   "ui": {
     "language": "en"
   },
-  "registry_label": "Registry of Joint Stock Companies; Inspector of Co-operatives"
+  "registry_label": "Registry of Joint Stock Companies; Inspector of Co-operatives",
+  "board_roles": {
+    "confirmed": false,
+    "source": "Co-operative Associations Act (RSNS 1989, c. 98)",
+    "required": [],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 31(1)"
+    },
+    "casting_vote": {
+      "mode": "unknown",
+      "ref": ""
+    }
+  }
 }
