@@ -174,5 +174,19 @@
   "ui": {
     "language": "en"
   },
-  "registry_label": "Inspector of Co-operatives (Prince Edward Island)"
+  "registry_label": "Inspector of Co-operatives (Prince Edward Island)",
+  "board_roles": {
+    "confirmed": false,
+    "source": "Co-operative Associations Act (RSPEI 1988, c. C-23)",
+    "required": [],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "ref": "s. 29(1)"
+    },
+    "casting_vote": {
+      "mode": "unknown",
+      "ref": ""
+    }
+  }
 }

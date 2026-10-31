@@ -173,5 +173,20 @@
   },
   "ui": {
     "language": "en"
+  },
+  "board_roles": {
+    "confirmed": true,
+    "source": "The Cooperatives Act (CCSM c. C223)",
+    "required": [],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "by_bylaw": true,
+      "ref": "s. 234(1)"
+    },
+    "casting_vote": {
+      "mode": "unknown",
+      "ref": ""
+    }
   }
 }

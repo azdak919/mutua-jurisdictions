@@ -174,5 +174,20 @@
   "ui": {
     "language": "en"
   },
-  "registry_label": "Registrar of Co-operative Associations (Government of Nunavut)"
+  "registry_label": "Registrar of Co-operative Associations (Government of Nunavut)",
+  "board_roles": {
+    "confirmed": false,
+    "source": "Co-operative Associations Act (RSNWT (Nu) 1988, c. C-19)",
+    "required": [],
+    "incompatible": [],
+    "proxy": {
+      "allowed": false,
+      "by_bylaw": true,
+      "ref": "s. 20(3)(b)"
+    },
+    "casting_vote": {
+      "mode": "unknown",
+      "ref": ""
+    }
+  }
 }
