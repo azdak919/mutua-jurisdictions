@@ -138,6 +138,22 @@
   },
   "types": [
     {
+      "ir": "consumer",
+      "id": "cooperative_consumer",
+      "label": "Co-operative — members use its services",
+      "labels": {
+        "fr": "Coopérative — les membres utilisent ses services"
+      }
+    },
+    {
+      "ir": "producer",
+      "id": "cooperative_producer",
+      "label": "Co-operative — producers",
+      "labels": {
+        "fr": "Coopérative — producteurs"
+      }
+    },
+    {
       "ir": "worker",
       "id": "worker",
       "label": "Worker co-operative",
@@ -146,27 +162,11 @@
       }
     },
     {
-      "ir": "consumer",
-      "id": "consumer",
-      "label": "Consumer / user co-operative",
-      "labels": {
-        "fr": "Coopérative de consommateurs"
-      }
-    },
-    {
       "ir": "multi_stakeholder",
-      "id": "multi",
+      "id": "multi_stakeholder",
       "label": "Multi-stakeholder co-operative",
       "labels": {
-        "fr": "Coopérative multi-parties"
-      }
-    },
-    {
-      "ir": "producer",
-      "id": "producer",
-      "label": "Producer co-operative",
-      "labels": {
-        "fr": "Coopérative de producteurs"
+        "fr": "Coopérative multipartite"
       }
     }
   ],

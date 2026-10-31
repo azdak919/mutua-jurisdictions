@@ -28,24 +28,12 @@
   ],
   "cooperative_types": [
     {
-      "id": "worker",
-      "label": "Worker co-operative",
-      "label_fr": "Coopérative de travailleurs",
-      "ir": "worker",
-      "hint": "Members work in the co-operative.",
-      "defaultMembers": {
-        "user": false,
-        "worker": true,
-        "support": false
-      },
-      "memberMode": "worker_only"
-    },
-    {
-      "id": "consumer",
-      "label": "Consumer / user co-operative",
-      "label_fr": "Coopérative de consommateurs",
+      "id": "cooperative_consumer",
+      "label": "Co-operative — members use its services",
+      "label_fr": "Coopérative — les membres utilisent ses services",
       "ir": "consumer",
-      "hint": "Members use the co-operative's goods or services.",
+      "hint": "Members buy goods or use services together, one member one vote.",
+      "legal_reference": "Cooperative Association Act (SBC 1999, c. 28), ss. 1 and 8",
       "defaultMembers": {
         "user": true,
         "worker": false,
@@ -54,24 +42,12 @@
       "memberMode": "user_only"
     },
     {
-      "id": "multi",
-      "label": "Multi-stakeholder co-operative",
-      "label_fr": "Coopérative multi-parties",
-      "ir": "multi_stakeholder",
-      "hint": "Several member classes share governance.",
-      "defaultMembers": {
-        "user": true,
-        "worker": true,
-        "support": false
-      },
-      "memberMode": "multi"
-    },
-    {
-      "id": "producer",
-      "label": "Producer co-operative",
-      "label_fr": "Coopérative de producteurs",
+      "id": "cooperative_producer",
+      "label": "Co-operative — producers",
+      "label_fr": "Coopérative — producteurs",
       "ir": "producer",
-      "hint": "Members are independent producers using shared services.",
+      "hint": "Members pool the processing or marketing of what they produce.",
+      "legal_reference": "Cooperative Association Act (SBC 1999, c. 28), ss. 1 and 8",
       "defaultMembers": {
         "user": true,
         "worker": false,
@@ -80,11 +56,26 @@
       "memberMode": "user_only"
     },
     {
-      "id": "other",
-      "label": "Other co-operative form",
-      "label_fr": "Autre forme coopérative",
+      "id": "housing",
+      "label": "Housing co-operative",
+      "label_fr": "Coopérative d’habitation",
       "ir": "other",
-      "hint": "Local statute may define additional forms.",
+      "hint": "Members occupy housing provided by the co-operative.",
+      "legal_reference": "Cooperative Association Act (SBC 1999, c. 28), s. 1 (“housing cooperative”) and s. 35",
+      "defaultMembers": {
+        "user": true,
+        "worker": false,
+        "support": false
+      },
+      "memberMode": "user_only"
+    },
+    {
+      "id": "community_service",
+      "label": "Community service co-operative",
+      "label_fr": "Coopérative de services communautaires",
+      "ir": "other",
+      "hint": "Non-profit co-operative serving a social or community purpose; no dividends to members.",
+      "legal_reference": "Cooperative Association Act (SBC 1999, c. 28), s. 178.1",
       "defaultMembers": {
         "user": true,
         "worker": false,

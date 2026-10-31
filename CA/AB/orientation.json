@@ -52,9 +52,7 @@
   },
   "rules": {
     "members": {
-      "workers": {
-        "worker": 3
-      },
+      "workers": {},
       "users": {
         "consumer": 3
       },
@@ -66,9 +64,7 @@
       }
     },
     "work": {
-      "most": {
-        "worker": 2
-      },
+      "most": {},
       "some": {
         "multi_stakeholder": 1
       },
@@ -78,9 +74,7 @@
       }
     },
     "purpose": {
-      "jobs": {
-        "worker": 2
-      },
+      "jobs": {},
       "access": {
         "consumer": 2
       },
@@ -93,7 +87,6 @@
     },
     "groups": {
       "one": {
-        "worker": 1,
         "consumer": 1,
         "producer": 1
       },
@@ -102,9 +95,7 @@
       }
     },
     "surplus": {
-      "work": {
-        "worker": 2
-      },
+      "work": {},
       "purchases": {
         "consumer": 2
       },
@@ -116,9 +107,7 @@
       }
     },
     "capital": {
-      "workers": {
-        "worker": 1
-      },
+      "workers": {},
       "users": {
         "consumer": 1
       },
@@ -138,35 +127,27 @@
   },
   "types": [
     {
-      "ir": "worker",
-      "id": "worker",
-      "label": "Worker co-operative",
-      "labels": {
-        "fr": "Coopérative de travailleurs"
-      }
-    },
-    {
       "ir": "consumer",
-      "id": "consumer",
-      "label": "Consumer / user co-operative",
+      "id": "cooperative_consumer",
+      "label": "Co-operative — members use its services",
       "labels": {
-        "fr": "Coopérative de consommateurs"
-      }
-    },
-    {
-      "ir": "multi_stakeholder",
-      "id": "multi",
-      "label": "Multi-stakeholder co-operative",
-      "labels": {
-        "fr": "Coopérative multi-parties"
+        "fr": "Coopérative — les membres utilisent ses services"
       }
     },
     {
       "ir": "producer",
-      "id": "producer",
-      "label": "Producer co-operative",
+      "id": "cooperative_producer",
+      "label": "Co-operative — producers",
       "labels": {
-        "fr": "Coopérative de producteurs"
+        "fr": "Coopérative — producteurs"
+      }
+    },
+    {
+      "ir": "multi_stakeholder",
+      "id": "multi_stakeholder",
+      "label": "Multi-stakeholder co-operative",
+      "labels": {
+        "fr": "Coopérative multipartite"
       }
     }
   ],
@@ -245,7 +226,6 @@
         }
       },
       "why": {
-        "worker": "Your answers put the members’ work at the centre: they make the decisions and share any surplus according to the work they contribute. The “{type}” form is designed for this.",
         "consumer": "Your members are mainly the people who use the goods or services, and any surplus returns to them according to their purchases. The “{type}” form fits this model.",
         "producer": "Your members are producers or businesses pooling their activities, and any surplus follows each one’s volumes. The “{type}” form meets this need.",
         "multi_stakeholder": "Several groups with different interests share the project and its decisions. The “{type}” form brings them together in a single co-operative."
@@ -325,7 +305,6 @@
         }
       },
       "why": {
-        "worker": "Vos réponses placent le travail des membres au centre : ce sont eux qui décident et qui se partagent les excédents selon le travail fourni. La forme « {type} » est prévue pour ce cas.",
         "consumer": "Vos membres sont surtout les personnes qui utilisent les biens ou services, et les excédents leur reviennent selon leurs achats. La forme « {type} » correspond à ce modèle.",
         "producer": "Vos membres sont des producteurs ou des entreprises qui mettent leurs activités en commun, et les excédents suivent les volumes de chacun. La forme « {type} » répond à ce besoin.",
         "multi_stakeholder": "Plusieurs groupes aux intérêts différents partagent le projet et les décisions. La forme « {type} » permet de les réunir dans une même coopérative."
