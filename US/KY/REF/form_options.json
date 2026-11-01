@@ -28,11 +28,26 @@
   ],
   "cooperative_types": [
     {
-      "id": "worker",
-      "label": "Worker co-operative",
-      "label_fr": "Coopérative de travailleurs",
+      "id": "coop",
+      "label": "Cooperative corporation",
+      "label_fr": "Société coopérative",
+      "ir": "other",
+      "hint": "Pays a fixed dividend, then patronage refunds.",
+      "legal_reference": "KRS 272.010(1)(a)",
+      "defaultMembers": {
+        "user": true,
+        "worker": false,
+        "support": false
+      },
+      "memberMode": "free"
+    },
+    {
+      "id": "employee",
+      "label": "Employee cooperative",
+      "label_fr": "Coopérative de salariés",
       "ir": "worker",
-      "hint": "Members work in the co-operative.",
+      "hint": "Only employees are voting members; patronage is work performed.",
+      "legal_reference": "KRS 272.010(1)(b)",
       "defaultMembers": {
         "user": false,
         "worker": true,
@@ -41,56 +56,18 @@
       "memberMode": "worker_only"
     },
     {
-      "id": "consumer",
-      "label": "Consumer / user co-operative",
-      "label_fr": "Coopérative de consommateurs",
-      "ir": "consumer",
-      "hint": "Members use the co-operative's goods or services.",
-      "defaultMembers": {
-        "user": true,
-        "worker": false,
-        "support": false
-      },
-      "memberMode": "user_only"
-    },
-    {
-      "id": "multi",
-      "label": "Multi-stakeholder co-operative",
-      "label_fr": "Coopérative multi-parties",
-      "ir": "multi_stakeholder",
-      "hint": "Several member classes share governance.",
-      "defaultMembers": {
-        "user": true,
-        "worker": true,
-        "support": false
-      },
-      "memberMode": "multi"
-    },
-    {
-      "id": "producer",
-      "label": "Producer co-operative",
-      "label_fr": "Coopérative de producteurs",
+      "id": "agricultural",
+      "label": "Agricultural cooperative association",
+      "label_fr": "Association coopérative agricole",
       "ir": "producer",
-      "hint": "Members are independent producers using shared services.",
+      "hint": "Activities for those engaged in agriculture.",
+      "legal_reference": "KRS 272.111",
       "defaultMembers": {
         "user": true,
         "worker": false,
         "support": false
       },
       "memberMode": "user_only"
-    },
-    {
-      "id": "other",
-      "label": "Other co-operative form",
-      "label_fr": "Autre forme coopérative",
-      "ir": "other",
-      "hint": "Local statute may define additional forms.",
-      "defaultMembers": {
-        "user": true,
-        "worker": false,
-        "support": false
-      },
-      "memberMode": "free"
     }
   ],
   "mission_legal_note": "",
