@@ -153,8 +153,8 @@
   },
   "registry_label": "Corporate Registries (Justice) and Supervisor of Co-operative Associations (ITI)",
   "board_roles": {
-    "confirmed": false,
-    "source": "Co-operative Associations Act (RSNWT 1988, c. C-19)",
+    "confirmed": true,
+    "source": "Co-operative Associations Act (RSNWT 1988, c. C-19), s. 17, 18, 21 (postes fixés par les règlements administratifs ; Prescribed Bylaws R-094-2018 facultatifs)",
     "required": [],
     "incompatible": [],
     "proxy": {
