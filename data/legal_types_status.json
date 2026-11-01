@@ -79,84 +79,44 @@
     "status": "uncitable",
     "reason": "legislation.tn official site returned no usable text to the box on 2026-10-31"
   },
-  "US/AK": {
-    "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
-  },
   "US/AL": {
     "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
+    "reason": "alisondb.legislature.state.al.us: connexion fermée (ERR_CONNECTION_CLOSED); pas d'autre source officielle atteinte dans le temps imparti."
   },
   "US/AR": {
     "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
-  },
-  "US/CO": {
-    "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
-  },
-  "US/DC": {
-    "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
+    "reason": "Le Code officiel de l'Arkansas est hébergé par LexisNexis (accès refusé/non atteint); arkleg.state.ar.us n'offre pas le texte du code. Non traité."
   },
   "US/FED": {
     "status": "excluded",
     "reason": "Federal node: no federal general co-operative incorporation statute (sectoral only); creation happens under state law."
   },
-  "US/FL": {
-    "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
-  },
   "US/GA": {
     "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
-  },
-  "US/HI": {
-    "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
-  },
-  "US/ID": {
-    "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
+    "reason": "legis.ga.gov: navigation interrompue; le O.C.G.A. officiel est chez LexisNexis. Non traité dans le temps imparti."
   },
   "US/IL": {
     "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
+    "reason": "ilga.gov: erreur de certificat (ERR_CERT_AUTHORITY_INVALID) sur les URL https; contournement non tenté. Non traité."
   },
   "US/IN": {
     "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
-  },
-  "US/KY": {
-    "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
-  },
-  "US/LA": {
-    "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
+    "reason": "iga.in.gov (application JavaScript): l'URL du titre 15 charge, mais l'article visé (IC 15-12) a renvoyé une page 404; chemin exact non trouvé dans le temps imparti."
   },
   "US/MS": {
     "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
+    "reason": "legislature.ms.gov: erreur de certificat (ERR_CERT_AUTHORITY_INVALID); contournement non tenté. Non traité."
   },
   "US/NJ": {
     "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
+    "reason": "njleg.state.nj.us / pub.njleg.gov: délai dépassé / aucune connexion. Non traité."
   },
   "US/NM": {
     "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
-  },
-  "US/NY": {
-    "status": "uncitable",
-    "reason": "nysenate.gov is behind a Cloudflare challenge and the Open Legislation API needs a key; not bypassed."
-  },
-  "US/PA": {
-    "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
+    "reason": "nmonesource.com (NMSA 1978, ch. 53 art. 4) accessible, mais l'arborescence est dynamique et je n'ai pas trouvé l'URL des articles dans le temps imparti. Non traité."
   },
   "US/TN": {
     "status": "uncitable",
-    "reason": "Official state code site returned no usable text to the box on 2026-10-31 (blocked, empty or JS-only)."
+    "reason": "tn.gov a renvoyé 403 (curl); le Tennessee Code officiel est chez LexisNexis. Non traité."
   }
 }
