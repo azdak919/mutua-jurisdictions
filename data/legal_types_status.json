@@ -7,77 +7,33 @@
     "status": "excluded",
     "reason": "Federal node: no Commonwealth co-operative law; registration happens under state and territory laws."
   },
-  "CN": {
-    "status": "uncitable",
-    "reason": "npc.gov.cn returned no response (Farmers' Specialized Cooperatives Law to cite once reachable)."
-  },
   "EG": {
     "status": "uncitable",
-    "reason": "No official consolidated co-operative statute online reachable from the box on 2026-10-31."
-  },
-  "FI": {
-    "status": "uncitable",
-    "reason": "Finlex renders statutes via JavaScript only."
-  },
-  "ID": {
-    "status": "uncitable",
-    "reason": "peraturan.go.id official site returned no usable text to the box on 2026-10-31"
+    "reason": "Only source found is an unverified scan of Law 122/1980 (agricultural co-operation) on manshurat.org, not confirmed as an official government site; other Egyptian co-operative laws not consulted."
   },
   "IL": {
     "status": "uncitable",
-    "reason": "No official consolidated co-operative statute online reachable from the box on 2026-10-31."
-  },
-  "IN/MH": {
-    "status": "uncitable",
-    "reason": "indiacode.nic.in official site returned no usable text to the box on 2026-10-31"
-  },
-  "IN/MULTI": {
-    "status": "uncitable",
-    "reason": "indiacode.nic.in official site returned no usable text to the box on 2026-10-31"
-  },
-  "KR": {
-    "status": "uncitable",
-    "reason": "law.go.kr and elaw.klri.re.kr return empty responses (JS-only)."
+    "reason": "Official Israeli legislation site sits behind a Cloudflare challenge (not bypassed)."
   },
   "LT": {
     "status": "uncitable",
-    "reason": "e-tar.lt official site returned no usable text to the box on 2026-10-31 (JS-only)."
+    "reason": "e-tar.lt sits behind a Cloudflare challenge (not bypassed)."
   },
   "NG": {
     "status": "uncitable",
-    "reason": "No official consolidated co-operative statute online reachable from the box on 2026-10-31."
-  },
-  "NZ": {
-    "status": "uncitable",
-    "reason": "legislation.govt.nz returns HTTP 403 to the box."
-  },
-  "PH": {
-    "status": "uncitable",
-    "reason": "officialgazette.gov.ph official site returned no usable text to the box on 2026-10-31"
+    "reason": "No official online source for the Nigerian co-operative statute was found."
   },
   "RO": {
     "status": "uncitable",
-    "reason": "legislatie.just.ro official site returned no usable text to the box on 2026-10-31"
+    "reason": "legislatie.just.ro was down when checked on 2026-10-31."
   },
   "RU": {
     "status": "uncitable",
-    "reason": "pravo.gov.ru official site returned no usable text to the box on 2026-10-31"
-  },
-  "SA": {
-    "status": "uncitable",
-    "reason": "laws.boe.gov.sa official site returned no usable text to the box on 2026-10-31"
-  },
-  "SN": {
-    "status": "uncitable",
-    "reason": "Official numbering of the archived text does not match the published OHADA/national text; cannot cite reliably."
-  },
-  "TH": {
-    "status": "uncitable",
-    "reason": "krisdika.go.th official site returned no usable text to the box on 2026-10-31"
+    "reason": "pravo.gov.ru was down when checked on 2026-10-31."
   },
   "TN": {
     "status": "uncitable",
-    "reason": "legislation.tn official site returned no usable text to the box on 2026-10-31"
+    "reason": "Only Loi n° 2020-30 (ESS) found on jort.tn: it lists co-operatives among ESS enterprises (art. 2) but defines no co-operative form or type; the co-operative statute (loi n° 2005-94) was not consulted."
   },
   "US/AL": {
     "status": "uncitable",
