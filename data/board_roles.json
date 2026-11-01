@@ -179,9 +179,18 @@
     }
   },
   "CA/NS": {
-    "confirmed": false,
-    "source": "Co-operative Associations Act (RSNS 1989, c. 98)",
-    "required": [],
+    "confirmed": true,
+    "source": "Co-operative Associations Act (RSNS 1989, c. 98), s. 33; Co-operative Associations Regulations (N.S. Reg. 155/78), s. 21, 25",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "N.S. Reg. 155/78, s. 21"
+      },
+      {
+        "role": "vice_chair",
+        "ref": "N.S. Reg. 155/78, s. 21"
+      }
+    ],
     "incompatible": [],
     "proxy": {
       "allowed": false,
@@ -193,8 +202,8 @@
     }
   },
   "CA/NT": {
-    "confirmed": false,
-    "source": "Co-operative Associations Act (RSNWT 1988, c. C-19)",
+    "confirmed": true,
+    "source": "Co-operative Associations Act (RSNWT 1988, c. C-19), s. 17, 18, 21 (postes fixés par les règlements administratifs ; Prescribed Bylaws R-094-2018 facultatifs)",
     "required": [],
     "incompatible": [],
     "proxy": {
@@ -223,9 +232,22 @@
     }
   },
   "CA/PE": {
-    "confirmed": false,
-    "source": "Co-operative Associations Act (RSPEI 1988, c. C-23)",
-    "required": [],
+    "confirmed": true,
+    "source": "Co-operative Associations Act (RSPEI 1988, c. C-23), s. 31; Co-operative Associations Act Regulations (EC883/76), s. 28(2)",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "EC883/76, s. 28(2)"
+      },
+      {
+        "role": "vice_chair",
+        "ref": "EC883/76, s. 28(2)"
+      },
+      {
+        "role": "secretary",
+        "ref": "EC883/76, s. 28(2)"
+      }
+    ],
     "incompatible": [],
     "proxy": {
       "allowed": false,

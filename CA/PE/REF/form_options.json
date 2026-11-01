@@ -77,9 +77,22 @@
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
   },
   "board_roles": {
-    "confirmed": false,
-    "source": "Co-operative Associations Act (RSPEI 1988, c. C-23)",
-    "required": [],
+    "confirmed": true,
+    "source": "Co-operative Associations Act (RSPEI 1988, c. C-23), s. 31; Co-operative Associations Act Regulations (EC883/76), s. 28(2)",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "EC883/76, s. 28(2)"
+      },
+      {
+        "role": "vice_chair",
+        "ref": "EC883/76, s. 28(2)"
+      },
+      {
+        "role": "secretary",
+        "ref": "EC883/76, s. 28(2)"
+      }
+    ],
     "incompatible": [],
     "proxy": {
       "allowed": false,

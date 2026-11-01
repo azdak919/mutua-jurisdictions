@@ -63,9 +63,18 @@
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
   },
   "board_roles": {
-    "confirmed": false,
-    "source": "Co-operative Associations Act (RSNS 1989, c. 98)",
-    "required": [],
+    "confirmed": true,
+    "source": "Co-operative Associations Act (RSNS 1989, c. 98), s. 33; Co-operative Associations Regulations (N.S. Reg. 155/78), s. 21, 25",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "N.S. Reg. 155/78, s. 21"
+      },
+      {
+        "role": "vice_chair",
+        "ref": "N.S. Reg. 155/78, s. 21"
+      }
+    ],
     "incompatible": [],
     "proxy": {
       "allowed": false,
