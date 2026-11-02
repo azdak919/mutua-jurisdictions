@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Kentucky co-operative / association statute (verify)",
+      "name": "KRS chapter 272",
       "citation": "[TODO official citation]",
       "source_url": "https://legislature.ky.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

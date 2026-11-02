@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Minnesota Cooperative Associations Act",
+      "name": "Minn. Stat. chapter 308A",
       "citation": "[TODO official citation]",
       "source_url": "https://www.revisor.mn.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

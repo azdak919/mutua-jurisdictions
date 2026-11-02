@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Massachusetts General Laws — Cooperative Corporations",
+      "name": "M.G.L. chapter 157",
       "citation": "[TODO official citation]",
       "source_url": "https://malegislature.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

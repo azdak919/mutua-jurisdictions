@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Florida co-operative / association statute (verify)",
+      "name": "Florida Statutes chapters 618 and 619",
       "citation": "[TODO official citation]",
       "source_url": "http://www.leg.state.fl.us/",
       "bot_config": "CONCORDANCE_BOT.md",

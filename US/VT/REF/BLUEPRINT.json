@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Vermont Cooperative Corporations",
+      "name": "11 V.S.A. chapters 7 and 8",
       "citation": "[TODO official citation]",
       "source_url": "https://legislature.vermont.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

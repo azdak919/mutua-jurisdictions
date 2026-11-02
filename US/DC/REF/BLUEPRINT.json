@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "District of Columbia Cooperative Association Act",
+      "name": "General Cooperative Association Act of 2010",
       "citation": "[TODO official citation]",
       "source_url": "https://code.dccouncil.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Alaska co-operative / association statute (verify)",
+      "name": "Alaska Statutes chapter 10.15",
       "citation": "[TODO official citation]",
       "source_url": "https://www.akleg.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

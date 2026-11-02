@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Michigan Cooperative Corporation Act",
+      "name": "MCL 450.98",
       "citation": "[TODO official citation]",
       "source_url": "https://www.legislature.mi.gov/",
       "bot_config": "CONCORDANCE_BOT.md",
