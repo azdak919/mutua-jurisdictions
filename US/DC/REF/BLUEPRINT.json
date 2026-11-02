@@ -17,8 +17,8 @@
     {
       "id": "cooperative_law",
       "name": "General Cooperative Association Act of 2010",
-      "citation": "[TODO official citation]",
-      "source_url": "https://code.dccouncil.gov/",
+      "citation": "D.C. Code §§ 29-901 et seq.",
+      "source_url": "https://code.dccouncil.gov/us/dc/council/code/sections/29-903",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true

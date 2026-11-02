@@ -17,8 +17,8 @@
     {
       "id": "cooperative_law",
       "name": "6 Del. C. ch. 14 — Delaware Workers Cooperative Act",
-      "citation": "[TODO official citation]",
-      "source_url": "https://legis.delaware.gov/",
+      "citation": "6 Del. C. §§ 1401-1414",
+      "source_url": "https://delcode.delaware.gov/title6/c014/index.html",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true

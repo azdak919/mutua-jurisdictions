@@ -17,8 +17,8 @@
     {
       "id": "cooperative_law",
       "name": "KRS chapter 272",
-      "citation": "[TODO official citation]",
-      "source_url": "https://legislature.ky.gov/",
+      "citation": "KRS 272.010-272.044, 272.101-272.341",
+      "source_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=13499",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true

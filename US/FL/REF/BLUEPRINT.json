@@ -17,8 +17,8 @@
     {
       "id": "cooperative_law",
       "name": "Florida Statutes chapters 618 and 619",
-      "citation": "[TODO official citation]",
-      "source_url": "http://www.leg.state.fl.us/",
+      "citation": "Fla. Stat. §§ 618.01-618.29, 619.01-619.17",
+      "source_url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0600-0699/0618/0618.html",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
