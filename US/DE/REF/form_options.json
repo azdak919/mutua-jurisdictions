@@ -47,5 +47,41 @@
     "style": "question_choices",
     "document_role": "founding_assembly_dossier",
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  },
+  "national_law": {
+    "_source": {
+      "title": "6 Del. C. ch. 14 — Delaware Workers Cooperative Act",
+      "url": "https://delcode.delaware.gov/title6/c014/index.html"
+    },
+    "registration": {
+      "en": "A corporation becomes a workers cooperative by filing a certificate of acceptance with the Secretary of State (6 Del. C. §§ 1401, 1407, 1409).",
+      "fr": "Une société devient coopérative de travailleurs en déposant un certificat d’acceptation auprès du secrétaire d’État (6 Del. C. §§ 1401, 1407, 1409)."
+    },
+    "rules": [
+      {
+        "ref": "6 Del. C. § 1402",
+        "url": "https://delcode.delaware.gov/title6/c014/index.html",
+        "en": "The organizational documents shall provide that the workers cooperative intends to operate on a cooperative basis and to comply with the requirements of this chapter.",
+        "fr": "Les documents constitutifs prévoient que la coopérative de travailleurs fonctionne sur une base coopérative et respecte ce chapitre."
+      },
+      {
+        "ref": "6 Del. C. § 1403",
+        "url": "https://delcode.delaware.gov/title6/c014/index.html",
+        "en": "At least a majority of the members of a workers cooperative shall be employees of the workers cooperative.",
+        "fr": "Au moins une majorité des membres de la coopérative de travailleurs en sont des employés."
+      },
+      {
+        "ref": "6 Del. C. § 1405",
+        "url": "https://delcode.delaware.gov/title6/c014/index.html",
+        "en": "At least a majority of the board of directors shall be elected by the members on the basis of 1 member, 1 vote.",
+        "fr": "Au moins une majorité du conseil d’administration est élue par les membres selon le principe un membre, une voix."
+      },
+      {
+        "ref": "6 Del. C. § 1406",
+        "url": "https://delcode.delaware.gov/title6/c014/index.html",
+        "en": "The net earnings of a workers cooperative shall be allocated and distributed by the board of directors in accordance with the organizational documents.",
+        "fr": "Les excédents nets de la coopérative de travailleurs sont répartis et distribués par le conseil selon les documents constitutifs."
+      }
+    ]
   }
 }

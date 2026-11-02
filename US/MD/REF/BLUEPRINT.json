@@ -17,8 +17,8 @@
     {
       "id": "cooperative_law",
       "name": "Md. Code, Corps. & Ass’ns tit. 5 subtit. 5 — Cooperatives",
-      "citation": "[TODO official citation]",
-      "source_url": "https://mgaleg.maryland.gov/",
+      "citation": "Md. Code, Corps. & Ass’ns §§ 5-501 et seq.",
+      "source_url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gca&section=5-503",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true

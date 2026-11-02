@@ -65,5 +65,41 @@
   },
   "ui": {
     "language": "en"
+  },
+  "national_law": {
+    "_source": {
+      "title": "Va. Code tit. 13.1 ch. 3 — Cooperative Associations",
+      "url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/"
+    },
+    "registration": {
+      "en": "The association is organized under Chapter 9 or 10 of Title 13.1 and files its articles with the State Corporation Commission; the word “cooperative” must be part of the name (Va. Code § 13.1-301).",
+      "fr": "L’association est constituée selon le chapitre 9 ou 10 du titre 13.1 et dépose ses statuts auprès de la State Corporation Commission ; le mot « cooperative » fait partie du nom (Va. Code § 13.1-301)."
+    },
+    "rules": [
+      {
+        "ref": "Va. Code § 13.1-301",
+        "url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/",
+        "en": "Any number of persons, not less than five, may associate themselves together as a cooperative association, provided that the word \"cooperative\" shall be included as a part of the name.",
+        "fr": "Cinq personnes ou plus peuvent s’associer en association coopérative, le mot « cooperative » devant figurer dans le nom."
+      },
+      {
+        "ref": "Va. Code § 13.1-302",
+        "url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/",
+        "en": "No holder of common stock in any stock cooperative association shall own shares of a greater par value than $1,000, except as hereinafter provided, or be entitled to more than one vote.",
+        "fr": "Aucun porteur d’actions ordinaires d’une coopérative à capital ne peut détenir plus de 1 000 $ de valeur nominale, sauf exception prévue, ni avoir plus d’une voix."
+      },
+      {
+        "ref": "Va. Code § 13.1-306",
+        "url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/",
+        "en": "The board of directors shall annually apportion the net earnings by first paying dividends on the paid-up capital stock not exceeding eight per centum per annum, and by then setting aside not less than ten per centum of the remaining net earnings for a reserve fund.",
+        "fr": "Le conseil répartit chaque année les excédents nets : d’abord un dividende d’au plus huit pour cent par an sur le capital libéré, puis au moins dix pour cent du reste à un fonds de réserve."
+      },
+      {
+        "ref": "Va. Code § 13.1-321",
+        "url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter3/",
+        "en": "No member shall have more than one vote.",
+        "fr": "Aucun membre n’a plus d’une voix."
+      }
+    ]
   }
 }
