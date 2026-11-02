@@ -1,4 +1,4 @@
-# New Hampshire — Consumers' Cooperative Associations (RSA ch. 301-A)
+# New Hampshire — Cooperative Marketing (RSA ch. 301) and Consumers' Cooperative Associations (RSA ch. 301-A)
 
 - **Citation:** N.H. Rev. Stat. ch. 301-A
 - **Official source:** <https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-mrg.htm>
@@ -466,4 +466,28 @@ Source: <https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-mrg.htm>
 
 ```text
 301-A:39 Applicable Laws. – The applicable provisions, powers, and rights of RSA 293-A shall apply to associations organized under this chapter to the extent they are not in conflict or inconsistent with any part of this chapter. Provisions which are in conflict shall be inapplicable to such associations. Source. 1983, 462:1, eff. July 1, 1983.
+```
+
+### § 301:2
+
+Source: <https://gc.nh.gov/rsa/html/XXVII/301/301-2.htm>
+
+```text
+301:2 Incorporators. – Five or more persons, a majority of whom are residents of this state, engaged in the production of agricultural products, may form a nonprofit, cooperative association, with or without capital stock, under the provisions of this chapter. Source. 1925, 33:2. PL 224:2. RL 273:2.
+```
+
+### § 301:15
+
+Source: <https://gc.nh.gov/rsa/html/XXVII/301/301-15.htm>
+
+```text
+301:15 Number; Qualifications. – The business of the association shall be managed by a board of not less than 5 directors, elected by the members or stockholders from their own number. Source. 1925, 33:10. PL 224:15. RL 273:15.
+```
+
+### § 301:28
+
+Source: <https://gc.nh.gov/rsa/html/XXVII/301/301-28.htm>
+
+```text
+301:28 Voting. – Unless otherwise provided in the certificate of organization, no member or stockholder shall be entitled to more than one vote, regardless of the number of shares of stock owned by him. Source. 1925, 33:13. PL 224:28. 1931, 10:3. RL 273:28.
 ```

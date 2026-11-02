@@ -40,6 +40,20 @@
         "support": false
       },
       "memberMode": "user_only"
+    },
+    {
+      "id": "agricultural",
+      "label": "Cooperative marketing association (agricultural producers)",
+      "label_fr": "Association coopérative de commercialisation (producteurs agricoles)",
+      "ir": "producer",
+      "hint": "Nonprofit cooperative of five or more agricultural producers, a majority resident in New Hampshire (RSA 301:2).",
+      "legal_reference": "RSA 301:2",
+      "defaultMembers": {
+        "user": true,
+        "worker": false,
+        "support": false
+      },
+      "memberMode": "user_only"
     }
   ],
   "mission_legal_note": "",
@@ -47,5 +61,63 @@
     "style": "question_choices",
     "document_role": "founding_assembly_dossier",
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  },
+  "legal_minimums": {
+    "_source": {
+      "title": "N.H. RSA ch. 301 and 301-A — Cooperative Marketing and Consumers' Cooperative Associations",
+      "url": "https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-2.htm"
+    },
+    "founding_members_min": {
+      "value": 5,
+      "article": "RSA 301-A:2; RSA 301:2"
+    }
+  },
+  "national_law": {
+    "_source": {
+      "title": "N.H. RSA ch. 301 and 301-A — Cooperative Marketing and Consumers' Cooperative Associations",
+      "url": "https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-2.htm"
+    },
+    "registration": {
+      "en": "The president, treasurer and a majority of the directors file a certificate of organization with the secretary of state; the name must include the word “cooperative” (RSA 301-A:5).",
+      "fr": "Le président, le trésorier et la majorité des administrateurs déposent un certificat d’organisation auprès du secrétaire d’État ; la dénomination doit contenir le mot « cooperative » (RSA 301-A:5)."
+    },
+    "rules": [
+      {
+        "ref": "RSA 301-A:2",
+        "url": "https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-2.htm",
+        "en": "Five or more persons, a majority of whom are residents of this state, may form a nonprofit cooperative association with or without capital stock.",
+        "fr": "Cinq personnes ou plus, en majorité résidentes de l’État, peuvent former une association coopérative sans but lucratif, avec ou sans capital."
+      },
+      {
+        "ref": "RSA 301-A:24",
+        "url": "https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-24.htm",
+        "en": "Each member of an association shall have only one vote.",
+        "fr": "Chaque membre de l’association n’a qu’une voix."
+      },
+      {
+        "ref": "RSA 301-A:28",
+        "url": "https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-28.htm",
+        "en": "At least 10 percent shall be placed in a reserve fund until the general reserve exceeds 30 percent of both the paid in and subscribed capital.",
+        "fr": "Au moins 10 pour cent sont versés à un fonds de réserve jusqu’à ce que la réserve générale dépasse 30 pour cent du capital versé et souscrit."
+      },
+      {
+        "ref": "RSA 301:2",
+        "url": "https://gc.nh.gov/rsa/html/XXVII/301/301-2.htm",
+        "en": "Five or more persons, a majority of whom are residents of this state, engaged in the production of agricultural products, may form a nonprofit cooperative association.",
+        "fr": "Cinq producteurs agricoles ou plus, en majorité résidents de l’État, peuvent former une association coopérative sans but lucratif."
+      },
+      {
+        "ref": "RSA 301:15",
+        "url": "https://gc.nh.gov/rsa/html/XXVII/301/301-15.htm",
+        "en": "The business of a cooperative marketing association shall be managed by a board of not less than 5 directors.",
+        "fr": "Une association coopérative de commercialisation est administrée par un conseil d’au moins 5 administrateurs."
+      },
+      {
+        "ref": "RSA 301:28",
+        "url": "https://gc.nh.gov/rsa/html/XXVII/301/301-28.htm",
+        "en": "Unless otherwise provided in the certificate of organization, no member or stockholder shall be entitled to more than one vote.",
+        "fr": "Sauf disposition contraire du certificat d’organisation, aucun membre ou actionnaire n’a droit à plus d’une voix."
+      }
+    ]
   }
 }

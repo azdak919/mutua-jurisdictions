@@ -17,12 +17,12 @@
     {
       "id": "cooperative_law",
       "name": "Connecticut — Cooperative Associations (Conn. Gen. Stat. ch. 595)",
-      "citation": "[TODO official citation]",
-      "source_url": "https://www.cga.ct.gov/",
+      "citation": "Conn. Gen. Stat. §§ 33-183 to 33-193",
+      "source_url": "https://www.cga.ct.gov/current/pub/chap_595.htm#sec_33-183",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
     }
   ],
-  "notes": "US state co-op law scaffold for Connecticut. Local statute must be verified before filing."
+  "notes": "Connecticut — Cooperative Associations (Conn. Gen. Stat. ch. 595). Règles clés (Conn. Gen. Stat. § 33-183, Conn. Gen. Stat. § 33-185, Conn. Gen. Stat. § 33-190, Conn. Gen. Stat. § 33-193) vérifiées sur la source officielle le 2 nov. 2026."
 }

@@ -16,13 +16,13 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "N.H. RSA ch. 301-A — Consumers' Cooperative Associations",
-      "citation": "[TODO official citation]",
-      "source_url": "https://www.gencourt.state.nh.us/",
+      "name": "N.H. RSA ch. 301 and 301-A — Cooperative Marketing and Consumers' Cooperative Associations",
+      "citation": "N.H. Rev. Stat. ch. 301 and 301-A",
+      "source_url": "https://gc.nh.gov/rsa/html/XXVII/301-A/301-A-2.htm",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
     }
   ],
-  "notes": "US state co-op law scaffold for New Hampshire. Local statute must be verified before filing."
+  "notes": "N.H. RSA ch. 301 and 301-A — Cooperative Marketing and Consumers' Cooperative Associations. Règles clés (RSA 301-A:2, RSA 301-A:24, RSA 301-A:28, RSA 301:2, RSA 301:15, RSA 301:28) vérifiées sur la source officielle le 2 nov. 2026."
 }

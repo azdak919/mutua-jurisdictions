@@ -17,12 +17,12 @@
     {
       "id": "cooperative_law",
       "name": "R.I. Gen. Laws chs. 7-6.2 and 7-8 — Workers’ and Consumers’ Cooperatives",
-      "citation": "[TODO official citation]",
-      "source_url": "https://www.rilegislature.gov/",
+      "citation": "R.I. Gen. Laws §§ 7-6.2-1 et seq., 7-8-1 et seq.",
+      "source_url": "https://webserver.rilegislature.gov/Statutes/TITLE7/7-6.2/7-6.2-3.htm",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
     }
   ],
-  "notes": "US state co-op law scaffold for Rhode Island. Local statute must be verified before filing."
+  "notes": "R.I. Gen. Laws chs. 7-6.2 and 7-8 — Workers’ and Consumers’ Cooperatives. Règles clés (R.I. Gen. Laws § 7-6.2-6, R.I. Gen. Laws § 7-8-12, R.I. Gen. Laws § 7-8-16, R.I. Gen. Laws § 7-8-26) vérifiées sur la source officielle le 2 nov. 2026."
 }
