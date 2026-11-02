@@ -3,6 +3,7 @@
 Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détails dans les issues étiquetées `chantier`.
 
 ## Index
+- [Nouvelle-Angleterre : lois coopératives propres (MA fait)](https://github.com/azdak919/mutua-jurisdictions/issues/924)
 - [Suisse et Portugal : loi coopérative propre](https://github.com/azdak919/mutua-jurisdictions/issues/921)
 - [Espagne : communautés autonomes](https://github.com/azdak919/mutua-jurisdictions/issues/919)
 - [Texas : points non sourcés](https://github.com/azdak919/mutua-jurisdictions/issues/910)
