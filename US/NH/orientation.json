@@ -109,6 +109,14 @@
       "labels": {
         "fr": "Association coopérative de consommateurs"
       }
+    },
+    {
+      "ir": "consumer",
+      "id": "agricultural",
+      "label": "Cooperative marketing association (agricultural producers)",
+      "labels": {
+        "fr": "Association coopérative de commercialisation (producteurs agricoles)"
+      }
     }
   ],
   "text": {
