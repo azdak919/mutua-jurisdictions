@@ -6,7 +6,7 @@
 
 ## Status: hidden from the Studio
 
-Official source unavailable: the Lagos State Cooperative College page (lascoco.lagosstate.gov.ng) returns a 404 error, its archived copy (August 2026) only lists Decree No. 90 of 1993 with no downloadable file, and nass.gov.ng only publishes amendment bills, not the consolidated text of Cap. N98. No archive of the Act is published without an official text. A retry is planned.
+Attempt of 2026-11-02: the Lagos State Cooperative College site (lascoco.lagosstate.gov.ng) responds again but publishes no statute text (only enrolment forms), and nass.gov.ng only publishes amendment bills, not the consolidated text of Cap. N98. No archive of the Act is published without an official text. A retry is planned.
 
 Files: [`form_options.json`](./form_options.json), [`REF/BLUEPRINT.json`](./REF/BLUEPRINT.json), [`publication.json`](./publication.json).
 
