@@ -51,5 +51,51 @@
   },
   "ui": {
     "language": "en"
+  },
+  "legal_minimums": {
+    "_source": {
+      "title": "Tex. Bus. Orgs. Code ch. 251",
+      "url": "https://statutes.capitol.texas.gov/Docs/BO/htm/BO.251.htm"
+    },
+    "board_min_seats": {
+      "value": 5,
+      "article": "§ 251.101(b)"
+    }
+  },
+  "board_roles": {
+    "confirmed": true,
+    "source": "Tex. Bus. Orgs. Code § 251.102",
+    "required": [
+      {
+        "role": "chair",
+        "ref": "§ 251.102(a)(1)"
+      },
+      {
+        "role": "vice_chair",
+        "ref": "§ 251.102(a)(2)"
+      },
+      {
+        "role": "secretary",
+        "ref": "§ 251.102(a)(3)"
+      },
+      {
+        "role": "treasurer",
+        "ref": "§ 251.102(a)(3)"
+      }
+    ],
+    "incompatible": [
+      [
+        "chair",
+        "secretary"
+      ]
+    ],
+    "proxy": {
+      "allowed": false,
+      "ref": "§ 251.255"
+    },
+    "casting_vote": {
+      "mode": "unknown",
+      "ref": ""
+    }
   }
 }
