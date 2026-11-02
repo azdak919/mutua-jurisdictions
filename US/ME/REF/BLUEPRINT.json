@@ -17,12 +17,12 @@
     {
       "id": "cooperative_law",
       "name": "Cooperatives, 13 M.R.S. chapter 85 (subchapter 1, Consumer Cooperatives)",
-      "citation": "[TODO official citation]",
-      "source_url": "https://legislature.maine.gov/",
+      "citation": "13 M.R.S. §§ 1501-1735",
+      "source_url": "https://legislature.maine.gov/statutes/13/title13sec1552.html",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
     }
   ],
-  "notes": "US state co-op law scaffold for Maine. Local statute must be verified before filing."
+  "notes": "Cooperatives, 13 M.R.S. chapter 85 (subchapter 1, Consumer Cooperatives). Règles clés (13 M.R.S. § 1552, 13 M.R.S. § 1601, 13 M.R.S. § 1556, 13 M.R.S. § 1645) vérifiées sur la source officielle le 2 nov. 2026."
 }

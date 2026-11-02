@@ -17,12 +17,12 @@
     {
       "id": "cooperative_law",
       "name": "11 V.S.A. chapters 7 and 8",
-      "citation": "[TODO official citation]",
-      "source_url": "https://legislature.vermont.gov/",
+      "citation": "11 V.S.A. § 981; 11 V.S.A. ch. 8",
+      "source_url": "https://legislature.vermont.gov/statutes/section/11/007/00981",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
     }
   ],
-  "notes": "US state co-op law scaffold for Vermont. Local statute must be verified before filing."
+  "notes": "11 V.S.A. chapters 7 and 8. Règles clés (11 V.S.A. § 981, 11 V.S.A. § 1086, 11 V.S.A. § 1089) vérifiées sur la source officielle le 2 nov. 2026."
 }
