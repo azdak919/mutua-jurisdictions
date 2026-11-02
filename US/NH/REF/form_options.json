@@ -45,7 +45,7 @@
       "id": "agricultural",
       "label": "Cooperative marketing association (agricultural producers)",
       "label_fr": "Association coopérative de commercialisation (producteurs agricoles)",
-      "ir": "consumer",
+      "ir": "producer",
       "hint": "Nonprofit cooperative of five or more agricultural producers, a majority resident in New Hampshire (RSA 301:2).",
       "legal_reference": "RSA 301:2",
       "defaultMembers": {

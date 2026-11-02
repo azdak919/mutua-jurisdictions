@@ -56,14 +56,17 @@
       "users": {
         "consumer": 3
       },
-      "producers": {},
+      "producers": {
+        "producer": 3
+      },
       "mixed": {}
     },
     "work": {
       "most": {},
       "some": {},
       "no": {
-        "consumer": 1
+        "consumer": 1,
+        "producer": 1
       }
     },
     "purpose": {
@@ -71,12 +74,15 @@
       "access": {
         "consumer": 2
       },
-      "market": {},
+      "market": {
+        "producer": 2
+      },
       "community": {}
     },
     "groups": {
       "one": {
-        "consumer": 1
+        "consumer": 1,
+        "producer": 1
       },
       "several": {}
     },
@@ -85,7 +91,9 @@
       "purchases": {
         "consumer": 2
       },
-      "volume": {},
+      "volume": {
+        "producer": 2
+      },
       "mission": {}
     },
     "capital": {
@@ -93,7 +101,9 @@
       "users": {
         "consumer": 1
       },
-      "businesses": {},
+      "businesses": {
+        "producer": 1
+      },
       "mixed": {}
     },
     "supporters": {
@@ -111,7 +121,7 @@
       }
     },
     {
-      "ir": "consumer",
+      "ir": "producer",
       "id": "agricultural",
       "label": "Cooperative marketing association (agricultural producers)",
       "labels": {
@@ -194,7 +204,8 @@
         }
       },
       "why": {
-        "consumer": "Your members are mainly the people who use the goods or services, and any surplus returns to them according to their purchases. The “{type}” form fits this model."
+        "consumer": "Your members are mainly the people who use the goods or services, and any surplus returns to them according to their purchases. The “{type}” form fits this model.",
+        "producer": "Your members are producers or businesses pooling their activities, and any surplus follows each one’s volumes. The “{type}” form meets this need."
       }
     },
     "fr": {
@@ -271,7 +282,8 @@
         }
       },
       "why": {
-        "consumer": "Vos membres sont surtout les personnes qui utilisent les biens ou services, et les excédents leur reviennent selon leurs achats. La forme « {type} » correspond à ce modèle."
+        "consumer": "Vos membres sont surtout les personnes qui utilisent les biens ou services, et les excédents leur reviennent selon leurs achats. La forme « {type} » correspond à ce modèle.",
+        "producer": "Vos membres sont des producteurs ou des entreprises qui mettent leurs activités en commun, et les excédents suivent les volumes de chacun. La forme « {type} » répond à ce besoin."
       }
     }
   }
