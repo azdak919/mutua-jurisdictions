@@ -17,12 +17,12 @@
     {
       "id": "cooperative_law",
       "name": "M.G.L. chapter 157",
-      "citation": "[TODO official citation]",
-      "source_url": "https://malegislature.gov/",
+      "citation": "Mass. Gen. Laws c. 157",
+      "source_url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter157/Section1",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
     }
   ],
-  "notes": "US state co-op law scaffold for Massachusetts. Local statute must be verified before filing."
+  "notes": "M.G.L. c. 157 (co-operative corporations). Règles clés (§ 3, 4, 6, 9) vérifiées sur malegislature.gov le 2 nov. 2026 ; dépôt auprès du Secretary of the Commonwealth (c. 156B)."
 }
