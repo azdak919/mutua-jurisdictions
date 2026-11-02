@@ -56,3 +56,6 @@ jobs:
 
       - name: Archives de lois (forme, lien officiel par article)
         run: python3 scripts/check_archives.py
+
+      - name: Noms de loi = loi archivée, statuts inchangés
+        run: python3 tests/test_law_name_status.py
