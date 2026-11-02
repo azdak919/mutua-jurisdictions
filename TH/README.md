@@ -6,7 +6,7 @@
 
 ## Status: hidden from the Studio
 
-Official text located (Council of State consolidated version on moac.go.th, current to the 2553 amendment, and Amendment No. 3 of 2562 on cpd.go.th), but official Thai sites (.go.th) cannot be reached from our machine and the readable copy is truncated, so the full text cannot yet be reproduced section by section. No archive is published without the full text. A retry is planned.
+Attempt of 2026-11-02: moac.go.th (Council of State consolidated version, current to the 2553 amendment) still cannot be reached from our machine (timeout). cpd.go.th now responds, but its coop_act.pdf file is a 2010 scan (28 image pages, no text layer) that predates Amendment No. 3 of 2562, so the full text cannot be reproduced section by section. No archive is published without the full text. A retry is planned.
 
 Files: [`form_options.json`](./form_options.json), [`REF/BLUEPRINT.json`](./REF/BLUEPRINT.json), [`publication.json`](./publication.json).
 
