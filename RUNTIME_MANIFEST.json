@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-01T01:10:04.884868+00:00",
+  "generated_at": "2026-11-02T04:46:16.075693+00:00",
   "pack_keys": [
     "ar",
     "at",
@@ -39,6 +39,7 @@
     "cz",
     "de",
     "dk",
+    "ec",
     "ee",
     "eg",
     "es",
@@ -168,9 +169,9 @@
     "za"
   ],
   "counts": {
-    "total": 165,
-    "packs": 165,
-    "live": 165,
+    "total": 166,
+    "packs": 166,
+    "live": 166,
     "draft": 0,
     "planned": 0
   },
