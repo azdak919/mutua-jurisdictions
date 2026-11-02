@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Idaho co-operative / association statute (verify)",
+      "name": "Cooperative Marketing Act, Idaho Code chapter 22-26",
       "citation": "[TODO official citation]",
       "source_url": "https://legislature.idaho.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

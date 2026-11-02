@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Oregon Cooperative Corporation Act",
+      "name": "ORS chapter 62",
       "citation": "[TODO official citation]",
       "source_url": "https://www.oregonlegislature.gov/",
       "bot_config": "CONCORDANCE_BOT.md",
