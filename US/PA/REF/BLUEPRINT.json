@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Pennsylvania Cooperative Corporation Law",
+      "name": "Cooperative Agricultural Association Law of 1990",
       "citation": "[TODO official citation]",
       "source_url": "https://www.legis.state.pa.us/",
       "bot_config": "CONCORDANCE_BOT.md",

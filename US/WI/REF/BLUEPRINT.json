@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Wisconsin Cooperative Associations Law",
+      "name": "Wis. Stat. chapter 185",
       "citation": "[TODO official citation]",
       "source_url": "https://docs.legis.wisconsin.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

@@ -12,7 +12,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Law of the People's Republic of China on Farmers' Professional Cooperatives (and related co-op forms)",
+      "name": "Law on Farmers' Specialized Cooperatives",
       "citation": "[TODO official citation]",
       "source_url": "https://www.npc.gov.cn/",
       "bot_config": "CONCORDANCE_BOT.md",

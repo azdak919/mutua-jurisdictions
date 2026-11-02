@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Washington Cooperative Associations Act",
+      "name": "RCW chapter 23.86",
       "citation": "[TODO official citation]",
       "source_url": "https://leg.wa.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

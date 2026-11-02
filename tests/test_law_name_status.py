@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REG = {j["id"]: j for j in json.loads((ROOT / "registry" / "registry.json").read_text())["jurisdictions"]}
 IDS = "cn us-ak us-ca us-co us-dc us-fl us-hi us-id us-ky us-la us-ma us-me us-mi us-mn us-oh us-or us-pa us-vt us-wa us-wi".split()
 EXPECTED = {i: ["active", "peer", "maintained", "ready", i != "cn", None] for i in IDS}
-FIXED = "cn us-ak us-ca us-co us-dc us-fl us-hi us-id us-ky us-la us-ma us-mi us-mn us-oh us-or us-wa us-wi".split()
+FIXED = IDS
 
 
 class LawNameStatus(unittest.TestCase):
