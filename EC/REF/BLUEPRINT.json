@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "EC",
+  "name": "Ecuador",
+  "name_en": "Ecuador",
+  "name_fr": "Équateur",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "EC",
+  "country_name": "Ecuador",
+  "country_name_en": "Ecuador",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "cooperativa",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley Orgánica de Economía Popular y Solidaria (LOEPS)",
+      "citation": "LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 25-III-2024)",
+      "source_url": "https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley Orgánica de Economía Popular y Solidaria (LOEPS)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley Orgánica de Economía Popular y Solidaria (LOEPS)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Ecuador)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Ecuador)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf · Registration: https://www.seps.gob.ec/catalogo-de-servicios/oeps/constitucion-de-organizaciones-de-la-economia-popular-y-solidaria/",
+  "examples": []
+}
