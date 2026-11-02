@@ -17,8 +17,8 @@
     {
       "id": "cooperative_law",
       "name": "W. Va. Code ch. 19 art. 4 — Cooperative Associations",
-      "citation": "[TODO official citation]",
-      "source_url": "https://www.wvlegislature.gov/",
+      "citation": "W. Va. Code §§ 19-4-1 et seq.",
+      "source_url": "https://code.wvlegislature.gov/19-4-6/",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true

@@ -17,8 +17,8 @@
     {
       "id": "cooperative_law",
       "name": "18 O.S. ch. 10 (§§ 421-437) — Cooperative Corporations",
-      "citation": "[TODO official citation]",
-      "source_url": "http://www.oklegislature.gov/",
+      "citation": "18 O.S. §§ 421-437",
+      "source_url": "https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=66818",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
