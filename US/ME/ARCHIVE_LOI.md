@@ -1,4 +1,4 @@
-# United States (Maine) — Consumer Cooperatives, 13 M.R.S. chapter 85
+# United States (Maine) — Cooperatives, 13 M.R.S. chapter 85 (subchapter 1, Consumer Cooperatives)
 
 - **Citation:** 13 M.R.S. § 1553
 - **Official source:** <https://legislature.maine.gov/statutes/13/title13sec1553.html>

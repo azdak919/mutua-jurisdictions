@@ -16,7 +16,7 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Colorado Cooperative Corporations Act",
+      "name": "Colorado Cooperative Act, C.R.S. article 7-56",
       "citation": "[TODO official citation]",
       "source_url": "https://leg.colorado.gov/",
       "bot_config": "CONCORDANCE_BOT.md",

@@ -2144,7 +2144,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Law of the People's Republic of China on Farmers' Professional Cooperatives (and related co-op forms)",
+      "law_name": "Law on Farmers' Specialized Cooperatives",
       "source_url": "https://www.npc.gov.cn/",
       "legal_system": "civil_law",
       "publication": {
@@ -7635,7 +7635,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Alaska co-operative / association statute (verify)",
+      "law_name": "Alaska Statutes chapter 10.15",
       "source_url": "https://www.akleg.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -7899,7 +7899,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "California Corporations Code — Cooperative Corporations",
+      "law_name": "Corporations Code Part 2 (Cooperative Corporations)",
       "source_url": "https://leginfo.legislature.ca.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -7965,7 +7965,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Colorado Cooperative Corporations Act",
+      "law_name": "Colorado Cooperative Act, C.R.S. article 7-56",
       "source_url": "https://leg.colorado.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -8097,7 +8097,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "District of Columbia Cooperative Association Act",
+      "law_name": "General Cooperative Association Act of 2010",
       "source_url": "https://code.dccouncil.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -8295,7 +8295,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Florida co-operative / association statute (verify)",
+      "law_name": "Florida Statutes chapters 618 and 619",
       "source_url": "http://www.leg.state.fl.us/",
       "legal_system": "common_law",
       "publication": {
@@ -8430,7 +8430,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Hawaii co-operative / association statute (verify)",
+      "law_name": "HRS chapter 421, Cooperative Associations",
       "source_url": "https://www.capitol.hawaii.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -8562,7 +8562,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Idaho co-operative / association statute (verify)",
+      "law_name": "Cooperative Marketing Act, Idaho Code chapter 22-26",
       "source_url": "https://legislature.idaho.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -8826,7 +8826,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Kentucky co-operative / association statute (verify)",
+      "law_name": "KRS chapter 272",
       "source_url": "https://legislature.ky.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -8892,7 +8892,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Louisiana co-operative / association statute (verify)",
+      "law_name": "La. R.S. Title 12, Chapter 4",
       "source_url": "https://www.legis.la.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -8958,7 +8958,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Massachusetts General Laws — Cooperative Corporations",
+      "law_name": "M.G.L. chapter 157",
       "source_url": "https://malegislature.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -9071,7 +9071,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Maine Cooperative Associations",
+          "title": "Cooperatives, 13 M.R.S. chapter 85 (subchapter 1, Consumer Cooperatives)",
           "url": "https://legislature.maine.gov/"
         },
         "ui_ready": true,
@@ -9090,7 +9090,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Maine Cooperative Associations",
+      "law_name": "Cooperatives, 13 M.R.S. chapter 85 (subchapter 1, Consumer Cooperatives)",
       "source_url": "https://legislature.maine.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -9156,7 +9156,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Michigan Cooperative Corporation Act",
+      "law_name": "MCL 450.98",
       "source_url": "https://www.legislature.mi.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -9222,7 +9222,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Minnesota Cooperative Associations Act",
+      "law_name": "Minn. Stat. chapter 308A",
       "source_url": "https://www.revisor.mn.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -10014,7 +10014,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Ohio Cooperative Law",
+      "law_name": "Revised Code chapter 1729",
       "source_url": "https://www.legislature.ohio.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -10146,7 +10146,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Oregon Cooperative Corporation Act",
+      "law_name": "ORS chapter 62",
       "source_url": "https://www.oregonlegislature.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -10193,7 +10193,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Pennsylvania Cooperative Corporation Law",
+          "title": "Cooperative Agricultural Association Law of 1990",
           "url": "https://www.legis.state.pa.us/"
         },
         "ui_ready": true,
@@ -10212,7 +10212,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Pennsylvania Cooperative Corporation Law",
+      "law_name": "Cooperative Agricultural Association Law of 1990",
       "source_url": "https://www.legis.state.pa.us/",
       "legal_system": "common_law",
       "publication": {
@@ -10791,7 +10791,7 @@
         "choice": "fixed",
         "basis": "language_of_the_law",
         "source": {
-          "title": "Vermont Cooperative Corporations",
+          "title": "11 V.S.A. chapters 7 and 8",
           "url": "https://legislature.vermont.gov/"
         },
         "ui_ready": true,
@@ -10810,7 +10810,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Vermont Cooperative Corporations",
+      "law_name": "11 V.S.A. chapters 7 and 8",
       "source_url": "https://legislature.vermont.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -10876,7 +10876,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Washington Cooperative Associations Act",
+      "law_name": "RCW chapter 23.86",
       "source_url": "https://leg.wa.gov/",
       "legal_system": "common_law",
       "publication": {
@@ -10942,7 +10942,7 @@
       "current_pack_version": "1.0.0",
       "last_verified": null,
       "maintainer_status": "maintained",
-      "law_name": "Wisconsin Cooperative Associations Law",
+      "law_name": "Wis. Stat. chapter 185",
       "source_url": "https://docs.legis.wisconsin.gov/",
       "legal_system": "common_law",
       "publication": {
