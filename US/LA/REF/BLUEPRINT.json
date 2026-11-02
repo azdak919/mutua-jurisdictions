@@ -17,8 +17,8 @@
     {
       "id": "cooperative_law",
       "name": "La. R.S. Title 12, Chapter 4",
-      "citation": "[TODO official citation]",
-      "source_url": "https://www.legis.la.gov/",
+      "citation": "La. R.S. 12:401-12:431, 12:441-12:465",
+      "source_url": "https://legis.la.gov/Legis/Law.aspx?d=76505",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
