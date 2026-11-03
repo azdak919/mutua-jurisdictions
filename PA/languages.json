@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "pa",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley N.º 17 de 1997 — Régimen Especial de las Cooperativas",
+    "url": "https://ipacoop.gob.pa/pdf/leyes/Ley17.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

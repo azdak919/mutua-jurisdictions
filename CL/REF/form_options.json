@@ -52,5 +52,49 @@
     "style": "question_choices",
     "document_role": "founding_assembly_dossier",
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  },
+  "national_law": {
+    "_source": {
+      "title": "Ley General de Cooperativas (DFL N° 5 de 2003) — General Law on Cooperatives",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=221322"
+    },
+    "registration": {
+      "en": "Minutes recorded in a public deed (art. 6); an extract is registered in the Registro de Comercio and published in the Diario Oficial.",
+      "fr": "Acte public (art. 6) ; extrait inscrit au Registro de Comercio et publié au Diario Oficial.",
+      "es": "El acta se reduce a escritura pública (art. 6); su extracto se inscribe en el Registro de Comercio y se publica en el Diario Oficial."
+    },
+    "rules": [
+      {
+        "ref": "art. 13",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=221322",
+        "en": "At least five members.",
+        "fr": "Au moins cinq membres.",
+        "es": "a partir de un mínimo de cinco"
+      },
+      {
+        "ref": "art. 6",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=221322",
+        "en": "The founding meeting minutes are recorded in a public deed with the full statutes.",
+        "fr": "Le procès-verbal de l’assemblée constitutive est passé en acte public avec les statuts.",
+        "es": "deberá ser reducida a escritura pública"
+      },
+      {
+        "ref": "art. 38",
+        "url": "https://www.bcn.cl/leychile/navegar?idNorma=221322",
+        "en": "18% of the remainder to the legal reserve fund, where required.",
+        "fr": "18 % du solde au fonds de réserve légale, quand il est obligatoire.",
+        "es": "fondo de reserva legal con el equivalente al 18%"
+      }
+    ]
+  },
+  "legal_minimums": {
+    "_source": {
+      "title": "Ley General de Cooperativas (DFL N° 5 de 2003) — General Law on Cooperatives",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=221322"
+    },
+    "founding_members_min": {
+      "value": 5,
+      "article": "art. 13"
+    }
   }
 }
