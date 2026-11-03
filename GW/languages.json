@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "gw",
+  "official": [
+    "pt"
+  ],
+  "default": "pt",
+  "choice": "fixed",
+  "basis": "statute",
+  "source": {
+    "title": "Traité relatif à l’harmonisation du droit des affaires en Afrique (révisé à Québec, 2008), art. 42 : langues de travail français, anglais, espagnol, portugais",
+    "url": "https://www.ohada.org/traite-portant-revision-du-traite-relatif-a-lharmonisation-du-droit-des-affaires-en-afrique/"
+  },
+  "default_reason": "Langue officielle du pays parmi les langues de travail de l’OHADA (art. 42) ; l’Acte uniforme est cité dans sa version française publiée au JO OHADA. En cas de divergence entre traductions, la version française fait foi (art. 42)."
+}
