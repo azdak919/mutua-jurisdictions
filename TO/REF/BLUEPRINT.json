@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "TO",
+  "name": "Tonga",
+  "name_en": "Tonga",
+  "name_fr": "Tonga",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "TO",
+  "country_name": "Tonga",
+  "country_name_en": "Tonga",
+  "tier": "national",
+  "legal_system": "common_law",
+  "cooperative_type": "registered co-operative society",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Societies Act (CAP. 17.02)",
+      "citation": "Act 15 of 1973, 2020 Revised Edition",
+      "source_url": "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1973/1973-0015/Co-operativeSocietiesAct_3.pdf",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative Societies Act (CAP. 17.02)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative Societies Act (CAP. 17.02)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Tonga)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Tonga)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1973/1973-0015/Co-operativeSocietiesAct_3.pdf",
+  "examples": []
+}

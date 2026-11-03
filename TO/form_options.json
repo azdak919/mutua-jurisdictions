@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "TO",
+  "lexicon": {
+    "mission": "mission",
+    "missionLegal": "objects",
+    "articles": "articles / constitution",
+    "bylaws": "bylaws / internal rules",
+    "board": "board / directors",
+    "shares": "shares / capital",
+    "patronage": "patronage / surplus allocation",
+    "reserve": "reserve",
+    "office": "registered office",
+    "meeting": "general meeting"
+  },
+  "language_options": [
+    {
+      "value": "en",
+      "label": "English"
+    },
+    {
+      "value": "fr",
+      "label": "Français"
+    },
+    {
+      "value": "local",
+      "label": "Local official language"
+    }
+  ],
+  "cooperative_types": [
+    {
+      "id": "coop",
+      "label": "Co-operative society",
+      "label_fr": "Société coopérative",
+      "ir": "other",
+      "hint": "Single legal form: members pursue a common economic or social purpose; any member category fits.",
+      "legal_reference": "Co-operative Societies Act (CAP. 17.02), s. 5",
+      "defaultMembers": {
+        "user": true,
+        "worker": false,
+        "support": false
+      },
+      "memberMode": "free"
+    }
+  ],
+  "mission_legal_note": "",
+  "journey": {
+    "style": "question_choices",
+    "document_role": "founding_assembly_dossier",
+    "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  },
+  "ui": {
+    "language": "en"
+  }
+}

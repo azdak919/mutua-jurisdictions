@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "sb",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operative Societies Act [Cap 164]",
+    "url": "https://commerce.gov.sb/download/cooperative-societies-act-cap164/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}
