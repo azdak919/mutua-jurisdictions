@@ -32,7 +32,7 @@
       "id": "scoops",
       "label": "Simplified cooperative society (SCOOPS)",
       "label_fr": "Société coopérative simplifiée (SCOOPS)",
-      "ir": "other",
+      "ir": "multi_stakeholder",
       "hint": "At least five members; simplified governance.",
       "legal_reference": "AUSCOOP (OHADA, 15 déc. 2010), art. 3, 204 et 205",
       "defaultMembers": {
