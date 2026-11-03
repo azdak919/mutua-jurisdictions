@@ -25,3 +25,9 @@ Source: <https://www.capitol.hawaii.gov/hrscurrent/Vol08_Ch0401-0429/HRS0421/HRS
 ```text
 §421-3  Qualifications of incorporators.  Three or more adult persons, engaged in agriculture as bona fide producers of agricultural products, or two or more associations of such producers, may form an association under this chapter.
 ```
+
+## Loi coopérative générale — HRS ch. 421C (Consumer Cooperative Associations)
+
+- **Citation:** HRS § 421C-1 et suiv.
+- **Official source:** <https://www.capitol.hawaii.gov/hrscurrent/Vol08_Ch0401-0429/HRS0421C/HRS_0421C-0001.htm>
+- Vérifié le 2026-11-03.

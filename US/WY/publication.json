@@ -1,3 +1,5 @@
 {
-  "visible_in_studio": true
+  "visible_in_studio": true,
+  "coverage": "partial",
+  "coverage_reason": "Loi seulement de mise en marché et de transformation (W.S. 17-10) ; aucune loi coopérative générale."
 }
