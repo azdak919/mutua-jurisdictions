@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "bo",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley N.º 356 — Ley General de Cooperativas",
+    "url": "https://www.bcb.gob.bo/webdocs/normativa/2013%20-%20LEY%200356%20-%20General%20de%20Cooperativas.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

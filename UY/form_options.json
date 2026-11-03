@@ -82,5 +82,49 @@
   },
   "ui": {
     "language": "es"
+  },
+  "national_law": {
+    "_source": {
+      "title": "Ley N° 18.407 de Cooperativas — Cooperatives Law",
+      "url": "https://www.impo.com.uy/bases/leyes/18407-2008"
+    },
+    "registration": {
+      "en": "Legal person from entry in the Registro de Personas Jurídicas, Sección Registro Nacional de Cooperativas (art. 13).",
+      "fr": "Personne morale dès l’inscription au Registro de Personas Jurídicas, section Registro Nacional de Cooperativas (art. 13).",
+      "es": "Persona jurídica desde la inscripción en el Registro de Personas Jurídicas, Sección Registro Nacional de Cooperativas (art. 13)."
+    },
+    "rules": [
+      {
+        "ref": "art. 12",
+        "url": "https://www.impo.com.uy/bases/leyes/18407-2008",
+        "en": "Formed by decision of a founding assembly that approves the statutes.",
+        "fr": "Constituée par décision d’une assemblée qui adopte les statuts.",
+        "es": "Las cooperativas se constituirán por la decisión de una asamblea"
+      },
+      {
+        "ref": "art. 13",
+        "url": "https://www.impo.com.uy/bases/leyes/18407-2008",
+        "en": "Legal person from entry in the Registro Nacional de Cooperativas.",
+        "fr": "Personne morale dès l’inscription au Registro Nacional de Cooperativas.",
+        "es": "La cooperativa será persona jurídica desde la inscripción en el Registro de Personas Jurídicas"
+      },
+      {
+        "ref": "art. 36",
+        "url": "https://www.impo.com.uy/bases/leyes/18407-2008",
+        "en": "Board: odd number, at least three, with chair, secretary and treasurer.",
+        "fr": "Conseil : nombre impair, au moins trois, avec président, secrétaire et trésorier.",
+        "es": "El Consejo Directivo se compondrá de un número impar de miembros no inferior a tres"
+      }
+    ]
+  },
+  "legal_minimums": {
+    "_source": {
+      "title": "Ley N° 18.407 de Cooperativas — Cooperatives Law",
+      "url": "https://www.impo.com.uy/bases/leyes/18407-2008"
+    },
+    "board_min_seats": {
+      "value": 3,
+      "article": "art. 36"
+    }
   }
 }
