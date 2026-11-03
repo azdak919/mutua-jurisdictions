@@ -18,7 +18,7 @@
       "id": "cooperative_law",
       "name": "SDCL chs. 47-15 to 47-20 — Cooperatives",
       "citation": "[TODO official citation]",
-      "source_url": "https://sdlegislature.gov/",
+      "source_url": "https://sdlegislature.gov/api/Statutes/47-15.html",
       "bot_config": "CONCORDANCE_BOT.md",
       "governance_doc": "CONCORDANCE.md",
       "monitored": true
