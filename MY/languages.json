@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "my",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operative Societies Act 1993",
+    "url": "https://www.skm.gov.my/images/01-utama/perundangan/akta-peraturan/act-502-final-1.10.2021.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}
