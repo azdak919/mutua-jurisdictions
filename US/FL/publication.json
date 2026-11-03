@@ -1,3 +1,5 @@
 {
-  "visible_in_studio": true
+  "visible_in_studio": true,
+  "coverage": "partial",
+  "coverage_reason": "Loi seulement agricole et de mise en marché (Fla. Stat. ch. 618 et 619) ; aucune loi coopérative générale."
 }

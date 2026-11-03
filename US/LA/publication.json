@@ -1,3 +1,5 @@
 {
-  "visible_in_studio": true
+  "visible_in_studio": true,
+  "coverage": "partial",
+  "coverage_reason": "Loi seulement agricole et produits de la mer (La. R.S. 12:401, 12:441) ; aucune loi coopérative générale."
 }
