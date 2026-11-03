@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "MW",
+  "name": "Malawi",
+  "name_en": "Malawi",
+  "name_fr": "Malawi",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "MW",
+  "country_name": "Malawi",
+  "country_name_en": "Malawi",
+  "tier": "national",
+  "legal_system": "common_law",
+  "cooperative_type": "registered co-operative society",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Cooperative Societies Act (Chapter 47:02)",
+      "citation": "Act No. 36 of 1998, as consolidated at 31 December 2014",
+      "source_url": "https://media.malawilii.org/media/legislation/11935/source_file/67edf990617a4e46/1998-36.pdf",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Cooperative Societies Act (Chapter 47:02)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Cooperative Societies Act (Chapter 47:02)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Malawi)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Malawi)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://media.malawilii.org/media/legislation/11935/source_file/67edf990617a4e46/1998-36.pdf",
+  "examples": []
+}
