@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "sm",
+  "official": [
+    "it"
+  ],
+  "default": "it",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Legge 29 novembre 1991 n. 149 — Società cooperative",
+    "url": "https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17021262.html"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}
