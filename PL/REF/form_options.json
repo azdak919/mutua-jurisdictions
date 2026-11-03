@@ -52,5 +52,60 @@
     "style": "question_choices",
     "document_role": "founding_assembly_dossier",
     "notes": "Types and membership come from cooperative_types; UI is single-choice questions with explanations."
+  },
+  "national_law": {
+    "_source": {
+      "title": "Prawo spółdzielcze (Act of 16 September 1982 — Cooperative Law)",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000521"
+    },
+    "registration": {
+      "en": "Entered in the KRS (art. 7).",
+      "fr": "Inscription au KRS (art. 7).",
+      "pl": "Spółdzielnia podlega obowiązkowi wpisu do Krajowego Rejestru Sądowego (art. 7)."
+    },
+    "rules": [
+      {
+        "ref": "Art. 7",
+        "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000521",
+        "en": "Must be entered in the National Court Register (KRS).",
+        "fr": "Inscription obligatoire au Registre judiciaire national (KRS).",
+        "pl": "Spółdzielnia podlega obowiązkowi wpisu do Krajowego Rejestru Sądowego"
+      },
+      {
+        "ref": "Art. 15",
+        "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000521",
+        "en": "At least ten members (five for agricultural production co-operatives).",
+        "fr": "Au moins dix membres (cinq pour les coopératives de production agricole).",
+        "pl": "Spółdzielnia liczy co najmniej dziesięciu członków"
+      },
+      {
+        "ref": "Art. 36",
+        "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000521",
+        "en": "One member, one vote, whatever the number of shares.",
+        "fr": "Un membre, une voix, quel que soit le nombre de parts.",
+        "pl": "Każdy członek ma jeden głos bez względu na ilość posiadanych udziałów"
+      },
+      {
+        "ref": "Art. 45",
+        "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000521",
+        "en": "Supervisory board of at least three members.",
+        "fr": "Conseil de surveillance d’au moins trois membres.",
+        "pl": "Rada składa się co najmniej z trzech członków"
+      }
+    ]
+  },
+  "legal_minimums": {
+    "_source": {
+      "title": "Prawo spółdzielcze (Act of 16 September 1982 — Cooperative Law)",
+      "url": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000521"
+    },
+    "founding_members_min": {
+      "value": 10,
+      "article": "art. 15 § 1"
+    },
+    "board_min_seats": {
+      "value": 3,
+      "article": "art. 45 § 1 (rada)"
+    }
   }
 }

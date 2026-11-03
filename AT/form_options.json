@@ -52,5 +52,46 @@
   },
   "ui": {
     "language": "de"
+  },
+  "national_law": {
+    "_source": {
+      "title": "Genossenschaftsgesetz (GenG)",
+      "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001680"
+    },
+    "registration": {
+      "en": "Written statute entered in the Firmenbuch (§ 3); the co-operative exists only after entry (§ 8).",
+      "fr": "Statuts écrits inscrits au Firmenbuch (§ 3) ; la coopérative n’existe qu’après l’inscription (§ 8).",
+      "de": "Schriftlicher Genossenschaftsvertrag und Eintragung in das Firmenbuch (§ 3); vor der Eintragung besteht die Genossenschaft nicht (§ 8)."
+    },
+    "rules": [
+      {
+        "ref": "§ 3",
+        "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001680",
+        "en": "Formed by adopting a firm name, a written statute and entry in the commercial register (Firmenbuch).",
+        "fr": "Constituée par l’adoption d’une raison sociale, des statuts écrits et l’inscription au registre du commerce (Firmenbuch).",
+        "de": "die Eintragung dieses Vertrages in das Firmenbuch"
+      },
+      {
+        "ref": "§ 8",
+        "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001680",
+        "en": "The co-operative does not exist before entry in the Firmenbuch.",
+        "fr": "La coopérative n’existe pas avant son inscription au Firmenbuch.",
+        "de": "Vor erfolgter Eintragung in das Firmenbuch besteht die Genossenschaft als solche nicht"
+      },
+      {
+        "ref": "§ 15",
+        "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001680",
+        "en": "Board (Vorstand) elected by the general assembly; one or more members.",
+        "fr": "Direction (Vorstand) élue par l’assemblée ; un ou plusieurs membres.",
+        "de": "Der Vorstand kann aus einem Mitglied oder mehreren Mitgliedern bestehen"
+      },
+      {
+        "ref": "§ 24",
+        "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001680",
+        "en": "Supervisory board of three required with 40 or more employees.",
+        "fr": "Conseil de surveillance de trois membres obligatoire à partir de 40 salariés.",
+        "de": "wenn sie dauernd mindestens vierzig Arbeitnehmer beschäftigt"
+      }
+    ]
   }
 }
