@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "LI",
+  "name": "Liechtenstein",
+  "name_en": "Liechtenstein",
+  "name_fr": "Liechtenstein",
+  "status": "scaffold",
+  "primary_language": "de",
+  "country": "LI",
+  "country_name": "Liechtenstein",
+  "country_name_en": "Liechtenstein",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "Eingetragene Genossenschaft",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Personen- und Gesellschaftsrecht (PGR), Art. 428–495",
+      "citation": "LGBl. 1926 Nr. 4, konsolidierte Fassung",
+      "source_url": "https://www.gesetze.li/konso/1926004000",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Personen- und Gesellschaftsrecht (PGR), Art. 428–495",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Personen- und Gesellschaftsrecht (PGR), Art. 428–495",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Liechtenstein)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Liechtenstein)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.gesetze.li/konso/1926004000 · Registration: https://www.llv.li/de/landesverwaltung/amt-fuer-justiz",
+  "examples": []
+}
