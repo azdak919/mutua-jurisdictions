@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "SM",
+  "name": "San Marino",
+  "status": "scaffold",
+  "primary_language": "it",
+  "country": "SM",
+  "legal_system": "civil_law",
+  "cooperative_type": "Società cooperativa",
+  "maintained_by": "Mutua scaffold — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Legge 29 novembre 1991 n. 149 — Società cooperative",
+      "citation": "Legge 29 novembre 1991 n. 149",
+      "source_url": "https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17021262.html",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "notes": "National. Official text: https://www.consigliograndeegenerale.sm/on-line/home/archivio-leggi-decreti-e-regolamenti/documento17021262.html · Registration: https://www.tribunale.sm/",
+  "name_en": "San Marino",
+  "country_name": "San Marino",
+  "country_name_en": "San Marino",
+  "tier": "national",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Legge 29 novembre 1991 n. 149 — Società cooperative",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Legge 29 novembre 1991 n. 149 — Società cooperative",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (San Marino)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (San Marino)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "name_fr": "Saint-Marin",
+  "examples": []
+}
