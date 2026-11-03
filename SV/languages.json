@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "sv",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley General de Asociaciones Cooperativas (Decreto Legislativo N.º 339)",
+    "url": "https://www.mag.gob.sv/wp-content/uploads/2021/06/43decreto-339-ley-general-de-asociaciones-cooperativas.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "py",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley N.º 438/94 de Cooperativas",
+    "url": "https://www.bacn.gov.py/leyes-paraguayas/2373/ley-n-438-cooperativas"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}
