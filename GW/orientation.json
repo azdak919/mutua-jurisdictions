@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "gw",
+  "_comment": "Généré par scripts/build_orientation.py depuis TEMPLATE/orientation.json — ne pas modifier à la main.",
+  "questions": [
+    "members",
+    "work",
+    "purpose",
+    "groups",
+    "surplus",
+    "capital",
+    "supporters"
+  ],
+  "options": {
+    "members": [
+      "workers",
+      "users",
+      "producers",
+      "mixed"
+    ],
+    "work": [
+      "most",
+      "some",
+      "no"
+    ],
+    "purpose": [
+      "jobs",
+      "access",
+      "market",
+      "community"
+    ],
+    "groups": [
+      "one",
+      "several"
+    ],
+    "surplus": [
+      "work",
+      "purchases",
+      "volume",
+      "mission"
+    ],
+    "capital": [
+      "workers",
+      "users",
+      "businesses",
+      "mixed"
+    ],
+    "supporters": [
+      "yes",
+      "no"
+    ]
+  },
+  "rules": {
+    "members": {
+      "workers": {},
+      "users": {},
+      "producers": {},
+      "mixed": {}
+    },
+    "work": {
+      "most": {},
+      "some": {},
+      "no": {}
+    },
+    "purpose": {
+      "jobs": {},
+      "access": {},
+      "market": {},
+      "community": {}
+    },
+    "groups": {
+      "one": {},
+      "several": {}
+    },
+    "surplus": {
+      "work": {},
+      "purchases": {},
+      "volume": {},
+      "mission": {}
+    },
+    "capital": {
+      "workers": {},
+      "users": {},
+      "businesses": {},
+      "mixed": {}
+    },
+    "supporters": {
+      "yes": {},
+      "no": {}
+    }
+  },
+  "types": [],
+  "text": {
+    "pt": {
+      "ui": {
+        "title": "Não sei que tipo escolher",
+        "intro": "Responda a algumas perguntas simples. Pode sempre mudar de tipo.",
+        "submit": "Ver a recomendação",
+        "recommended": "Tipo recomendado",
+        "alternative": "Outra possibilidade",
+        "choose": "Escolher este tipo",
+        "incomplete": "Responda a todas as perguntas.",
+        "restart": "Recomeçar",
+        "hubTitle": "Que tipo de cooperativa?",
+        "hubGo": "Redigir a carta com este tipo"
+      },
+      "questions": {
+        "members": {
+          "label": "Quem serão os membros da cooperativa?",
+          "options": {
+            "workers": "As pessoas que nela trabalham",
+            "users": "As pessoas que compram ou usam os seus bens ou serviços para si próprias",
+            "producers": "Produtores, artesãos ou empresas que põem em comum as suas atividades",
+            "mixed": "Vários destes grupos ao mesmo tempo"
+          }
+        },
+        "work": {
+          "label": "Os membros vão trabalhar na cooperativa?",
+          "options": {
+            "most": "Sim, será o seu emprego principal",
+            "some": "Apenas alguns",
+            "no": "Não"
+          }
+        },
+        "purpose": {
+          "label": "Qual é o objetivo principal do projeto?",
+          "options": {
+            "jobs": "Criar ou manter empregos de qualidade",
+            "access": "Dar acesso a bens ou serviços a um preço justo",
+            "market": "Comprar, transformar ou vender em conjunto para as nossas empresas",
+            "community": "Responder a uma necessidade da comunidade"
+          }
+        },
+        "groups": {
+          "label": "Quantos grupos com interesses diferentes participarão nas decisões?",
+          "options": {
+            "one": "Um só grupo",
+            "several": "Dois ou mais (por exemplo, trabalhadores e utentes)"
+          }
+        },
+        "surplus": {
+          "label": "Se o exercício terminar com excedentes, como reparti-los sobretudo?",
+          "options": {
+            "work": "Segundo o trabalho prestado por cada membro",
+            "purchases": "Segundo as compras de cada membro",
+            "volume": "Segundo os volumes entregues ou vendidos por cada membro",
+            "mission": "Reinvesti-los sobretudo na missão"
+          }
+        },
+        "capital": {
+          "label": "Quem vai entrar sobretudo com o capital inicial?",
+          "options": {
+            "workers": "Os trabalhadores",
+            "users": "Os utentes",
+            "businesses": "As empresas membros",
+            "mixed": "Várias fontes, incluindo parceiros"
+          }
+        },
+        "supporters": {
+          "label": "Há parceiros (município, entidades, investidores solidários) que queiram tornar-se membros?",
+          "options": {
+            "yes": "Sim",
+            "no": "Não"
+          }
+        }
+      },
+      "why": {}
+    },
+    "en": {
+      "ui": {
+        "title": "I don’t know which type to choose",
+        "intro": "Answer a few simple questions. You can always change the type later.",
+        "submit": "See the recommendation",
+        "recommended": "Recommended type",
+        "alternative": "Another option",
+        "choose": "Choose this type",
+        "incomplete": "Please answer every question.",
+        "restart": "Start over",
+        "hubTitle": "Which type of co-operative?",
+        "hubGo": "Draft the charter with this type"
+      },
+      "questions": {
+        "members": {
+          "label": "Who will the members of the co-operative be?",
+          "options": {
+            "workers": "The people who work in it",
+            "users": "The people who buy or use its goods or services for themselves",
+            "producers": "Producers, craftspeople or businesses pooling their activities",
+            "mixed": "Several of these groups at once"
+          }
+        },
+        "work": {
+          "label": "Will the members work in the co-operative?",
+          "options": {
+            "most": "Yes, it will be their main job",
+            "some": "Only some of them",
+            "no": "No"
+          }
+        },
+        "purpose": {
+          "label": "What is the main purpose of the project?",
+          "options": {
+            "jobs": "Create or keep good jobs",
+            "access": "Give access to goods or services at a fair price",
+            "market": "Buy, process or sell together for our businesses",
+            "community": "Meet a need in the community"
+          }
+        },
+        "groups": {
+          "label": "How many groups with different interests will take part in decisions?",
+          "options": {
+            "one": "Just one group",
+            "several": "Two or more (for example workers and users)"
+          }
+        },
+        "surplus": {
+          "label": "If the year ends with a surplus, how should it mainly be shared?",
+          "options": {
+            "work": "According to the work each member contributed",
+            "purchases": "According to each member’s purchases",
+            "volume": "According to the volumes each member delivered or sold",
+            "mission": "Mostly reinvested in the mission"
+          }
+        },
+        "capital": {
+          "label": "Who will mainly provide the start-up capital?",
+          "options": {
+            "workers": "The workers",
+            "users": "The users",
+            "businesses": "The member businesses",
+            "mixed": "Several sources, including partners"
+          }
+        },
+        "supporters": {
+          "label": "Do partners (a municipality, organisations, social investors) want to become members?",
+          "options": {
+            "yes": "Yes",
+            "no": "No"
+          }
+        }
+      },
+      "why": {}
+    },
+    "fr": {
+      "ui": {
+        "title": "Je ne sais pas quel type choisir",
+        "intro": "Répondez à quelques questions simples. Vous pourrez toujours changer de type.",
+        "submit": "Voir la recommandation",
+        "recommended": "Type recommandé",
+        "alternative": "Autre possibilité",
+        "choose": "Choisir ce type",
+        "incomplete": "Répondez à toutes les questions.",
+        "restart": "Recommencer",
+        "hubTitle": "Quel type de coopérative ?",
+        "hubGo": "Rédiger la charte avec ce type"
+      },
+      "questions": {
+        "members": {
+          "label": "Qui seront les membres de la coopérative ?",
+          "options": {
+            "workers": "Les personnes qui y travaillent",
+            "users": "Les personnes qui achètent ou utilisent ses biens ou services pour elles-mêmes",
+            "producers": "Des producteurs, artisans ou entreprises qui mettent leurs activités en commun",
+            "mixed": "Plusieurs de ces groupes à la fois"
+          }
+        },
+        "work": {
+          "label": "Les membres vont-ils travailler dans la coopérative ?",
+          "options": {
+            "most": "Oui, ce sera leur emploi principal",
+            "some": "Certains seulement",
+            "no": "Non"
+          }
+        },
+        "purpose": {
+          "label": "Quel est le but principal du projet ?",
+          "options": {
+            "jobs": "Créer ou garder des emplois de qualité",
+            "access": "Donner accès à des biens ou services à un prix juste",
+            "market": "Acheter, transformer ou vendre ensemble pour nos entreprises",
+            "community": "Répondre à un besoin de la communauté"
+          }
+        },
+        "groups": {
+          "label": "Combien de groupes aux intérêts différents prendront part aux décisions ?",
+          "options": {
+            "one": "Un seul groupe",
+            "several": "Deux ou plus (par exemple des travailleurs et des usagers)"
+          }
+        },
+        "surplus": {
+          "label": "Si l’année se termine avec un excédent, comment le répartir surtout ?",
+          "options": {
+            "work": "Selon le travail fourni par chaque membre",
+            "purchases": "Selon les achats de chaque membre",
+            "volume": "Selon les volumes livrés ou vendus par chaque membre",
+            "mission": "Le réinvestir surtout dans la mission"
+          }
+        },
+        "capital": {
+          "label": "Qui apportera surtout le capital de départ ?",
+          "options": {
+            "workers": "Les travailleurs",
+            "users": "Les usagers",
+            "businesses": "Les entreprises membres",
+            "mixed": "Plusieurs sources, dont des partenaires"
+          }
+        },
+        "supporters": {
+          "label": "Des partenaires (municipalité, organismes, investisseurs solidaires) souhaitent-ils devenir membres ?",
+          "options": {
+            "yes": "Oui",
+            "no": "Non"
+          }
+        }
+      },
+      "why": {}
+    }
+  }
+}
