@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "mw",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Cooperative Societies Act (Chapter 47:02)",
+    "url": "https://media.malawilii.org/media/legislation/11935/source_file/67edf990617a4e46/1998-36.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

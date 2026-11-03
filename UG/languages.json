@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "ug",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Cooperative Societies Act (Chapter 107)",
+    "url": "https://media.ulii.org/media/legislation/116425/source_file/c4b52c0b5b19c9da/1991-8.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}
