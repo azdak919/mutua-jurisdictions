@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "vu",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operative Societies Act [CAP. 152]",
+    "url": "https://cooperative.gov.vu/images/docs/152%20Co-operative%20Societies%20Act%20consolided.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}
