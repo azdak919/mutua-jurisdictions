@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "td",
+  "official": [
+    "fr"
+  ],
+  "default": "fr",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+    "url": "https://www.ohada.org/droit-des-societes-cooperatives/"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

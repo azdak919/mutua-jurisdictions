@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "GQ",
+  "name": "Equatorial Guinea",
+  "name_en": "Equatorial Guinea",
+  "name_fr": "Guinée équatoriale",
+  "status": "scaffold",
+  "primary_language": "fr",
+  "country": "GQ",
+  "country_name": "Equatorial Guinea",
+  "country_name_en": "Equatorial Guinea",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "société coopérative (SCOOPS ou société coopérative avec conseil d’administration)",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "citation": "Acte uniforme adopté à Lomé le 15 décembre 2010, Journal officiel de l’OHADA n° 23 du 15 février 2011",
+      "source_url": "https://www.ohada.org/droit-des-societes-cooperatives/",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Acte uniforme OHADA relatif au droit des sociétés coopératives (AUSCOOP)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Equatorial Guinea)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Equatorial Guinea)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.ohada.org/droit-des-societes-cooperatives/",
+  "examples": []
+}

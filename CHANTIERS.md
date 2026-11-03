@@ -24,6 +24,7 @@ Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détail
 - Secrets uniquement dans les secrets GitHub, jamais dans le code.
 - Aucun dépôt rendu public sans l'accord du propriétaire.
 - Ne pas toucher aux branches ou PR d'un autre agent en cours de travail.
+- [SCE : 12 sièges de plus (CZ, DK, EE, FI, HR, IS, LV, MT, NO, SE, SI, SK) ; OHADA (AUSCOOP) : 16 feuilles + SN complété ; KE, MA et Afrique anglophone en relance](https://github.com/azdak919/mutua-jurisdictions/issues/933)
 
 ## Tenir à jour
 Quand un chantier avance ou se termine : cocher la liste de l'issue, fermer l'issue, et mettre à jour cet index dans le même PR.

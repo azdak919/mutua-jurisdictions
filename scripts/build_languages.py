@@ -70,6 +70,12 @@ def check():
     print(f"{'OK' if not bad else 'ÉCHEC'} — tables des langues")
     return 1 if bad else 0
 
+OHADA_TR = src("Traité OHADA révisé (Québec, 2008), art. 42 : langues de travail français, anglais, espagnol, portugais", "https://www.ohada.org/traite-portant-revision-du-traite-relatif-a-lharmonisation-du-droit-des-affaires-en-afrique/")
+OVR_OHADA = {
+    "gw": (["pt"], "pt", "fixed", "statute", OHADA_TR, "Portugais, langue officielle et langue de travail OHADA (art. 42) ; l'Acte uniforme est cité en français, version qui fait foi."),
+    "gq": (["es"], "es", "fixed", "statute", OHADA_TR, "Espagnol, langue officielle et langue de travail OHADA (art. 42) ; l'Acte uniforme est cité en français, version qui fait foi."),
+}
+
 def main():
     import sys
     if "--check" in sys.argv:
@@ -81,7 +87,9 @@ def main():
         if not leaf.is_dir():
             continue
         lang = (e.get("ui_languages") or e.get("deposit_languages") or ["en"])[0]
-        if e["id"] in OVR:
+        if e["id"] in OVR_OHADA:
+            off, dft, choice, basis, source, why = OVR_OHADA[e["id"]]
+        elif e["id"] in OVR:
             off, dft, choice, basis, source, why = OVR[e["id"]]
         else:
             off, dft, choice, basis, source, why = [lang], lang, "fixed", "language_of_the_law", None, "Langue du texte de loi de la feuille."
