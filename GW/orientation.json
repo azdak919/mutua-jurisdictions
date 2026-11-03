@@ -55,41 +55,64 @@
       "workers": {},
       "users": {},
       "producers": {},
-      "mixed": {}
+      "mixed": {
+        "multi_stakeholder": 3
+      }
     },
     "work": {
       "most": {},
-      "some": {},
+      "some": {
+        "multi_stakeholder": 1
+      },
       "no": {}
     },
     "purpose": {
       "jobs": {},
       "access": {},
       "market": {},
-      "community": {}
+      "community": {
+        "multi_stakeholder": 2
+      }
     },
     "groups": {
       "one": {},
-      "several": {}
+      "several": {
+        "multi_stakeholder": 3
+      }
     },
     "surplus": {
       "work": {},
       "purchases": {},
       "volume": {},
-      "mission": {}
+      "mission": {
+        "multi_stakeholder": 2
+      }
     },
     "capital": {
       "workers": {},
       "users": {},
       "businesses": {},
-      "mixed": {}
+      "mixed": {
+        "multi_stakeholder": 1
+      }
     },
     "supporters": {
-      "yes": {},
+      "yes": {
+        "multi_stakeholder": 2
+      },
       "no": {}
     }
   },
-  "types": [],
+  "types": [
+    {
+      "ir": "multi_stakeholder",
+      "id": "scoops",
+      "label": "Simplified cooperative society (SCOOPS)",
+      "labels": {
+        "fr": "Société coopérative simplifiée (SCOOPS)"
+      }
+    }
+  ],
   "text": {
     "pt": {
       "ui": {
@@ -164,7 +187,9 @@
           }
         }
       },
-      "why": {}
+      "why": {
+        "multi_stakeholder": "Vários grupos com interesses diferentes partilham o projeto e as decisões. A forma «{type}» permite reuni-los numa mesma cooperativa."
+      }
     },
     "en": {
       "ui": {
@@ -239,7 +264,9 @@
           }
         }
       },
-      "why": {}
+      "why": {
+        "multi_stakeholder": "Several groups with different interests share the project and its decisions. The “{type}” form brings them together in a single co-operative."
+      }
     },
     "fr": {
       "ui": {
@@ -314,7 +341,9 @@
           }
         }
       },
-      "why": {}
+      "why": {
+        "multi_stakeholder": "Plusieurs groupes aux intérêts différents partagent le projet et les décisions. La forme « {type} » permet de les réunir dans une même coopérative."
+      }
     }
   }
 }
