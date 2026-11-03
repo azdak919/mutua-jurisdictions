@@ -32,7 +32,7 @@
       "label": "Co-operative society",
       "label_fr": "Société coopérative",
       "label_it": "Società cooperativa",
-      "ir": "other",
+      "ir": "multi_stakeholder",
       "hint": "A co-operative not registered as prevalently mutual.",
       "legal_reference": "Legge 29 novembre 1991 n. 149 — Società cooperative, Art. 1",
       "defaultMembers": {

@@ -33,7 +33,7 @@
       "label": "Registered co-operative (Genossenschaft)",
       "label_fr": "Coopérative inscrite (Genossenschaft)",
       "label_de": "Eingetragene Genossenschaft",
-      "ir": "other",
+      "ir": "multi_stakeholder",
       "hint": "Single legal form: members pursue a common economic or social purpose; any member category fits.",
       "legal_reference": "Personen- und Gesellschaftsrecht (PGR), Art. 428–495, Art. 428",
       "defaultMembers": {
