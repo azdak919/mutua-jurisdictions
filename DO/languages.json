@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "do",
+  "official": [
+    "es"
+  ],
+  "default": "es",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Ley N.º 127 sobre Asociaciones Cooperativas",
+    "url": "https://idecoop.gob.do/wp-content/uploads/2023/06/Ley-127-64-Sobre-Asociaciones-Cooperativas.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

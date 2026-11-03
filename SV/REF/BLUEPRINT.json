@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "SV",
+  "name": "El Salvador",
+  "name_en": "El Salvador",
+  "name_fr": "Salvador",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "SV",
+  "country_name": "El Salvador",
+  "country_name_en": "El Salvador",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "cooperativa",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley General de Asociaciones Cooperativas (Decreto Legislativo N.º 339)",
+      "citation": "Decreto Legislativo N.º 339, Diario Oficial N.º 86, Tomo 291, 14-V-1986, reformado por D.L. N.º 45 de 1994",
+      "source_url": "https://www.mag.gob.sv/wp-content/uploads/2021/06/43decreto-339-ley-general-de-asociaciones-cooperativas.pdf",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley General de Asociaciones Cooperativas (Decreto Legislativo N.º 339)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley General de Asociaciones Cooperativas (Decreto Legislativo N.º 339)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (El Salvador)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (El Salvador)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.mag.gob.sv/wp-content/uploads/2021/06/43decreto-339-ley-general-de-asociaciones-cooperativas.pdf · Registration: https://insafocoop.gob.sv/",
+  "examples": []
+}

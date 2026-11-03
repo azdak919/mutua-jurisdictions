@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "CU",
+  "name": "Cuba",
+  "name_en": "Cuba",
+  "name_fr": "Cuba",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "CU",
+  "country_name": "Cuba",
+  "country_name_en": "Cuba",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "cooperativa",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Decreto-Ley 89 de las cooperativas no agropecuarias",
+      "citation": "Decreto-Ley 89 de 2024 (GOC-2024-441-O78), texto actualizado en la Gaceta Oficial Edición Especial N.º 12 de 7-IX-2026",
+      "source_url": "https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-es12.pdf",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Decreto-Ley 89 de las cooperativas no agropecuarias",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Decreto-Ley 89 de las cooperativas no agropecuarias",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Cuba)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Cuba)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.gacetaoficial.gob.cu/sites/default/files/goc-2026-es12.pdf · Registration: https://www.gacetaoficial.gob.cu/",
+  "examples": []
+}

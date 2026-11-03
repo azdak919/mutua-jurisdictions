@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "BO",
+  "name": "Bolivia",
+  "name_en": "Bolivia",
+  "name_fr": "Bolivie",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "BO",
+  "country_name": "Bolivia",
+  "country_name_en": "Bolivia",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "cooperativa",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley N.º 356 — Ley General de Cooperativas",
+      "citation": "Ley N.º 356 de 11 de abril de 2013, Gaceta Oficial edición 509NEC",
+      "source_url": "https://www.bcb.gob.bo/webdocs/normativa/2013%20-%20LEY%200356%20-%20General%20de%20Cooperativas.pdf",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley N.º 356 — Ley General de Cooperativas",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley N.º 356 — Ley General de Cooperativas",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Bolivia)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Bolivia)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.bcb.gob.bo/webdocs/normativa/2013%20-%20LEY%200356%20-%20General%20de%20Cooperativas.pdf · Registration: https://www.afcoop.gob.bo/",
+  "examples": []
+}

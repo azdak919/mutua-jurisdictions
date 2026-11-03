@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "PA",
+  "name": "Panamá",
+  "name_en": "Panama",
+  "name_fr": "Panama",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "PA",
+  "country_name": "Panamá",
+  "country_name_en": "Panama",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "cooperativa",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley N.º 17 de 1997 — Régimen Especial de las Cooperativas",
+      "citation": "Ley N.º 17 de 1 de mayo de 1997, Gaceta Oficial N.º 23,279 de 5 de mayo de 1997",
+      "source_url": "https://ipacoop.gob.pa/pdf/leyes/Ley17.pdf",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley N.º 17 de 1997 — Régimen Especial de las Cooperativas",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley N.º 17 de 1997 — Régimen Especial de las Cooperativas",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Panama)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Panama)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://ipacoop.gob.pa/pdf/leyes/Ley17.pdf · Registration: https://ipacoop.gob.pa/",
+  "examples": []
+}

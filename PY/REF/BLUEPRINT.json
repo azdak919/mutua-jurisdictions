@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "PY",
+  "name": "Paraguay",
+  "name_en": "Paraguay",
+  "name_fr": "Paraguay",
+  "status": "scaffold",
+  "primary_language": "es",
+  "country": "PY",
+  "country_name": "Paraguay",
+  "country_name_en": "Paraguay",
+  "tier": "national",
+  "legal_system": "civil_law",
+  "cooperative_type": "cooperativa",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Ley N.º 438/94 de Cooperativas",
+      "citation": "Ley N.º 438 de 1994, modificada por las Leyes N.º 5501/15 y 6608/20",
+      "source_url": "https://www.bacn.gov.py/leyes-paraguayas/2373/ley-n-438-cooperativas",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Ley N.º 438/94 de Cooperativas",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Ley N.º 438/94 de Cooperativas",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Paraguay)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Paraguay)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://www.bacn.gov.py/leyes-paraguayas/2373/ley-n-438-cooperativas · Registration: https://www.incoop.gov.py/",
+  "examples": []
+}
