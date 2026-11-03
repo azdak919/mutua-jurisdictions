@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "MU",
+  "name": "Mauritius",
+  "name_en": "Mauritius",
+  "name_fr": "Maurice",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "MU",
+  "country_name": "Mauritius",
+  "country_name_en": "Mauritius",
+  "tier": "national",
+  "legal_system": "common_law",
+  "cooperative_type": "registered co-operative society",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operatives Act 2016",
+      "citation": "Act No. 22 of 2016",
+      "source_url": "https://cooperatives.govmu.org/Documents/pdfdoc/THE%20CO-OPERATIVES%20ACT%202016.pdf",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operatives Act 2016",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operatives Act 2016",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Mauritius)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Mauritius)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://cooperatives.govmu.org/Documents/pdfdoc/THE%20CO-OPERATIVES%20ACT%202016.pdf",
+  "examples": []
+}
