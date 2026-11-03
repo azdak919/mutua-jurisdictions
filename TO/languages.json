@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "to",
+  "official": [
+    "en"
+  ],
+  "default": "en",
+  "choice": "fixed",
+  "basis": "language_of_the_law",
+  "source": {
+    "title": "Co-operative Societies Act (CAP. 17.02)",
+    "url": "https://ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1973/1973-0015/Co-operativeSocietiesAct_3.pdf"
+  },
+  "default_reason": "Langue du texte de loi de la feuille."
+}

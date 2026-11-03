@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "SB",
+  "name": "Solomon Islands",
+  "name_en": "Solomon Islands",
+  "name_fr": "Îles Salomon",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "SB",
+  "country_name": "Solomon Islands",
+  "country_name_en": "Solomon Islands",
+  "tier": "national",
+  "legal_system": "common_law",
+  "cooperative_type": "registered co-operative society",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Societies Act [Cap 164]",
+      "citation": "Laws of Solomon Islands, 1996 Revised Edition (12 of 1953, as amended to 2 of 1987)",
+      "source_url": "https://commerce.gov.sb/download/cooperative-societies-act-cap164/",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative Societies Act [Cap 164]",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative Societies Act [Cap 164]",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Solomon Islands)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Solomon Islands)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://commerce.gov.sb/download/cooperative-societies-act-cap164/",
+  "examples": []
+}
