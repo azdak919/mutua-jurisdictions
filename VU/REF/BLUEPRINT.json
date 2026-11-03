@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "jurisdiction": "VU",
+  "name": "Vanuatu",
+  "name_en": "Vanuatu",
+  "name_fr": "Vanuatu",
+  "status": "scaffold",
+  "primary_language": "en",
+  "country": "VU",
+  "country_name": "Vanuatu",
+  "country_name_en": "Vanuatu",
+  "tier": "national",
+  "legal_system": "common_law",
+  "cooperative_type": "registered co-operative society",
+  "maintained_by": "Mutua — needs Domain Maintainer",
+  "latest_release": null,
+  "monitored_laws": [
+    {
+      "id": "cooperative_law",
+      "name": "Co-operative Societies Act [CAP. 152]",
+      "citation": "Act 24 of 1982, as amended by Act 10 of 2011 and Act 34 of 2017 (Laws of the Republic of Vanuatu, Consolidated Edition 2018)",
+      "source_url": "https://cooperative.gov.vu/images/docs/152%20Co-operative%20Societies%20Act%20consolided.pdf",
+      "bot_config": null,
+      "governance_doc": "CONCORDANCE.md",
+      "monitored": false
+    }
+  ],
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to Co-operative Societies Act [CAP. 152]",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Co-operative Societies Act [CAP. 152]",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Vanuatu)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Vanuatu)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://cooperative.gov.vu/images/docs/152%20Co-operative%20Societies%20Act%20consolided.pdf",
+  "examples": []
+}
