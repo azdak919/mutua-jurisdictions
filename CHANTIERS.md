@@ -3,6 +3,7 @@
 Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détails dans les issues étiquetées `chantier`.
 
 ## Index
+- [Québec : coopérative de solidarité CIC sans but lucratif conforme au PL 111 — contraintes QC (CIC, art. 148, groupes et tiers de soutien, dévolution, médiation, 50 %, parts privilégiées) et modèles corrigés ; pack ca-qc à reconstruire après fusion](https://github.com/azdak919/mutua-jurisdictions/issues/949)
 - [Nouvelle-Angleterre : lois coopératives propres (MA, ME, CT, VT, NH, RI faits ; CH et PT enrichis)](https://github.com/azdak919/mutua-jurisdictions/issues/924)
 - [Sud des États-Unis : 11 territoires enrichis (DE, MD, VA, WV, NC, SC, OK, FL, KY, LA, DC) ; TN, GA, AL, MS, AR sans source lisible](https://github.com/azdak919/mutua-jurisdictions/issues/927)
 - [Amérique latine : GT, SV, PA, DO, BO, PY, CU ajoutés ; AR, BR, CL, CO, MX, PE, UY, US-PR verts ; HN, NI, CR, VE, HT en relance hebdomadaire](https://github.com/azdak919/mutua-jurisdictions/issues/929)
