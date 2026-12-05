@@ -59,3 +59,6 @@ jobs:
 
       - name: Noms de loi = loi archivée, statuts inchangés
         run: python3 tests/test_law_name_status.py
+
+      - name: Québec — modèles conformes au PL 111 (CIC, ristournes, groupes, dévolution, médiation)
+        run: python3 tests/test_qc_pl111.py

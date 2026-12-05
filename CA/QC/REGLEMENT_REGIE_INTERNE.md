@@ -1,8 +1,8 @@
 # Règlement de régie interne : Coopérative de solidarité
 
 **Juridiction :** Canada > Québec
-**Loi applicable :** Loi sur les coopératives (RLRQ, c. C-67.2)
-**Version :** 1.0
+**Loi applicable :** Loi sur les coopératives (RLRQ, c. C-67.2), telle que modifiée par la L.Q. 2026, c. 1 (projet de loi 111)
+**Version :** 1.1 (5 décembre 2026)
 **Statut :** Modèle
 **Responsable du modèle :** Charles Tison
 
@@ -43,13 +43,13 @@ La Coopérative adopte les pratiques de fonctionnement décrites dans son manuel
 
 La Coopérative regroupe les catégories de membres suivantes :
 
-1. **Membres utilisateurs** — Personnes ou sociétés qui utilisent les services offerts par la Coopérative.
+1. **Membres utilisateurs** — Personnes ou sociétés qui utilisent les services offerts par la Coopérative, réparties en deux groupes : **utilisateurs producteurs** (pour leur profession ou leur entreprise) et **utilisateurs consommateurs** (pour leur usage personnel).
 2. **Membres travailleurs** — Personnes physiques œuvrant au sein de la Coopérative.
 3. **Membres de soutien** — Toute autre personne ou société ayant un intérêt économique, social ou culturel dans l'atteinte de l'objet de la Coopérative.
 
 La Coopérative doit comporter au minimum deux de ces trois catégories.
 
-*(Réf. : art. 226.1)*
+*(Réf. : art. 226.1, art. 226.6 al. 1)*
 
 ## Article 3 — Admission
 
@@ -84,9 +84,9 @@ Tout membre a le droit de :
 3. consulter les livres et registres de la Coopérative conformément à la loi;
 4. proposer des candidatures au Conseil;
 5. soumettre des propositions écrites conformément au processus délibératif de la Coopérative;
-6. recevoir sa part de ristournes, le cas échéant (membres utilisateurs et travailleurs seulement).
+6. recevoir sa part de ristournes, le cas échéant, si les statuts en permettent (membres utilisateurs et travailleurs seulement ; aucune ristourne si les statuts l'interdisent, notamment dans une coopérative d'intérêt collectif).
 
-*(Réf. : art. 4, 38.2, 55–60, 226.1)*
+*(Réf. : art. 4, 38.2, 55–60, 148, 226.8)*
 
 ## Article 5 — Obligations des membres
 
@@ -123,7 +123,7 @@ Le membre visé doit être avisé par écrit des motifs reprochés et avoir l'oc
 
 ### 6.3 Remboursement des parts
 
-En cas de démission ou d'exclusion, la Coopérative rembourse les sommes payées sur les parts sociales du membre, sous réserve des conditions prévues par la loi.
+En cas de démission ou d'exclusion, la Coopérative rembourse les sommes payées sur les parts sociales du membre, sous réserve de l'article 38 de la loi : aucun remboursement si la Coopérative est insolvable ou le deviendrait, si le remboursement est susceptible de porter atteinte à sa stabilité financière ou si elle ne pourrait plus satisfaire à ses engagements envers les tiers qui lui accordent une aide financière. Les parts privilégiées sont remboursées selon leurs conditions d'émission, jamais avant trois ans (art. 48).
 
 *(Réf. : art. 38, 38.1)*
 
@@ -147,9 +147,19 @@ Les modalités de paiement sont les suivantes : [MODALITÉS : comptant à l'adh�
 
 ## Article 8 — Parts privilégiées
 
-Le Conseil peut, par résolution, émettre des parts privilégiées dont les caractéristiques, droits et restrictions sont déterminés au moment de l'émission.
+*À conserver seulement si la Coopérative veut pouvoir émettre des parts privilégiées : le présent article est le règlement qui y autorise le Conseil (art. 46).*
 
-*(Réf. : art. 46)*
+Le Conseil est autorisé à émettre des parts privilégiées à toute personne ou société, sous réserve de la Loi sur les valeurs mobilières (chapitre V-1.1) et des dispenses applicables. Les parts privilégiées :
+
+1. sont nominatives et ne sont transférables qu'avec l'approbation du Conseil ;
+2. ne donnent pas le droit d'être convoqué, d'assister ou de voter à une assemblée générale, ni d'être éligible à une fonction au sein de la Coopérative ;
+3. ne donnent pas le droit d'en obtenir le remboursement ou le rachat avant trois ans de leur émission ;
+4. ont un montant, des privilèges, droits et restrictions et des conditions de rachat, de remboursement et de transfert fixés par résolution du Conseil ; toute modification exige une résolution adoptée séparément aux deux tiers des voix exprimées par les titulaires de chaque catégorie ou série visée ;
+5. ne portent aucun intérêt si les statuts l'interdisent (coopérative sans but lucratif ou d'intérêt collectif, art. 148, ou option municipale).
+
+Chaque année, la Coopérative communique aux titulaires (ou rend disponibles) les renseignements prévus à l'article 49.5 ; pour les membres, ils peuvent être joints à l'avis de convocation de l'assemblée annuelle.
+
+*(Réf. : art. 46, 48, 49, 49.5, 148)*
 
 ## Article 9 — Engagements économiques
 
@@ -248,21 +258,22 @@ Ce processus délibératif précède et éclaire le vote légal. Il ne le rempla
 
 Le Conseil est composé de [NOMBRE] administrateurs élus par l'Assemblée.
 
-La composition du Conseil reflète la diversité des catégories de membres. Le nombre d'administrateurs élus parmi les membres de soutien ne peut excéder le tiers du nombre total d'administrateurs.
+La composition du Conseil reflète la diversité des catégories de membres. Le nombre d'administrateurs élus parmi les membres de soutien et les personnes visées au paragraphe 1° du deuxième alinéa de l'article 81 et à l'article 81.1 ne peut excéder le tiers du nombre total d'administrateurs (au plus 1 sur 5, 2 sur 7, 3 sur 9).
 
-*(Réf. : art. 76, 80, 226.6)*
+*(Réf. : art. 80, 226.6 al. 3)*
 
 ### 15.1 Élection par groupe
 
-Pour l'élection des administrateurs, les membres sont divisés en groupes correspondant aux catégories de membres. Chaque groupe élit le nombre d'administrateurs suivant :
+Pour l'élection des administrateurs, les membres sont divisés en groupes. Chaque groupe présent dans la Coopérative élit au moins un administrateur :
 
-| Catégorie | Nombre d'administrateurs |
+| Groupe | Nombre d'administrateurs |
 |---|---|
-| Membres utilisateurs | [NOMBRE] |
-| Membres travailleurs | [NOMBRE] |
-| Membres de soutien | [NOMBRE] (max. 1/3 du total) |
+| Utilisateurs producteurs | [NOMBRE, au moins 1 si le groupe existe] |
+| Utilisateurs consommateurs | [NOMBRE, au moins 1 si le groupe existe] |
+| Membres travailleurs | [NOMBRE, au moins 1 si le groupe existe] |
+| Membres de soutien | [NOMBRE, au moins 1 si le groupe existe ; avec les administrateurs visés aux art. 81 al. 2 par. 1° et 81.1, au plus le tiers du total] |
 
-*(Réf. : art. 83)*
+*(Réf. : art. 83, art. 226.6 al. 1 à 3)*
 
 ### 15.2 Élection
 
@@ -319,6 +330,10 @@ Le Conseil peut constituer des comités pour l'assister dans l'exercice de ses f
 
 Les comités rendent compte au Conseil. Ils n'ont pas de pouvoir décisionnel autonome sauf délégation expresse du Conseil.
 
+Le comité exécutif, s'il est constitué (conseil d'au moins six membres), et les comités d'administrateurs reflètent la diversité des membres ; les membres de soutien n'y forment pas plus du tiers.
+
+*(Réf. : art. 107, 108.1)*
+
 ---
 
 # TITRE VI — FONCTIONNEMENT
@@ -358,11 +373,22 @@ En cas de différend entre membres, ou entre un membre et la Coopérative, les p
 2. **Médiation interne** par un administrateur non impliqué dans le différend.
 3. **Arbitrage par le Conseil** selon une procédure écrite qui permet à chaque partie d'être entendue.
 
-### 26.2 Médiation externe
+### 26.2 Médiation (règlement exigé par l'article 54.1)
 
-Si le processus interne ne permet pas de résoudre le différend, les parties peuvent recourir à la médiation conformément aux modalités prévues par la loi.
+Le présent article constitue le règlement déterminant les modalités de recours à la médiation pour les différends entre la Coopérative et un membre ou un membre auxiliaire. La Coopérative l'adopte dans l'année qui suit sa constitution.
 
-*(Réf. : art. 54.1)*
+1. **Champ.** Tout différend entre la Coopérative et un membre ou un membre auxiliaire, sauf les recours urgents devant un tribunal.
+2. **Demande.** Une partie transmet à l'autre une demande écrite de médiation qui résume le différend. L'autre partie répond par écrit dans les [15] jours.
+3. **Choix de la personne médiatrice.** Les parties choisissent ensemble, dans les [15] jours de la réponse, une personne médiatrice neutre et indépendante (par exemple une personne accréditée ou proposée par la fédération ou la coopérative de développement régional). À défaut d'entente, [le Conseil propose trois noms et le membre en choisit un].
+4. **Déroulement.** La médiation commence dans les [30] jours de la nomination et dure au plus [60] jours, sauf prolongation convenue par écrit.
+5. **Coûts.** Les honoraires de la personne médiatrice sont assumés [par la Coopérative / à parts égales]. Chaque partie assume ses autres frais.
+6. **Confidentialité.** Ce qui est dit ou écrit pendant la médiation est confidentiel et ne peut servir de preuve, sauf entente contraire ou exception prévue par la loi.
+7. **Issue.** Une entente est consignée par écrit et signée par les parties. À défaut d'entente, chaque partie conserve ses recours.
+8. **Rapport.** Le rapport annuel indique le nombre de médiations engagées et terminées, sans renseignement nominatif.
+
+*Coopérative constituée avant le 24 février 2026, autre qu'une coopérative d'habitation, sans règlement de médiation en vigueur à cette date : adopter ce règlement avant le 24 février 2027.*
+
+*(Réf. : art. 54.1 ; L.Q. 2026, c. 1, art. 171)*
 
 ---
 
@@ -387,16 +413,24 @@ La Coopérative constitue et maintient une réserve générale conformément à 
 
 ## Article 29 — Ristournes
 
-Les trop-perçus ou excédents, après affectation à la réserve, peuvent être attribués en ristournes :
+*Si les statuts interdisent la ristourne (coopérative sans but lucratif ou d'intérêt collectif, art. 148), remplacer cet article par : « Conformément à ses statuts, la Coopérative n'attribue aucune ristourne et ne verse aucun intérêt sur les parts privilégiées émises aux membres. Les trop-perçus ou excédents sont versés à la réserve générale. »*
+
+Si les statuts le permettent, les trop-perçus ou excédents, après affectation à la réserve, peuvent être attribués en ristournes :
 
 1. aux membres utilisateurs, au prorata des opérations effectuées avec la Coopérative;
-2. aux membres travailleurs, au prorata de la rémunération reçue.
+2. aux membres travailleurs, en fonction du volume de travail effectué (revenu, heures ou autre mesure fixée par règlement).
 
-Les membres de soutien n'ont pas droit à la ristourne.
+Aucune ristourne ne peut être attribuée aux membres de soutien.
 
 L'attribution des ristournes est décidée par l'Assemblée sur recommandation du Conseil.
 
-*(Réf. : art. 4 par. 5, art. 143–146, art. 226.1)*
+*(Réf. : art. 4 par. 5°, art. 143–149, art. 148, art. 226.8)*
+
+## Article 29.1 — Opérations avec les membres
+
+Le Conseil suit la proportion des opérations effectuées avec les membres (au moins 50 %), calculée distinctement pour les membres utilisateurs (ventes et revenus de services) et les membres travailleurs (rémunérations payées), et la présente dans le rapport annuel. Dans une coopérative d'intérêt collectif, la proportion suit le règlement du gouvernement applicable ; si elle n'est pas atteinte, le rapport annuel en explique les raisons.
+
+*(Réf. : art. 128.1, 128.2 ; Règlement d'application (RLRQ, c. C-67.2, r. 1), art. 16 et 17)*
 
 ## Article 30 — Vérification
 

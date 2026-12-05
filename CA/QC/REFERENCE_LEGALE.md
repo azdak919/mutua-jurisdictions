@@ -2,7 +2,7 @@
 
 **Juridiction :** Canada > Québec
 **Source :** [Loi sur les coopératives (RLRQ, c. C-67.2)](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.2)
-**Dernière vérification manuelle :** 2026-04-13
+**Dernière vérification manuelle :** 2026-12-05 (art. 16.1, 54.1, 128.1, 148, 183.10, 226.6, 226.8 ; L.Q. 2026, c. 1)
 **Version de la loi :** Modifiée le 24 février 2026 (mise à jour en cours sur Québec.ca)
 
 > **Note linguistique :** Ce document est rédigé en français car il constitue une référence directe à une loi québécoise. Les termes juridiques sont ceux de la loi d'origine.
@@ -66,9 +66,9 @@ Les articles suivants nécessitent une attention particulière car ils imposent 
 
 | Enjeu | Détail |
 |---|---|
-| **Loi** | Les trop-perçus/excédents sont affectés à la réserve et à l'attribution de ristournes aux membres au prorata des opérations effectuées. (Art. 4, par. 5; Art. 143–146) |
+| **Loi** | Les trop-perçus/excédents sont affectés à la réserve et, le cas échéant, à l'attribution de ristournes aux membres au prorata des opérations effectuées. (Art. 4, par. 5°; Art. 143–149) Une coopérative peut, par ses statuts, s'interdire d'attribuer une ristourne et de verser un intérêt sur les parts privilégiées émises aux membres, puis se déclarer à but non lucratif (art. 148 al. 1). Une coopérative d'intérêt collectif (CIC) **doit** s'interdire l'un et l'autre (art. 148 al. 2). |
 | **CORE** | Le CORE ne traite pas explicitement des ristournes. |
-| **Adaptation** | Les statuts de la coopérative doivent prévoir les modalités d'attribution des ristournes conformément à la loi. La portion des excédents provenant d'opérations avec des non-membres doit obligatoirement être versée à la réserve. |
+| **Adaptation** | Les statuts prévoient soit les modalités d'attribution des ristournes conformément à la loi, soit l'interdiction de ristourne (obligatoire pour une CIC). Le compilateur bloque la combinaison CIC + ristournes. La portion des excédents provenant d'opérations avec des non-membres doit obligatoirement être versée à la réserve. |
 
 ### 4.4 Adhésion liée à l'utilisation des services
 
@@ -83,9 +83,25 @@ Les articles suivants nécessitent une attention particulière car ils imposent 
 
 | Enjeu | Détail |
 |---|---|
-| **Loi** | Une coopérative de solidarité doit comporter au moins deux des trois catégories : utilisateurs, travailleurs, membres de soutien. Les membres de soutien n'ont pas droit à la ristourne. (Art. 226.1) |
+| **Loi** | Une coopérative de solidarité doit comporter au moins deux des trois catégories : utilisateurs, travailleurs, membres de soutien (art. 226.1). Les utilisateurs producteurs, les utilisateurs consommateurs, les travailleurs et les membres de soutien forment des groupes distincts, chacun élit au moins un administrateur, et les administrateurs de soutien (avec ceux des art. 81 al. 2 par. 1° et 81.1) ne dépassent pas le tiers du conseil (art. 226.6). Aucune ristourne ne peut être attribuée aux membres de soutien (art. 226.8 al. 3). |
 | **CORE** | Le CORE ne distingue pas de catégories de membres. |
 | **Adaptation** | Si l'implémentation est une coopérative de solidarité, la structure de rôles (ROLES.md) doit être croisée avec les catégories légales de membres. |
+
+### 4.5.1 Exploitation dans l'intérêt d'une collectivité (CIC)
+
+| Enjeu | Détail |
+|---|---|
+| **Loi** | Les statuts peuvent indiquer que la coopérative est exploitée, en plus, dans l'intérêt d'une collectivité qu'ils déterminent (art. 3 al. 2, art. 9 par. 4°). Seule une telle coopérative peut s'identifier comme coopérative d'intérêt collectif et inscrire « CIC » dans son nom (art. 16.1). Elle doit s'interdire ristourne et intérêt sur les parts privilégiées émises aux membres (art. 148 al. 2). |
+| **Adaptation** | Statuts type, art. 3.1 et art. 10 option B. Le compilateur exige la clause de collectivité dès que le nom contient « CIC ». |
+
+### 4.5.2 Opérations avec les membres, médiation et parts privilégiées
+
+| Enjeu | Détail |
+|---|---|
+| **Opérations avec les membres** | Au moins 50 % des opérations totales (art. 128.1 ; r. 1, art. 16), calculé distinctement pour utilisateurs et travailleurs dans une coopérative de solidarité (art. 128.1 al. 2 ; r. 1, art. 17). CIC : modalités fixées par règlement du gouvernement ; écart expliqué dans le rapport annuel (art. 128.1 al. 3). |
+| **Médiation** | Règlement obligatoire sur les modalités de recours à la médiation, adopté dans l'année suivant la constitution (art. 54.1) ; avant le 24 février 2027 pour une coopérative constituée avant le 24 février 2026, sauf coopérative d'habitation (L.Q. 2026, c. 1, art. 171). |
+| **Parts privilégiées** | Règlement habilitant, parts nominatives, transfert approuvé par le conseil (art. 46) ; aucun droit de remboursement avant 3 ans (art. 48) ; aucun droit de convocation, de vote ni d'éligibilité (art. 49) ; information annuelle (art. 49.5) ; Loi sur les valeurs mobilières. |
+| **Liquidation** | Solde de l'actif dévolu à une coopérative, une fédération, une confédération ou au CQCM, à défaut au CQCM (art. 183.10, 183.11). |
 
 ### 4.6 Succession et continuité
 
