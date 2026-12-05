@@ -77,7 +77,7 @@
 |---|---|---|---|
 | Réserve impartageable | 10 % de l'excédent, jusqu'à 50 % du capital | art. 146 : au moins 10 % des trop-perçus à la réserve générale, plus 10 % à la réserve ou en ristournes en parts, tant que l’avoir est inférieur à 40 % des dettes ; la réserve n’est jamais partagée (art. 143–145) | 10 % au moins à la réserve (art. 146), le reste selon la loi |
 | Blocage des actifs, conversion aux 3/4 | oui | imposé : le solde de l’actif est dévolu à une coopérative, une fédération, une confédération ou au CQCM (art. 183.10–183.11 ; art. 185.3 et 192) | règle de la loi (art. 183.10) |
-| Rachat des parts | valeur nominale, 3 ans, 10 %/an, suspension | la loi peut imposer d'autres délais ou limites | la règle la plus exigeante |
+| Rachat des parts | valeur nominale, 3 ans visés, 10 %/an, suspension | parts de qualification : remboursement sous réserve de l'art. 38 (solvabilité, stabilité financière, engagements envers les bailleurs) ; parts privilégiées : aucun droit de remboursement avant 3 ans (art. 48) | la règle la plus exigeante ; aucun délai maximal garanti |
 | AGA, formation, conflits, conflits d'intérêts | voir REGLEMENT_REGIE_INTERNE.md | délais légaux s'ils sont plus courts | la règle la plus exigeante |
 
 Sources de la recherche : `mutua-studio/docs/SOURCES-SURVIE.md`.
