@@ -3,7 +3,7 @@
 Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détails dans les issues étiquetées `chantier`.
 
 ## Index
-- [Québec PL 111 : données fusionnées (#950) ; registre et manifeste régénérés (PR à fusionner) ; pack Studio reconstruit](https://github.com/azdak919/mutua-jurisdictions/issues/949)
+- [Québec PL 111 : données (#950) et registre (#951) fusionnés ; pack Studio en ligne (#281)](https://github.com/azdak919/mutua-jurisdictions/issues/949)
 - [Nouvelle-Angleterre : lois coopératives propres (MA, ME, CT, VT, NH, RI faits ; CH et PT enrichis)](https://github.com/azdak919/mutua-jurisdictions/issues/924)
 - [Sud des États-Unis : 11 territoires enrichis (DE, MD, VA, WV, NC, SC, OK, FL, KY, LA, DC) ; TN, GA, AL, MS, AR sans source lisible](https://github.com/azdak919/mutua-jurisdictions/issues/927)
 - [Amérique latine : GT, SV, PA, DO, BO, PY, CU ajoutés ; AR, BR, CL, CO, MX, PE, UY, US-PR verts ; HN, NI, CR, VE, HT en relance hebdomadaire](https://github.com/azdak919/mutua-jurisdictions/issues/929)
