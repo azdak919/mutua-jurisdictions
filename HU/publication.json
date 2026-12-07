@@ -1,7 +1,3 @@
 {
-  "visible_in_studio": false,
-  "soon_reason": {
-    "fr": "Tentative du 2026-11-09 : le portail officiel njt.hu répond de nouveau, mais renvoie une erreur de serveur (HTTP 500) au lieu du texte de la loi V de 2013 (Code civil). L’archive repose donc toujours sur une consolidation privée (net.jogtar.hu) et ne peut pas encore être vérifiée contre le texte officiel. Nouvel essai prévu.",
-    "en": "Attempt of 2026-11-09: the official portal njt.hu responds again, but returns a server error (HTTP 500) instead of the text of Act V of 2013 (Civil Code). The archive therefore still relies on a private consolidation (net.jogtar.hu) and cannot yet be checked against the official text. A retry is planned."
-  }
+  "visible_in_studio": true
 }

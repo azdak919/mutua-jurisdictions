@@ -16,4 +16,4 @@ Local law always wins. Never paste another jurisdiction’s statute text.
 
 ## Get support
 
-[International Cooperative Alliance](https://ica.coop/)
+[Országos Szövetkezeti Tanács (OSZT)](https://oszt.hu/)
