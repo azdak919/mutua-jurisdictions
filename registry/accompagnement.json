@@ -464,9 +464,9 @@
       "reserve_cap": "capital"
     },
     "hu": {
-      "name": "International Cooperative Alliance",
-      "name_en": "International Cooperative Alliance",
-      "url": "https://ica.coop/",
+      "name": "Országos Szövetkezeti Tanács (OSZT)",
+      "name_en": "National Council of Cooperatives (OSZT)",
+      "url": "https://oszt.hu/",
       "level": "national",
       "leaf_path": "HU",
       "reserve_min_pct": 10,
