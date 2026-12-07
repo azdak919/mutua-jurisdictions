@@ -29,7 +29,7 @@ Article numbers refer to the official text linked above; see [`ARCHIVE_LOI.md`](
 
 | Clause | Mutua default | Law | Rule applied |
 |---|---|---|---|
-| Indivisible reserve | 10% of surplus, up to 50% of capital | No legal reserve in the Civil Code; a community fund (közösségi alap) may be created and is not divisible among members (§ 3:334(1)) | Mutua default: 10% to the community fund, up to half of capital |
+| Indivisible reserve | 10% of surplus, up to 50% of capital | No percentage reserve in the Civil Code. A community fund (közösségi alap) may be created and is not divisible among members (§ 3:334(1)). Act X of 2006 (in force 2026-01-01, consulted 2026-12-07) does not add a general reserve for the ordinary szövetkezet; its mandatory funds apply only to special forms this leaf does not offer | Mutua default: 10% to the community fund, up to half of capital |
 | Asset lock, conversion at 3/4 | yes | Imposed for the community fund: on conversion or dissolution without successor, after creditors are paid, it goes to the organisation named in the statutes (§ 3:334(2)) | Imposed by § 3:334(2) for the community fund; the statutes name the recipient |
 | Share redemption | par value, 3 years, 10%/year, suspension | contribution repaid within 3 months, capital share within 8 years after membership ends (§ 3:361) | the stricter rule |
 | Annual meeting, training, disputes, conflicts of interest | see REGLEMENT_REGIE_INTERNE.md | the general meeting meets at least once a year (§ 3:336(1)) | the stricter rule |
