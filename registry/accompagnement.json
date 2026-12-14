@@ -563,6 +563,16 @@
       "reserve_law": null,
       "reserve_cap": "half"
     },
+    "lt": {
+      "name": "Lietuvos kooperatyvų sąjunga (Lietkoopsąjunga)",
+      "name_en": "Lithuanian Union of Co-operative Societies (Lietkoopsąjunga)",
+      "url": "https://www.lvks.lt/",
+      "level": "national",
+      "leaf_path": "LT",
+      "reserve_min_pct": 10,
+      "reserve_law": "Kooperatinių bendrovių (kooperatyvų) įstatymas, 12 str. 3 d.",
+      "reserve_cap": "half"
+    },
     "lu": {
       "name": "Union luxembourgeoise de l’économie sociale et solidaire (ULESS)",
       "name_en": "Luxembourg Union of the Social and Solidarity Economy (ULESS)",
