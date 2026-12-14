@@ -1,7 +1,3 @@
 {
-  "visible_in_studio": false,
-  "soon_reason": {
-    "fr": "Source officielle inaccessible pour l’instant : e-seimas.lrs.lt et e-tar.lt renvoie une vérification anti-robot ou une erreur de connexion. Aucune archive de la loi n’est publiée sans texte officiel. Nouvel essai prévu.",
-    "en": "Official source unreachable for now: e-seimas.lrs.lt and e-tar.lt returns an anti-bot check or a connection error. No archive of the Act is published without an official text. A retry is planned."
-  }
+  "visible_in_studio": true
 }
