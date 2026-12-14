@@ -17,15 +17,40 @@
   "monitored_laws": [
     {
       "id": "cooperative_law",
-      "name": "Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymas — Law on Cooperative Societies",
-      "citation": "Nr. I-164",
-      "source_url": "https://e-seimas.lrs.lt/",
+      "name": "Lietuvos Respublikos kooperatinių bendrovių (kooperatyvų) įstatymas",
+      "citation": "Nr. I-164, suvestinė redakcija galiojanti nuo 2025-07-01",
+      "source_url": "https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.5474",
       "bot_config": null,
-      "governance_doc": null,
+      "governance_doc": "CONCORDANCE.md",
       "monitored": false
     }
   ],
-  "governance_documents": [],
-  "notes": "National. Official text: https://e-seimas.lrs.lt/",
+  "governance_documents": [
+    {
+      "file": "CONCORDANCE.md",
+      "title": "Concordance — Mutua to the Law on Cooperative Societies",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "ARCHIVE_LOI.md",
+      "title": "Article-by-article archive — Law on Cooperative Societies",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "STATUTS_TYPE.md",
+      "title": "Articles template (Lithuania)",
+      "language": "en",
+      "bot_counterpart": null
+    },
+    {
+      "file": "REGLEMENT_REGIE_INTERNE.md",
+      "title": "By-laws template (Lithuania)",
+      "language": "en",
+      "bot_counterpart": null
+    }
+  ],
+  "notes": "National. Official text: https://e-seimas.lrs.lt/portal/legalAct/lt/TAD/TAIS.5474",
   "examples": []
 }
