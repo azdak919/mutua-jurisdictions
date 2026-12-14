@@ -1,7 +1,7 @@
 {
   "visible_in_studio": false,
   "soon_reason": {
-    "fr": "Tentative du 2026-11-02 : une source officielle consolidée existe, le portail national de codification kodiko.gr (Secrétariat général des affaires juridiques et parlementaires), qui publie la loi n° 1667/1986 à jour ; mais son texte ne se charge que par un script de navigateur protégé (l’accès direct renvoie une erreur 401). L’archive, qui repose pour l’instant sur une consolidation privée, ne peut donc pas encore être vérifiée contre ce texte. Nouvel essai prévu.",
-    "en": "Attempt of 2026-11-02: an official consolidated source exists, the national codification portal kodiko.gr (General Secretariat for Legal and Parliamentary Affairs), which publishes Law 1667/1986 as amended; but its text only loads through a protected browser script (direct access returns a 401 error). The archive, which currently relies on a private consolidation, cannot yet be checked against that text. A retry is planned."
+    "fr": "Tentative du 2026-12-14 : kodiko.gr répond en page d'accueil ; la recherche ne livre pas le texte de la loi n° 1667/1986, qui ne se charge que par un script. et.gr n'a pas répondu (délai dépassé). L'archive, qui repose pour l'instant sur une consolidation privée, ne peut donc pas encore être vérifiée contre ce texte. Nouvel essai prévu.",
+    "en": "Attempt of 2026-12-14: kodiko.gr responds with its home page; the search does not return the text of Law 1667/1986, which only loads through a script. et.gr did not respond (timed out). The archive, which currently relies on a private consolidation, cannot yet be checked against that text. A retry is planned."
   }
 }

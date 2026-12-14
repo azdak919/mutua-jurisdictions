@@ -1,7 +1,7 @@
 {
   "visible_in_studio": false,
   "soon_reason": {
-    "fr": "Aucun texte consolidé officiel de la loi bulgare n’est disponible librement : l’archive repose pour l’instant sur une consolidation privée.",
-    "en": "No official consolidated text of the Bulgarian act is freely available: the archive currently relies on a private consolidation."
+    "fr": "Tentative du 2026-12-14 : dv.parliament.bg répond (liste des numéros du Journal officiel), ce n'est pas une consolidation ; lex.bg renvoie HTTP 403. Aucun texte consolidé officiel de la loi bulgare n'est disponible librement : l'archive repose pour l'instant sur une consolidation privée. Nouvel essai prévu.",
+    "en": "Attempt of 2026-12-14: dv.parliament.bg responds (the Official Gazette issue list), which is not a consolidation; lex.bg returns HTTP 403. No official consolidated text of the Bulgarian act is freely available: the archive currently relies on a private consolidation. A retry is planned."
   }
 }
