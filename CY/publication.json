@@ -1,7 +1,7 @@
 {
   "visible_in_studio": false,
   "soon_reason": {
-    "fr": "Le texte consolidé utilisé (CyLaw, barreau de Chypre) n’est pas officiel : la publication attend une vérification sur le Journal officiel.",
-    "en": "The consolidated text used (CyLaw, Cyprus Bar Association) is not official: publication awaits a check against the Official Gazette."
+    "fr": "Tentative du 2026-12-14 : cylaw.org et gov.cy renvoient HTTP 403 ; l'imprimerie officielle (mof.gov.cy) renvoie HTTP 500. Le texte consolidé utilisé (CyLaw, barreau de Chypre) n'est pas officiel : la publication attend une vérification sur le Journal officiel. Nouvel essai prévu.",
+    "en": "Attempt of 2026-12-14: cylaw.org and gov.cy return HTTP 403; the government printing office (mof.gov.cy) returns HTTP 500. The consolidated text used (CyLaw, Cyprus Bar Association) is not official: publication awaits a check against the Official Gazette. A retry is planned."
   }
 }
