@@ -6,7 +6,7 @@
 | Analyses, concordances, lexiques, documentation | CC-BY-4.0 |
 | Scripts, registre, schémas | Apache-2.0 |
 
-Titulaire : azdak919. Textes complets : [`LICENSE`](./LICENSE) (Apache-2.0) et [`LICENSES/`](./LICENSES/). Description REUSE : [`REUSE.toml`](./REUSE.toml).
+Titulaire : Charles Tison. Textes complets : [`LICENSE`](./LICENSE) (Apache-2.0) et [`LICENSES/`](./LICENSES/). Description REUSE : [`REUSE.toml`](./REUSE.toml).
 
 **Modèles en CC BY-SA 4.0 (copyleft) :** une coopérative peut copier, modifier et adopter sa charte ou ses statuts. En retour, elle garde la mention « Mutua · CC BY-SA 4.0 » et, si elle publie une version modifiée du modèle, la partage sous la même licence. Texte : https://creativecommons.org/licenses/by-sa/4.0/deed.fr
 
