@@ -93,3 +93,30 @@ shares of stock evidencing membership and may issue, to members or
 others, shares of stock of a different class or classes not evidencing
 membership.
 ```
+
+### § 11 Certificate of incorporation; contents
+
+Source: <https://www.nysenate.gov/legislation/laws/CCO/11> (texte officiel relu dans la copie archivée de la page du Sénat de l’État de New York du 23 août 2025, la page en direct répondant par un défi Cloudflare)
+
+```text
+§ 11. Five or more persons may form a corporation, under this chapter, by making, acknowledging and filing a certificate of incorporation which shall state:
+1. Its name. The name shall include the word "Cooperative."
+2. Its purposes, as permitted by this chapter.
+3. Its duration.
+4. The city, village or town and the county in which its office is to be located.
+5. The names and post office addresses of its incorporators.
+6. The number of its directors, or that the number of directors shall be within a stated minimum and maximum as the by-laws may from time to time provide. In either case, the number shall be not less than five.
+7. The names and post office addresses of the directors until the first annual meeting.
+8. Whether organized with or without capital stock. If organized with stock, the total amount thereof, the total number, if any, of the shares without par value, and the total number and par value of any shares having a par value. If the shares are to be classified, the number of shares to be included in each class and all of the designations, preferences, privileges, and voting rights or restrictions and qualifications of the shares of each class.
+9. That all of the subscribers are of full age; that at least two-thirds of them are citizens of the United States; that at least one of them is a resident of the state of New York; and that of the persons named as directors at least one is a citizen of the United States and a resident of the state of New York.
+10. A designation of the secretary of state as agent of the corporation upon whom process against it may be served and the post office address within or without this state to which the secretary of state shall mail a copy of any process against it served upon him.
+11. If the corporation is to have a registered agent, his name and address within this state and a statement that the registered agent is to be the agent of the corporation upon whom process against it may be served.
+```
+
+### § 13 Purposes for which general cooperative corporations may be formed
+
+Source: <https://www.nysenate.gov/legislation/laws/CCO/13> (texte officiel relu dans la copie archivée de la page du Sénat de l’État de New York du 13 septembre 2025, la page en direct répondant par un défi Cloudflare)
+
+```text
+§ 13. Purposes for which general cooperative corporations may be formed. A cooperative corporation may be created under this chapter primarily for mutual help, not conducted for profit, for the purposes of assisting its members, including other cooperatives with which it is affiliated, by performing services connected with the purchase, financing, production, manufacture, warehousing, cultivating, harvesting, preservation, drying, processing, cleansing, canning, blending, packing, grading, storing, handling, utilization, shipping, marketing, merchandising, selling, financing or otherwise disposing of the agricultural and food products of its members or of any by-products thereof, including livestock waste or other organic agricultural wastes and the capture of methane and other gases for the generation and use or sale of energy, as defined in section 1-103 of the energy law, or connected with the acquisition for its members of labor, supplies and articles of common use, including livestock, equipment, machinery, food products, family or other household and personal supplies, to be used or consumed by the members, their families or guests, or for carrying on any other household operation or educational work in home economics and cooperation by or for its members, or for buying, selling or leasing homes or farms for its members, or building or conducting housing or eating places cooperatively, or for furnishing medical expense indemnity, dental expense indemnity, or hospital services to persons who become subscribers under contracts with such corporations in the manner provided in article forty-three of the insurance law, or for the purpose of organizing agency or credit corporations as provided in article seven of this chapter, but a corporation so organized as a credit corporation shall not have power to engage in any other activities. A certificate of incorporation, which includes the purpose of carrying on educational work, shall have attached thereto the consent of the commissioner of education. A worker cooperative may be formed for any lawful business purpose and may be conducted for profit.
+```
