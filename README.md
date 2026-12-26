@@ -1,62 +1,40 @@
-# Mutua Jurisdictions (`mutua-jurisdictions`)
+# Mutua Jurisdictions
 
-Local-law modules for Mutua. Each leaf (e.g. `CA/QC`) is an isolated unit for maintainers and tooling.
+Modules de droit local de l’écosystème Mutua. Chaque feuille de juridiction (par exemple `CA/QC` ou `FR`) forme une unité autonome contenant les règles, concordances, modèles et références officielles propres à son territoire.
 
-**GitHub owner:** `azdak919`
+- **Portail Mutua :** <https://azdak919.github.io/mutua/> ([dépôt](https://github.com/azdak919/mutua))
+- **Tableau de bord des juridictions :** <https://azdak919.github.io/mutua/forge.html#jurisdictions>
 
-**Dashboard :** [vue Juridictions dans Mutua Forge](https://azdak919.github.io/mutua/forge.html#jurisdictions)
+## Contenu du dépôt
 
-## Fonctionnalités (v1.0.0)
+- **155 territoires couverts**, incluant les 17 communautés autonomes espagnoles ainsi que les provinces, États et Länder dotés de leur propre loi sur les coopératives.
+- **Lois archivées article par article**, avec la source et le lien officiel (voir `registry/sources.json`).
+- **Minimums légaux vérifiés** (convocation, quorum, conseil) et modèles de statuts, chartes et règlements de régie interne.
+- **Publication contrôlée :** seul le fichier `<J>/publication.json` masque un territoire dans l’Atlas et Mutua Studio.
 
-- **155 territoires** dans l'Atlas, dont les 17 communautés autonomes espagnoles et les provinces, États et Länder qui ont leur propre loi ; chacun affiche « Prêt » ou « En test ». Seul `<J>/publication.json` masque un territoire.
-- **Questionnaire d'orientation** : 6 à 10 questions, recommande le type de coop permis par la loi locale.
-- **Interface multilingue** : s'ouvre dans la langue de la juridiction ; 38 langues, droite à gauche pour l'arabe et l'hébreu ; anglais et français en option.
-- **Documents dans la langue de la juridiction** (fr, en, es, de, it, nl, pt ; d'autres suivent), annexes en français et en anglais en option.
-- **Avis juridique unique en page 2**, dans la langue de la juridiction, puis en français, puis en anglais.
-- **Minimums légaux** (convocation, quorum, conseil) et **fondateurs nommés** avec signatures.
-- **Lois archivées article par article**, avec la source et le lien officiel.
-- **Audit PDF automatique** de toutes les juridictions en CI.
-- **Basecoat + Tailwind CSS v4**.
-- Auteur : **Charles Tison** <charles@tison.pro>. Historique : [CHANGELOG.md](./CHANGELOG.md).
+Historique des versions : [`CHANGELOG.md`](./CHANGELOG.md).
 
-## Layout
+## Structure du dépôt
 
-Jurisdiction leaves at repository root (`CA/QC`, `FR`, …), plus:
+Les feuilles de juridiction se trouvent à la racine du dépôt (`CA/QC`, `FR`, `BE`, etc.), accompagnées des répertoires suivants :
 
-- `registry/registry.json` — **canonical Atlas catalogue** (not a source of legal rules)
-- `registry/registry.json (catalogue) + leaf REF/BLUEPRINT.json` — machine map of leaves
-- `TEMPLATE/` — new leaf skeleton
-- `releases/` — versioned jurisdiction release notes
-- `PROMPTS/` — low-token maintainer prompts
+- `registry/registry.json` : catalogue canonique de l’Atlas (index technique, pas une source de règles juridiques).
+- `TEMPLATE/` : squelette d’une nouvelle feuille de juridiction.
+- `releases/` : notes de version des juridictions.
+- `PROMPTS/` : gabarits concis pour les mainteneurs.
 
-Legal truth lives in each leaf folder. Packs are derived projections built by `mutua-ops`.
+La vérité juridique réside dans chaque feuille de juridiction. Les paquets consommés par Mutua Studio sont des projections dérivées générées par `mutua-ops`.
 
-## Grades (S0–S3)
+## Écosystème
 
-Studio and the hub must display grades honestly. S0/S1 are never “ready to file”.
-
-## Ecosystem
-
-- Hub + SOUL: https://github.com/azdak919/mutua  
-- Standard: https://github.com/azdak919/mutua-spec  
-- Studio: https://github.com/azdak919/mutua-studio  
-- Ops: https://github.com/azdak919/mutua-ops  
-
-## License
-
-| Content | License |
-|---------|---------|
-| Concordances, analyses, lexicons, docs | CC-BY-SA-4.0 |
-| Blank templates for adaptation | CC-BY-4.0 |
-| Scripts | MPL-2.0 |
-| Technical schemas | Apache-2.0 |
-| Official statute texts / third-party | source rights + notices |
-
-See [`LICENSE.md`](./LICENSE.md) and the hub matrix: [LICENSING.md](https://github.com/azdak919/mutua/blob/main/LICENSING.md).
+- **Portail et principes (SOUL) :** [`mutua`](https://github.com/azdak919/mutua)
+- **Standard :** [`mutua-spec`](https://github.com/azdak919/mutua-spec)
+- **Application fondateur :** [`mutua-studio`](https://github.com/azdak919/mutua-studio)
+- **Projections et outillage :** [`mutua-ops`](https://github.com/azdak919/mutua-ops)
 
 ## Validation locale
 
-Depuis un checkout où les cinq dépôts sont voisins :
+Depuis un répertoire parent où les dépôts de l’écosystème sont côte à côte :
 
 ```bash
 python3 ../mutua-ops/scripts/build_pack_projections.py
@@ -64,8 +42,21 @@ python3 ../mutua-ops/scripts/build_global_registry_and_packs.py
 python3 ../mutua-ops/scripts/test_registry_packs.py
 ```
 
-Ce dépôt possède les sources locales et le Registry canonique; il ne possède ni l’interface Atlas ni les projections distribuées. Responsabilité et contact : owner `azdak919`, revue dans [CONTRIBUTING.md](./CONTRIBUTING.md).
+## Contribution
+
+Voir [`CONTRIBUTING.md`](./CONTRIBUTING.md). Tous les commits exigent une signature DCO (`git commit -s`).
+
+## Licence
+
+| Contenu | Licence | Référence |
+| --- | --- | --- |
+| Scripts, registre et schémas | Apache-2.0 | [`LICENSE`](./LICENSE) |
+| Modèles de charte, de statuts et de règlement (`STATUTS_TYPE.md`, `REGLEMENT_REGIE_INTERNE.md`, `form_options.json`, `TEMPLATE/`) | CC-BY-SA-4.0 | [`LICENSES/CC-BY-SA-4.0.txt`](./LICENSES/CC-BY-SA-4.0.txt) |
+| Analyses, concordances, lexiques et documentation | CC-BY-4.0 | [`LICENSES/CC-BY-4.0.txt`](./LICENSES/CC-BY-4.0.txt) |
+| Textes de loi cités ou archivés | Droits de l’éditeur officiel | `registry/sources.json` |
+
+Détails locaux : [`LICENSE.md`](./LICENSE.md). Matrice complète de l’écosystème : [`LICENSING.md`](https://github.com/azdak919/mutua/blob/main/LICENSING.md).
 
 ## Auteur
 
-Mutua est une œuvre de **Charles Tison** (© 2026). Le dépôt est hébergé par le compte GitHub `azdak919`. Coordonnées : [charles@tison.pro](mailto:charles@tison.pro) (voir `AUTHORS`).
+Mutua est une œuvre de **Charles Tison** (© 2026). Le dépôt est hébergé sur le compte GitHub `azdak919`. Coordonnées : [charles@tison.pro](mailto:charles@tison.pro) (voir [`AUTHORS`](./AUTHORS)).
