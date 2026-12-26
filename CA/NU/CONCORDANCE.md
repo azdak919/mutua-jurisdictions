@@ -38,3 +38,9 @@ Section numbers refer to the official text linked above; see [`ARCHIVE_LOI.md`](
 | Annual meeting, training, disputes, conflicts of interest | see REGLEMENT_REGIE_INTERNE.md | legal deadlines if shorter | the stricter rule |
 
 Research sources: `mutua-studio/docs/SOURCES-SURVIE.md`.
+
+## Board officers
+
+The Co-operative Associations Act does not list the officers of the board. It mentions the president and the secretary when an association dissolves (s. 32(4)), and it sets an age requirement for a director, manager or treasurer (s. 18(7)). The duties of officers are those required by the by-laws (s. 56(5)). The standard by-laws are prescribed by regulation (s. 21 and s. 57(b)); the archived index of Nunavut regulations lists « Co-operative Associations Standard By-laws », R.R.N.W.T. (Nu) 1990 c. C-17.
+
+That regulation could not be read on 2026-12-25: nunavutlegislation.ca answers with a Cloudflare challenge, CanLII answers with a captcha, and the Internet Archive was temporarily offline. None of these blocks was bypassed. The board officer posts therefore remain unsourced.
