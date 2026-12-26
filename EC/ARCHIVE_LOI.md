@@ -1,12 +1,12 @@
 # Ecuador — Ley Orgánica de Economía Popular y Solidaria (LOEPS) — Organic Law on the Popular and Solidarity Economy
 
-- **Citation:** LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 25-III-2024)
-- **Official source:** <https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf>
+- **Citation:** LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 26-VI-2025)
+- **Official source:** <https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-2.pdf>
 - **Registry:** Superintendencia de Economía Popular y Solidaria (SEPS)
 
 > Article-by-article archive (Title I and Title II, arts. 1–64) prepared by Mutua from the text published by the SEPS, for navigation. The official text prevails.
 
-Text source: PDF published by the Superintendencia de Economía Popular y Solidaria (consolidated text, "Fecha de última modificación: 2024-03-25"), retrieved 2026-11-01. Later reforms (if any) must be checked in the Registro Oficial.
+Text source: PDF published by the Superintendencia de Economía Popular y Solidaria (consolidated text, "Fecha de última reforma: 2025-06-26"), retrieved 2026-11-01. Later reforms (if any) must be checked in the Registro Oficial.
 
 ### Artículo 1
 
@@ -77,8 +77,11 @@ de 16 de Mayo del 2023 .
 
 ```text
 Art. 6.- Registro.- Las personas y organizaciones amparadas por esta Ley, deberán inscribirse en el Registro Público que
-estará a cargo del ministerio de Estado que tenga a su cargo los registros sociales. El registro habilitará el acceso a los
+estará a cargo del Instituto Nacional de Economía Popular y Solidaria. El registro habilitará el acceso a los
 beneficios de la presente Ley.
+
+Nota: Artículo sustituido por Disposición Reformatoria Décima de Ley No. 0, publicada en Registro Oficial
+Suplemento 68 de 26 de Junio del 2025. (tercer suplemento).
 ```
 
 ### Artículo 7

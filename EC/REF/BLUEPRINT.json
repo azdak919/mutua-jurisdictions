@@ -18,8 +18,8 @@
     {
       "id": "cooperative_law",
       "name": "Ley Orgánica de Economía Popular y Solidaria (LOEPS)",
-      "citation": "LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 25-III-2024)",
-      "source_url": "https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf",
+      "citation": "LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 26-VI-2025)",
+      "source_url": "https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-2.pdf",
       "bot_config": null,
       "governance_doc": "CONCORDANCE.md",
       "monitored": false
@@ -51,6 +51,6 @@
       "bot_counterpart": null
     }
   ],
-  "notes": "National. Official text: https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf · Registration: https://www.seps.gob.ec/catalogo-de-servicios/oeps/constitucion-de-organizaciones-de-la-economia-popular-y-solidaria/",
+  "notes": "National. Official text: https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-2.pdf · Registration: https://www.seps.gob.ec/catalogo-de-servicios/oeps/constitucion-de-organizaciones-de-la-economia-popular-y-solidaria/",
   "examples": []
 }

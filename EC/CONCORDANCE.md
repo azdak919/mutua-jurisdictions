@@ -1,7 +1,7 @@
 # Ecuador — Ley Orgánica de Economía Popular y Solidaria (LOEPS) — Organic Law on the Popular and Solidarity Economy
 
-- **Citation:** LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 25-III-2024)
-- **Official source:** <https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf>
+- **Citation:** LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 26-VI-2025)
+- **Official source:** <https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-2.pdf>
 - **Registry:** Superintendencia de Economía Popular y Solidaria (SEPS)
 
 ## Mutua intent → article of the Act
@@ -45,3 +45,9 @@ Article numbers refer to the official text linked above; see [`ARCHIVE_LOI.md`](
 | Board size | members − 2 | 3 to 9 members (art. 38) | at least 3 |
 
 Research sources: `mutua-studio/docs/SOURCES-SURVIE.md`.
+
+## Version checked on 2026-12-25
+
+- The later text published by the SEPS (<https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-2.pdf>) states «Fecha de última reforma: 2025-06-26». Compared with the text previously archived, the only substantive change found is article 6: the Registro Público is now held by the Instituto Nacional de Economía Popular y Solidaria (Registro Oficial, tercer suplemento n° 68, 26 June 2025).
+- A possible later reform published in Registro Oficial n° 112 of 28 August 2025 could not be checked: registroficial.gob.ec answers with a captcha, which was not bypassed.
+- Official source of the Reglamento General de la LOEPS, published by the SEPS: <https://www.seps.gob.ec/wp-content/uploads/REGLAMENTO-GENERAL-DE-LA-LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA.pdf> (Decreto n° 1061, Registro Oficial suplemento n° 648, 27 February 2012; last reform: Edición Constitucional del Registro Oficial n° 96, 3 October 2025).

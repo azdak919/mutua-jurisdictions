@@ -1,6 +1,6 @@
 # By-laws template — co-operative (Ecuador)
 
-Under the Ley Orgánica de Economía Popular y Solidaria (LOEPS) — Organic Law on the Popular and Solidarity Economy (LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 25-III-2024)).
+Under the Ley Orgánica de Economía Popular y Solidaria (LOEPS) — Organic Law on the Popular and Solidarity Economy (LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 26-VI-2025)).
 
 1. **Membership** (art. 29): admission by the Board of Administration and subscription of certificates of contribution; registration with the SEPS.
 2. **Withdrawal, exclusion, death** (art. 30–31): procedure under the Regulation and these rules.
@@ -11,7 +11,7 @@ Under the Ley Orgánica de Economía Popular y Solidaria (LOEPS) — Organic Law
 7. **Surplus and reserves** (art. 50, 54).
 8. **Dissolution** (art. 57, 61, 64).
 
-Official source: <https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf>
+Official source: <https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-2.pdf>
 
 ## Survival rules (Mutua defaults)
 
