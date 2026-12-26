@@ -1,6 +1,6 @@
 # Articles template — co-operative (Ecuador)
 
-Under the Ley Orgánica de Economía Popular y Solidaria (LOEPS) — Organic Law on the Popular and Solidarity Economy (LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 25-III-2024)).
+Under the Ley Orgánica de Economía Popular y Solidaria (LOEPS) — Organic Law on the Popular and Solidarity Economy (LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 26-VI-2025)).
 
 1. **Name:** [NAME], with the word cooperativa; reserved with the SEPS before filing.
 2. **Domicile:** [CANTON, PROVINCE], Ecuador.
@@ -10,7 +10,7 @@ Under the Ley Orgánica de Economía Popular y Solidaria (LOEPS) — Organic Law
 6. **Bodies:** General Assembly, Board of Administration (3 to 9 members), Supervisory Board (3 to 5 members), manager (art. 32, 38, 40, 45).
 7. **Dissolution:** two thirds of members, secret ballot (art. 57); remaining assets as set out in these statutes (art. 64).
 
-Official source: <https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-1.pdf>
+Official source: <https://www.seps.gob.ec/wp-content/uploads/LEY-ORGANICA-DE-ECONOMIA-POPULAR-Y-SOLIDARIA-2.pdf>
 
 ## Survival clauses (Mutua defaults)
 

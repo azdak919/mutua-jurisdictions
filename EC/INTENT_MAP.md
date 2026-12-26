@@ -1,6 +1,6 @@
 # Intent map — Ecuador
 
-| Core intent | Local anchor (Ley Orgánica de Economía Popular y Solidaria (LOEPS) — Organic Law on the Popular and Solidarity Economy, LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 25-III-2024)) |
+| Core intent | Local anchor (Ley Orgánica de Economía Popular y Solidaria (LOEPS) — Organic Law on the Popular and Solidarity Economy, LOEPS, Registro Oficial Suplemento 444, 10-V-2011 (texto con reformas al 26-VI-2025)) |
 |---|---|
 | Democratic control | art. 33 |
 | Open, voluntary membership | art. 29 |
