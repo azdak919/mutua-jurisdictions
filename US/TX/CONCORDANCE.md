@@ -10,7 +10,7 @@
 - Texas Business Organizations Code, chapter 251 (Cooperative Associations), §§ 251.001–251.452
 - Official text: <https://statutes.capitol.texas.gov/Docs/BO/htm/BO.251.htm>
 - Title 1 and chapters 20 and 22 (nonprofit corporations) apply, but chapter 251 controls in a conflict (§ 251.002).
-- Filing office: Texas Secretary of State, Corporations Section — <https://www.sos.state.tx.us/corp/forms_boc.shtml>. The Secretary of State publishes no formation form specific to cooperative associations; Form 652 (certificate of termination) covers nonprofit corporations and cooperative associations. Confirm the formation form with the Secretary of State before filing.
+- Filing office: Texas Secretary of State, Corporations Section — <https://www.sos.state.tx.us/corp/forms_boc.shtml>. The official fee schedule lists the certificate of formation of a Texas cooperative association with that of a nonprofit corporation (Form 202), for a fee of 25 $ (<https://www.sos.texas.gov/business/fee-schedule>). Formation is filed with the Secretary of State.
 
 ## Roles and bodies
 
@@ -72,3 +72,7 @@ Only an association governed by chapter 251 (or another co-op law of Texas) may 
 | Board size | members − 2 | At least 5 directors (§ 251.101(b)) | At least 5 |
 
 Research sources: `mutua-studio/docs/SOURCES-SURVIE.md`.
+
+## Casting vote of the president
+
+Chapter 251 of the Business Organizations Code does not give the president a casting vote, and it does not prohibit one. Title 1 and chapters 20 and 22, which apply unless chapter 251 conflicts (§ 251.002), contain no casting-vote rule either. The official texts checked on 2026-12-25 are <https://tcss.legis.texas.gov/resources/BO/htm/BO.251.htm> and <https://tcss.legis.texas.gov/resources/BO/htm/BO.22.htm>. The bylaws may set the powers of directors and officers (§ 251.053(b)(5)). Until a bylaw provides otherwise, a tie is treated as a rejection.
