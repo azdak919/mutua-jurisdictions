@@ -1,7 +1,7 @@
 {
   "visible_in_studio": false,
   "soon_reason": {
-    "fr": "Tentative du 2026-12-14 : iort.gov.tn ne termine pas la connexion (coupure TLS). Seul le texte initial de 1967 reste connu ; aucune version consolidée officielle intégrant les modifications, dont la loi n° 2001-28, n'a été obtenue. Aucune archive n'est publiée sans texte officiel à jour. Nouvel essai prévu.",
-    "en": "Attempt of 2026-12-14: iort.gov.tn does not finish the connection (TLS cut off). Only the original 1967 text is known; no official consolidated version with the amendments, including Law No. 2001-28, was obtained. No archive is published without an up-to-date official text. A retry is planned."
+    "fr": "Tentative du 2026-12-28 : iort.gov.tn répond maintenant en HTTP (pas en HTTPS, coupure TLS) mais ne sert que l'application du Journal officiel, sans version consolidée officielle intégrant la loi n° 2001-28. Aucune archive n'est publiée sans texte officiel à jour. Nouvel essai prévu.",
+    "en": "Attempt of 2026-12-28: iort.gov.tn now responds over HTTP (not HTTPS, TLS cut off) but serves only the Official Gazette application, without an official consolidated version incorporating Law No. 2001-28. No archive is published without an up-to-date official text. A retry is planned."
   }
 }

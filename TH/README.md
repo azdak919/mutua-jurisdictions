@@ -1,13 +1,19 @@
-# Thailand — Cooperatives Act B.E. 2542
+# Thailand — พระราชบัญญัติสหกรณ์ พ.ศ. ๒๕๔๒
 
-- **Citation:** พระราชบัญญัติสหกรณ์ พ.ศ. 2542, as amended B.E. 2553 and B.E. 2562
-- **Official source:** <https://www.moac.go.th/law_agri-files-391991791823>
-- **Path:** `TH`
+- **Citation:** พระราชบัญญัติสหกรณ์ พ.ศ. ๒๕๔๒, ฉบับปรับปรุงล่าสุด (พระราชกฤษฎีกา พ.ศ. ๒๕๔๕, พระราชบัญญัติสหกรณ์ (ฉบับที่ ๒) พ.ศ. ๒๕๕๓, พระราชบัญญัติสหกรณ์ (ฉบับที่ ๓) พ.ศ. ๒๕๖๒ และพระราชบัญญัติปรับปรุงกระทรวง ทบวง กรม (ฉบับที่ ๑๙) พ.ศ. ๒๕๖๒)
+- **Official source:** <https://searchlaw.ocs.go.th/council-of-state/#/public/doc/VlFkZG96TWJlM1QvaG9iSjBRRFBOdz09>
+- **Registry:** นายทะเบียนสหกรณ์ (อธิบดีกรมส่งเสริมสหกรณ์)
+- **Path:** `TH` · **Language of the Act:** Thai (Mutua UI in French and English)
 
-## Status: hidden from the Studio
+## Files
 
-Attempt of 2026-11-02: moac.go.th (Council of State consolidated version, current to the 2553 amendment) still cannot be reached from our machine (timeout). cpd.go.th now responds, but its coop_act.pdf file is a 2010 scan (28 image pages, no text layer) that predates Amendment No. 3 of 2562, so the full text cannot be reproduced section by section. No archive is published without the full text. A retry is planned.
-
-Files: [`form_options.json`](./form_options.json), [`REF/BLUEPRINT.json`](./REF/BLUEPRINT.json), [`publication.json`](./publication.json).
+- [`CONCORDANCE.md`](./CONCORDANCE.md) — Mutua intents mapped to the articles of the Act.
+- [`ARCHIVE_LOI.md`](./ARCHIVE_LOI.md) — article-by-article archive of the Act, with the official link.
+- [`STATUTS_TYPE.md`](./STATUTS_TYPE.md) / [`REGLEMENT_REGIE_INTERNE.md`](./REGLEMENT_REGIE_INTERNE.md) — templates under local law.
+- [`INTENT_MAP.md`](./INTENT_MAP.md), [`form_options.json`](./form_options.json), [`REF/BLUEPRINT.json`](./REF/BLUEPRINT.json).
 
 Local law always wins. Never paste another jurisdiction’s statute text.
+
+## Get support
+
+[กรมส่งเสริมสหกรณ์ (Cooperative Promotion Department)](https://www.cpd.go.th/) · [สันนิบาตสหกรณ์แห่งประเทศไทย (Cooperative League of Thailand)](https://www.clt.or.th/)

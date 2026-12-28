@@ -1,7 +1,7 @@
 {
   "visible_in_studio": false,
   "soon_reason": {
-    "fr": "Tentative du 2026-12-14 : kodiko.gr répond en page d'accueil ; la recherche ne livre pas le texte de la loi n° 1667/1986, qui ne se charge que par un script. et.gr n'a pas répondu (délai dépassé). L'archive, qui repose pour l'instant sur une consolidation privée, ne peut donc pas encore être vérifiée contre ce texte. Nouvel essai prévu.",
-    "en": "Attempt of 2026-12-14: kodiko.gr responds with its home page; the search does not return the text of Law 1667/1986, which only loads through a script. et.gr did not respond (timed out). The archive, which currently relies on a private consolidation, cannot yet be checked against that text. A retry is planned."
+    "fr": "Tentative du 2026-12-28 : et.gr répond maintenant (HTTP 200) mais ne publie que les numéros du Journal officiel (FEK), pas de consolidation de la loi n° 1667/1986 ; kodiko.gr ne livre le texte que par script. L'archive, qui repose pour l'instant sur une consolidation privée, ne peut donc pas encore être vérifiée contre ce texte. Nouvel essai prévu.",
+    "en": "Attempt of 2026-12-28: et.gr now responds (HTTP 200) but publishes only the Official Gazette issues (FEK), not a consolidation of Law 1667/1986; kodiko.gr delivers the text only through a script. The archive, which currently relies on a private consolidation, cannot yet be checked against that text. A retry is planned."
   }
 }

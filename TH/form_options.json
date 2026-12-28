@@ -29,12 +29,13 @@
   ],
   "cooperative_types": [
     {
-      "id": "cooperative",
-      "label": "Cooperative",
-      "label_fr": "Coopérative",
+      "id": "sahakon",
+      "label": "Co-operative (สหกรณ์)",
+      "label_fr": "Coopérative (สหกรณ์)",
+      "label_th": "สหกรณ์",
       "ir": "other",
-      "hint": "Co-operative form provided by the law.",
-      "legal_reference": "Cooperatives Act B.E. 2542 (1999), s. 4",
+      "hint": "Single legal form. Registration types under section 33/1 are categories of the same form. Founding committee of at least ten persons.",
+      "legal_reference": "พระราชบัญญัติสหกรณ์ พ.ศ. ๒๕๔๒, มาตรา ๔, ๓๓ และ ๓๓/๑",
       "defaultMembers": {
         "user": true,
         "worker": false,
