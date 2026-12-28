@@ -1,7 +1,7 @@
 {
   "visible_in_studio": false,
   "soon_reason": {
-    "fr": "Tentative du 2026-12-14 : nass.gov.ng répond sans publier le texte consolidé de la Cap. N98 ; justice.gov.ng répond sans ce texte. Aucune archive de la loi n'est publiée sans texte officiel. Nouvel essai prévu.",
-    "en": "Attempt of 2026-12-14: nass.gov.ng responds without publishing the consolidated text of Cap. N98; justice.gov.ng responds without that text. No archive of the Act is published without an official text. A retry is planned."
+    "fr": "Tentative du 2026-12-28 : nass.gov.ng et justice.gov.ng répondent (HTTP 200) sans publier le texte consolidé de la Cap. N98. Aucune archive de la loi n'est publiée sans texte officiel. Nouvel essai prévu.",
+    "en": "Attempt of 2026-12-28: nass.gov.ng and justice.gov.ng respond (HTTP 200) without publishing the consolidated text of Cap. N98. No archive of the Act is published without an official text. A retry is planned."
   }
 }

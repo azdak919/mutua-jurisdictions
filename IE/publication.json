@@ -1,7 +1,7 @@
 {
   "visible_in_studio": false,
   "soon_reason": {
-    "fr": "Tentative du 2026-12-14 : irishstatutebook.ie sert toujours le texte de l'Industrial and Provident Societies Act 1893 tel qu'adopté. L'index des Revised Acts (revisedacts.lawreform.ie) ne contient pas, dans la page reçue, de version révisée de cette loi. Aucune version révisée officielle n'est disponible : l'archive reprend le texte tel qu'adopté, sans les modifications de 1913 à 2021. Nouvel essai prévu.",
-    "en": "Attempt of 2026-12-14: irishstatutebook.ie still serves the Industrial and Provident Societies Act 1893 as enacted. The Revised Acts index (revisedacts.lawreform.ie) does not, in the page received, contain a revised version of that Act. No official revised version is available: the archive reproduces the text as enacted, without the 1913–2021 amendments. A retry is planned."
+    "fr": "Tentative du 2026-12-28 : revisedacts.lawreform.ie n'offre toujours pas de version révisée de l'Industrial and Provident Societies Act 1893 (la seule loi de 1893 révisée est le Sale of Goods Act, c. 71 ; l'URL eli/1893/bps/39 renvoie 404) ; irishstatutebook.ie sert le texte tel qu'adopté. Aucune version révisée officielle n'est disponible : l'archive reprend le texte tel qu'adopté, sans les modifications de 1913 à 2021. Nouvel essai prévu.",
+    "en": "Attempt of 2026-12-28: revisedacts.lawreform.ie still offers no revised version of the Industrial and Provident Societies Act 1893 (the only 1893 Act revised is the Sale of Goods Act, c. 71; the URL eli/1893/bps/39 returns 404); irishstatutebook.ie serves the text as enacted. No official revised version is available: the archive reproduces the text as enacted, without the 1913–2021 amendments. A retry is planned."
   }
 }

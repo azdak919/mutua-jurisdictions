@@ -1,7 +1,7 @@
 {
   "visible_in_studio": false,
   "soon_reason": {
-    "fr": "Tentative du 2026-12-14 : le PDF officiel hébreu (btl.gov.il) répond encore (HTTP 200). Aucune version HTML officielle n'a été trouvée. Le texte ne peut toujours pas être reproduit fidèlement article par article (ponctuation, parenthèses et numéros d'alinéas inversés, notes de marge mêlées au texte). Aucune archive n'est publiée sans texte fidèle. Nouvel essai prévu.",
-    "en": "Attempt of 2026-12-14: the official Hebrew PDF (btl.gov.il) still responds (HTTP 200). No official HTML version was found. The text still cannot be reproduced faithfully section by section (punctuation, parentheses and subsection numbers stay reversed, and margin notes mix with the text). No archive is published without a faithful text. A retry is planned."
+    "fr": "Tentative du 2026-12-28 : btl.gov.il répond (redirige vers Pages/default.aspx). Toujours aucune version HTML officielle ; le PDF hébreu ne se reproduit pas fidèlement. Aucune archive n'est publiée sans texte fidèle. Nouvel essai prévu.",
+    "en": "Attempt of 2026-12-28: btl.gov.il responds (redirects to Pages/default.aspx). Still no official HTML version; the Hebrew PDF cannot be reproduced faithfully. No archive is published without a faithful text. A retry is planned."
   }
 }

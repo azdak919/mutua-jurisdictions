@@ -1,24 +1,10 @@
-# INTENT_MAP — Thailand
+# Intent map — Thailand
 
-**jurisdiction:** TH
-**schema_version:** 1.0
-**last_reviewed:** 2026-10-29
-**core_intents_ref:** 00_CORE/core_intents.json
-**status:** generated template
-
-> Maps universal Core intent IDs → local expression.  
-> **Local statute always wins.** Fill legal synonyms after verifying the law.
-
----
-
-## Registry
-
-| intent_id | local_label | local_refs | binding | notes |
-|---|---|---|---|---|
-| mission.single | [TODO purpose / objects / objet / but] | STATUTS_TYPE.md | mandatory | |
-| decisions.evidence | [TODO] | REGLEMENT_REGIE_INTERNE.md | recommended | |
-| neutrality.institutional | [TODO] | REGLEMENT_REGIE_INTERNE.md | recommended | |
-| governance.rational | [TODO] | CONCORDANCE.md | mandatory | |
-| deliberation.cooling | [TODO e.g. 72h internal] | REGLEMENT_REGIE_INTERNE.md | supplements | |
-| economy.reserves | [TODO] | STATUTS_TYPE.md | mandatory | Floor = local law |
-| anti.capture | [TODO] | REGLEMENT_REGIE_INTERNE.md | recommended | |
+| Core intent | Local anchor (พระราชบัญญัติสหกรณ์ พ.ศ. ๒๕๔๒, ฉบับปรับปรุงล่าสุด) |
+|---|---|
+| Democratic control | มาตรา ๕๙ |
+| Open, voluntary membership | มาตรา ๓๓ (๒), ๓๙, ๔๑, ๔๓ (๗) |
+| Member economic participation | มาตรา ๔๒, ๖๐ |
+| Autonomy and governance | มาตรา ๕๐, ๕๑ |
+| Transparency | มาตรา ๕๓, ๖๖, ๖๗, ๖๙ |
+| Founding | มาตรา ๓๓, ๓๓/๑, ๓๔, ๓๕ |
