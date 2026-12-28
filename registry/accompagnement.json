@@ -763,6 +763,16 @@
       "reserve_law": "Acte uniforme OHADA relatif au droit des sociétés coopératives, art. 114",
       "reserve_cap": "capital"
     },
+    "th": {
+      "name": "สันนิบาตสหกรณ์แห่งประเทศไทย",
+      "name_en": "Cooperative League of Thailand",
+      "url": "https://www.clt.or.th/",
+      "level": "national",
+      "leaf_path": "TH",
+      "reserve_min_pct": 10,
+      "reserve_law": "พระราชบัญญัติสหกรณ์ พ.ศ. ๒๕๔๒, มาตรา ๖๐",
+      "reserve_cap": "none"
+    },
     "tr": {
       "name": "Alliance coopérative internationale (ICA)",
       "name_en": "International Cooperative Alliance (ICA)",
