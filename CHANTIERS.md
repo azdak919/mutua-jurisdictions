@@ -15,7 +15,7 @@ Fichier de passation entre IA (Claude Code, Codex, Cursor, OpenCode…). Détail
 - [Restes : Nunavut, New York, juridictions masquées](https://github.com/azdak919/mutua-jurisdictions/issues/912)
 
 ## Règles de travail (obligatoires pour toute IA)
-- Commits signés `Azdak <azdak-qc@proton.me>` avec `git commit -s`.
+- Commits signés `Charles Tison <charles@tison.pro>` avec `git commit -s`.
 - Ajouter les fichiers un par un ; jamais `git add -A` ni `git add .`.
 - Aucun force-push, aucune réécriture d'historique.
 - Ne jamais fusionner si la CI est rouge.
